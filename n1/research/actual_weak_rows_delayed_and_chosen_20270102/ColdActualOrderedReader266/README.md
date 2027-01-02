@@ -1,0 +1,1 @@
+Actual local physical generalized ordinary contact exact inverse source scalar: c/(L,Q) roster transformed to c+(1-b²)Σ Q C(q,p), b L, b² Q. Same target local charge contact and actual site/spin/color exterior generator. Whole ordered roster under b I map exact, including scalar and arbitrary mixing, no blanket -6 or independent fit. Strict EXIT0 four std3.

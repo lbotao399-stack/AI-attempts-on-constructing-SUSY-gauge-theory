@@ -1,0 +1,21 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualInnerChosenImageWitness432": "210cfd08bfc61cc4a3aa6b726eccfba20ad17c35e26aefd490e17d0dd1707abb",
+    "ActualInnerChosenSeedCount432": "70b089222224434641a6c5b6e808dba8c5d5cfaba1e8800444465bd84780ddd5",
+    "ActualOldNativeAllChannelHeldEnergyBank432": "7bbed1f4a09af3670e0a1fea348b65b9b367af08b18a713c731e81ab34ed9e37",
+    "ActualOldNativeH200NearSeedInner432": "5c001b82e394e8bc4b2bd5c2060f67c4ae2f5bf878cb7cc52c92a90ea235271e",
+    "ActualOldNativeMandatoryProfileAnchorDiameter432": "83face4c2ac840cd3b8c996f571fd52c87e8f46cc94e6a2ccb48db13110aa716",
+    "ActualOldNativeOutputBadClearance432": "c4755ae273d47d3f29fae5543e51faed8da0f49f343e3f8ae1faf31b2ddca9e8",
+    "ActualOldNativeSignedFlagIncidenceOwn432": "92cdab22c6e313907fa05e07a3982c43ee57eb8170ab1320ed7db9fa620a56ce",
+    "ActualOldNativeSignedFlagIncidenceOwnSameSites432": "8fdb95b502ac05fdf41b4d3705dc0cb9fe58404342832d0f4b1abd4f34701f21",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13",
+    "OriginalActualOwnerEnergyBinding851": "c0c8f4043318adcc1c0970719c8e9436e2b1262589d62909ec794bf843b86b42"
+  },
+  "exit": 0,
+  "logSHA256": "98cb18385cf46858480029b6f7f2d47e235c0a3677c21c4905a7ddb7a625cd3d",
+  "module": "ActualOldNativeInnerChosenFlagIncidenceSameSites432",
+  "objectSHA256": "7f4d827b0ad0141c7e99bec8a302c2c7e222a14e7cbcdeb50457ce6a18cdf478",
+  "sourceSHA256": "fa46a806cdcc1628861672b818e960e4ce71d3f36530fcabf6d2f3a716a7f7ea",
+  "wallSeconds": 8.065148798996233
+}

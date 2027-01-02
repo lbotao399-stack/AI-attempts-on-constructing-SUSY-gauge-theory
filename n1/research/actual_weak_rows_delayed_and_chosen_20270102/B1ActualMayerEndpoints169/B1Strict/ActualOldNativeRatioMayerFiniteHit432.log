@@ -1,0 +1,23 @@
+b1-resume/ActualOldNativeRatioMayerFiniteHit432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRatioEndpointHitNonneg432`:
+  [Fintype G]
+  [DecidableEq G]
+  [Fintype I]
+  [DecidableEq (RatioLabel G I)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] [Fintype I] [DecidableEq (RatioLabel G I)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+b1-resume/ActualOldNativeRatioMayerFiniteHit432.lean:18:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRatioEndpointFullSum432`:
+  [Fintype G]
+  [DecidableEq G]
+  [DecidableEq (RatioLabel G I)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] [DecidableEq (RatioLabel G I)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeRatioEndpointHitNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRatioMayerFiniteHit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

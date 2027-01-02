@@ -1,0 +1,12 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-generic-chosen-witness/ActualInnerChosenImageWitness432.lean:7:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualChosenSeedSector851.actualInnerChosenFlagWitness432`:
+  [Fintype Y]
+  [Fintype F]
+  [Fintype B]
+  [Fintype Flag]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Fintype F] [Fintype B] [Fintype Flag] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualChosenSeedSector851.actualInnerChosenFlagWitness432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

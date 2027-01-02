@@ -1,0 +1,12 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualInnerChosenSeedCount432": "70b089222224434641a6c5b6e808dba8c5d5cfaba1e8800444465bd84780ddd5"
+  },
+  "exit": 0,
+  "logSHA256": "77743fdc4d29eb43d70f426165150766d2aed5bf45ad626487927754b0359e12",
+  "module": "ActualInnerChosenImageWitness432",
+  "objectSHA256": "210cfd08bfc61cc4a3aa6b726eccfba20ad17c35e26aefd490e17d0dd1707abb",
+  "sourceSHA256": "7ae28c7321538fa633d100c77bf8e0436eabcfed5d728f7c53f4ee650472f862",
+  "wallSeconds": 6.815067987001385
+}

@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularPhysicalColumnSupport432": "04f26a92b2d8ad48a8ad70c90afc528a50ae4c2eaf0ebab637c332da17912533",
+    "ActualOldNativeAnnularPrimaryInSecondaryReads432": "19c5bc5c846ed0fbbc0054527a2fedd5e529d40689c7ff57c4d748ad7541d49a",
+    "ActualOldNativeAnnularSecondaryHitRoster432": "5bb6f89789accc9b636fda71cd0b7821d640ab2e38c74ae85eecc7cfce80ab56",
+    "ActualOldNativePhysicalRowReadSupport432": "0096aa9753eed2f98053bc3816ccfbe68fcce9b0c0f29b31e5503ac8e7b538c2"
+  },
+  "exit": 0,
+  "logSHA256": "3ad664786cd63b037044bc0fbc2025d4bda55a708b88b156142044ffab05669d",
+  "module": "ActualOldNativeAnnularFineAffineRestriction432",
+  "objectSHA256": "448c1405b5c3b7ade2ea2a5a83e06a369a3d3e59fd38db65db8eeb439d6c2c1d",
+  "sourceSHA256": "48b4a0a3145b9478af45bf603c3b226088ac67138b736cc61a170da68e97ab71",
+  "wallSeconds": 6.686615496000741
+}

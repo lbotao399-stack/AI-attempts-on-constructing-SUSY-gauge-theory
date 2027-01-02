@@ -1,0 +1,23 @@
+ActualPortAuxPhysicalMassCoeffScale432.lean:19:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortGeneralConstOrdinarySplit432`:
+  [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxPhysicalMassCoeffScale432.lean:27:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortGeneralContactScale432`:
+  [LinearOrder (AuxTx432 N)]
+  [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (AuxTx432 N)] [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxPhysicalMassCoeffScale432.lean:38:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortGeneralPreScale432`:
+  [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortGeneralConstOrdinarySplit432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGeneralContactScale432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGeneralConstOrdinaryScale432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGeneralConstOrdinaryWordScale432' depends on axioms: [propext, Classical.choice, Quot.sound]

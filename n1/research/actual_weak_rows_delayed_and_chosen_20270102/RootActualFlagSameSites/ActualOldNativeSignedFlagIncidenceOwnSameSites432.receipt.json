@@ -1,0 +1,17 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAllChannelHeldEnergyBank432": "7bbed1f4a09af3670e0a1fea348b65b9b367af08b18a713c731e81ab34ed9e37",
+    "ActualOldNativeH200NearSeedInner432": "5c001b82e394e8bc4b2bd5c2060f67c4ae2f5bf878cb7cc52c92a90ea235271e",
+    "ActualOldNativeMandatoryProfileAnchorDiameter432": "83face4c2ac840cd3b8c996f571fd52c87e8f46cc94e6a2ccb48db13110aa716",
+    "ActualOldNativeOutputBadClearance432": "c4755ae273d47d3f29fae5543e51faed8da0f49f343e3f8ae1faf31b2ddca9e8",
+    "ActualOldNativeSignedFlagIncidenceOwn432": "92cdab22c6e313907fa05e07a3982c43ee57eb8170ab1320ed7db9fa620a56ce",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13"
+  },
+  "exit": 0,
+  "logSHA256": "deb793262641c7b16764eb36a44578c4eaf00119a4665fa6d8c2006c293b33e6",
+  "module": "ActualOldNativeSignedFlagIncidenceOwnSameSites432",
+  "objectSHA256": "8fdb95b502ac05fdf41b4d3705dc0cb9fe58404342832d0f4b1abd4f34701f21",
+  "sourceSHA256": "4ae4023d193f3a4ce72869f4ab7487d7d33a4bf13390b0c44e65ec246ffd1243",
+  "wallSeconds": 8.147788603004301
+}
