@@ -1,0 +1,8 @@
+{
+  "module": "TargetPressureFinite.AverageCore",
+  "sourceSHA256": "55c0fc6f59f8fee4ea3921d604d83a6fbf9cb72929466069c840072221831957",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "34f2f414c7b072c2ceb2b007c833639141f37bb0bbb03703bb9f09b921279855",
+  "exit": 0,
+  "wallSeconds": 20.840251961999456
+}

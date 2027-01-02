@@ -1,0 +1,22 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetEnvelope432.lean:132:71: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetEnvelope432.lean:134:71: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetEnvelope432.lean:167:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetEnvelope432.lean:171:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualNativePathCommonJetMulBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeEnvelopeComplexMul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeColorAbsMulEnvelope432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePathCommonJetMul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePathCommonJetMulPointwise432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePathEnvelopeMulBank432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

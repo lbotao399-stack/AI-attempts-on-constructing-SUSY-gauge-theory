@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeBandCommonEnvelopeReindex432",
+  "sourceSHA256": "d64b09ed57c45ab93cb64a70d1d6f7b58e2215c44ac4db55f58bfee832a0e370",
+  "logSHA256": "22a71a55ebb8e4154181d9a6dee267a8e852cc7555e38c28b3c9665e8455aee8",
+  "objectSHA256": "2a283a08fc8dd6d46c20475e90ee4d4723c04a1c4b4d9cc03784941775c6c650",
+  "directImportObjects": {
+    "ActualOldNativeCoarseBandCommonEnvelopes432": "b5d39bb1946337c284ec7801c77a2d113848439cd067fa693da61ea6ba981d8f",
+    "ActualOldNativeColorPathRowColPrice432": null
+  },
+  "exit": 0,
+  "wallSeconds": 70.83572758700029
+}

@@ -1,0 +1,19 @@
+{
+  "module": "ActualOldNativeRawUniformMinCoherent432",
+  "sourceSHA256": "4e838b0f24a0809c5242f0600db9767b2ded54bd4d5bd1b715db45611e14bc48",
+  "logSHA256": "82bbe2799aea5bfe2e558ca9826870f193a11a40d6b7a1d967436c50c7d41ae3",
+  "objectSHA256": "01507e934ba27fc857232ddd1a93cc44be71e954694c4bde2db3f2cde6cedb82",
+  "exit": 0,
+  "wallSeconds": 245.60248775900254,
+  "directImports": {
+    "ActualOldNativeRawFixedPairHessian432": "e371201972cd439cfe47d7b8c5b61fd2562e7a8ce63a6c7395c232eced02c2ad",
+    "OriginalActualFrameRowMinimizer851": "1ed8f40547ee7322377e58044a34aafc1432667489af6d08a9b25b53a05044ca",
+    "Mathlib.Algebra.Order.Chebyshev": "8c7755699ad729c8bcfd778e8e2c52fa590df5cf2a0b57c46081225da070e9df",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "ActualOldCompactGivenMinSameRaw432": "241e121e5218f1c4c237a5432e0c6d7a33119c5d17245da80bc1a7b540ed55e9",
+    "ActualOldFrameWeakStationaryUnique432": "1634700a1a2ba60bbf3f267988d199a88387a345b49d83be0eb81dcabe4ced86",
+    "ActualOldNativeRawBasedHessianAmbientCore432": "0fb434b800c99c11446c2ac8855f7fad2a5c49f6b04f9c199017c73ee61f8468",
+    "ActualOldNativeRawBasedMinUnique432": "1776f914fd8d09682d651030c97bf719955e185cd204e55ec2eb8ca6bffd178d",
+    "ActualOldOrderedFrameRouteCertificate432": "8ea7449a4259fdf8ea7d74735cc5d03ce1cc2445f659db7c51cf50bea66d52fa"
+  }
+}

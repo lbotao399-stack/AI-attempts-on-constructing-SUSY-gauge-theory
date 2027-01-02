@@ -1,0 +1,85 @@
+{
+  "Paper.Grassmann": {
+    "sourceSHA256": "ffc3c4371934d48ee7bbd4dfa91ab4005c9711a8cdf9c9f6dc46b6f7b8017941",
+    "originalSourceSHA256": "ba3163e62bef9a0f972dda74ad848ef48aa2a4bf8c0da5cf7b4cc04f31df744c",
+    "originalSource": "restore-native/author-project/Paper/Grassmann.lean",
+    "scope": "exact original all theorem bodies; narrow Mathlib import rebind only",
+    "imports": [
+      "Mathlib.LinearAlgebra.ExteriorAlgebra.OfAlternating",
+      "Mathlib.LinearAlgebra.Matrix.ToLin",
+      "Mathlib.Data.Matrix.ColumnRowPartitioned",
+      "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+      "Mathlib.LinearAlgebra.Determinant",
+      "Mathlib.Data.Complex.Basic",
+      "Mathlib.Tactic"
+    ]
+  },
+  "TargetPressureFinite.DualityCore": {
+    "sourceSHA256": "5ae14e30846b017d090edb4d5e7bed5ebaa7a3d121af02f501effe0fb9897bdd",
+    "originalSourceSHA256": "7479385f48a5449157e07d98d672ce05043c0e03a1dbd9c34d5b1c224b029a9f",
+    "originalSource": "restore-native/author-project/Paper/Duality.lean",
+    "scope": "exact original gen_swap/gen_sq, word/append/single/swap/kill; omit unconsumed derivative decls lines14\u201323",
+    "imports": [
+      "Paper.Grassmann"
+    ]
+  },
+  "TargetPressureFinite.ChargeCore": {
+    "sourceSHA256": "b169df568120d3297d55e910be07d43ee93a10034ab2ad9c82c448475a9ec1d0",
+    "originalSourceSHA256": "e58a9504b696cc9e06e837572b287ac15874dd2abd0299350f87e0dbdb9dae28",
+    "originalSource": "restore-native/author-project/Paper/Charge.lean",
+    "scope": "exact original generic body/nilpotence/even center declarations, no physical Tame dependency",
+    "imports": [
+      "TargetPressureFinite.DualityCore",
+      "Mathlib.RingTheory.Nilpotent.Exp"
+    ]
+  },
+  "TargetPressureFinite.AverageCore": {
+    "sourceSHA256": "55c0fc6f59f8fee4ea3921d604d83a6fbf9cb72929466069c840072221831957",
+    "originalSourceSHA256": "7181330677eff23d77206eb0265415087a8f13458b75e661b8c8b95b0f1c7b5d",
+    "originalSource": "restore-native/author-project/Paper/Average.lean",
+    "scope": "exact original finite generic form/exponential lemmas lines8\u201334",
+    "imports": [
+      "TargetPressureFinite.ChargeCore"
+    ]
+  },
+  "TargetPressureFinite.PartitionCore": {
+    "sourceSHA256": "31da5b0c4e0782807f89dd50fad1bcbf211a8a9f077cb5ab307d2adeaee208ff",
+    "originalSourceSHA256": "329640b3f69148bb47383557017f68d2de96cf6c9178c32f921bc9f1285d35f2",
+    "originalSource": "restore-native/author-project/Paper/Partition.lean",
+    "scope": "exact original generic Gaussian/Pfaffian equality only, no physical partition statement",
+    "imports": [
+      "Paper.Grassmann",
+      "Paper.Pfaffian"
+    ]
+  },
+  "TargetPressureFinite.GaussSum": {
+    "sourceSHA256": "d03d004e00ad8855f5754ca06e642aff151b1d3dd07285f20778936a7ba46dba",
+    "originalSourceSHA256": "95e9b255baa818b0c4385b26be5740e42129f169ae078215280d32aae82a3a42",
+    "originalSource": "restore-native/native-recovery-target-pressure/src/TargetThinAnnihilator/Blocks.lean",
+    "scope": "exact generic gauss_sum and gauss_swap from actual Blocks",
+    "imports": [
+      "TargetPressureFinite.AverageCore"
+    ]
+  },
+  "Step08SelfdualDecomposition": {
+    "sourceSHA256": "f097305ba165b80c39fe8c49364a6d4e6773c1e212e4d8a665eb9235f57c4b52",
+    "originalSourceSHA256": "f097305ba165b80c39fe8c49364a6d4e6773c1e212e4d8a665eb9235f57c4b52",
+    "originalSource": "restore-native/native-recovery-target-pressure/src/Step08SelfdualDecomposition.lean",
+    "scope": "exact original source",
+    "imports": [
+      "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+      "Mathlib.Tactic"
+    ]
+  },
+  "Step08PfaffianPolynomialLine": {
+    "sourceSHA256": "f54f6b74fa06b80002d4cd64dc891f8d39aad9b3c9732a1d328f35f7a7dc2892",
+    "originalSourceSHA256": "f54f6b74fa06b80002d4cd64dc891f8d39aad9b3c9732a1d328f35f7a7dc2892",
+    "originalSource": "restore-native/native-recovery-target-pressure/src/Step08PfaffianPolynomialLine.lean",
+    "scope": "exact original source",
+    "imports": [
+      "Paper.Pfaffian",
+      "Mathlib.Topology.Order.IntermediateValue",
+      "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+    ]
+  }
+}

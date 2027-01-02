@@ -1,0 +1,8 @@
+{
+  "module": "TargetPressureFinite.ChargeCore",
+  "sourceSHA256": "b169df568120d3297d55e910be07d43ee93a10034ab2ad9c82c448475a9ec1d0",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "bd01f775c224ea5b50525a7acddfdaf917b42c7d19082781307cfd5f828e5ab6",
+  "exit": 0,
+  "wallSeconds": 105.70409781800117
+}
