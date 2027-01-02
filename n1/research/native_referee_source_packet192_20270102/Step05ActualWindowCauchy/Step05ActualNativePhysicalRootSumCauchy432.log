@@ -1,0 +1,14 @@
+Step05ActualNativePhysicalRootSumCauchy432.lean:19:34: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativePhysicalRootSumCauchy432.lean:109:88: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativePhysicalRootSumCauchy432.lean:109:88: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.rawTopNativePhysicalRootSumCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,468 @@
+{
+  "YM.Space.Index": {
+    "module": "YM.Space.Index",
+    "sourceSHA256": "0e0ad67824acacfe72cf5684fad2893866d1bfc73954561e096870a19668b8c3",
+    "objectSHA256": "e6ae803d865b3175ee7b6134224133700ce375ec3b90939a6d45da64b077d1e2",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {},
+    "exit": 0,
+    "wallSeconds": 4.635143322000204
+  },
+  "YM.Lattice.Site": {
+    "module": "YM.Lattice.Site",
+    "sourceSHA256": "9b127e7f2449e3f89daa10b7be6fe0e4312f2903518c52b4987182def385d259",
+    "objectSHA256": "f8acbba57b3febd693bf90f097083674627e2be98becdf7327a8af6f3ce1621d",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.Space.Index": "e6ae803d865b3175ee7b6134224133700ce375ec3b90939a6d45da64b077d1e2"
+    },
+    "exit": 0,
+    "wallSeconds": 3.979745788999935
+  },
+  "YM.Lattice.Path": {
+    "module": "YM.Lattice.Path",
+    "sourceSHA256": "4142fc146a2849c0ca1f8e460ef373dec1730bb6acfc905cee51d5d86eac1d34",
+    "objectSHA256": "e97c4b8aa5198578982ca22f8957fecef295b24dd8be9cec89de05e395ba8b8f",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.Lattice.Site": "f8acbba57b3febd693bf90f097083674627e2be98becdf7327a8af6f3ce1621d"
+    },
+    "exit": 0,
+    "wallSeconds": 6.489312895000012
+  },
+  "YM.CF.Operator.Basic": {
+    "module": "YM.CF.Operator.Basic",
+    "sourceSHA256": "b4a0c9a3c4b5069cf17d16368846dbb24b852db23273ff8a32a74b44fb4d4c0e",
+    "objectSHA256": "f9f448c65fa1a18ace3625862a436d16c948686d256c9d25541e0949e7f28bfc",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {},
+    "exit": 0,
+    "wallSeconds": 11.741772375999972
+  },
+  "YM.CF.Operator.Blocks": {
+    "module": "YM.CF.Operator.Blocks",
+    "sourceSHA256": "ae036cc1985142c5720b1912856263e2c3fd38d65988ba6f3d3a5a437f443afb",
+    "objectSHA256": "b195831bb699261060854817b5e2bfac5077e46dd7e0b9369548caa1b7377f87",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Operator.Basic": "f9f448c65fa1a18ace3625862a436d16c948686d256c9d25541e0949e7f28bfc"
+    },
+    "exit": 0,
+    "wallSeconds": 10.878405718000067
+  },
+  "YM.CF.Lattice.Cliff": {
+    "module": "YM.CF.Lattice.Cliff",
+    "sourceSHA256": "ad109e1a00a03e7b0a600bb9caa7661e9a07092d114c2c17b8cf7eb7f6edc46e",
+    "objectSHA256": "fd393821224be6ffd126f28a250fc20204ea68514f3e43884c133f3889717859",
+    "logSHA256": "8534acef48c3f7057a5530d60600ab875c11bdd1921258214168cf8fcce1b0be",
+    "directImportObjects": {
+      "YM.CF.Operator.Blocks": "b195831bb699261060854817b5e2bfac5077e46dd7e0b9369548caa1b7377f87"
+    },
+    "exit": 0,
+    "wallSeconds": 210.14390182700004
+  },
+  "YM.CF.Operator.Gap": {
+    "module": "YM.CF.Operator.Gap",
+    "sourceSHA256": "397fe604231ed98f14f6488d466c8da8873d7b785066deab1ac07119af6d48e2",
+    "objectSHA256": "3487349d2485b273b420295ca3e06cb2629fdc038dee6f9fad479c557065309f",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Operator.Basic": "f9f448c65fa1a18ace3625862a436d16c948686d256c9d25541e0949e7f28bfc"
+    },
+    "exit": 0,
+    "wallSeconds": 13.057421482999871
+  },
+  "YM.CF.Operator.SignScalar": {
+    "module": "YM.CF.Operator.SignScalar",
+    "sourceSHA256": "72c378d88afa48f40973e002f956a52f24049a4bf68a877434af2b906f8fc7c7",
+    "objectSHA256": "971a764861c17db5b3b106aba387dff15a766193a4f1f56a0d67edd606b923da",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {},
+    "exit": 0,
+    "wallSeconds": 7.459603080000079
+  },
+  "YM.CF.Operator.Spectral": {
+    "module": "YM.CF.Operator.Spectral",
+    "sourceSHA256": "3ed81b3b42be24a6c5e92b8946f8033ac6a77e82088c469ec9adc10f681df4a9",
+    "objectSHA256": "d423c2cdc460b706405cd7edc25e0eac471f9477c84e576f0f3cdaf3b559fc87",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Operator.Basic": "f9f448c65fa1a18ace3625862a436d16c948686d256c9d25541e0949e7f28bfc"
+    },
+    "exit": 0,
+    "wallSeconds": 9.545211565000045
+  },
+  "YM.CF.Operator.Series": {
+    "module": "YM.CF.Operator.Series",
+    "sourceSHA256": "06f25891747d0a9b30de8b0bb73bb784c199347e32d870ec3ba0e4ba626f2703",
+    "objectSHA256": "6f53a390ef55cb7fdcc0e3887806d6ba8bdacc5a07b651255136b3b70bf2c04d",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Operator.SignScalar": "971a764861c17db5b3b106aba387dff15a766193a4f1f56a0d67edd606b923da",
+      "YM.CF.Operator.Spectral": "d423c2cdc460b706405cd7edc25e0eac471f9477c84e576f0f3cdaf3b559fc87"
+    },
+    "exit": 0,
+    "wallSeconds": 15.50497296399999
+  },
+  "YM.CF.Operator.Commute": {
+    "module": "YM.CF.Operator.Commute",
+    "sourceSHA256": "bdc4b331fb97839cd8ad1880b3f5bcef63997e74f54ea3861d560f2177526bdc",
+    "objectSHA256": "360a5f95e1bed2b6c25f68e1a131675cfdab58b307c7e1134b8d5a5d778060c4",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Operator.Series": "6f53a390ef55cb7fdcc0e3887806d6ba8bdacc5a07b651255136b3b70bf2c04d"
+    },
+    "exit": 0,
+    "wallSeconds": 19.43241249399989
+  },
+  "YM.CF.Lattice.Frame": {
+    "module": "YM.CF.Lattice.Frame",
+    "sourceSHA256": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3",
+    "objectSHA256": "3010d03e9f27415e9d3bc67c3bad23c59b49e25ff7c6fa4897c2f0af92c84aaa",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.Lattice.Path": "e97c4b8aa5198578982ca22f8957fecef295b24dd8be9cec89de05e395ba8b8f",
+      "YM.CF.Lattice.Cliff": "fd393821224be6ffd126f28a250fc20204ea68514f3e43884c133f3889717859",
+      "YM.CF.Operator.Gap": "3487349d2485b273b420295ca3e06cb2629fdc038dee6f9fad479c557065309f",
+      "YM.CF.Operator.Commute": "360a5f95e1bed2b6c25f68e1a131675cfdab58b307c7e1134b8d5a5d778060c4"
+    },
+    "exit": 0,
+    "wallSeconds": 13.750015356000176
+  },
+  "YM.Lattice.Faces": {
+    "module": "YM.Lattice.Faces",
+    "sourceSHA256": "d4aecfebb20059aff568f693d224c504e70312777eb2850b4d5f6dc9cf8b60d3",
+    "objectSHA256": "43b1dafd94ee38b9263a8a5c2b4526f797cbe8918164f6301b4c422a43270a05",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.Lattice.Path": "e97c4b8aa5198578982ca22f8957fecef295b24dd8be9cec89de05e395ba8b8f"
+    },
+    "exit": 0,
+    "wallSeconds": 4.376144045999808
+  },
+  "YM.Lattice.Box": {
+    "module": "YM.Lattice.Box",
+    "sourceSHA256": "e515c378d5f869c139be69e7acf0f09b11b04b2a34526be6a78e653c0c0f2c81",
+    "objectSHA256": "492dd0a4254c84f77ceddc191132fb747330bb97485b5982a12bd319210f3bfc",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.Lattice.Faces": "43b1dafd94ee38b9263a8a5c2b4526f797cbe8918164f6301b4c422a43270a05"
+    },
+    "exit": 0,
+    "wallSeconds": 5.900006734000044
+  },
+  "YM.Lattice.Support": {
+    "module": "YM.Lattice.Support",
+    "sourceSHA256": "12f0736cb5c4c00167b26130d4fced40e3c2ddc1b75be4c0c4833b1776566c32",
+    "objectSHA256": "57e9e2b9f38097dc870d3e7d5c6063df5af927e7d8b5f71e17d72095fb1049a9",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.Lattice.Box": "492dd0a4254c84f77ceddc191132fb747330bb97485b5982a12bd319210f3bfc"
+    },
+    "exit": 0,
+    "wallSeconds": 5.508345293000048
+  },
+  "YM.CF.Lattice.Local": {
+    "module": "YM.CF.Lattice.Local",
+    "sourceSHA256": "7050adb86a658310df704987e2aa0476ea6c191d9e194f4d2880bd4a2d7d7ce2",
+    "objectSHA256": "d5f69efa4989a672f2b735288d265bbe48670a7d29a387dff581f29b60db08c2",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Lattice.Frame": "3010d03e9f27415e9d3bc67c3bad23c59b49e25ff7c6fa4897c2f0af92c84aaa",
+      "YM.Lattice.Support": "57e9e2b9f38097dc870d3e7d5c6063df5af927e7d8b5f71e17d72095fb1049a9"
+    },
+    "exit": 0,
+    "wallSeconds": 7.699137305000022
+  },
+  "YM.CF.Fock.Ket": {
+    "module": "YM.CF.Fock.Ket",
+    "sourceSHA256": "ca15ce5d2c4fa29c8eb937ef5c43b3fdae053a7ee3c0b1da134bda3e9692c455",
+    "objectSHA256": "d221c1203bf022deda42c43a6277b11664e1444f5151e1133572e348d9864408",
+    "logSHA256": "409d6241425e3f498910862212ae8084c1eb05e69b9b7b54dd4682773492276a",
+    "directImportObjects": {
+      "YM.CF.Operator.Spectral": "d423c2cdc460b706405cd7edc25e0eac471f9477c84e576f0f3cdaf3b559fc87",
+      "YM.CF.Operator.Blocks": "b195831bb699261060854817b5e2bfac5077e46dd7e0b9369548caa1b7377f87"
+    },
+    "exit": 0,
+    "wallSeconds": 19.84644176500001
+  },
+  "YM.CF.Fock.Coord": {
+    "module": "YM.CF.Fock.Coord",
+    "sourceSHA256": "bae8a109e7f438e0de325dc8224223429c1f61de9323598f36a8cc21d531bff4",
+    "objectSHA256": "aaad833789963903a4530f8bf3dcf945c56f9017369e249cf111c5f67ad6f7fc",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Ket": "d221c1203bf022deda42c43a6277b11664e1444f5151e1133572e348d9864408"
+    },
+    "exit": 0,
+    "wallSeconds": 24.970830465999825
+  },
+  "YM.CF.Fock.CAR": {
+    "module": "YM.CF.Fock.CAR",
+    "sourceSHA256": "6f095ae7b26319ec43b6cc6fea93d9027e6b777f16501d5459b6a9fef1925790",
+    "objectSHA256": "6f4faf0cbce460ea8b8b7b0ea32404ce6f14ff998c2000db915b2ed589c77726",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Coord": "aaad833789963903a4530f8bf3dcf945c56f9017369e249cf111c5f67ad6f7fc"
+    },
+    "exit": 0,
+    "wallSeconds": 15.407578717999968
+  },
+  "YM.CF.Fock.Quant": {
+    "module": "YM.CF.Fock.Quant",
+    "sourceSHA256": "ed8bfce17a2c4f5c12f86dde07a2a3cad3a28755fa2b249a943a7b498e7dd459",
+    "objectSHA256": "f43d420e506a7f4e7139179c28dd9c328ee61d9eb04ce013fa6326c253f3ee73",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.CAR": "6f4faf0cbce460ea8b8b7b0ea32404ce6f14ff998c2000db915b2ed589c77726"
+    },
+    "exit": 0,
+    "wallSeconds": 19.45502845200008
+  },
+  "YM.CF.Fock.Grade": {
+    "module": "YM.CF.Fock.Grade",
+    "sourceSHA256": "13258f583a6e04f82efd0eb448df72bdb959f2331572229125110df862ef972b",
+    "objectSHA256": "4fcb0e12a4fe9569c7de78ec026c5bd763c7c3efda2ef678932bb7e77a2568c9",
+    "logSHA256": "56d10d57fdd9b9bd5c1bea4896c2156d6613b8d328228307c28547adb820d142",
+    "directImportObjects": {
+      "YM.CF.Fock.Quant": "f43d420e506a7f4e7139179c28dd9c328ee61d9eb04ce013fa6326c253f3ee73"
+    },
+    "exit": 0,
+    "wallSeconds": 6.710161847999871
+  },
+  "YM.CF.Fock.Line": {
+    "module": "YM.CF.Fock.Line",
+    "sourceSHA256": "58ee1da7233907e5b0d1fc57a831778b33c330f5dad9d2fce2e6d8f6dbcee58a",
+    "objectSHA256": "956d000eeb3ed4a9dc490865e7fef5aaa21cf42b00ff353c7d4ee53019ab444e",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Grade": "4fcb0e12a4fe9569c7de78ec026c5bd763c7c3efda2ef678932bb7e77a2568c9"
+    },
+    "exit": 0,
+    "wallSeconds": 8.658763237999892
+  },
+  "YM.CF.Fock.Rows": {
+    "module": "YM.CF.Fock.Rows",
+    "sourceSHA256": "7690fcb376679ee89801b4bd4dd0022287374b6a34ea800db7233e772754b540",
+    "objectSHA256": "7d90309d11fed85ace8415c8ad0878c27e666f7a0391f924980f4ea3dfd595eb",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Line": "956d000eeb3ed4a9dc490865e7fef5aaa21cf42b00ff353c7d4ee53019ab444e"
+    },
+    "exit": 0,
+    "wallSeconds": 5.127456632000076
+  },
+  "YM.CF.Fock.Pairs": {
+    "module": "YM.CF.Fock.Pairs",
+    "sourceSHA256": "71bd4cf8df418f83f5362f0bba4e255ddfd4f7a6b93fd89d5e11d036b5b3321b",
+    "objectSHA256": "8b359857d6683e1b46372a999825332e2a0ce29a4afae1019b73bd4d1001c7f1",
+    "logSHA256": "d4aa4ba6b47b3569fdc62d508d2d737c9f489ef4aba186e9b2570ba05e65c1de",
+    "directImportObjects": {
+      "YM.CF.Fock.Rows": "7d90309d11fed85ace8415c8ad0878c27e666f7a0391f924980f4ea3dfd595eb"
+    },
+    "exit": 0,
+    "wallSeconds": 15.893090522999955
+  },
+  "YM.CF.Fock.InjectC": {
+    "module": "YM.CF.Fock.InjectC",
+    "sourceSHA256": "737db4f2bbff68153f42b6c12ca8fab4d1da1d43546b15cd8cb82be501755489",
+    "objectSHA256": "e46bee9930785e5a530d584a1a2b32a9c00ce7cd5a1f878f848dd478d0c84574",
+    "logSHA256": "6d37d49e43296585c41c03805fe927d0621190a9af45b9c80005c2cb4cfef216",
+    "directImportObjects": {
+      "YM.CF.Operator.Commute": "360a5f95e1bed2b6c25f68e1a131675cfdab58b307c7e1134b8d5a5d778060c4",
+      "YM.CF.Fock.Pairs": "8b359857d6683e1b46372a999825332e2a0ce29a4afae1019b73bd4d1001c7f1"
+    },
+    "exit": 0,
+    "wallSeconds": 8.38755088899984
+  },
+  "YM.CF.Fock.Compressed": {
+    "module": "YM.CF.Fock.Compressed",
+    "sourceSHA256": "883faf72338f334d739d11b35118860189c2a414be6fa737b5ff75a6e7b3e636",
+    "objectSHA256": "87db9e26ca2853ae2d84bbc5296b7e8fc36a65533ddbb3b4cd62e6609e494478",
+    "logSHA256": "2e18f30d2d6567fbfde029e64673a6bec3709a19d81edce6d0ed902777168577",
+    "directImportObjects": {
+      "YM.CF.Fock.InjectC": "e46bee9930785e5a530d584a1a2b32a9c00ce7cd5a1f878f848dd478d0c84574"
+    },
+    "exit": 0,
+    "wallSeconds": 13.231189031999975
+  },
+  "YM.CF.Fock.Volume": {
+    "module": "YM.CF.Fock.Volume",
+    "sourceSHA256": "a24560905eacc90ddccbcbdb095907c5b66612ec0a91df1db5fd4a3fdd1bbef9",
+    "objectSHA256": "a7f14b43a2a3bbe6ddbac126191825ceac2e9be876cf067f5a9dafb3a09838dd",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Compressed": "87db9e26ca2853ae2d84bbc5296b7e8fc36a65533ddbb3b4cd62e6609e494478"
+    },
+    "exit": 0,
+    "wallSeconds": 7.3612380940001
+  },
+  "YM.CF.Fock.Laplace": {
+    "module": "YM.CF.Fock.Laplace",
+    "sourceSHA256": "dde498d9d596708e07ec1f509cbe259eb9cdba29835f74c091a260b29c2dcbfa",
+    "objectSHA256": "fe9c2082a973711916266d151a08ef2e5935ce4850d36f655e5f5683c9ec6485",
+    "logSHA256": "b1b1ecfc47f944b26046242fad64dbd899022944aca16c116cc72b6aba576aeb",
+    "directImportObjects": {
+      "YM.CF.Fock.Volume": "a7f14b43a2a3bbe6ddbac126191825ceac2e9be876cf067f5a9dafb3a09838dd"
+    },
+    "exit": 0,
+    "wallSeconds": 7.31343974299989
+  },
+  "YM.CF.Fock.PfMinor": {
+    "module": "YM.CF.Fock.PfMinor",
+    "sourceSHA256": "1b22a8c81ab61f179a2a6612ff17740ec063ed461ea3583dbc2716c5aa9fe94f",
+    "objectSHA256": "e08159d826c5fd4f9c2463f99d6b76ecab9d56fd7893529c10fbe5266be68a8f",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Laplace": "fe9c2082a973711916266d151a08ef2e5935ce4850d36f655e5f5683c9ec6485"
+    },
+    "exit": 0,
+    "wallSeconds": 10.654906883999956
+  },
+  "YM.CF.Fock.Switchboard": {
+    "module": "YM.CF.Fock.Switchboard",
+    "sourceSHA256": "cc88c672cd33aba9204247e0fc2d6a466aa18e2267faccc586d380c99b2d61c4",
+    "objectSHA256": "88e782638f3f89653249ba6706fc2f9b4c694fd8bb18f6069210777a0b0113db",
+    "logSHA256": "a50df012ffb9e68d5f2fe3d1ae07c694f69eeca64541aa139b92548b63969c26",
+    "directImportObjects": {
+      "YM.CF.Fock.PfMinor": "e08159d826c5fd4f9c2463f99d6b76ecab9d56fd7893529c10fbe5266be68a8f"
+    },
+    "exit": 0,
+    "wallSeconds": 24.42608188400004
+  },
+  "YM.CF.Fock.Ratio": {
+    "module": "YM.CF.Fock.Ratio",
+    "sourceSHA256": "1e73d48d307852a03fba7321e720311e7f201a397571d653f8bed98839d354e0",
+    "objectSHA256": "1303ff1479a940aed2c66876b025f2e9da80c950ea7ace971bfc36abd218e791",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Switchboard": "88e782638f3f89653249ba6706fc2f9b4c694fd8bb18f6069210777a0b0113db"
+    },
+    "exit": 0,
+    "wallSeconds": 11.046609375000116
+  },
+  "YM.CF.Fock.Snow": {
+    "module": "YM.CF.Fock.Snow",
+    "sourceSHA256": "5405ad265d250c238aa3efc7e7456124a75f0a1192b7c0ae8489a549fb03b56b",
+    "objectSHA256": "8070c0fbc1370596c86a69db049415aee9e5bf49596de70a755b289906fc8468",
+    "logSHA256": "502f4d5169a8090565146df610ff4ab9e63e6ca808d22d1e89f1ca88b9672573",
+    "directImportObjects": {
+      "YM.CF.Fock.Rows": "7d90309d11fed85ace8415c8ad0878c27e666f7a0391f924980f4ea3dfd595eb"
+    },
+    "exit": 0,
+    "wallSeconds": 10.89104579700006
+  },
+  "YM.CF.Fock.Affine": {
+    "module": "YM.CF.Fock.Affine",
+    "sourceSHA256": "dd2038f3f6954240afc6edfa6523733479a071f1ca1c36bccb50dcccbbbf335b",
+    "objectSHA256": "fb8e530f65fb75e6b26609b8d2dddab3c0c83f3c43654cda27c76ae67760b6d4",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Ratio": "1303ff1479a940aed2c66876b025f2e9da80c950ea7ace971bfc36abd218e791",
+      "YM.CF.Fock.Snow": "8070c0fbc1370596c86a69db049415aee9e5bf49596de70a755b289906fc8468"
+    },
+    "exit": 0,
+    "wallSeconds": 9.59289464099993
+  },
+  "YM.CF.Fock.Dyad": {
+    "module": "YM.CF.Fock.Dyad",
+    "sourceSHA256": "84271bdbfb99cd35eb115522a48b0d655d2e9b4d322eb768be36ff9a17166808",
+    "objectSHA256": "7a7d75e3e94274f3dcd07b8ea7a0576764eb4bd53173ab86a06a72b857bb5037",
+    "logSHA256": "f7d69673c1b953659e589cc7d7ef268e86205f3b9ec2dcb78a8ebb1d04c28cdc",
+    "directImportObjects": {
+      "YM.CF.Fock.Affine": "fb8e530f65fb75e6b26609b8d2dddab3c0c83f3c43654cda27c76ae67760b6d4"
+    },
+    "exit": 0,
+    "wallSeconds": 14.18532614500009
+  },
+  "YM.CF.Fock.Glacier": {
+    "module": "YM.CF.Fock.Glacier",
+    "sourceSHA256": "60b6ef8a83eee56b5ee40d40732ee6bf6fe45133c852ac74dbbbd31dda682cba",
+    "objectSHA256": "3459dc5483113820a90fe252f4e5fcad802ffa028d5136a01e15c7901df2ce5f",
+    "logSHA256": "2ef97d0ddc7ec5fc684d922b2ca696940c10f028aa920e94000ec158d9c4a2ff",
+    "directImportObjects": {
+      "YM.CF.Fock.Dyad": "7a7d75e3e94274f3dcd07b8ea7a0576764eb4bd53173ab86a06a72b857bb5037"
+    },
+    "exit": 0,
+    "wallSeconds": 11.094411809999883
+  },
+  "YM.CF.Fock.Complement": {
+    "module": "YM.CF.Fock.Complement",
+    "sourceSHA256": "a91ce8b3c4b3ffa8211e7ca69e459e65c9f206821d080bb634a7f2afc1f510ca",
+    "objectSHA256": "85f2641cbdd8e8a31e19e57172049e08712bb694669d036fe72cf1793846256b",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Glacier": "3459dc5483113820a90fe252f4e5fcad802ffa028d5136a01e15c7901df2ce5f"
+    },
+    "exit": 0,
+    "wallSeconds": 9.864590033000013
+  },
+  "YM.CF.Fock.Invoice": {
+    "module": "YM.CF.Fock.Invoice",
+    "sourceSHA256": "7a4abf0c54778854bd39e20a20c506529170e2d668ffcba88171081c49fd72c1",
+    "objectSHA256": "67e85159c6ed32fd8d70865d727e5e7e0f1e1764137d3122314b8da75d515239",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Ratio": "1303ff1479a940aed2c66876b025f2e9da80c950ea7ace971bfc36abd218e791"
+    },
+    "exit": 0,
+    "wallSeconds": 7.361680346999947
+  },
+  "YM.CF.Fock.Track": {
+    "module": "YM.CF.Fock.Track",
+    "sourceSHA256": "a7f6e84b84b2b2165d5008c80f5f16a34898e25fcce39b08fa97c9fa424078cd",
+    "objectSHA256": "696e44d664fe39fbed44aa872441d80cdb188a2783da8c9ec6079dbb3c683739",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Fock.Invoice": "67e85159c6ed32fd8d70865d727e5e7e0f1e1764137d3122314b8da75d515239"
+    },
+    "exit": 0,
+    "wallSeconds": 6.227376264999975
+  },
+  "YM.CF.Fock.Salary": {
+    "module": "YM.CF.Fock.Salary",
+    "sourceSHA256": "81fdcd129c572282b1becd0559d02827a9ee7b82c603b9691f6f2c4e10f02244",
+    "objectSHA256": "90371bda4ab5f8ac43035421d3147c228442eca2c9294a2ebddcae222d98acb4",
+    "logSHA256": "bb77cbfaccd8b04a2b5487a7f0429c0bcca356bf85639004bd7a65223bdf3d5b",
+    "directImportObjects": {
+      "YM.CF.Fock.Complement": "85f2641cbdd8e8a31e19e57172049e08712bb694669d036fe72cf1793846256b",
+      "YM.CF.Fock.Track": "696e44d664fe39fbed44aa872441d80cdb188a2783da8c9ec6079dbb3c683739"
+    },
+    "exit": 0,
+    "wallSeconds": 9.182093698000017
+  },
+  "YM.CF.Support.Grove": {
+    "module": "YM.CF.Support.Grove",
+    "sourceSHA256": "bb67a9081a41479d726923dbe225984f6d66566b1ca7812cb6101566c54e7c90",
+    "objectSHA256": "9a8ee4fd5737601425e76638ecff0444d56a8d62647f8b16946e70e75f0d351b",
+    "logSHA256": "c10f545dabaf49300d86f4faf1fa6890b9dfb59493847899bbf3930000a624cd",
+    "directImportObjects": {
+      "YM.CF.Lattice.Local": "d5f69efa4989a672f2b735288d265bbe48670a7d29a387dff581f29b60db08c2",
+      "YM.CF.Fock.Salary": "90371bda4ab5f8ac43035421d3147c228442eca2c9294a2ebddcae222d98acb4"
+    },
+    "exit": 0,
+    "wallSeconds": 4.927046290999897
+  },
+  "YM.CF.Support.Toll": {
+    "module": "YM.CF.Support.Toll",
+    "sourceSHA256": "86d11a9f617d673bafb80224a38fb63936e44d4a0e7c3634346fd2275ed3c762",
+    "objectSHA256": "018aa7780158476cf2d39fd7400f4493ca39d23d1c67294365132fc25899951a",
+    "logSHA256": "98746e9c98bab19cfca59ab65678401e095a01da331728d83e1e73c5e955c446",
+    "directImportObjects": {
+      "YM.CF.Support.Grove": "9a8ee4fd5737601425e76638ecff0444d56a8d62647f8b16946e70e75f0d351b"
+    },
+    "exit": 0,
+    "wallSeconds": 6.689174792000131
+  },
+  "YM.CF.Support.Sale": {
+    "module": "YM.CF.Support.Sale",
+    "sourceSHA256": "dd19845d9756764e0e3527e7b60fcbcbc0262262a31fba095f214bd2c596bdef",
+    "objectSHA256": "88cf97a5e12bee2d17f0ced00a4af6288c2eff1ed1f6f2d21c95f558659fa473",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "directImportObjects": {
+      "YM.CF.Support.Toll": "018aa7780158476cf2d39fd7400f4493ca39d23d1c67294365132fc25899951a"
+    },
+    "exit": 0,
+    "wallSeconds": 7.340184507000004
+  }
+}

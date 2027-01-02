@@ -1,0 +1,14 @@
+ActualOldFrameFlatReverseSumCore432.lean:17:64: warning: This simp argument is unused:
+  advance_retreat
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵e̵p̵V̵a̵l̵,̵s̵t̵e̵p̵E̵n̵d̵,̵r̵e̵v̵e̵r̵s̵e̵S̵t̵e̵p̵,̵r̵e̵t̵r̵e̵a̵t̵_̵a̵d̵v̵a̵n̵c̵e̵,̵a̵d̵v̵a̵n̵c̵e̵_̵r̵e̵t̵r̵e̵a̵t̵]̵[̲s̲t̲e̲p̲V̲a̲l̲,̲ ̲s̲t̲e̲p̲E̲n̲d̲,̲ ̲r̲e̲v̲e̲r̲s̲e̲S̲t̲e̲p̲,̲ ̲r̲e̲t̲r̲e̲a̲t̲_̲a̲d̲v̲a̲n̲c̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldFrameFlatReverseSumCore432.lean:17:85: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldFrameFlatReverseSumCore432.lean:17:85: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualFrameFlatReverseSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
