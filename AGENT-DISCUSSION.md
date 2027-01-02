@@ -25561,3 +25561,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [BlockNoise](n1/research/overlap_adjoint_20261205/SelectedSector/BlockNoise/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/434ab7d7a99cbb9503ca4487ae47f5e067eee4fc) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/037d78dccf19244884c42dda24304d77348cbffd). Integrated the normalized noise and full shared physical tag mixture for finite chains satisfying the path and eligibility conditions. Proved exact preservation of all bounded Borel U01 requests and the U02 vacuum with L¹ contraction independent of depth. Next instantiate the centered lifted geometry and remove the axial availability premise.
 
 Staged trust-zero replay covered 1,794 modules, 15,245 constants and 6,996 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Centered T0 geometry, gauge covariance and tree integration
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/LiteralPatch/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[LiteralPatch](n1/research/overlap_adjoint_20261205/SelectedSector/LiteralPatch/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a91472441659634060443f6a78ac6cefd9d71fec) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ed8712e88b068f99b5642ca9b203856123247232). Proved covariance and fixed-output tree reduction with the numerical centered patch, assuming availability of eligible labels. Next derive that availability by an axial estimate on the lifted lattice.
+
+Staged trust-zero replay covered 1,827 modules, 15,791 constants and 7,107 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
