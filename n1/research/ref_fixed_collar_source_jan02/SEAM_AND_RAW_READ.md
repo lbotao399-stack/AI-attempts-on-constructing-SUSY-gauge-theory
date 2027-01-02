@@ -223,3 +223,84 @@ Vp929 import closure:
 
 These source modules are staged independently; only strict successful
 native/standalone replay licenses a claim of a verified theorem.
+
+## Exact full source-map composition (native candidate)
+
+The native ordered slot type is Single N = (Site N × SpinIdx) ×
+(Fin1 × Fin3). The explicit equivalence sameSlot deletes the
+unique Fin1 coordinate and changes parentheses; its inverse inserts
+0. The rectangular physical color intertwiner is spread(N,iB),
+then its row equivalence is helix and its column equivalence is
+sameSlot, producing one square unitary colorU on Single N.
+The scalar sign Z is reindexed with sameSlot on both axes.
+The full one-particle map is T=colorU*Zport, not Zport*colorU
+(although block diagonal structure also yields commutation).
+Start from the literal opposite-cut projector, apply Zport to
+obtain the literal last-cut projector, then colorU to the native
+last-cut projector. Both factors preserve positive chirality.
+The exact matrix donor congruence is T J Tᵀ = C_native, with
+literal J=onSpin(realForm) and constant C_native from Cfield.
+It is not T J T†: this distinction fixes the donor phase.
+
+For the column of native operators L_C=a+C a†,
+Fock.twist_t/p and the composition formula of prong give
+Γ(T) L_J,i Γ(T)^(-1) = Σ_j bar(T_ji) L_C,j.
+Thus an arbitrary literal source row f is transformed to
+f T†, precisely Paper.subst(star T.val) in row convention.
+The anticommutator of raw L_i and L_j is (J_ij+J_ji)1=0;
+therefore the full raw map from the Grassmann algebra is an
+algebra homomorphism, via ExteriorAlgebra.lift, not just a
+choice of ordered monomial expansion. The separate centered
+contact map is generally not an algebra homomorphism.
+Native Fock.filled_twist maps both occupied and reference
+vectors simultaneously; Dial.constB identifies reference
+meter mateK with filled(tickA,C_native). On a guarded raw
+field NativeMasslessPhase identifies changeM with the actual
+native occupied filled donor. The unitary Fock inner product
+then preserves all arbitrary raw polynomials; no ordered odd
+slot can be dropped or commuted without its signs.
+
+LiteralSlotSubstitution is the explicit rectangular
+Paper.Grassmann substitution matrix R_{pi}=δ_{p,sameSlot(i)},
+so the relabeled quadratic form Rᵀ A R is exactly targetPort A.
+The raw Grassmann reindex changes the absolute Berezin orientation
+by a single constant determined by the full finite order, independent
+of A, U, β and F. Normalization by D=1 massIntegral cancels that
+constant. Do not claim an absolute orientation equality across
+different Fintype.equivFin choices until this determinant-normalized
+reindex theorem is compiled in the exact target source.
+
+## Existing native arbitrary-seam supplier
+
+YM/CF/Mir/Border.lean already implements edgeF, edging, fringe,
+edge_jump, step_fringe, view_fringe, grade_fringe and swingFringe.
+For its exact direction c=opposite, d=anticut, the defining interval
+0 < (x-c).val ≤ (d-c).val is precisely N/2 < x.val ≤ N-1.
+Indeed if x.val≥N/2 the difference has ordinary representative
+x.val-N/2. If x.val<N/2 the modular representative is
+N-(N/2-x.val)>N-1-N/2 and is outside the interval. Thus the native
+fringe implements the very same explicit z(x), not an unspecified
+global sign. N=2 has coincident seams and hence all signs +1.
+
+The simpler combined source path uses T=fringePort*colorU: the
+literal opposite-cut projector is first transported by the fixed
+color intertwiner at its *same cut*, then by native fringe to the
+actual anticut. Existing swingFringe plus projector_twist gives
+the native occupied spectral projector relation; grade_fringe
+preserves the donor exactly; view_fringe preserves all spin
+matrices and hence the same positive chirality reference projection.
+Since the fringe is a scalar site sign and colorU acts only within
+site/spin, this order equals colorU*Zport but matches the source
+identities directly. The actual native matter band is supplied by
+plaq_lens from its original Room and Guard. Paper.part_near with
+basis_iso and basis_turn transfers the same bound to adE on the
+same raw links. No new regularity, physical overlap inverse or
+continuum mass gap is assumed.
+
+The exact multi-axis seam product has now passed the strict
+standalone Lean replay: multiSign_sq and multiSign_seam, along
+with the earlier seam_zmod and residue proof, standard axioms only.
+This proves the simultaneous product identity in any finite axis
+dimension. Native Border source already supplies the abstract
+operator transport; the explicit interval correspondence and full
+marked receiver source implementations remain native-pending.

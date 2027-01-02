@@ -1,3 +1,5 @@
 'seam_coboundary' depends on axioms: [propext, Quot.sound]
 'siteSign_sq' does not depend on any axioms
 'seam_zmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'multiSign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'multiSign_seam' depends on axioms: [propext, Classical.choice, Quot.sound]

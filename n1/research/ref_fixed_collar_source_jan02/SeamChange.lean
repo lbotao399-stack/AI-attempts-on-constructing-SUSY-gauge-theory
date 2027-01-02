@@ -53,3 +53,42 @@ theorem seam_zmod (n : ℕ) [NeZero n] (hn : 1<n) (x : ZMod n) :
 
 #print axioms seam_zmod
 
+/-- Product of site signs: all unchanged coordinates cancel exactly. -/
+def multiSign {d n : ℕ} (x : Fin d → ZMod n) : ℤ :=
+  ∏ j, siteSign n (x j).val
+
+theorem multiSign_sq {d n : ℕ} (x : Fin d → ZMod n) :
+    multiSign x * multiSign x = 1 := by
+  unfold multiSign
+  rw [←Finset.prod_mul_distrib]
+  simp only [siteSign_sq,Finset.prod_const_one]
+
+theorem multiSign_seam {d n : ℕ} [NeZero n] (hn : 1<n)
+    (x y : Fin d → ZMod n) (i : Fin d)
+    (hi : y i = x i+1) (hj : ∀ j, j≠i → y j=x j) :
+    (if x i=((n/2:ℕ):ZMod n) then (-1:ℤ) else 1) =
+      multiSign x * (if x i=(-1:ZMod n) then (-1:ℤ) else 1) * multiSign y := by
+  have hp : ∏ j ∈ Finset.univ.erase i, siteSign n (y j).val =
+      ∏ j ∈ Finset.univ.erase i, siteSign n (x j).val := by
+    apply Finset.prod_congr rfl
+    intro j h
+    rw [hj j (Finset.mem_erase.mp h).1]
+  have hsq : (∏ j ∈ Finset.univ.erase i, siteSign n (x j).val) *
+      (∏ j ∈ Finset.univ.erase i, siteSign n (x j).val)=1 := by
+    rw [←Finset.prod_mul_distrib]
+    simp only [siteSign_sq,Finset.prod_const_one]
+  unfold multiSign
+  rw [←Finset.mul_prod_erase _ (fun j=>siteSign n (x j).val) (Finset.mem_univ i),
+      ←Finset.mul_prod_erase _ (fun j=>siteSign n (y j).val) (Finset.mem_univ i), hp]
+  -- Isolate the identical factors on the unchanged axes.
+  rw [seam_zmod n hn (x i),hi]
+  calc
+    _ = (siteSign n (x i).val *
+      (if x i=(-1:ZMod n) then (-1:ℤ) else 1) *
+      siteSign n (x i+1).val) *
+      ((∏ j ∈ Finset.univ.erase i, siteSign n (x j).val) *
+        (∏ j ∈ Finset.univ.erase i, siteSign n (x j).val)) := by rw [hsq,mul_one]
+    _ = _ := by ac_rfl
+
+#print axioms multiSign_sq
+#print axioms multiSign_seam
