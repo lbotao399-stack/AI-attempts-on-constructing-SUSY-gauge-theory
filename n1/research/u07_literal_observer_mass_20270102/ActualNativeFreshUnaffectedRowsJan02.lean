@@ -24,6 +24,7 @@ set_option maxHeartbeats 1800000
 variable {N M:ℕ+}
 local instance : NeZero N.val:=⟨N.ne_zero⟩
 local instance : NeZero M.val:=⟨M.ne_zero⟩
+local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
 variable {step:ActualOrdinaryHistoryStep}{hNM:N.val=step.L*M.val}
 local notation "I" => ActualOldNativeT0Label432 step.L step.J
 local notation "AA" => ActualOldNativeT0AxialTag432 step.L step.J
