@@ -1,0 +1,20 @@
+# Actual sparse-prefix joint heat-mass selection
+
+Scope: candidate native source and exact finite-dimensional selection argument. This is not an elaboration receipt or the full Step05 comparison.
+
+The companion `candidate-marked-native/ActualEvenTarPrefixTrial.lean` is a source adaptation of Tar/Rein. It uses the actual even sparse early Duty producer, not the old neutral Sculp.step. Sculp's existing schedule arithmetic (rateB, tilt_a, maxima, dose) is retained. In particular the new trial type carries the raw heat mass together with the original gauge and wave trial, through a continuous map guess into the original StarPS. Ue and sE are the same full mass-dependent local raw-heat log and its scalar phase on that trial type. No projection of the physical bank enters color_b. The exact wear, fee, paid, keep, stay, good and boundary fields are carried on the restricted top interval by the original Function.update recursion; only earlyDuty on this interval is needed. This candidate is not yet checked by Lean.
+
+## A single joint prefix selector
+
+Fix the actual lattice calendar and a finite top prefix of length b. Use the original StarPS trial box with all unused coordinates fixed, and the same original admissible ranges for the gauge and wave coordinates on that prefix. Write this compact convex finite-dimensional product B. The original early duties give continuous trial-output wave and beta-shift coordinates within their prescribed bounds: the proof of these exact bound receipts must use the even Duty source, not neutral-only Hold. The state and partition are those of the full even heat-mass trial just defined.
+
+Put theta=r1^T on the actual initial heat chart. Let h(m,v) be the normalized finite-q charge-two mass read at the bottom of the prefix, evaluated on the full recursively generated coefficient with the same trial v in B. The derivative receipt needed from ACTUAL_PREFIX_EVALUATED_MASS_INDUCTION is:
+
+    -M_b <= d_m h(m,v) <= -c_b < 0,
+    sup_v |h(m_T,v)| = o(theta)
+
+on the common closed real interval I=[m_T-a theta,m_T+a theta], with fixed positive a and finite M_b,c_b. These are trial-uniform receipts on the genuine actual prefix, not an assumed fitted family. For target |h_*| <= c_b a theta/4, once the center error is <= c_b a theta/4, the mean value theorem gives h(left,v)-h_* >= c_b a theta/2 and h(right,v)-h_* <= -c_b a theta/2. For any fixed 0<lambda<=1/M_b, m -> m+lambda(h(m,v)-h_*) is nondecreasing and maps I into itself: monotonicity gives extremal values at endpoints, and the two strict inequalities point inward. It is continuous jointly in v,m by the genuine full even source.
+
+Consequently the joint continuous map on B x I takes original beta/wave output coordinates and the last mass correction m+lambda(h-h_*) as its respective coordinates. Brouwer applies to this compact convex finite-dimensional domain (equivalently rescale I to a unit interval and use the same finite-dimensional ball fixed point). At its fixed point the original beta, wave and mass equations hold simultaneously on the same recursively generated physical trial, without assuming continuity or existence of a separate mass root. Strict endpoint signs force the fitted mass into the interior. The strict finite normalization theorem (6675c478b3981829ae944161655be1ac31c8fcc6) gives positive exact raw auxiliary Z at this real mass; it supplies neither a uniform lower bound nor the normalized physical comparison.
+
+This selection argument is valid with any finite prefix for which the concrete uniform input receipts hold. The previous fixed-prefix derivatives and polylog tariffs still require their actual full producer elaboration and trial-uniform analytic bounds. In particular, no ordinary full-bank Hold contraction can be used on the unsplit relevant charge-two singleton. The long Hold portion needs precisely the canonical mass/residual split and uniform backward recurrence, separately from the construction above. No limit, all-depth fit, or grading claim.
