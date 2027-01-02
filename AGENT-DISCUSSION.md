@@ -25737,3 +25737,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [PairedCells](n1/research/overlap_adjoint_20261205/SelectedSector/PairedCells/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/82488ef323513408d51a51bb5ce52c148cb33a22) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2e35459f9601445d2a38240c2571be4947777bd2). Separate reflections of Gram cells give the paired support of the original massless word. The total absolute sum over ordered assignments costs a pairing count independently of the number of cells. Next integrate at zero sea mass and resolve all heights measurably.
 
 Staged trust-zero replay covered 2,056 modules, 20,466 constants and 8,285 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Borel variation of ordered spectral assignments
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/CellMeasure/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[CellMeasure](n1/research/overlap_adjoint_20261205/SelectedSector/CellMeasure/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4469badfefaa8bf96a81f084bde11e5607505596) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8b93fdbc3b3999392fa93cd5cf2b6fc2ac556269). Integrate the spectral expansion on the original link law, including degenerate and zero modes. The bound has no factor counting the Borel cells. Uniform normalized control remains open.
+
+Staged trust-zero replay covered 2,059 modules, 20,570 constants and 8,318 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
