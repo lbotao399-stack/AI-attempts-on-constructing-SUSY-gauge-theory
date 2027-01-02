@@ -1,0 +1,8 @@
+--- restore-native/packet212/ActualFirstMID/ActualOldNativeFirstNativeRegisteredMStructural432.lean.orig	2027-01-02 09:50:32.694820830 -0500
++++ restore-native/packet212/ActualFirstMID/ActualOldNativeFirstNativeRegisteredMStructural432.lean	2027-01-02 09:50:32.665851481 -0500
+@@ -1,4 +1,4 @@
+-import ActualOldNativeFirstRawMIDPredictorLikelihoodRead432
++import ActualOldNativeFirstSignedRawMIDRead432
+ import ActualOldNativeRegisteredMStructuralCore432
+ /-! Literal FIRST compound raw registered mixed path bank.
+ Original raw lift 2(Lz−r)−eps, actual hard parity and MID

@@ -1,0 +1,11 @@
+--- restore-native/packet212/ActualHardSymbolGraph/ActualHardTwoParityCellSymbol432.lean.orig	2027-01-02 09:50:32.857850404 -0500
++++ restore-native/packet212/ActualHardSymbolGraph/ActualHardTwoParityCellSymbol432.lean	2027-01-02 09:50:32.777850853 -0500
+@@ -60,7 +60,7 @@
+ 
+ /-- Actual internal rooted tree: highest odd child predecessor. -/
+ def hardTreePred (e:HardFineLink):Prop:=
+-  e.1 e.2=0 ∧ ∀i:Fin 4,e.2<i→e.1 i=0
++  e.1 e.2=0 ∧ ∀ i : Fin 4, e.2 < i → e.1 i = 0
+ 
+ /-- Actual second designated crossing at the single odd bit on
+ its own axis. First designated edge belongs to internal tree. -/

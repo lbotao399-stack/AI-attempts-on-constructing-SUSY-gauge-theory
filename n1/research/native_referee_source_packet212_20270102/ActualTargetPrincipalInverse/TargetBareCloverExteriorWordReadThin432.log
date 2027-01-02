@@ -1,0 +1,9 @@
+TargetBareCloverExteriorWordReadThin432.lean:27:49: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [Finsupp.single_apply, ̲physicalLetterDelta,̵e̵q̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TargetBareClover.physicalWordFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.physicalWordSecond' depends on axioms: [propext, Classical.choice, Quot.sound]

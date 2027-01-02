@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeBandProjectionGaugeShape432",
+  "sourceSHA256": "91082c132dc6744ba0a128dc4148036c8165735acb0baa941f7caf8768494f6a",
+  "logSHA256": "5e1af57a375c4934fc90b6d8ad4387d5e0413954146ac2492471200316e85dbc",
+  "objectSHA256": "ad27cc0cfd9b18f7d66ca5a5e64ed9ca24b31d7bc3da87509900e0494d3c15d6",
+  "directImportObjects": {
+    "ActualOldNativeGaugeShape432": "c2861f92e8d27c7a708927576e17730791c3d698ec3748519ab76c8583f093db",
+    "ActualOldNativeGaugeBandCappedDifference432": "39f576c5fea25e0a5239235a69949ae94746d7b9f610a87257f5a55ccb3a5dd9",
+    "ActualOldNativeFirstPathShapes432": null
+  },
+  "exit": 0,
+  "wallSeconds": 8.13740604800114
+}

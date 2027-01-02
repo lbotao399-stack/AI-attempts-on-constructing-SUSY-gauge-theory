@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.ActualOldNativeShapeChain432.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldNativeShapeChain432.series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

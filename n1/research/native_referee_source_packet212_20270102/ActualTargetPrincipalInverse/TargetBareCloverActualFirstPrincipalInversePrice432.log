@@ -1,0 +1,37 @@
+TargetBareCloverActualFirstPrincipalInversePrice432.lean:25:64: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TargetBareCloverActualFirstPrincipalInversePrice432.lean:25:64: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TargetBareCloverActualFirstPrincipalInversePrice432.lean:63:10: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵e̵]̵[̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverActualFirstPrincipalInversePrice432.lean:63:32: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵e̵]̵[̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverActualFirstPrincipalInversePrice432.lean:75:25: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵Ne.symm hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverActualFirstPrincipalInversePrice432.lean:79:25: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TargetBareClover.actualFirstOddScaleInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.actualFirstPrincipalReadMatrixInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.actualFirstPrincipalReadMatrixRowsCols432' depends on axioms: [propext, Classical.choice, Quot.sound]
