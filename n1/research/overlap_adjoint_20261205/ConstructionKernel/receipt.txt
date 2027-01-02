@@ -669,3 +669,87 @@ Independent statement compilation agrees byte for byte.
 replay: 866 project modules, 4737 in all; 57525 constants
 replay: the kernel accepts XuGap.Su2Construction.quartic_construction : XuGap.Su2Construction.QuarticConstruction; axioms #[propext, Classical.choice, Quot.sound]
 PASS 866 project modules, source lock 60f9d6822d81b765a56df1fc8d4ca750c57d019c769b60e5a5ef4a2129a774b5
+
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Continuing the same clean build. Rechecked 866 unchanged sources and object digests.
+[867/910] Su2Exchange.Telescoping
+[868/910] Su2Exchange.Orientations
+[869/910] Su2Exchange.Connectivity
+[870/910] Su2Exchange.Integrated
+[871/910] Su2Exchange.Bilinear
+[872/910] Su2Exchange.Cancellation
+[873/910] Su2Exchange.Criterion
+[874/910] Su2Exchange.Branches
+[875/910] Su2Exchange.GaugeLaw
+[876/910] Su2Exchange.Relate
+[877/910] Su2Exchange.CellSlide
+[878/910] Su2Exchange.Changes
+[879/910] Su2Exchange.Layer
+[880/910] Su2Exchange.Rooted
+[881/910] Su2Exchange.Filling
+[882/910] Su2Exchange.Peierls
+[883/910] Su2Exchange.Coercive
+[884/910] Su2Exchange.Surgery
+[885/910] Su2Exchange.Oscillation
+[886/910] Su2Exchange.Guard
+[887/910] Su2Exchange.FixedLinks
+[888/910] Su2Exchange.ProductLaw
+[889/910] Su2Exchange.ShellMass
+[890/910] Su2Exchange.Base
+[891/910] Su2Exchange.Transport
+[892/910] Su2Exchange.Expansion
+[893/910] Su2Exchange.FixedMean
+[894/910] Su2Exchange.RowMass
+[895/910] Su2Exchange.Quadratic
+[896/910] Su2Exchange.Incidence
+[897/910] Su2Exchange.Stiffness
+[898/910] Su2Exchange.LocalFactors
+[899/910] Su2Exchange.Taylor
+[900/910] Su2Exchange.Combined
+[901/910] Su2Exchange.AllFields
+[902/910] Su2Exchange.Enlarged
+[903/910] Su2Exchange.Choices
+[904/910] Su2Exchange.ThermalLift
+[905/910] Su2Exchange.ThreeRows
+[906/910] Su2Exchange.GaugeCriterion
+[907/910] Su2Exchange.Statement
+[908/910] Su2Exchange.Proof
+[909/910] Su2Construction.ExchangeStatement
+'XuGap.Su2Construction.exchange_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+[910/910] Su2Construction.Exchange
+Independent Su2Exchange.Connectivity
+Independent Su2Exchange.Cancellation
+Independent Su2Exchange.Criterion
+Independent Su2Exchange.Branches
+Independent Su2Exchange.GaugeLaw
+Independent Su2Exchange.Relate
+Independent Su2Exchange.CellSlide
+Independent Su2Exchange.Changes
+Independent Su2Exchange.Rooted
+Independent Su2Exchange.Filling
+Independent Su2Exchange.Peierls
+Independent Su2Exchange.Coercive
+Independent Su2Exchange.Surgery
+Independent Su2Exchange.Guard
+Independent Su2Exchange.FixedLinks
+Independent Su2Exchange.ShellMass
+Independent Su2Exchange.Transport
+Independent Su2Exchange.Expansion
+Independent Su2Exchange.FixedMean
+Independent Su2Exchange.RowMass
+Independent Su2Exchange.Quadratic
+Independent Su2Exchange.Incidence
+Independent Su2Exchange.Stiffness
+Independent Su2Exchange.Taylor
+Independent Su2Exchange.Combined
+Independent Su2Exchange.AllFields
+Independent Su2Exchange.Enlarged
+Independent Su2Exchange.Choices
+Independent Su2Exchange.ThermalLift
+Independent Su2Exchange.GaugeCriterion
+Independent Su2Exchange.Statement
+Independent Su2Construction.ExchangeStatement
+Independent statement compilation agrees byte for byte.
+replay: 910 project modules, 4782 in all; 58665 constants
+replay: the kernel accepts XuGap.Su2Construction.exchange_construction : XuGap.Su2Construction.ExchangeConstruction; axioms #[propext, Classical.choice, Quot.sound]
+PASS 910 project modules, source lock 9d49773fed739c3ca61474517a1f89b95a1ae91d69c5d16fc3dfe4f7eda2768d

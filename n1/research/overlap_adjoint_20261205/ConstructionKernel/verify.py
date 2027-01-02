@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Quartic"
+ENTRY = "Su2Construction.Exchange"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -281,12 +281,44 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Quartic.FiberChords",
          "Su2Quartic.HybridExtension",
          "Su2Quartic.Statement",
-         "Su2Construction.QuarticStatement")
-LOCK = "60f9d6822d81b765a56df1fc8d4ca750c57d019c769b60e5a5ef4a2129a774b5"
-REPLAY = "f23c857d8492e8b1ee5d12ed89a8ba53fbbd565507528397e17591ca9e6e4c96"
+         "Su2Construction.QuarticStatement",
+         "Su2Exchange.Connectivity",
+         "Su2Exchange.Cancellation",
+         "Su2Exchange.Criterion",
+         "Su2Exchange.Branches",
+         "Su2Exchange.GaugeLaw",
+         "Su2Exchange.CellSlide",
+         "Su2Exchange.Relate",
+         "Su2Exchange.Changes",
+         "Su2Exchange.Filling",
+         "Su2Exchange.Rooted",
+         "Su2Exchange.Coercive",
+         "Su2Exchange.Peierls",
+         "Su2Exchange.Surgery",
+         "Su2Exchange.Guard",
+         "Su2Exchange.FixedLinks",
+         "Su2Exchange.ShellMass",
+         "Su2Exchange.Transport",
+         "Su2Exchange.Expansion",
+         "Su2Exchange.FixedMean",
+         "Su2Exchange.RowMass",
+         "Su2Exchange.Quadratic",
+         "Su2Exchange.Incidence",
+         "Su2Exchange.Stiffness",
+         "Su2Exchange.Taylor",
+         "Su2Exchange.Combined",
+         "Su2Exchange.AllFields",
+         "Su2Exchange.Enlarged",
+         "Su2Exchange.Choices",
+         "Su2Exchange.ThermalLift",
+         "Su2Exchange.GaugeCriterion",
+         "Su2Exchange.Statement",
+         "Su2Construction.ExchangeStatement")
+LOCK = "9d49773fed739c3ca61474517a1f89b95a1ae91d69c5d16fc3dfe4f7eda2768d"
+REPLAY = "c811bb9a3a3d563753804793d7e8bfb02c0879abc8c238885396060dbf68afce"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.quartic_construction"
-GOAL = "XuGap.Su2Construction.QuarticConstruction"
+TARGET = "XuGap.Su2Construction.exchange_construction"
+GOAL = "XuGap.Su2Construction.ExchangeConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -344,7 +376,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "Su2Weighted", "Su2Scalar", "Su2Network", "Su2Schur", "Su2Quartic", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "Su2Weighted", "Su2Scalar", "Su2Network", "Su2Schur", "Su2Quartic", "Su2Exchange", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -394,7 +426,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Quartic.", "Su2Schur.", "Su2Network.", "Su2Scalar.", "Su2Weighted.", "Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Exchange.", "Su2Quartic.", "Su2Schur.", "Su2Network.", "Su2Scalar.", "Su2Weighted.", "Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 

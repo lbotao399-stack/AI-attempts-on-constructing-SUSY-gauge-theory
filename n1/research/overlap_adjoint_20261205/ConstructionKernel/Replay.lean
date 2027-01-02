@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.quartic_construction
-def entry := `Su2Construction.Quartic
-def statement := `XuGap.Su2Construction.QuarticConstruction
+def theoremName := `XuGap.Su2Construction.exchange_construction
+def entry := `Su2Construction.Exchange
+def statement := `XuGap.Su2Construction.ExchangeConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -420,7 +420,39 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Quartic.FiberChords,
   `Su2Quartic.HybridExtension,
   `Su2Quartic.Statement,
-  `Su2Construction.QuarticStatement]
+  `Su2Construction.QuarticStatement,
+  `Su2Exchange.Connectivity,
+  `Su2Exchange.Cancellation,
+  `Su2Exchange.Criterion,
+  `Su2Exchange.Branches,
+  `Su2Exchange.GaugeLaw,
+  `Su2Exchange.CellSlide,
+  `Su2Exchange.Relate,
+  `Su2Exchange.Changes,
+  `Su2Exchange.Filling,
+  `Su2Exchange.Rooted,
+  `Su2Exchange.Coercive,
+  `Su2Exchange.Peierls,
+  `Su2Exchange.Surgery,
+  `Su2Exchange.Guard,
+  `Su2Exchange.FixedLinks,
+  `Su2Exchange.ShellMass,
+  `Su2Exchange.Transport,
+  `Su2Exchange.Expansion,
+  `Su2Exchange.FixedMean,
+  `Su2Exchange.RowMass,
+  `Su2Exchange.Quadratic,
+  `Su2Exchange.Incidence,
+  `Su2Exchange.Stiffness,
+  `Su2Exchange.Taylor,
+  `Su2Exchange.Combined,
+  `Su2Exchange.AllFields,
+  `Su2Exchange.Enlarged,
+  `Su2Exchange.Choices,
+  `Su2Exchange.ThermalLift,
+  `Su2Exchange.GaugeCriterion,
+  `Su2Exchange.Statement,
+  `Su2Construction.ExchangeStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -859,7 +891,47 @@ def suppliers := [
   (`XuGap.Su2Construction.Quartic.rooted_of_decay, `Su2Quartic.Summation),
   (`XuGap.Su2Construction.Quartic.rooted_of_point, `Su2Quartic.Trees),
   (`XuGap.Su2Construction.Quartic.rooted_replica, `Su2Quartic.Trees),
-  (`XuGap.Su2Construction.proveQuarticLaw, `Su2Construction.Quartic)]
+  (`XuGap.Su2Construction.proveQuarticLaw, `Su2Construction.Quartic),
+  (`XuGap.Su2Construction.quartic_construction, `Su2Construction.Quartic),
+  (`XuGap.Su2Construction.Exchange.physical_exponent, `Su2Exchange.AllFields),
+  (`XuGap.Su2Construction.Exchange.retainTree_law, `Su2Exchange.AllFields),
+  (`XuGap.Su2Construction.Exchange.restore_retainTree, `Su2Exchange.AllFields),
+  (`XuGap.Su2Construction.Exchange.raw_measure, `Su2Exchange.AllFields),
+  (`XuGap.Su2Construction.Exchange.chart_borel, `Su2Exchange.AllFields),
+  (`XuGap.Su2Construction.Exchange.chart_exact, `Su2Exchange.AllFields),
+  (`XuGap.Su2Construction.Exchange.retained_chart, `Su2Exchange.AllFields),
+  (`XuGap.Su2Construction.Exchange.physical_word_chart, `Su2Exchange.AllFields),
+  (`XuGap.Su2Construction.Exchange.shared_parameters, `Su2Exchange.Choices),
+  (`XuGap.Su2Construction.Exchange.weighted_fill, `Su2Exchange.Coercive),
+  (`XuGap.Su2Construction.Exchange.region_fill, `Su2Exchange.Coercive),
+  (`XuGap.Su2Construction.Exchange.admitted_chart, `Su2Exchange.Filling),
+  (`XuGap.Su2Construction.Exchange.ad_chord, `Su2Exchange.FixedMean),
+  (`XuGap.Su2Construction.Exchange.interior_radius, `Su2Exchange.FixedMean),
+  (`XuGap.Su2Construction.Exchange.protected_face, `Su2Exchange.FixedMean),
+  (`XuGap.Su2Construction.Exchange.positive_near, `Su2Exchange.FixedMean),
+  (`XuGap.Su2Construction.Exchange.admit_ball, `Su2Exchange.FixedMean),
+  (`XuGap.Su2Construction.Exchange.exact_mean, `Su2Exchange.FixedMean),
+  (`XuGap.Su2Construction.Exchange.all_mean, `Su2Exchange.FixedMean),
+  (`XuGap.Su2Construction.Exchange.chart_path, `Su2Exchange.FixedMean),
+  (`XuGap.Su2Construction.Exchange.chart_inverse, `Su2Exchange.FixedMean),
+  (`XuGap.Su2Construction.Exchange.gauge_criterion, `Su2Exchange.GaugeCriterion),
+  (`XuGap.Su2Construction.Exchange.slice_law, `Su2Exchange.GaugeLaw),
+  (`XuGap.Su2Construction.Exchange.shell_haar, `Su2Exchange.Guard),
+  (`XuGap.Su2Construction.Exchange.chartLink_lip, `Su2Exchange.Guard),
+  (`XuGap.Su2Construction.Exchange.physical_box, `Su2Exchange.Guard),
+  (`XuGap.Su2Construction.Exchange.peierls, `Su2Exchange.Peierls),
+  (`XuGap.Su2Construction.Exchange.proveTreeLaw, `Su2Exchange.Proof),
+  (`XuGap.Su2Construction.Exchange.proveGaugeIntegralLaw, `Su2Exchange.Proof),
+  (`XuGap.Su2Construction.Exchange.proveNonlinearLaw, `Su2Exchange.Proof),
+  (`XuGap.Su2Construction.Exchange.proveReplicaCriterion, `Su2Exchange.Proof),
+  (`XuGap.Su2Construction.Exchange.link_error, `Su2Exchange.Quadratic),
+  (`XuGap.Su2Construction.Exchange.physical_energy, `Su2Exchange.Quadratic),
+  (`XuGap.Su2Construction.Exchange.weighted_lower, `Su2Exchange.Stiffness),
+  (`XuGap.Su2Construction.Exchange.stiffness_lower, `Su2Exchange.Stiffness),
+  (`XuGap.Su2Construction.Exchange.stiffness_upper, `Su2Exchange.Taylor),
+  (`XuGap.Su2Construction.Exchange.exact_error, `Su2Exchange.Taylor),
+  (`XuGap.Su2Construction.Exchange.flat_error, `Su2Exchange.Taylor),
+  (`XuGap.Su2Construction.proveExchangeLaw, `Su2Construction.Exchange)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -940,10 +1012,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Quartic || m.getRoot == `Su2Schur || m.getRoot == `Su2Network || m.getRoot == `Su2Scalar || m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Exchange || m.getRoot == `Su2Quartic || m.getRoot == `Su2Schur || m.getRoot == `Su2Network || m.getRoot == `Su2Scalar || m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.QuarticStatement &&
+  unless s.origin[statement]? == some `Su2Construction.ExchangeStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

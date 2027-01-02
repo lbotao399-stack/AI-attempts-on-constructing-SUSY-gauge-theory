@@ -26,9 +26,10 @@ the [finite Pfaffian normalization](Su2Scalar/Statement.lean),
 the [rooted logarithm](Su2Network/Statement.lean),
 the [fine integral with sources](Su2Schur/Statement.lean),
 the [conditional fourth coefficient](Su2Quartic/Statement.lean),
-the [combined statement](Su2Construction/QuarticStatement.lean), its [joint proof](Su2Construction/Quartic.lean)
+the [gauge charts and estimates](Su2Exchange/Statement.lean),
+the [combined statement](Su2Construction/ExchangeStatement.lean), its [joint proof](Su2Construction/Exchange.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.quartic_construction : QuarticConstruction` takes no inputs.
+`XuGap.Su2Construction.exchange_construction : ExchangeConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -684,6 +685,71 @@ C07.2 still requires control between $i$ and $k$ under the interacting
 measure. The [rooted estimate](Su2Quartic/Trees.lean) gives the explicit
 cost of summing all three pairings once that decay is available.
 
+### The original gauge integral in real coordinates
+
+[Tree and chart laws](Su2Exchange/Statement.lean) · [joint proof](Su2Exchange/Proof.lean)
+
+Fix the ordered coarse products $V$. A based rotation along the ordered tree
+sets each tree link to one. [Restoring the tree](Su2Exchange/AllFields.lean)
+recovers each original field. The tree Haar variables stay in the integral
+for a gauge-dependent insertion. With the tree fixed, the transported mean is
+exactly $3^{-1/2}$ times the signed collapse. This holds on the entire fiber.
+
+Take the base field equal to the coarse link at a cell crossing and the
+identity on every other edge. On a face crossing both boundaries the base
+plaquette is the corresponding coarse plaquette. On every other face it
+is one. [Filling the tree](Su2Exchange/Filling.lean) only uses faces of
+the latter kind. The distance of each admitted free link to its base, in
+the fundamental operator norm, is at most $18/120=3/20$.
+
+The [four real coordinates](Su2Exchange/Guard.lean) use the two complex
+entries of the top row. Lebesgue measure with the normalized radial weight
+has Haar direction exactly. The extra coordinate is integrated out.
+Each face retains the original cutoff on the ordered product of four links.
+The guard for intermediate configurations changes no weighted integral. Theorems `chart_borel`, `physical_word_chart` and
+`retained_chart` give the integral identity on every fiber for integrable
+weighted Borel readings, arbitrary ordered continuous microscopic rows with bounded
+Borel spectators, and the entire retained polynomial. They include singular
+fields. The [common radius](Su2Exchange/FixedMean.lean) gives an open region
+of positive weight uniformly in the volume and the bare coupling.
+
+Write $v(e)$ for the displacement on the free link $e$. Then `stiffness` sums
+the squared normal components and twice the squared norms of the ordered
+linearized plaquettes. [The lower bound](Su2Exchange/Stiffness.lean)
+holds with any nonnegative cell weights. The one-link bound is 162 times
+the cell energy and a cell has at most 324 free links. Each incident slot
+is counted at its actual multiplicity in [the upper bound](Su2Exchange/Taylor.lean).
+
+$$
+\frac{1}{52488}\sum_{\substack{e\\\text{free links off the tree}}}\|v(e)\|^2
+\leq \text{stiffness}(V,v)
+\leq 2049\sum_{\substack{e\\\text{free links off the tree}}}\|v(e)\|^2 .
+$$
+
+In `physical_exponent` the exponent is $-(\beta/4)\,\text{exactEnergy}(V,v)$.
+The prefactor retains the exact radial normalization, the guard, the
+convolved collars and the field-independent Wilson factor. The affine
+energy keeps the base curvature inside the ordered linearized face defect.
+If each coarse plaquette is within $\varepsilon$ of one and the maximum
+coordinate displacement is at most $r\leq 1/2$, then
+
+$$
+\left|\text{exactEnergy}(V,v)-\text{affineEnergy}(V,v)\right|
+\leq (2176\varepsilon+17409r)
+\sum_{\substack{e\\\text{free links off the tree}}}\|v(e)\|^2 .
+$$
+
+For a flat coarse connection the affine energy equals `stiffness`.
+No vanishing of the linear term at a curved base is presumed.
+
+The [replica criterion](Su2Exchange/GaugeCriterion.lean) bounds the full
+rooted fourth coefficient by a constant times the squared coupling given
+the stated gauge-coordinate estimates. It includes the positive lifted
+Pfaffian, both replicas and all endpoints. A uniform one-copy exponential
+moment and small local interaction estimates for the transformed physical
+measure still have to be proved. C07.2 and the all-scale integral in C11.2
+remain open.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -701,7 +767,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 99 covered clause slots include
+settles the choice in clause 1 through clause 2. The 101 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -723,11 +789,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{483}{120}+\frac{63}{10}+\frac{42}{5}+0=\frac{2247}{120}=\frac{749}{40}.
+\frac{499}{120}+\frac{63}{10}+\frac{42}{5}+0=\frac{2263}{120}.
 $$
 
 [Current table](score.tsv) · twenty gates A01–A08, B01, B04–B06, C01–C06, C08 and C10 of combined weight 21.
-The joint replay covers these twenty and the stated A09, B03, B07 and C07 components. The full-theory award remains zero.
+The joint replay covers these twenty and the stated A09, B03, B07, C07 and C11 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -745,12 +811,12 @@ python3 -I -B -W error tests.py
 
 [Verification log](receipt.txt). The first run rebuilt 797 project modules
 at trust level zero in an empty directory. After checking the unchanged
-source and object digests, the extensions compiled 31 and then 38 additional
+source and object digests, the extensions compiled 31, 38 and 44 additional
 modules at the same trust level. Every newly exposed statement dependency
 was also compiled independently. All independent objects matched byte for
 byte. The command above does a clean rebuild of the whole tree. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 57,525 constants from 4,737 modules through an empty kernel environment.
+sent 58,665 constants from 4,782 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the
