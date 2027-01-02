@@ -1,0 +1,44 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeFineSquareLocalEnergy432.lean",
+      "module": "ActualFirstNativeFineSquareLocalEnergy432",
+      "sourceSHA256": "84e766c34d4827dfdc5950f7bb5d2ec7940d698150f6a275119be4a7fc9c6e41",
+      "originalImports": [
+        "import ActualFirstNativeFlatStationaryRowZero432",
+        "import ActualFirstNativeCoverReach432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeFineSquareRowHit432.lean",
+      "module": "ActualFirstNativeFineSquareRowHit432",
+      "sourceSHA256": "4666c240244d28e65145fa59c5e17899d7775726675ce47cfe5cd5a7e65940c4",
+      "originalImports": [
+        "import ActualFirstNativeFineSquareLocalEnergy432",
+        "import ActualFirstNativePathBallRootHit432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeLocalConstantCurlForce432.lean",
+      "module": "ActualFirstNativeLocalConstantCurlForce432",
+      "sourceSHA256": "5570b2fd4cde16225b7dcf56f9ef10d623d461b19ca49591dc42ff3b5a116c2e",
+      "originalImports": [
+        "import ActualFirstNativeFineSquareLocalEnergy432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeLocalStationaryForce432.lean",
+      "module": "ActualFirstNativeLocalStationaryForce432",
+      "sourceSHA256": "ecc1c8f78d6eee5f3ef807e9e7f30ebc7e64be248cd5c39e229f0a3ab76b3afa",
+      "originalImports": [
+        "import ActualFirstNativeLocalConstantCurlForce432",
+        "import ActualFirstNativeFlatStationaryRowsCore432"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstNativeHardPhysicalUltraBase432",
+    "import ActualFirstNativeHardQ1Ultra432"
+  ],
+  "bundleSHA256": "aa8e6ffc20f3f72db9f0e0fe4f8c764dbe6d0d637e9b9fb1f521ee0d5cd21183"
+}

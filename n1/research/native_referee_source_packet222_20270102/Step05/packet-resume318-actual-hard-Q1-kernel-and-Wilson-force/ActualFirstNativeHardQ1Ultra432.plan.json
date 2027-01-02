@@ -1,0 +1,142 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-native-ultra/ActualFirstNativeLiftNoAliasThin432.lean",
+      "module": "ActualFirstNativeLiftNoAliasThin432",
+      "sourceSHA256": "6a429432b9a6571bf7589553c9103bda8a39fefb905e73c8525dbec204de82fb",
+      "originalImports": [
+        "import ActualFirstNativeHardPhysicalUltraBase432",
+        "import OriginalActualNativeCanonicalLiftPath851"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-ultra/ActualOldFrameFlatReverseSum432.lean",
+      "module": "ActualOldFrameFlatReverseSum432",
+      "sourceSHA256": "7f1bce80f3b6bc52d4e9ddfe8024c6810ba0f7468301e2b05ae6f0940593c4e6",
+      "originalImports": [
+        "import ActualFirstNativeHardPhysicalUltraBase432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstBoundedPhysicalSameLift432.lean",
+      "module": "ActualFirstBoundedPhysicalSameLift432",
+      "sourceSHA256": "e3d0626f603ada5a0a0d0246eec485ee33078a1d89187b03f8d6e25f4be18e00",
+      "originalImports": [
+        "import Step05ActualNativeLiftedBasisNoAlias432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeLocalCoverGradient432.lean",
+      "module": "ActualFirstNativeLocalCoverGradient432",
+      "sourceSHA256": "d0bf72058d2908dee6a5937b6b6fb0f8507b6db9d9f0ff9a4277b3e549033d60",
+      "originalImports": [
+        "import ActualFirstLocalCanonicalGradient432",
+        "import Step05ActualNativeLiftedBasisNoAlias432",
+        "import ActualProtectedRecordGeometryCore432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeForestEdgePath432.lean",
+      "module": "ActualFirstNativeForestEdgePath432",
+      "sourceSHA256": "0a95cfbab1bd576e3d3e4d3c46a4b7fb2405971c7c49e1876b0b950145b0de2d",
+      "originalImports": [
+        "import ActualOldPhysicalReadClosureCore432",
+        "import ActualOldFrameFlatReverseSum432",
+        "import ActualFirstRootedBondLinearBound432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeCoverReach432.lean",
+      "module": "ActualFirstNativeCoverReach432",
+      "sourceSHA256": "b43b2f168932be9ed838d30ad8454152df276e48507c3f7c2f7c795e3f062769",
+      "originalImports": [
+        "import ActualFirstNativeLocalCoverGradient432",
+        "import ActualFirstBoundedPhysicalSameLift432",
+        "import OriginalActualNativeGroupedPathPrice851"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeProtectedLiftLength432.lean",
+      "module": "ActualFirstNativeProtectedLiftLength432",
+      "sourceSHA256": "9f8a6c09048f9de882ced9faa1730c16124bcae5a43a313a310f75e5b8e448be",
+      "originalImports": [
+        "import ActualFirstOrderedRouteLength432",
+        "import ActualFirstNativeLocalCoverGradient432",
+        "import ActualFirstSharedSiteBondRecordCore432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativePathBallRootHit432.lean",
+      "module": "ActualFirstNativePathBallRootHit432",
+      "sourceSHA256": "d8b005149e265256a1c21b674b8d4c7bbc8be2d3066209aab7e261ceb8dac8fa",
+      "originalImports": [
+        "import ActualFirstNativeCoverReach432",
+        "import ActualFirstNativeForestEdgePath432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeHardQ1GradientLocalBound432.lean",
+      "module": "ActualFirstNativeHardQ1GradientLocalBound432",
+      "sourceSHA256": "e79b7564aa2686f7f4972609ebdbe3fd02314177b2b8b4713a52d14f07235aa5",
+      "originalImports": [
+        "import ActualFirstNativeHardLiftedFlat432",
+        "import ActualFirstRootedBondLinearBound432",
+        "import ActualFirstNativeRootedBondLinearMap432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeHardQ1ReadReach432.lean",
+      "module": "ActualFirstNativeHardQ1ReadReach432",
+      "sourceSHA256": "2d6f6f7ef492d5d338dd3b14ef9214ae39dfe48d0d8554bd7ba9a9157d4cfa7d",
+      "originalImports": [
+        "import ActualFirstNativeHardLiftReadRoster432",
+        "import ActualFirstNativeHardQ1GradientLocalBound432",
+        "import ActualFirstNativeLocalCoverGradient432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeTreeGradientInsertion432.lean",
+      "module": "ActualFirstNativeTreeGradientInsertion432",
+      "sourceSHA256": "935cd2b6e7eecb0fec0f1cacec49d8444c1b83210e09da251f82a8f5ca2ae275",
+      "originalImports": [
+        "import ActualFirstNativeHardQ1GradientLocalBound432",
+        "import ActualFirstNativeForestEdgePath432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeTreeColumnCoverPrice432.lean",
+      "module": "ActualFirstNativeTreeColumnCoverPrice432",
+      "sourceSHA256": "b338ee11f0d65ef62929aab59541657766b76bc42c4b70edf5bc61b321c8ccfd",
+      "originalImports": [
+        "import ActualFirstNativeTreeGradientInsertion432",
+        "import ActualFirstNativeHardQ1ReadReach432",
+        "import ActualFirstNativeCoverReach432",
+        "import ActualFirstNativeProtectedLiftLength432"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstNativeHardPhysicalUltraBase432",
+    "import OriginalActualNativeCanonicalLiftPath851",
+    "import ActualFirstLocalCanonicalGradient432",
+    "import ActualProtectedRecordGeometryCore432",
+    "import ActualOldPhysicalReadClosureCore432",
+    "import ActualFirstRootedBondLinearBound432",
+    "import OriginalActualNativeGroupedPathPrice851",
+    "import ActualFirstOrderedRouteLength432",
+    "import ActualFirstNativeRootedBondLinearMap432"
+  ],
+  "importRebind": {
+    "ActualFirstRawMIDPhysicalUltraCore432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstHardCompoundCrossingRebound432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeOddHardSiteTwice432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstSignedPhysicalStoreCore432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeFinEquivCast432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeHardLiftedFlat432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeHardLiftReadRoster432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeFlatStationaryRowsCore432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "Step05ActualNativeLiftedBasisNoAlias432": "ActualFirstNativeLiftNoAliasThin432",
+    "ActualFirstSharedSiteBondRecordCore432": "ActualFirstNativeHardPhysicalUltraBase432"
+  },
+  "bundleSHA256": "b20af76bb1e4085a65c8bcc91aa3ae478e38c611d5001a0c25aca3f87b72fa89"
+}

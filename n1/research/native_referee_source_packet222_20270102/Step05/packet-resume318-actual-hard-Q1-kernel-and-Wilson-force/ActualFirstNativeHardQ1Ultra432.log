@@ -1,0 +1,136 @@
+ActualFirstNativeHardQ1Ultra432.lean:39:85: warning: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵A̵0̵O̵r̵i̵g̵i̵n̵a̵l̵N̵a̵t̵i̵v̵e̵S̵i̵t̵e̵C̵o̵o̵r̵d̵4̵3̵2̵,̵s̵t̵e̵p̵E̵n̵d̵,̵a̵d̵v̵a̵n̵c̵e̵,̵r̵e̵t̵r̵e̵a̵t̵,̵c̵o̵o̵r̵d̵,̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵m̵a̵p̵_̵a̵d̵d̵,̵m̵a̵p̵_̵s̵u̵b̵,̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵]̵[̲a̲c̲t̲u̲a̲l̲A̲0̲O̲r̲i̲g̲i̲n̲a̲l̲N̲a̲t̲i̲v̲e̲S̲i̲t̲e̲C̲o̲o̲r̲d̲4̲3̲2̲,̲ ̲s̲t̲e̲p̲E̲n̲d̲,̲ ̲a̲d̲v̲a̲n̲c̲e̲,̲ ̲r̲e̲t̲r̲e̲a̲t̲,̲ ̲c̲o̲o̲r̲d̲,̲ ̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲,̲ ̲m̲a̲p̲_̲a̲d̲d̲,̲ ̲m̲a̲p̲_̲s̲u̲b̲,̲ ̲s̲u̲b̲_̲e̲q̲_̲a̲d̲d̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeHardQ1Ultra432.lean:39:101: warning: This simp argument is unused:
+  beq_iff_eq
+
+Hint: Omit it from the simp argument list.
+  simp [actualA0OriginalNativeSiteCoord432, ̲stepEnd, ̲advance, ̲retreat, ̲coord, ̲signedNet,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲List.count_cons,b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵ ̲map_add, ̲map_sub, ̲sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeHardQ1Ultra432.lean:39:120: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵A̵0̵O̵r̵i̵g̵i̵n̵a̵l̵N̵a̵t̵i̵v̵e̵S̵i̵t̵e̵C̵o̵o̵r̵d̵4̵3̵2̵,̵s̵t̵e̵p̵E̵n̵d̵,̵a̵d̵v̵a̵n̵c̵e̵,̵r̵e̵t̵r̵e̵a̵t̵,̵c̵o̵o̵r̵d̵,̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵m̵a̵p̵_̵a̵d̵d̵,̵m̵a̵p̵_̵s̵u̵b̵,̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵]̵[̲a̲c̲t̲u̲a̲l̲A̲0̲O̲r̲i̲g̲i̲n̲a̲l̲N̲a̲t̲i̲v̲e̲S̲i̲t̲e̲C̲o̲o̲r̲d̲4̲3̲2̲,̲ ̲s̲t̲e̲p̲E̲n̲d̲,̲ ̲a̲d̲v̲a̲n̲c̲e̲,̲ ̲r̲e̲t̲r̲e̲a̲t̲,̲ ̲c̲o̲o̲r̲d̲,̲ ̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲c̲o̲u̲n̲t̲_̲c̲o̲n̲s̲,̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲,̲ ̲m̲a̲p̲_̲a̲d̲d̲,̲ ̲s̲u̲b̲_̲e̲q̲_̲a̲d̲d̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeLiftSiteNoAlias432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualFirstNativeHardQ1Ultra432.lean:100:64: warning: This simp argument is unused:
+  advance_retreat
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵e̵p̵V̵a̵l̵,̵s̵t̵e̵p̵E̵n̵d̵,̵r̵e̵v̵e̵r̵s̵e̵S̵t̵e̵p̵,̵r̵e̵t̵r̵e̵a̵t̵_̵a̵d̵v̵a̵n̵c̵e̵,̵a̵d̵v̵a̵n̵c̵e̵_̵r̵e̵t̵r̵e̵a̵t̵]̵[̲s̲t̲e̲p̲V̲a̲l̲,̲ ̲s̲t̲e̲p̲E̲n̲d̲,̲ ̲r̲e̲v̲e̲r̲s̲e̲S̲t̲e̲p̲,̲ ̲r̲e̲t̲r̲e̲a̲t̲_̲a̲d̲v̲a̲n̲c̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeHardQ1Ultra432.lean:100:85: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualFirstNativeHardQ1Ultra432.lean:100:85: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualFrameFlatReverseSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstBoundedEndpointSameLift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeCoverGradientReadBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeTreeEdgePathRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeTreeEdgePathEnd432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualFirstNativeHardQ1Ultra432.lean:384:58: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵S̵i̵g̵n̵e̵d̵S̵t̵e̵p̵L̵i̵f̵t̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵]̵[̲a̲c̲t̲u̲a̲l̲S̲i̲g̲n̲e̲d̲S̲t̲e̲p̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeHardQ1Ultra432.lean:400:18: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstNativePathSquareCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeLocalCoverReadFromPath432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativePathBallCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativePathBallMem432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualFirstNativeHardQ1Ultra432.lean:443:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFirstNativeProtectedLiftLength432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualFirstNativeProtectedLiftLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativePathBallLinkHitCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualFirstNativeHardQ1Ultra432.lean:585:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFirstReferenceNativeHardQ1Sub432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstNativeHardQ1Ultra432.lean:613:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFirstReferenceNativeHardQ1LocalBound432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstNativeHardQ1Ultra432.lean:665:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualFirstReferenceNativeHardQ1Gradient432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstReferenceNativeHardQ1LocalBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualFirstNativeHardQ1Ultra432.lean:690:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFirstNativeHardRootSpacing432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualFirstNativeHardQ1ReadReach432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeTreeEdgeGradientInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeCrossingTreeEdgePrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeSameRootTreeColumnCoverPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeCrossingTreeColumnCoverPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

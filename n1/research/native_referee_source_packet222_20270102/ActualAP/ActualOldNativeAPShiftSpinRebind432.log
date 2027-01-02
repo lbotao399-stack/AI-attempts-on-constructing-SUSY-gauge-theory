@@ -1,0 +1,35 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeAPShiftSpinRebind432.lean:25:29: warning: This simp argument is unused:
+  Fin.ext_iff
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵o̵N̵a̵t̵i̵v̵e̵S̵i̵t̵e̵,̵c̵o̵o̵r̵d̵,̵F̵i̵n̵.̵e̵x̵t̵_̵i̵f̵f̵,̵N̵a̵t̵.̵m̵o̵d̵_̵e̵q̵_̵o̵f̵_̵l̵t̵ ̵x̵0̵.̵i̵s̵L̵t̵,̵N̵a̵t̵.̵m̵o̵d̵_̵e̵q̵_̵o̵f̵_̵l̵t̵[̲t̲o̲N̲a̲t̲i̲v̲e̲S̲i̲t̲e̲,̲ ̲c̲o̲o̲r̲d̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲e̲q̲_̲o̲f̲_̲l̲t̲ ̲x̲0̲.̲i̲s̲L̲t̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲e̲q̲_̲o̲f̲_̲l̲t̲ x1.isLt,
+        Nat.mod_eq_of_lt x̵2̵.̵i̵s̵L̵t̵,̵N̵a̵t̵.̵m̵o̵d̵_̵e̵q̵_̵o̵f̵_̵l̵t̵x̲2̲.̲i̲s̲L̲t̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲e̲q̲_̲o̲f̲_̲l̲t̲ x3.isLt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeAPShiftSpinRebind432.lean:29:45: warning: This simp argument is unused:
+  ZMod.natCast_zmod_val
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵o̵N̵a̵t̵i̵v̵e̵S̵i̵t̵e̵,̵c̵o̵o̵r̵d̵,̵Z̵M̵o̵d̵.̵n̵a̵t̵C̵a̵s̵t̵_̵z̵m̵o̵d̵_̵v̵a̵l̵]̵[̲t̲o̲N̲a̲t̲i̲v̲e̲S̲i̲t̲e̲,̲ ̲c̲o̲o̲r̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeAPShiftSpinRebind432.lean:68:8: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵Y̵M̵.̵C̵F̵.̵L̵a̵t̵.̵h̵o̵p̵,̵Y̵M̵.̵C̵F̵.̵L̵a̵t̵.̵s̵e̵a̵m̵,̵Y̵M̵.̵C̵F̵.̵L̵a̵t̵.̵c̵o̵l̵o̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵s̵,̵h̵L̵i̵n̵k̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵A̵P̵A̵d̵j̵o̵i̵n̵t̵H̵o̵m̵4̵3̵2̵,̵a̵d̵M̵a̵t̵r̵i̵x̵]̵[̲Y̲M̲.̲C̲F̲.̲L̲a̲t̲.̲h̲o̲p̲,̲ ̲Y̲M̲.̲C̲F̲.̲L̲a̲t̲.̲s̲e̲a̲m̲,̲ ̲Y̲M̲.̲C̲F̲.̲L̲a̲t̲.̲c̲o̲l̲o̲r̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲M̲a̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲s̲,̲ ̲h̲L̲i̲n̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲A̲P̲A̲d̲j̲o̲i̲n̲t̲H̲o̲m̲4̲3̲2̲,̲ ̲a̲d̲M̲a̲t̲r̲i̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeAPShiftSpinRebind432.lean:86:38: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵p̵,̵h̵c̵]̵[̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲M̲a̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲p̲,̲ ̲h̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeAPShiftRebind432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAPSpinRebind432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,48 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeFlatStationaryRowZero432.lean",
+      "module": "ActualFirstNativeFlatStationaryRowZero432",
+      "sourceSHA256": "f528d988c43375d0fbe0c05276700b519c8f849942f76a255562f3a1f93d9fa6",
+      "originalImports": [
+        "import ActualFirstNativeFlatStationaryRowsCore432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeTreeRootCaseCore432.lean",
+      "module": "ActualFirstNativeTreeRootCaseCore432",
+      "sourceSHA256": "e8e1d27c8f02b8c3da4eab8feeb634b4120208d69eb3fd55d0cbdf289d443cae",
+      "originalImports": [
+        "import ActualFirstNativeFlatStationaryRowZero432",
+        "import ActualFirstNativeHardLiftedFlat432",
+        "import ActualFirstNativeForestEdgePath432",
+        "import ActualFirstBoundedPhysicalSameLift432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeTreeRootCaseFromCompound432.lean",
+      "module": "ActualFirstNativeTreeRootCaseFromCompound432",
+      "sourceSHA256": "98238a2bdc36bebc4901b6f5c492190807569c16a922640bfd3cd0c3c106eb7c",
+      "originalImports": [
+        "import ActualFirstHardCompoundCrossingRebound432",
+        "import ActualFirstNativeTreeRootCaseCore432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeUncutTreeKernel432.lean",
+      "module": "ActualFirstNativeUncutTreeKernel432",
+      "sourceSHA256": "472f6fbbed224ad974747ac4d1012ecaf1c4d54496eb45cb73f053176f7001c9",
+      "originalImports": [
+        "import ActualFirstNativeTreeRootCaseCore432",
+        "import ActualFirstNativeHardLiftedFlat432",
+        "import ActualFirstNativeForestEdgePath432",
+        "import ActualFirstBoundedPhysicalSameLift432"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstNativeHardPhysicalUltraBase432",
+    "import ActualFirstNativeHardQ1Ultra432"
+  ],
+  "bundleSHA256": "839eac5fa554a473003ab05d1a5c1879c20d95219ab9db07d7ff6eeae4ebc492"
+}

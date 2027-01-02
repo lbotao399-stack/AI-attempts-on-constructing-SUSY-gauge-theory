@@ -1,0 +1,12 @@
+{
+  "module": "Step05ActualNativePriorUnsignedCore432",
+  "sourceSHA256": "5dc7de22c2d59ed5779ede70e7c348fa4428ac0e0e953e04a45038b8ea5f3219",
+  "logSHA256": "41eaf41f466a7a1487f22ec903d7dd47c38cdd2a740951548d8837d88bec9e2f",
+  "objectSHA256": "3ba710055551e67a913c45f0c16ae4a4940b0ff19d89bad66d55b540c9f47526",
+  "exit": 0,
+  "wallSeconds": 15.464986709001096,
+  "directImports": {
+    "ActualRegisteredPositiveFaceCore432": "323cc84420a3f73bee308fdb3f21333003b4c7737ac3d2062f34ae95dd06fe4f",
+    "ActualOldUncutPhysicalCellEquivCore432": "5a73ef6682c239308fe4fd9601e9e2c1b4264f0d2b4ca38f544b6dd3f59ad814"
+  }
+}

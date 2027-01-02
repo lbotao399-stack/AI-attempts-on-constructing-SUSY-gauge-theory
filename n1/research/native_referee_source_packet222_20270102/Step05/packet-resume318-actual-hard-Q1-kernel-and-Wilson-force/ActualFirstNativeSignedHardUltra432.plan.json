@@ -1,0 +1,55 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualFirstSignedHardOddRoot432.lean",
+      "module": "ActualFirstSignedHardOddRoot432",
+      "sourceSHA256": "4907bbe75992e708841d1eec3515c9c6b02ce0cd8071fbe6b7f7028edfffd590",
+      "originalImports": [
+        "import ActualFirstSignedPhysicalStoreCore432",
+        "import Mathlib.Data.Nat.ModEq"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualFirstSignedHardMIDRead432.lean",
+      "module": "ActualFirstSignedHardMIDRead432",
+      "sourceSHA256": "ea9d3b26b1f8810e78df1213f8045cf8aca41c7259050b938e8ac91362842a0e",
+      "originalImports": [
+        "import ActualFirstSignedHardOddRoot432",
+        "import ActualFirstNativeOddHardSiteTwice432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualFirstNativeSignedMIDReindex432.lean",
+      "module": "ActualFirstNativeSignedMIDReindex432",
+      "sourceSHA256": "0c2ec267514c80f663d90e7bd7eb62697e14148555a5f50497857f1d0b0b8037",
+      "originalImports": [
+        "import ActualFirstSignedHardMIDRead432",
+        "import ActualFirstNativeFinEquivCast432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualFirstNativeHardMidSignedRebind432.lean",
+      "module": "ActualFirstNativeHardMidSignedRebind432",
+      "sourceSHA256": "60d2d041f585f0cf5f8a8257ef8f0fe80a91e2faa7bdba60def473aa5ef1ff94",
+      "originalImports": [
+        "import ActualFirstNativeSignedMIDReindex432",
+        "import ActualFirstNativeFlatStationaryRowsCore432"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstNativeHardPhysicalUltraBase432",
+    "import Mathlib.Data.Nat.ModEq"
+  ],
+  "importRebind": {
+    "ActualFirstRawMIDPhysicalUltraCore432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstHardCompoundCrossingRebound432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeOddHardSiteTwice432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstSignedPhysicalStoreCore432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeFinEquivCast432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeHardLiftedFlat432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeHardLiftReadRoster432": "ActualFirstNativeHardPhysicalUltraBase432",
+    "ActualFirstNativeFlatStationaryRowsCore432": "ActualFirstNativeHardPhysicalUltraBase432"
+  },
+  "bundleSHA256": "24bf60bce1e26b1c8262b81f92b5f31e4e9b5be382d163c1eb4dbe2e2a21f3da"
+}

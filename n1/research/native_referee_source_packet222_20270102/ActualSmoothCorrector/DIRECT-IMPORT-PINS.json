@@ -1,0 +1,21 @@
+{
+  "ActualOldNativeDirectSmoothCorrectorFieldWeight432": {
+    "ActualNativeFlatScalarWordJetEnvelope432": "10d7d5532c51f28bee0bd013ca6991b1c92064ab4a3f06f94450e3bdcb03ebff",
+    "ActualOldNativeDirectSmoothCorrectorCommonJet432": "2d7e051202bc300312a6c17ab0c5f6c8203c0213c9a7da8e84a99f14f661ee2e",
+    "ActualNativeCommonFieldJetClosure432": "fa5aa97e8350a32531877d5f4a7f70b1a46b34f017a51a465ff0751e50166bc4"
+  },
+  "ActualOldNativeSmoothCorrectorFlatScalarTsumPrice432": {
+    "ActualOldNativeDirectSmoothCorrectorCommonJet432": "2d7e051202bc300312a6c17ab0c5f6c8203c0213c9a7da8e84a99f14f661ee2e",
+    "ActualOldNativeFirstW1CorrectorFullPrice432": "52e6a4fc1f0e905f346a67ca97116cdc6a4b022e25610d7005f3510f1d8ac828",
+    "ActualNativeFlatScalarWordTsumFubini432": "d8ad96d2d2d791924e51a8cc6a68338900e55a094b37d00cf8d33af8975b8f4f"
+  },
+  "ActualOldNativeSmoothCorrectorCommonJetBudget432": {
+    "ActualOldNativeDirectSmoothCorrectorFieldWeight432": "600b38f21327703d55838814236c64ec8e99d5751e94ae44f5224e3e31b58afa",
+    "ActualOldNativeSmoothCorrectorFlatScalarTsumPrice432": "5dffd353919b79471d9ac064665ba6470fb4d34f79fe8bb3627437b87ea89cba"
+  },
+  "ActualOldNativeSmoothCorrectorEvaluatedDerivativeBudget432": {
+    "ActualOldNativeSmoothCorrectorCommonJetBudget432": "925fe1efc7efc7324f1b35cdd95bb03e4e06600a64b7c68618e38e7ffe815ff6",
+    "ActualOldNativeDirectFrameJetCap432": "e33af275c8cca12b58b36039834ca8f3255530502fae8dec9219542072ff04e1",
+    "ActualNativeCommonPathEvaluatedDerivativeBudget432": "7aeefba3bd8388399b5d7570c475e0d9be935ec21566c2294c37892fd03258fb"
+  }
+}

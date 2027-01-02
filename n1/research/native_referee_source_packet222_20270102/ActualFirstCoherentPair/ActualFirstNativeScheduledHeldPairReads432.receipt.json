@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstNativeScheduledHeldPairReads432",
+  "sourceSHA256": "89fe26b919b58601a8ea07e03f9bf61c137c2adfeaf24e549186f44741d002eb",
+  "logSHA256": "766027ea7b8b9423b99d6fa70aa74d389b6eddbdb9877b5863a333f38b4f64a0",
+  "objectSHA256": "af9fd90dccef56e16be357e71753273e0b5715d5da8d243f789c5e903d3097d4",
+  "exit": 0,
+  "wallSeconds": 17.035099155000353,
+  "directImports": {
+    "ActualFirstNativeScheduledHeldPair432": "92a5ab464c741475f29b2f402e5ea585d22e173a78151f9d732ad791c394071e"
+  }
+}

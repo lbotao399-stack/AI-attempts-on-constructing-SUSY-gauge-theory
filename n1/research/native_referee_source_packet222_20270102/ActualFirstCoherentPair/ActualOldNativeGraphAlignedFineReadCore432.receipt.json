@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldNativeGraphAlignedFineReadCore432",
+  "sourceSHA256": "0152129aa8694bfacd66fb6aff73174c953179359a150f4ecace9e9dd1333890",
+  "logSHA256": "34c34cdd9ece83d6e8f16279be6fbaa311e178ecd1e39105e9aa206464cd734d",
+  "objectSHA256": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d",
+  "exit": 0,
+  "wallSeconds": 6.55141250700035,
+  "directImports": {}
+}
