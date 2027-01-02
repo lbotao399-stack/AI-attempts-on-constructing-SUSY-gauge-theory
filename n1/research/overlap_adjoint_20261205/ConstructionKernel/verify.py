@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Fine"
+ENTRY = "Su2Construction.Weighted"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -146,12 +146,35 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Fine.Comparison",
          "Su2Fine.JointAction",
          "Su2Fine.Statement",
-         "Su2Construction.FineStatement")
-LOCK = "bff708c871c4c6add5074f5987153f46164e46b7687796b34894f40248c343bd"
-REPLAY = "a3f919d07fe9280b6c6bfa5e775be0efdbf5bd157fea80665c59daf67c164454"
+         "Su2Construction.FineStatement",
+         "Su2Weighted.Conjugate",
+         "Su2Weighted.Slope",
+         "Su2Weighted.Distance",
+         "Su2Weighted.Cell",
+         "Su2Weighted.Hamiltonian",
+         "Su2Weighted.Cut",
+         "Su2Weighted.Hilbert",
+         "Su2Weighted.Dirac",
+         "Su2Weighted.Trace",
+         "Su2Weighted.Separate",
+         "Su2Weighted.Links",
+         "Su2Weighted.Route",
+         "Su2Weighted.TreeChart",
+         "Su2Weighted.Ball",
+         "Su2Weighted.Support",
+         "Su2Weighted.Marks",
+         "Su2Weighted.Rotation",
+         "Su2Weighted.AllOrders",
+         "Su2Weighted.Flow",
+         "Su2Weighted.MarkedCut",
+         "Su2Weighted.Cycles",
+         "Su2Weighted.Statement",
+         "Su2Construction.WeightedStatement")
+LOCK = "3d092a67651b32450ccff1dc8008928e86b3d394ed2958ebced5f09e0b6b3a82"
+REPLAY = "4a74c444071f652d44d118a8a71af25db941061459c15fcd76a0fe07471bc8a0"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.fine_construction"
-GOAL = "XuGap.Su2Construction.FineConstruction"
+TARGET = "XuGap.Su2Construction.weighted_construction"
+GOAL = "XuGap.Su2Construction.WeightedConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -209,7 +232,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "Su2Weighted", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -259,7 +282,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Weighted.", "Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 

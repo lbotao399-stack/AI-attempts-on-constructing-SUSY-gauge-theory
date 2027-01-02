@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.fine_construction
-def entry := `Su2Construction.Fine
-def statement := `XuGap.Su2Construction.FineConstruction
+def theoremName := `XuGap.Su2Construction.weighted_construction
+def entry := `Su2Construction.Weighted
+def statement := `XuGap.Su2Construction.WeightedConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -285,7 +285,30 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Fine.Comparison,
   `Su2Fine.JointAction,
   `Su2Fine.Statement,
-  `Su2Construction.FineStatement]
+  `Su2Construction.FineStatement,
+  `Su2Weighted.Conjugate,
+  `Su2Weighted.Slope,
+  `Su2Weighted.Distance,
+  `Su2Weighted.Cell,
+  `Su2Weighted.Hamiltonian,
+  `Su2Weighted.Cut,
+  `Su2Weighted.Hilbert,
+  `Su2Weighted.Dirac,
+  `Su2Weighted.Trace,
+  `Su2Weighted.Separate,
+  `Su2Weighted.Links,
+  `Su2Weighted.Route,
+  `Su2Weighted.TreeChart,
+  `Su2Weighted.Ball,
+  `Su2Weighted.Support,
+  `Su2Weighted.Marks,
+  `Su2Weighted.Rotation,
+  `Su2Weighted.AllOrders,
+  `Su2Weighted.Flow,
+  `Su2Weighted.MarkedCut,
+  `Su2Weighted.Cycles,
+  `Su2Weighted.Statement,
+  `Su2Construction.WeightedStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -544,7 +567,47 @@ def suppliers := [
   (`XuGap.Su2Construction.Fine.tree_error, `Su2Fine.TreeError),
   (`XuGap.Su2Construction.Fine.sharp_slack, `Su2Fine.Wilson),
   (`XuGap.Su2Construction.Fine.wilson_interval, `Su2Fine.Wilson),
-  (`XuGap.Su2Construction.proveFineLaw, `Su2Construction.Fine)]
+  (`XuGap.Su2Construction.proveFineLaw, `Su2Construction.Fine),
+  (`XuGap.Su2Construction.fine_construction, `Su2Construction.Fine),
+  (`XuGap.Su2Construction.Weighted.marked_adjoint, `Su2Weighted.Adjoints),
+  (`XuGap.Su2Construction.Weighted.loss_eq, `Su2Weighted.AllOrders),
+  (`XuGap.Su2Construction.Weighted.marked_wilson, `Su2Weighted.AllPhysical),
+  (`XuGap.Su2Construction.Weighted.marked_dirac, `Su2Weighted.AllPhysical),
+  (`XuGap.Su2Construction.Weighted.marked_average, `Su2Weighted.AllPhysical),
+  (`XuGap.Su2Construction.Weighted.marked_lift, `Su2Weighted.AllPhysical),
+  (`XuGap.Su2Construction.Weighted.width_pos, `Su2Weighted.Ball),
+  (`XuGap.Su2Construction.Weighted.full_actual, `Su2Weighted.Ball),
+  (`XuGap.Su2Construction.Weighted.avg_control, `Su2Weighted.Ball),
+  (`XuGap.Su2Construction.Weighted.chart_inverse, `Su2Weighted.Chart),
+  (`XuGap.Su2Construction.Weighted.response_cycle, `Su2Weighted.Cycles),
+  (`XuGap.Su2Construction.Weighted.analytic_ball, `Su2Weighted.Holomorphic),
+  (`XuGap.Su2Construction.Weighted.simultaneous, `Su2Weighted.Inverse),
+  (`XuGap.Su2Construction.Weighted.true_reverse, `Su2Weighted.Links),
+  (`XuGap.Su2Construction.Weighted.actual_reverse, `Su2Weighted.Links),
+  (`XuGap.Su2Construction.Weighted.hop_actual, `Su2Weighted.Links),
+  (`XuGap.Su2Construction.Weighted.hop_transpose, `Su2Weighted.Links),
+  (`XuGap.Su2Construction.Weighted.wilson_actual, `Su2Weighted.Links),
+  (`XuGap.Su2Construction.Weighted.marked_majorana, `Su2Weighted.Majorana),
+  (`XuGap.Su2Construction.Weighted.marked_average_decay, `Su2Weighted.MarkedCut),
+  (`XuGap.Su2Construction.Weighted.marked_inverse_decay, `Su2Weighted.MarkedCut),
+  (`XuGap.Su2Construction.Weighted.trace_wilson, `Su2Weighted.MarkedDifference),
+  (`XuGap.Su2Construction.Weighted.avg_path, `Su2Weighted.PathMarks),
+  (`XuGap.Su2Construction.Weighted.polarity_change, `Su2Weighted.Polar),
+  (`XuGap.Su2Construction.Weighted.proveLinkLaw, `Su2Weighted.Proof),
+  (`XuGap.Su2Construction.Weighted.proveConjugationLaw, `Su2Weighted.Proof),
+  (`XuGap.Su2Construction.Weighted.proveMarkLaw, `Su2Weighted.Proof),
+  (`XuGap.Su2Construction.Weighted.proveIdealLaw, `Su2Weighted.Proof),
+  (`XuGap.Su2Construction.Weighted.at_field, `Su2Weighted.Rotation),
+  (`XuGap.Su2Construction.Weighted.word_actual, `Su2Weighted.Route),
+  (`XuGap.Su2Construction.Weighted.route_length, `Su2Weighted.Route),
+  (`XuGap.Su2Construction.Weighted.route_cell, `Su2Weighted.Route),
+  (`XuGap.Su2Construction.Weighted.separated_average, `Su2Weighted.Separate),
+  (`XuGap.Su2Construction.Weighted.separated_inverse, `Su2Weighted.Separate),
+  (`XuGap.Su2Construction.Weighted.avg_response, `Su2Weighted.TraceLift),
+  (`XuGap.Su2Construction.Weighted.full_response, `Su2Weighted.TraceLift),
+  (`XuGap.Su2Construction.Weighted.inverse_response, `Su2Weighted.TraceLift),
+  (`XuGap.Su2Construction.Weighted.avg_actual, `Su2Weighted.TreeChart),
+  (`XuGap.Su2Construction.proveWeightedLaw, `Su2Construction.Weighted)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -625,10 +688,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.FineStatement &&
+  unless s.origin[statement]? == some `Su2Construction.WeightedStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

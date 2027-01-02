@@ -1187,6 +1187,14 @@
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Truncation.lean",
     "sha256": "20482fd58c638f17175696ec3c7bd5b4ef7de632af227bcc2d01c8fad73ce36a"
   },
+  "Su2Construction.Weighted": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Weighted.lean",
+    "sha256": "641681d8f05aa0f998eb2eaf8ecf9e8c9af96c813242e511d5cce98e45be4320"
+  },
+  "Su2Construction.WeightedStatement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/WeightedStatement.lean",
+    "sha256": "198ce0958cc83a2635b69d16a1e0e9b90674b02d47ffa5d03f5970b076aa409a"
+  },
   "Su2Construction.WickContact": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/WickContact.lean",
     "sha256": "c2264c8cad9f7bfe2d27d3f43d710dea6f28f8118bc04e4dfa0701a7b193a943"
@@ -2022,6 +2030,178 @@
   "Su2Thermal.WilsonRange": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/WilsonRange.lean",
     "sha256": "92863e4d43b2202aef85b8a75efd35954bec2235825e6c08240980f6b20aba2d"
+  },
+  "Su2Weighted.Adjoints": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Adjoints.lean",
+    "sha256": "a24f2622aa64a7eb26648075f7e924517a082f27b7f09f78fb3f61c443f731e9"
+  },
+  "Su2Weighted.AllOrders": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/AllOrders.lean",
+    "sha256": "5e156e5c184f504ba637e7c30280a96ba754d37b9145dddf3b15f25c36a44a01"
+  },
+  "Su2Weighted.AllPhysical": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/AllPhysical.lean",
+    "sha256": "c5a99bb98897b95a4659c062254cd612d0725dd47b1eedcc7fac95ee12a23118"
+  },
+  "Su2Weighted.Analytic": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Analytic.lean",
+    "sha256": "46d6c795ac381b3f980bf43627babd9343242de18aa62be47c08e81e305c170c"
+  },
+  "Su2Weighted.AverageChart": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/AverageChart.lean",
+    "sha256": "733ce8601351a32f3406706bb12958f4f35bf20d5c3bcf868b31698f775cb671"
+  },
+  "Su2Weighted.Ball": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Ball.lean",
+    "sha256": "5bc0bf41cfcaf14eb6f0966817e9a4ec87e73f5a09089a7844cc4de63691bbec"
+  },
+  "Su2Weighted.Binomial": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Binomial.lean",
+    "sha256": "a5087d8af06fb1c1098e3ad27bb69ec088a0f359ae606626a5834ea87aeac578"
+  },
+  "Su2Weighted.Cauchy": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Cauchy.lean",
+    "sha256": "11472e14710d28b796435fca261158c54770628bec233723b87eb1b51ecd14ca"
+  },
+  "Su2Weighted.Cell": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Cell.lean",
+    "sha256": "6e8c2fcf6dd08ecdf770fae1b8b943bedee48596759453706f5bf1d247d363ac"
+  },
+  "Su2Weighted.Chart": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Chart.lean",
+    "sha256": "0301cb659b2dfe0aa5b55ac4180c1af5b6b6e9349b3ab91bcee5a502bead2a5a"
+  },
+  "Su2Weighted.Conjugate": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Conjugate.lean",
+    "sha256": "f818bfdd33faac4d61137f2c6e4286d82c131a0bc65da5c4727d52818ab5463f"
+  },
+  "Su2Weighted.Cut": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Cut.lean",
+    "sha256": "4e1a871cb6c9ffa55c7d3480b2c30ea9b8d63f66c4168fbb11e5da1dbdeafd8e"
+  },
+  "Su2Weighted.Cycles": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Cycles.lean",
+    "sha256": "4bfb76947e3410fba8ce624156af86dabacab5bc8bae6fb75f8b9b222ca79ab0"
+  },
+  "Su2Weighted.Dirac": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Dirac.lean",
+    "sha256": "83ccbb885be08d086da883624d9970afb8507ee582caf05eadf5228df5823204"
+  },
+  "Su2Weighted.Distance": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Distance.lean",
+    "sha256": "6eb173df5fe598dbcf80e9e2c8d47a1cdf51207a54c6608ce667e81b39d4efc9"
+  },
+  "Su2Weighted.Flow": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Flow.lean",
+    "sha256": "759def88fc238db48e47716779e22f8f8f124f22357b70805fe0091e118a995a"
+  },
+  "Su2Weighted.Hamiltonian": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Hamiltonian.lean",
+    "sha256": "154cae1b7f788162d648b5027fbb1012d7c2ea6ba7b65ccb12da61491d279208"
+  },
+  "Su2Weighted.Hilbert": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Hilbert.lean",
+    "sha256": "ac6d26d617d077289eda1ad312d534a23aa501e7cef2ef16e0dd1e1b2f3e12eb"
+  },
+  "Su2Weighted.Holomorphic": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Holomorphic.lean",
+    "sha256": "d28dbe9a4f1bce4e27bc96ee51b5883e7e1deac6f54546dade06ee4d1cab386b"
+  },
+  "Su2Weighted.Inverse": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Inverse.lean",
+    "sha256": "4a67c347942e30f80d9f5c03538218b4af2d8b1d54026cbefa65ea632213df34"
+  },
+  "Su2Weighted.Lift": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Lift.lean",
+    "sha256": "873c395de107286f0aa58e76b509538dae4f1838637c5c6015d07c38f48e409b"
+  },
+  "Su2Weighted.Links": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Links.lean",
+    "sha256": "9114dd8ad3c4d47bcfae40ca9552f5572cc643d98667dc61a264e9d5d5b99900"
+  },
+  "Su2Weighted.Majorana": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Majorana.lean",
+    "sha256": "e63c1eda869c45f386867c956b29c953f0b9dbd9b1895e0e30e3dd3556f78328"
+  },
+  "Su2Weighted.MarkedCut": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/MarkedCut.lean",
+    "sha256": "316c189ef7a20c7eda5d41ce9062a31043c4c11bc5012fd39a5b4526a76841f1"
+  },
+  "Su2Weighted.MarkedDifference": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/MarkedDifference.lean",
+    "sha256": "02858f378227631b46784b003f5f4f416de61328926c75667f890e6d6f9924d0"
+  },
+  "Su2Weighted.Marks": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Marks.lean",
+    "sha256": "a90d6e9f86a27717004ae51128a94c14bda7910fb98a4881d5573e03e77aad63"
+  },
+  "Su2Weighted.PathMarks": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/PathMarks.lean",
+    "sha256": "2b1bebe985ae856b9fc5de0e5e58a940199455cda3557b6cc3062e5dc08a70f8"
+  },
+  "Su2Weighted.Polar": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Polar.lean",
+    "sha256": "0d3d5c4fb2307fcfd4e453d37338743101fed689fc7efd2b9e6b62b47cd91f34"
+  },
+  "Su2Weighted.Proof": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Proof.lean",
+    "sha256": "de1caaf043fff849e5af0633457f4b078c667c61f3eaab678b674bb4e5253760"
+  },
+  "Su2Weighted.Rotation": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Rotation.lean",
+    "sha256": "64b8b63dc4315df11777ae66726edfca4539945b52a563478cefc92686f98b94"
+  },
+  "Su2Weighted.Route": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Route.lean",
+    "sha256": "1b9ec83c596017380af02019f0e3bff5f721ca21e0be061b9922ab781e869a11"
+  },
+  "Su2Weighted.Separate": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Separate.lean",
+    "sha256": "e85af5ce9e0bf497f580c255811fdb00e06405ee3f94011261a330dcbbf0fcff"
+  },
+  "Su2Weighted.Slope": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Slope.lean",
+    "sha256": "56cf6de86965afde2dc63e4f8629b558d9d2cdbf6e9774a2bf14b48e63c8ebed"
+  },
+  "Su2Weighted.Statement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Statement.lean",
+    "sha256": "624c6e7af1a4f8ff3025c747d45d4bda97d845f66866a0badd425afe16438184"
+  },
+  "Su2Weighted.Support": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Support.lean",
+    "sha256": "192a6b57f9b5f40a440897a7a089e79a065f744677a9ea5111c06e41c0b0911b"
+  },
+  "Su2Weighted.Trace": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/Trace.lean",
+    "sha256": "f8473672564ac96d688c4e56374775255c69563e21f8eddc69146f7256306490"
+  },
+  "Su2Weighted.TraceLift": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/TraceLift.lean",
+    "sha256": "f5b7648d1d5e7fc5a2401f3b4aab840566e0101f378ab29b80c3d1ee5930fdb9"
+  },
+  "Su2Weighted.TraceOrders": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/TraceOrders.lean",
+    "sha256": "657a31af0e7a5d7d11823628545a907f2bf5c4bce060cce5a71b618a84c55862"
+  },
+  "Su2Weighted.TracePolar": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/TracePolar.lean",
+    "sha256": "2ecda26c7408e47156511af88ad455b50451f363de38156d7b56acaccff0cccf"
+  },
+  "Su2Weighted.TracePower": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/TracePower.lean",
+    "sha256": "4c9a49b5aa8a9efda42efc20106bd5f7c64f0cb55c7b0c6679048a9a47c4a336"
+  },
+  "Su2Weighted.TraceSum": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/TraceSum.lean",
+    "sha256": "cd9969c163afd95ac8d4e7f26e1648791964edadf5e01c95f72e83503f5e3aea"
+  },
+  "Su2Weighted.TreeChart": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/TreeChart.lean",
+    "sha256": "fca018a814af0766a6b33ebf11248231591e6503fc282f9b6821ef598c861fd2"
+  },
+  "Su2Weighted.WilsonChart": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Weighted/WilsonChart.lean",
+    "sha256": "806199baa1c4b7fe99b62c335cdb8d8735b7f1601fb6b4c16b8ad6a0e602e7bb"
   },
   "WilsonCompare.Branches": {
     "path": "n1/research/overlap_wilson_comparison_20270101/WilsonCompare/Branches.lean",

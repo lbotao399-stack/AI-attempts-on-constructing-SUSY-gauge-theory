@@ -21,9 +21,10 @@ the [exact block](Su2Block/Statement.lean),
 the [repeated block](Su2Iteration/Statement.lean),
 the [joint density norm](Su2Joint/Statement.lean),
 the [physical first lift](Su2Fine/Statement.lean),
-the [combined statement](Su2Construction/FineStatement.lean), its [joint proof](Su2Construction/Fine.lean)
+the [marked locality laws](Su2Weighted/Statement.lean),
+the [combined statement](Su2Construction/WeightedStatement.lean), its [joint proof](Su2Construction/Weighted.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.fine_construction : FineConstruction` takes no inputs.
+`XuGap.Su2Construction.weighted_construction : WeightedConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -418,6 +419,60 @@ without left multiplication by $C$, and both adjoints have
 points the original ket and all its readings vanish. The estimate concerns
 the first fluctuation integral. The physical massless operator may have zero modes.
 
+### Marked locality at the first lift
+
+[C02](../../openai_november_reproduction_20261201/overlap/C02_FIRST_LIFT_MARKED_LOCALITY.md)
+uses the original hopping graph. For $0\le m\le M$ choose
+$R=1/(10^{11}(1+M))$. On each positive link let the real site function
+$f$ change by at most $t$, where $0\le t\le R$. The
+[weight](Su2Weighted/Conjugate.lean) multiplies the kernel at $x,y$
+by $\exp(f(x)-f(y))$. Coarse sites carry the exponent at the physical root.
+
+* The signed [hops](Su2Weighted/Slope.lean) change the Wilson operator
+  by at most $16t$. Inside the [complex ball](Su2Weighted/WilsonChart.lean)
+  of radius $R$ in the maximum adjoint link norm the slack stays below
+  $1023/1024$. The full [binomial series](Su2Weighted/Binomial.lean)
+  has a first difference bound $1024^2$ times the slack change.
+  [Analyticity](Su2Weighted/Holomorphic.lean) uses the same series.
+  Transpose agrees with inverse on orthogonal complex link matrices.
+* The [ordered tree](Su2Weighted/Route.lean) has length at most eight.
+  In the same ball the [two averages](Su2Weighted/Ball.lean) have weighted
+  norm at most 2. The [complete lift](Su2Weighted/Chart.lean) differs from
+  the real unweighted lift by at most $1/20000$. Both inverse norms are
+  bounded by 20000. Reversing $f$ gives the two real adjoints.
+* For sets $X,Y$ at signed-hop separation at least $k$, the
+  [operator bound](Su2Weighted/Separate.lean) gains $\exp(-tk)$.
+  The [Hilbert–Schmidt bound](Su2Weighted/Hilbert.lean) costs a further
+  $\sqrt{12\min(|X|,|Y|)}$. The proof uses the [truncated distance](Su2Weighted/Distance.lean)
+  and includes empty sets and all wraparounds.
+
+For a [single-link variation](Su2Weighted/Support.lean), at most two site
+rows of the Wilson matrix and one coarse site row of the average change.
+The [trace bound](Su2Weighted/Trace.lean) tests against every rectangular
+operator. The [power estimate](Su2Weighted/TracePower.lean) carries the
+trace-class difference through the complete series. The
+[real derivative](Su2Weighted/Flow.lean) follows the actual left link
+rotation with the [moving adjoint tangent](Su2Weighted/Rotation.lean).
+A derivative at any position outside the [ordered path](Su2Weighted/PathMarks.lean)
+annihilates the corresponding average entry.
+
+For $r\ge 1$ ordered rotations with induced generators $T_j$ the
+[Cauchy estimate](Su2Weighted/AllOrders.lean) multiplies each uniform
+constant by
+
+$$
+\left(\frac{2(r+1)}R\right)^r \prod_{j=1}^r\|T_j\|.
+$$
+
+For $Q,Q^T,Q^TQ$ the [constants](Su2Weighted/AllPhysical.lean) are
+49152, 49152 and 196608. For the full lift and its inverse they are
+$16000000(1+M)$ and $6400000000000000(1+M)$, also for the
+[charged operators](Su2Weighted/Majorana.lean). The [marked cuts](Su2Weighted/MarkedCut.lean)
+gain $\exp(-tk)$ in trace and Hilbert–Schmidt norms without the cardinality
+factor. The [ordered trace products](Su2Weighted/Cycles.lean) use a single
+trace-class insertion. These estimates leave the summed rooted log-Pfaffian
+expansion and its subtraction to C03.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -435,7 +490,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 89 covered clause slots include
+settles the choice in clause 1 through clause 2. The 91 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -457,11 +512,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{439}{120}+\frac{27}{5}+\frac{36}{5}+0=\frac{1951}{120}.
+\frac{451}{120}+\frac{57}{10}+\frac{38}{5}+0=\frac{2047}{120}.
 $$
 
-[Current table](score.tsv) · seventeen gates A01–A08, B01, B04–B06, C01, C05–C06, C08 and C10 of combined weight 18.
-The joint replay covers these seventeen and the stated A09, B03 and B07 components. The full-theory award remains zero.
+[Current table](score.tsv) · eighteen gates A01–A08, B01, B04–B06, C01–C02, C05–C06, C08 and C10 of combined weight 19.
+The joint replay covers these eighteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -477,11 +532,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 696 project modules
+[Verification log](receipt.txt). The full command rebuilt 741 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 55,483 constants from 4,562 modules through an empty kernel environment.
+sent 55,866 constants from 4,607 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the
