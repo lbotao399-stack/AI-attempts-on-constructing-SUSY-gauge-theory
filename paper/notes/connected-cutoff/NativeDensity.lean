@@ -47,17 +47,21 @@ def bareReading (t : ℝ) (O : GaugeField (Domain a B) → Grassmann (CSide a B)
     (acts (rawSource (physicalJ (CSide a B)) (physicalJ_skew _) (O U))
       (coordinates (northZ a B) (opposite _) (bareVector P clip b t (portLinks U))))
 
-variable (k : P.roundZ ≤ (CSide a B).val) (ht : 0 < t) (hd : 2*t ≤ δ)
-include k ht hd
+variable (k : P.roundZ ≤ (CSide a B).val)
+include k
 
 set_option maxHeartbeats 800000 in
-theorem bare_eq (O : GaugeField (Domain a B) → Grassmann (CSide a B))
+theorem bare_eq_guarded
+    (hg : ∀ U : GaugeField (Domain a B),
+      (∀ p, SU.group.chord (YM.Lattice.faceValue (portLinks U) p) ≤ t) →
+        Guard (fun i => toE (U i)) δ)
+    (O : GaugeField (Domain a B) → Grassmann (CSide a B))
     (U : GaugeField (Domain a B)) :
     bareReading P clip b t O U = seaDensity 0 (actionCutoff t b (flowAction clip)) O U := by
   classical
   rw [bareReading,bareVector,seaDensity,bare_weight]
   by_cases h : ∀ p, SU.group.chord (YM.Lattice.faceValue (portLinks U) p) ≤ t
-  · have g := mask_guard (N:=CSide a B) U ht hd ((faceMask_iff U t).mp h)
+  · have g := hg U h
     rw [if_pos h,if_pos h,coordinates_smul,map_smul,inner_smul_right,
       coordinates_ref,Complex.ofReal_exp,Complex.ofReal_neg]
     have eq : coordinates (northZ a B) (opposite (CSide a B))
@@ -67,6 +71,15 @@ theorem bare_eq (O : GaugeField (Domain a B) → Grassmann (CSide a B))
     rw [eq,amplitude]
   · rw [if_neg h,if_neg h]
     simp [coordinates,returnWave,unseam]
+
+variable (ht : 0 < t) (hd : 2*t ≤ δ)
+include ht hd
+
+theorem bare_eq (O : GaugeField (Domain a B) → Grassmann (CSide a B))
+    (U : GaugeField (Domain a B)) :
+    bareReading P clip b t O U = seaDensity 0 (actionCutoff t b (flowAction clip)) O U := by
+  exact bare_eq_guarded P clip b k (fun V h =>
+    mask_guard (N:=CSide a B) V ht hd ((faceMask_iff V t).mp h)) O U
 
 theorem bare_integral (O : GaugeField (Domain a B) → Grassmann (CSide a B)) :
     (∫ U, bareReading P clip b t O U ∂gaugeMeasure (Domain a B)) =

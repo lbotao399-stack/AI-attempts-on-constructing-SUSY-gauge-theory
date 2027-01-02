@@ -195,6 +195,29 @@ and size bounds and the `StepData` kernel conditions are required of
 the transfer. The left side integrates the scalar contraction over the
 fine orbit first.
 
-This is an identity for a single transfer. Instantiating the joint
-backgrounds for a whole history, proving the estimates on the propagated
-vectors and taking the cutoff limit remain open.
+## 7. The forest and the actual smoothing budget
+
+[RoofMark.lean](RoofMark.lean) removes the factor of two in Section 4
+when the smoothing data are available. Let the budget threshold be at
+most the threshold used by the smoothing map. On the bare support no
+site is flagged at that larger threshold. The locality condition
+`Roof.lamp` fixes every link, and `Roof.paid` supplies the guard.
+The upper bound on the bare threshold comes from the two budget
+inequalities and `Grasp.baseY`.
+
+[ForestMark.lean](ForestMark.lean) uses the original `Forest` type,
+`seine`, `scaleZ` and `city`. On an input `denZ` its integrand and its
+vector integral agree by definition with `Scree.integrated` and
+`Scree.stove`. The joint background bound has exactly the form of
+`RocketV.pose`. [ForestLaw.lean](ForestLaw.lean) uses this transfer on
+the initial marked ket. After contracting inside the integral, the
+vacuum is nonzero and the normalized ordered reading, including an
+arbitrary joint position test, equals the sharp `latticeCorrelation`.
+For a history the inputs are the two adjacent smoothing maps, the
+bounds of `smooth` and `regular`, the kernel and the size estimates.
+The proof here takes these data separately.
+
+The scalar integral does not by itself justify passing the contraction
+through a Bochner integral. The remaining tasks include propagation of
+the marked vector bounds through the full history and the cutoff
+comparison at the fitted couplings.

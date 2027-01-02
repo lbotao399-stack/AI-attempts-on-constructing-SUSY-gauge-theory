@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "OrbitMark", "UniformMarks"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -36,11 +36,13 @@ AUDIT = {
        colour_spin colour_pair colour_reference colour_projector colour_doubled
        transport_inner transport_filled transport_reference transport_spectral common_vacuum
        return_transport unseam_ref unseam_changeM guard_regular ad_links coordinates_ref
-       coordinates_changeM native_vacuum native_reading coordinates_smul mask_guard bare_eq
-       bare_integral bare_finite bare_expectation bare_correlation mark_inner
-       initial_mark_inner initial_mark_integral fixed_line scale_beam fire_beam step_beam
-       transfer_contraction transfer_mass transfer_integral contraction_integrable
-       contracted_integral read_links_preserve orbit_integral first_marked_step raw_car
+       coordinates_changeM native_vacuum native_reading coordinates_smul mask_guard
+       bare_eq_guarded bare_eq bare_integral bare_finite bare_expectation bare_correlation
+       mark_inner initial_mark_inner initial_mark_integral fixed_line scale_beam fire_beam
+       step_beam transfer_contraction transfer_mass transfer_integral contraction_integrable
+       contracted_integral read_links_preserve orbit_integral first_marked_step roof_guard
+       roof_reading roof_integral forest_native forest_stove forest_scalar forest_vector
+       forest_lattice forest_vacuum forest_expectation forest_correlation raw_car
        raw_single_norm raw_word_bound fieldStrength_bound raw_bilinear_bound
        raw_strength_bound raw_field_bound raw_mixed_field_bound raw_column_bound
        amplitude_le_raw amplitude_column_bound generator_norm field_bound column_bound
