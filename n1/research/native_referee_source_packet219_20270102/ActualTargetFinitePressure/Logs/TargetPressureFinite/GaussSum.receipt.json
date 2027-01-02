@@ -1,0 +1,8 @@
+{
+  "module": "TargetPressureFinite.GaussSum",
+  "sourceSHA256": "d03d004e00ad8855f5754ca06e642aff151b1d3dd07285f20778936a7ba46dba",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "f2ef9c2d1a26e4c472328edd131bbae43325b0ab8f9039c8b252c664d63e1ba4",
+  "exit": 0,
+  "wallSeconds": 7.251568014999066
+}

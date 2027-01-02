@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeBandErrorFrechetEntryPrice432",
+  "sourceSHA256": "7b863bf4a9d524a20e01d9b84bf30dc5ab328315dacd2ec9c019c07f0616f727",
+  "logSHA256": "861b213c693e9b3324289e06c0a51d2d5bf3593ae5b7f86043d15ee31b2d4529",
+  "objectSHA256": "dece684f0fd53a5c101e4f0926c45cbadcab5174502a2a28df0674e46d64c96b",
+  "directImportObjects": {
+    "ActualOldNativeBandErrorLineDerivativeEntry432": "57dcaa0b7231aa5af68778352d40a508d6cd9b14bc6f5ac889aa3268ee211901",
+    "ActualOldNativeDirectBandCoeffSmooth432": "d29b1307d19d2b8dc9c261154765e79fe6955907277d3a8a016501d49660930f",
+    "ActualNativeLineHessianOperatorPrice432": null
+  },
+  "exit": 0,
+  "wallSeconds": 236.17393024899866
+}

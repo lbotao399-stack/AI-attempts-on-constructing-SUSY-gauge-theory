@@ -1,0 +1,49 @@
+{
+  "ActualOldFrameInversePerturbation432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_old_signed_row_frame_and_doubled_physical_sources_20270101/Cold2Strict/ActualOldFrameInversePerturbation432.lean",
+    "sourceSHA256": "88e00a4e7a54ab0675949ce48d2f8acc78ae6b4b9d7a56c64c6755ef2d4b60cd",
+    "imports": [
+      "ActualOldFrameCompletedProjectorCore432",
+      "Mathlib.Analysis.Matrix.Normed",
+      "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+    ],
+    "candidates": [
+      "n1/research/dot_actual_old_signed_row_frame_and_doubled_physical_sources_20270101/Cold2Strict/ActualOldFrameInversePerturbation432.lean"
+    ]
+  },
+  "ActualOldFrameOrderedSmoothRead432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_old_measured_gram_E1_physical_rows_and_same_fit_20270101/Cold2Strict/ActualOldFrameOrderedSmoothRead432.lean",
+    "sourceSHA256": "c178a7e4a6b76a60212a334ad4dcf26905a5ee259ab74d26e1fbdbef9493dd75",
+    "imports": [
+      "ActualOldFrameYSmoothFromJoint432",
+      "ActualOldFrameVelocityGauge432"
+    ],
+    "candidates": [
+      "n1/research/dot_actual_old_measured_gram_E1_physical_rows_and_same_fit_20270101/Cold2Strict/ActualOldFrameOrderedSmoothRead432.lean"
+    ]
+  },
+  "ActualOldFrameWeakStationaryUnique432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_scheduled_six_row_carry_correction_native_20270101/Cold2Strict/ActualOldFrameWeakStationaryUnique432.lean",
+    "sourceSHA256": "25d513d5894471aeb130adae9fc02a71abf7ad63e2539c5d445cf1f0186b85f8",
+    "imports": [
+      "ActualOldFrameInversePerturbation432",
+      "ActualOldFrameJacobianGauge432",
+      "ActualOldFrameYSmoothFromJoint432",
+      "ActualOldFrameOrderedSmoothRead432",
+      "Mathlib.Analysis.Calculus.MeanValue"
+    ],
+    "candidates": [
+      "n1/research/dot_actual_scheduled_six_row_carry_correction_native_20270101/Cold2Strict/ActualOldFrameWeakStationaryUnique432.lean"
+    ]
+  },
+  "ActualOldNativeRawBasedMinUnique432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_old_borel_marked_jet_and_original_history_rebind_20270101/AuthorStrict/ActualOldNativeRawBasedMinUnique432.lean",
+    "sourceSHA256": "4525b42d8a0a38c7f1498192354c1bae0f1fd01f6646f5250c5b0db5d5f8b67e",
+    "originalSourceSHA256": "2f01db8ce09e3b1e4d240b7c32bb49d462f94ab2f31929635508f48c08500df9",
+    "imports": [
+      "ActualOldNativeRawSharedSiteGeometry432",
+      "ActualOldCompactGivenMinSameRaw432",
+      "ActualOldFrameWeakStationaryUnique432"
+    ]
+  }
+}

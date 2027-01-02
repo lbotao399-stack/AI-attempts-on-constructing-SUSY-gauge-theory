@@ -1,0 +1,271 @@
+'Step17Source.Occupied.HardTwo.pairHessianRadius432' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:58:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.pairPullbackHessianRowBound432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:93:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:102:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.pairPullbackHessianRowBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:173:12: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:173:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:181:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.pairPullbackHessianNormBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeFrameProjectionBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:242:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.pairRestrictRead432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:245:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldPairObjectiveRead432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:272:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.pairObjectivePullbackDeriv432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldBasedGradientPullback432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:327:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.pairGradientRowPullbackDeriv432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldBasedGradientRowDeriv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:373:130: warning: This simp argument is unused:
+  Pi.zero_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [pairEndpointSlot432, ̲pairRoleDir432, ̲Prod.fst_add, ̲Prod.fst_sum, ̲Finset.sum_apply,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Pi.add_apply, ̲apply_ite, ̲Prod.fst_zero,̵P̵i̵.̵z̵e̵r̵o̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:374:69: warning: This simp argument is unused:
+  apply_ite
+
+Hint: Omit it from the simp argument list.
+  simp only [ite_self, ̲Pi.zero_apply, ̲Finset.sum_const_zero, ̲add_zero,̵a̵p̵p̵l̵y̵_̵i̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:376:51: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:378:22: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵[̲h̲n̲e̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:378:38: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp [Pi.single_apply,h̵n̵e̵,̵ ̲Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:381:130: warning: This simp argument is unused:
+  Pi.zero_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [pairEndpointSlot432, ̲pairRoleDir432, ̲Prod.snd_add, ̲Prod.snd_sum, ̲Finset.sum_apply,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Pi.add_apply, ̲apply_ite, ̲Prod.snd_zero,̵P̵i̵.̵z̵e̵r̵o̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:382:69: warning: This simp argument is unused:
+  apply_ite
+
+Hint: Omit it from the simp argument list.
+  simp only [ite_self, ̲Pi.zero_apply, ̲Finset.sum_const_zero, ̲zero_add,̵a̵p̵p̵l̵y̵_̵i̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:384:51: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:386:22: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵[̲h̲n̲e̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:386:38: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp [Pi.single_apply,h̵n̵e̵,̵ ̲Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:393:13: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:395:21: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+'Step17Source.Occupied.HardTwo.actualOldBasedObjectiveHessianRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:428:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFrameMatrixMapRead432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:433:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFrameCLMRead432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:484:42: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:484:72: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:485:16: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:490:17: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  simp [̵H̵,̵G̵,̵P̵m̵a̵p̵,̵C̵,̵P̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵r̵a̵m̵e̵M̵a̵t̵r̵i̵x̵M̵a̵p̵R̵e̵a̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵B̵a̵s̵e̵d̵O̵b̵j̵e̵c̵t̵i̵v̵e̵H̵e̵s̵s̵i̵a̵n̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵m̵u̵l̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲H̲,̲ ̲G̲,̲ ̲P̲m̲a̲p̲,̲ ̲P̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲F̲r̲a̲m̲e̲M̲a̲t̲r̲i̲x̲M̲a̲p̲R̲e̲a̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲B̲a̲s̲e̲d̲O̲b̲j̲e̲c̲t̲i̲v̲e̲H̲e̲s̲s̲i̲a̲n̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲m̲u̲l̲_̲s̲u̲m̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:491:19: warning: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵H̵,̵G̵,̵P̵m̵a̵p̵,̵C̵,̵P̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵r̵a̵m̵e̵M̵a̵t̵r̵i̵x̵M̵a̵p̵R̵e̵a̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵B̵a̵s̵e̵d̵O̵b̵j̵e̵c̵t̵i̵v̵e̵H̵e̵s̵s̵i̵a̵n̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵m̵u̵l̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲H̲,̲ ̲G̲,̲ ̲P̲m̲a̲p̲,̲ ̲C̲,̲ ̲P̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲F̲r̲a̲m̲e̲M̲a̲t̲r̲i̲x̲M̲a̲p̲R̲e̲a̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲B̲a̲s̲e̲d̲O̲b̲j̲e̲c̲t̲i̲v̲e̲H̲e̲s̲s̲i̲a̲n̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲m̲u̲l̲_̲s̲u̲m̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldCompletedHessianRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:510:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.pairPullbackHessianSub432`:
+  [Fintype I]
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldNativeBasedUniformThreshold432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.pairSquaredBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualGlobalPairBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualClusterRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualClusterMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.rowWeightSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.rowObjectiveRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.rowMeanNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualRowPointwiseCluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:881:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Step17Source.Occupied.HardTwo.actualOldNativeMeanAngleMinUniform432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeRootedMinUniformChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeRootedMinUniformAngle432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeUniformStationaryFromRooted432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBasedRootedUniformUnique432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeUniformThresholdChoose432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeUniformThresholdSpec432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:1139:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldBasedPhysicalPairEntry432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldBasedPhysicalBankNorm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:1188:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSharedRawPairReverse432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeRawUniformMinCoherent432.lean:1197:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSharedRawPairSelf432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeSharedRawPairReverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSharedRawPairSelf432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawSiteOKUniformUnique432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

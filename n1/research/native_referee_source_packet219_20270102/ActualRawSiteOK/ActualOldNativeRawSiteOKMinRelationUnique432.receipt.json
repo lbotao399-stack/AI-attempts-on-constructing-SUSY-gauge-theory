@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeRawSiteOKMinRelationUnique432",
+  "sourceSHA256": "e38560f066507078d05e85feb23a8ecac5780be41367c8ffd7c108a9dc2fa79a",
+  "logSHA256": "474a55f723451647189618c8f704cff194b3a6f0093dca4787247d40999d7e7a",
+  "objectSHA256": "18851b16670d7a6cf00268881bddc4255f997086d1e7fcfb6cd447ff8e6cf511",
+  "exit": 0,
+  "wallSeconds": 28.480864919998567,
+  "directImports": {
+    "ActualOldNativeRawBasedMinUnique432": "1776f914fd8d09682d651030c97bf719955e185cd204e55ec2eb8ca6bffd178d",
+    "ActualOldReverseRawPredictorMinimizerMeasurable432": "8464a43b4ad6e10265fe0e2f361e3a299460ba612dc6c483445a682f5c04ed12"
+  }
+}

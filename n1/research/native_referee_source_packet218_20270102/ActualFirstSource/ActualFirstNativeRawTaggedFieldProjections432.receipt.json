@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstNativeRawTaggedFieldProjections432",
+  "sourceSHA256": "54d5e1927f680260f7cd43a6edfd1b9418b988b905ecfa471440977002804dc9",
+  "logSHA256": "d67103d00b67ea0ec5fa58228b41340f340133aeb0cf450e2ef1dd74d6c93252",
+  "objectSHA256": "4e096b7212645ef7265de9e265e383e3056a54381ecf7ec9ea66dde8243b633e",
+  "exit": 0,
+  "wallSeconds": 15.489180886001122,
+  "directImports": {
+    "ActualFirstNativeRawTaggedAllChannelInput432": "9435bfbabe4a8db20171780853d1b60ced9fb3b1c160225ccaa328bec9f736ae"
+  }
+}

@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldNativeBandTransportCommonRowReindex432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBandTransportCommonColReindex432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBandErrorCommonRowReindex432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBandErrorCommonColReindex432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

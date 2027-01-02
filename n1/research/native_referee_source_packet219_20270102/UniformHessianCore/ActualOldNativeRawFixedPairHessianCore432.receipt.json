@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeRawFixedPairHessianCore432",
+  "sourceSHA256": "1e82fe10bd258a8cd2d9f30075c5532a7a2d40bb0792501313e841f2fceb237b",
+  "logSHA256": "864f6c3162c83b15553457764558a2b92a3f010becacb1adc7f2a30bb2430c65",
+  "objectSHA256": "f807b7ad19b2c7eaf30907a36d5d6f7d6e534fd2d465cc3944fa6e21dcda8c02",
+  "exit": 0,
+  "wallSeconds": 43.04473809299816,
+  "directImports": {
+    "ActualOldNativeRawBasedHessianAmbientCore432": "0fb434b800c99c11446c2ac8855f7fad2a5c49f6b04f9c199017c73ee61f8468"
+  }
+}

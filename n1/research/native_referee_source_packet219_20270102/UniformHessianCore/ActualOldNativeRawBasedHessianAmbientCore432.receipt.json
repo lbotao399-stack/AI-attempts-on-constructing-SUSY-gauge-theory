@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldNativeRawBasedHessianAmbientCore432",
+  "sourceSHA256": "5654abe8679c72f51b9800038930431029c233eceedcf85a52b5b92301436733",
+  "logSHA256": "e098457bb21644d23ccdb0c6a7d2bb537f6fcc9a0e9ebb834045813c0993932d",
+  "objectSHA256": "0fb434b800c99c11446c2ac8855f7fad2a5c49f6b04f9c199017c73ee61f8468",
+  "exit": 0,
+  "wallSeconds": 43.88251455900172,
+  "directImports": {
+    "ActualFrameFlatProjectedY432": "72acd301929b577219861dfbb9a3e7062e657f01bebadbec08f7b6dfa1062a40",
+    "ActualOldCompactGivenMinSameRaw432": "241e121e5218f1c4c237a5432e0c6d7a33119c5d17245da80bc1a7b540ed55e9",
+    "ActualOldFramePathEntrySmooth432": "33b0376f6ca9a258b93f96125fca35cb9be36ada1df08a70e70b2aac0015a9d3",
+    "ActualOldFrameYSmoothFromJoint432": "426982e1176561ea95572744e6f477e86cf67e2a92b8ae644709c4c1f32933fe",
+    "ActualOldOrderedFrameRouteCertificate432": "8ea7449a4259fdf8ea7d74735cc5d03ce1cc2445f659db7c51cf50bea66d52fa"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldFrameInversePerturbation432",
+  "sourceSHA256": "88e00a4e7a54ab0675949ce48d2f8acc78ae6b4b9d7a56c64c6755ef2d4b60cd",
+  "logSHA256": "0edb4d0a429e5817d95b83ca52030e761f7380af9e2105c50d3ae4ae6684b150",
+  "objectSHA256": "3d61dc6b7cef9a3047b0bc36366be94dbf514e102a88afefbc87149b541444da",
+  "exit": 0,
+  "wallSeconds": 65.23755793899909,
+  "directImports": {
+    "ActualOldFrameCompletedProjectorCore432": "ae157b8a71c13da28d3437a9b96c5f4550434cad06b5382c2667cbde53aef678",
+    "Mathlib.Analysis.Matrix.Normed": "1d2c9e20f44df8f04198895de8b0790dc484ca7696df0b9eb63c02a1342d1de6",
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse": "50b79213f2e8ec288069dcc40c1bce9494dd7a4c385a90b0776147a9bea7baeb"
+  }
+}
