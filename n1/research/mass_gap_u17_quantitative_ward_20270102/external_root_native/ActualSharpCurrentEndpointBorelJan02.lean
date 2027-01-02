@@ -23,38 +23,40 @@ section Radial
 variable {Z:Type*}[MeasurableSpace Z]
 theorem actualSharpRadialClassicalMayerOneBorelJan02
     (F:Z→ℝ→ℂ)(β:ℂ)(outer:Z→ℝ)
-    (hOuter:Measurable outer)(hValue:Measurable (fun z=>F z 1))
+    (hOuter:Measurable outer)
+    (hValue:Measurable (fun z=>if outer z=0 then 0 else F z 1))
     (h0:∀z,outer z≠0→actualOldShortTaylor432 (F z) 0=0)
     (h1:∀z,outer z≠0→actualOldShortTaylor432 (F z) 1=0):
     Measurable (fun z=>actualCorrectedRadialClassicalMayerJan02 (F z) β (outer z) 1):=by
   have hEq:(fun z=>actualCorrectedRadialClassicalMayerJan02 (F z) β (outer z) 1)=
-      fun z=>if outer z=0 then 0 else Complex.exp (-β*(outer z:ℂ)*F z 1)-1:=by
+      fun z=>Complex.exp (-β*(outer z:ℂ)*(if outer z=0 then 0 else F z 1))-1:=by
     funext z
     by_cases hz:outer z=0
     · simp [actualCorrectedRadialClassicalMayerJan02,hz]
-    · exact actualCorrectedRadialClassicalMayerOneJan02 (F z) β (outer z)
-        (h0 z hz) (h1 z hz)
+    · rw [actualCorrectedRadialClassicalMayerOneJan02 (F z) β (outer z)
+        (h0 z hz) (h1 z hz)]
+      simp [hz]
   rw [hEq]
-  exact measurable_const.piecewise (measurableSet_eq_fun hOuter measurable_const)
-    ((Complex.continuous_exp.measurable.comp
-      ((measurable_const.mul (Complex.continuous_ofReal.measurable.comp hOuter)).mul hValue)).sub_const _)
+  exact (Complex.continuous_exp.measurable.comp
+    ((measurable_const.mul (Complex.continuous_ofReal.measurable.comp hOuter)).mul hValue)).sub_const _
 
 theorem actualSharpRadialUnscaledMayerOneBorelJan02
     (F:Z→ℝ→ℂ)(outer:Z→ℝ)
-    (hOuter:Measurable outer)(hValue:Measurable (fun z=>F z 1))
+    (hOuter:Measurable outer)
+    (hValue:Measurable (fun z=>if outer z=0 then 0 else F z 1))
     (h0:∀z,outer z≠0→actualOldShortTaylor432 (F z) 0=0)
     (h1:∀z,outer z≠0→actualOldShortTaylor432 (F z) 1=0):
     Measurable (fun z=>actualCorrectedRadialUnscaledMayerJan02 (F z) (outer z) 1):=by
   have hEq:(fun z=>actualCorrectedRadialUnscaledMayerJan02 (F z) (outer z) 1)=
-      fun z=>if outer z=0 then 0 else Complex.exp (-(outer z:ℂ)*F z 1)-1:=by
+      fun z=>Complex.exp (-(outer z:ℂ)*(if outer z=0 then 0 else F z 1))-1:=by
     funext z
     by_cases hz:outer z=0
     · simp [actualCorrectedRadialUnscaledMayerJan02,hz]
-    · exact actualCorrectedRadialUnscaledMayerOneJan02 (F z) (outer z) (h0 z hz) (h1 z hz)
+    · rw [actualCorrectedRadialUnscaledMayerOneJan02 (F z) (outer z) (h0 z hz) (h1 z hz)]
+      simp [hz]
   rw [hEq]
-  exact measurable_const.piecewise (measurableSet_eq_fun hOuter measurable_const)
-    ((Complex.continuous_exp.measurable.comp
-      ((Complex.continuous_ofReal.measurable.comp hOuter).neg.mul hValue)).sub_const _)
+  exact (Complex.continuous_exp.measurable.comp
+    ((Complex.continuous_ofReal.measurable.comp hOuter).neg.mul hValue)).sub_const _
 end Radial
 
 section Ratio
