@@ -61,7 +61,7 @@ pin, builds each remaining XuGap module and the umbrella with
 `--trust=0`, and imports every module together. The last check compares
 the original Xu proof inventory and scorecard. The existing local build
 is excluded from the search path. This command leaves the November port
-and its receipt unchanged.
+and its receipt unchanged. See the [joint verification record](JOINT-REPLAY.md).
 
 ## Reproduce the pilot
 
