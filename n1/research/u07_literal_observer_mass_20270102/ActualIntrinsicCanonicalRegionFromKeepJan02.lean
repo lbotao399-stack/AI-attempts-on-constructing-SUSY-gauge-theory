@@ -133,6 +133,65 @@ def actualIntrinsicCanonicalRegionSingletonJan02:
     R d adDegree bareDegree tailDegree p
   [⟨fun _=>w,w.term.2,fun _=>rfl,‖w.term.1‖,fun _=>le_rfl⟩]
 
+local notation "Owner"=>originalFullSeedComponent851 sites (b:ℝ)
+local instance : DecidableEq Owner:=Classical.decEq _
+local notation "Bset"=>actualIntrinsicCanonicalOwnerRosterJan02 S V v cut Qcopy bits (b:ℝ) owners
+
+/-- Reattach the exact actual physical owner of the original
+rank to the requested local Bset. A possible raw-owner key
+not actually selected cannot manufacture a native gas key.
+No arbitrary outside regionNameIso is needed. -/
+def actualIntrinsicCanonicalRegionLocalOwnerJan02:
+    Option (↥Bset):=by
+  classical
+  let Q:=Bset.filter (fun o=>
+    actualIntrinsicCanonicalOwnerRawJan02 S V v cut Qcopy bits (b:ℝ) o=rawOwner p.1)
+  exact if h:Q.card=1 then
+    let o:=Classical.choose (Finset.card_pos.mp (by omega:Q.card>0))
+    some ⟨o,(Finset.mem_filter.mp
+      (Classical.choose_spec (Finset.card_pos.mp (by omega:Q.card>0)))).1⟩
+    else none
+
+/-- Type-level owner decoder is unique on the actual local
+Bset by the literal intrinsic raw-owner injectivity. -/
+theorem actualIntrinsicCanonicalRegionLocalOwnerUniqueJan02
+    (o o':↥Bset)
+    (ho:actualIntrinsicCanonicalOwnerRawJan02 S V v cut Qcopy bits (b:ℝ) o.val=rawOwner p.1)
+    (ho':actualIntrinsicCanonicalOwnerRawJan02 S V v cut Qcopy bits (b:ℝ) o'.val=rawOwner p.1):
+    o=o':=by
+  apply Subtype.ext
+  exact actualIntrinsicCanonicalOwnerRawInjectiveJan02 S V v cut Qcopy bits (b:ℝ)
+    owners o.val o'.val o.property (ho.trans ho'.symm)
+
+/-- Original actual local comparison word carrier. Every
+picked region contributes exactly one selected singleton
+with its actual physical owner and original word. The
+original common-chart reader reverses this chronological
+array once. Owners whose true declared region is empty
+have no comparison word, not an invented identity role. -/
+def actualIntrinsicCanonicalOwnedRegionSingletonsJan02(ls:List Label):
+    Option (List ((↥Bset)×List (ActualOldPricedNumberedWord432 FS Read Unit))):=do
+  let picked←actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority owners prior d0 χ
+    R d adDegree bareDegree tailDegree ls
+  picked.mapM (fun r=>do
+    let o←actualIntrinsicCanonicalRegionLocalOwnerJan02 S V v cut Qcopy bits b priority owners prior
+      d0 χ R d adDegree bareDegree tailDegree r
+    pure (o,actualIntrinsicCanonicalRegionSingletonJan02 S V v cut Qcopy bits b priority prior
+      d0 χ R d adDegree bareDegree tailDegree r))
+
+/-- Header's actual owned-word comparison support receiver
+uses one word per region, whereas the branch compiler's
+actual original finite source is a singleton list. These
+two views are produced by the same original selected word,
+not by selecting an arbitrary head of a general list. -/
+def actualIntrinsicCanonicalOwnedRegionWordsJan02(ls:List Label):
+    Option (List ((↥Bset)×ActualOldPricedNumberedWord432 FS Read Unit)):=do
+  let rows←actualIntrinsicCanonicalOwnedRegionSingletonsJan02 S V v cut Qcopy bits b priority owners prior
+    d0 χ R d adDegree bareDegree tailDegree ls
+  rows.mapM (fun x=>match x.2 with
+    | [w]=>some (x.1,w)
+    | _=>none)
+
 variable {Chart:Type}(Fc Vsc:Chart→Paper.GaugeField N)
 
 /-- Actual same selected original word at a physical chart
