@@ -1,0 +1,2 @@
+PASS 6 antisymmetric spin basis norms [2,2,4,4,4,4]; 96 strength contact projections; 128 current contact projections with ordered-pair factor 2
+PASS 18 symbolic left/final Pauli slopes, exact flat clover cancellation, both scalar and four axial current projections
