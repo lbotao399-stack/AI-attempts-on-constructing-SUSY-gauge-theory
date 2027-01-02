@@ -1,0 +1,7 @@
+75ae36b1e083e87051683d1b4a61db47051faf23c657316a3d1ca7c8345b53de  YM/CF/Moto/Trail.lean
+7e8b70bff3fa7dd04767fd5dc0fc996d9a3ec5f99b38a357c6b0a587736844be  YM/CF/Moto/Curl.lean
+d89aaed5d1ecee1acb7085ad9f022bff3a67bbaa7acd74f7306b3038d1887f62  YM/CF/Vp929/Stage/Menu.lean
+620dcaf226cb11f2bd0de1262396be2cd3cba9f1fdb1f32476173f2fb890b0c3  YM/CF/Rive/Moor.lean
+28b14bc52f4b00d6dc9dbc4bca1d465bbe6351cc4db9db5a8f9b22296fbd24ea  YM/CF/Ups/Tree.lean
+feb0b27e17bde499a372726fd9a295ade02dabe83d406b0937926a2e92e36c35  YM/CF/Scree/Locus.lean
+48dee64d58d3623a275164b49f024e4f187360a4646f82fd72bb36d76874304e  YM/CF/Neon/Hick.lean
