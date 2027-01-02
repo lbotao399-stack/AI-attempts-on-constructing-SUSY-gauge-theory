@@ -1,0 +1,6 @@
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-044518/ActualOldNativeAnnularRegisteredEllRelativeVariation432.lean:74:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeAnnularRegisteredEllRelativeVariation432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

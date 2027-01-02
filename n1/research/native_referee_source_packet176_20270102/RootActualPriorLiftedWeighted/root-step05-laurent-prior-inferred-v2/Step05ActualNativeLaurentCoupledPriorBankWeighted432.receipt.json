@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "Step05ActualNativeLaurentCoupledWeighted432": "a4ac25d923659f97c4da0d98e077a21e62b65cddc6d019c534b3797b4d16646a",
+    "Step05ActualNativeLaurentPriorLinkTensor432": "259c244ef8d10643524de8df57ccd5de344e88d30b56f0a29e22395c8c950202",
+    "Step05ActualNativeOriginalDirectChildRebound432": "40f2d2b25dd1f52bbec3a28e39604eb4070364d9d6882ab67715f163721e25b9",
+    "Step05ActualNativePriorBankDerivativeRadial432": "c4b6b37b06f2da880423202caf2ddd6619ddfe4744a87d0f19ab88523ad9f2a3"
+  },
+  "exit": 0,
+  "logSHA256": "216a08a3616b62663ab3d839aa38d84da5c7ed2106ebe2f4ddee0a29238c9473",
+  "module": "Step05ActualNativeLaurentCoupledPriorBankWeighted432",
+  "objectSHA256": "1de7fe28aafdef9b8e720cdec1dd9c24bec1ad0ddf9d578255c56eae6c59b65b",
+  "planSHA256": "cd3f28423df37ebb17cafc686cb6c84d531f7f961393d593dbe006550b52d355",
+  "sourceSHA256": "296e38db810cd2614d724566a4ee0da1667a0642a0583d4951080d1ba7dfcf0a",
+  "wallSeconds": 14.51824539199879
+}

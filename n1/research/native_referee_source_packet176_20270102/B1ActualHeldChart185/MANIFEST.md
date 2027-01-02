@@ -1,0 +1,3 @@
+# Original held raw chart exact same-source equality (B1 packet185)
+Native Lean4.32 -j1 -t0 --trust=0; two named theorems standard3, exit0. B7 independent peer exact acceptance.
+ActualOldNativeCanonicalRawCurrentPreProfileHeld432: same true original canonical A0 active coordinate and actual held compact physical field, on the actual open Pauli chart the raw compact-log coordinate current is exactly the canonical held affine current. Same true original Uheld, predictor, fixed sectors and all five pre-Haar profile keys have exact equality with original held angle radii. No independently fitted field/current/profile or support bound; no whole nonratio owner normalization until full exact product reentry.

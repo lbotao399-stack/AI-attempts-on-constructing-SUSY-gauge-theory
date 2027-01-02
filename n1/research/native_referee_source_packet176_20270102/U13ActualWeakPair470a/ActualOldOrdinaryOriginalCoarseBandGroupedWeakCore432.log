@@ -1,0 +1,42 @@
+ActualOldOrdinaryOriginalCoarseBandGroupedWeakCore432.lean:26:66: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldOrdinaryOriginalFineCoarseLift432,i̵h̵,̵ ̲mul_add, ̲add_comm, ̲mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryOriginalCoarseBandGroupedWeakCore432.lean:43:5: warning: Variable name `steps` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalCoarseBandGroupedWeakCore432.lean:46:5: warning: Variable name `cut` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalCoarseBandGroupedWeakCore432.lean:46:23: warning: Variable name `readC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalCoarseBandGroupedWeakCore432.lean:46:63: warning: Variable name `readF` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalCoarseBandGroupedWeakCore432.lean:47:5: warning: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalCoarseBandGroupedWeakCore432.lean:47:22: warning: Variable name `y` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalFineCoarseLiftLength432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalFineCoarseLiftNet432' depends on axioms: [propext]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalCoarseBandGroupedPathWeak432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

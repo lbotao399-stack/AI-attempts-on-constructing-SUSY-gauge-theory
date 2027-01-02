@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularRelativeContourVariation432": "681acbec8317c311454920bbf5e02eb26747c70155d6e7bcce198799c4489253",
+    "ActualOldNativeFrameInsertionChordCore432": "805a1a13c9e85d77d52eea40f7940b608fbd31b6b1de4f81865b5bc6e392e248",
+    "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+    "ActualOldRegisteredOrdinaryInputCoreUnified432": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f"
+  },
+  "exit": 0,
+  "logSHA256": "d9eddc0df0b0e27fca314661fe279f589fdedc0313f98c67d557dd806b05a033",
+  "module": "ActualOldNativeAnnularRegisteredEllRelativeVariation432",
+  "objectSHA256": "37b4d956a9f5e1b68d2b0f31521b8e4d43e7f7b1d3a4f20c9d5d3e55089e3fbe",
+  "planSHA256": "1c45bd53e0d9700a67d2eaefc982aa3e09a5b6ffff7cf4ea4f9809134a9d0730",
+  "sourceSHA256": "5555644df6a20ec680c8cd2ff60c09dc9c3c7d804b57ef70bb64c30408dd568a",
+  "wallSeconds": 166.58019709700602
+}

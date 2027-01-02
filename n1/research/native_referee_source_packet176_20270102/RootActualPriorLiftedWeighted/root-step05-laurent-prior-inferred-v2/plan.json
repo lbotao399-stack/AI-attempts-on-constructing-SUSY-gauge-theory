@@ -1,0 +1,122 @@
+{
+  "paths": [
+    "root-step05-laurent-prior-generic",
+    "root-step05-laurent-prior-split",
+    "root-step05-laurent-weighted-v6",
+    "root-step05-laurent-weighted-v5",
+    "root-step05-laurent-weighted-v4",
+    "root-step05-laurent-weighted-v3",
+    "root-step05-laurent-weighted-v2",
+    "step05-lane/rebound-ell",
+    "author-lane",
+    "step05-lane/imports",
+    "cold2-lane/imports",
+    "u13-weak-independent",
+    "b1-resume/delta-donor",
+    "packet20-CanonicalUsedHeldGaussianSectorMassFromGram-clean",
+    "packet19-ScheduledSixCarryCanonicalUniformUsedHeld-clean",
+    "packet11-ScheduledSixCarryAllAnchors-clean",
+    "dag",
+    "ell-dag",
+    "author-presum-lane/mixed-jets-native/objects-step05-coherent",
+    "mathlib/.lake/build/lib/lean",
+    "mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "mathlib/.lake/packages/Qq/.lake/build/lib/lean",
+    "mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "toolchain/lib/lean"
+  ],
+  "sources": {
+    "Step05ActualNativeLaurentPriorLinkTensor432": "2e7ad191f318632db4a3e936b6df02740e7387afed198b0a5b89468a7ddd2526",
+    "Step05ActualNativeLaurentCoupledPriorBankWeighted432": "296e38db810cd2614d724566a4ee0da1667a0642a0583d4951080d1ba7dfcf0a"
+  },
+  "external": {
+    "Mathlib.Analysis.Normed.Ring.InfiniteSum": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Analysis/Normed/Ring/InfiniteSum.olean",
+      "sha": "a12ed5d33f898e0f25f2c716cb0e5a592f0570df734095ae52b54e3976fd1b28"
+    },
+    "Mathlib.Topology.Algebra.InfiniteSum.Real": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/InfiniteSum/Real.olean",
+      "sha": "997ed8faeed25211a3ac17630e56d3335115ff173b0958ce664786e39d256d3d"
+    },
+    "Mathlib.Tactic": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean",
+      "sha": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+    },
+    "ActualStationaryLaurentDivisionRoster432": {
+      "path": "step05-lane/imports/ActualStationaryLaurentDivisionRoster432.olean",
+      "sha": "009b42725a971408ec890cb785303b1f36c3bda7ee2461bd40be1fa46a46c1ef"
+    },
+    "ActualPhysicalLaurentExteriorLift432": {
+      "path": "step05-lane/imports/ActualPhysicalLaurentExteriorLift432.olean",
+      "sha": "954747a85aff6753f32504004d405a9c169a7276a082a8731dbdf1a812d105f2"
+    },
+    "ActualStationaryC3C4CoupledLaurentTensor432": {
+      "path": "step05-lane/imports/ActualStationaryC3C4CoupledLaurentTensor432.olean",
+      "sha": "5a8a9b29422f4eea73bd57b24107bcba819af0cccee215696364c1fcf98de594"
+    },
+    "Step05ActualNativeOriginalDirectChildRebound432": {
+      "path": "step05-lane/rebound-ell/Step05ActualNativeOriginalDirectChildRebound432.olean",
+      "sha": "40f2d2b25dd1f52bbec3a28e39604eb4070364d9d6882ab67715f163721e25b9"
+    },
+    "Step05ActualNativePriorBankDerivativeRadial432": {
+      "path": "step05-lane/rebound-ell/Step05ActualNativePriorBankDerivativeRadial432.olean",
+      "sha": "c4b6b37b06f2da880423202caf2ddd6619ddfe4744a87d0f19ab88523ad9f2a3"
+    },
+    "Step05ActualNativeWeightedCoverPushforward432": {
+      "path": "root-step05-laurent-weighted-v2/Step05ActualNativeWeightedCoverPushforward432.olean",
+      "sha": "5fed551730ab587c6f6938eaa4537fcc1c9ec2414161bb870d53c9780e87534f"
+    },
+    "Step05ActualNativeLaurentLength432": {
+      "path": "root-step05-laurent-weighted-v2/Step05ActualNativeLaurentLength432.olean",
+      "sha": "ffd82cc6171d5b0fdd13ee5eee286d86ef63dcfaefe4c0a977f3e917d2f87d72"
+    },
+    "Step05ActualNativeLaurentDivisionWeighted432": {
+      "path": "root-step05-laurent-weighted-v3/Step05ActualNativeLaurentDivisionWeighted432.olean",
+      "sha": "1a7f2358711ceefdcad33b0e514e297b5095e2725c6df1f1a39f2bb8a100feea"
+    },
+    "Step05ActualNativeLaurentPartialRosterWeighted432": {
+      "path": "root-step05-laurent-weighted-v3/Step05ActualNativeLaurentPartialRosterWeighted432.olean",
+      "sha": "27e1900e9fd1c53381122d1d21d2b378ed6ac7edeedf9a8315b93dbe954fa634"
+    },
+    "Step05ActualNativeLaurentExteriorLiftWeighted432": {
+      "path": "root-step05-laurent-weighted-v3/Step05ActualNativeLaurentExteriorLiftWeighted432.olean",
+      "sha": "bd4076dbbba376adc8ce984b9290fffc5cfa428406541a11f63604815b5ed50d"
+    },
+    "Step05ActualNativeLaurentTensorLiftWeighted432": {
+      "path": "root-step05-laurent-weighted-v5/Step05ActualNativeLaurentTensorLiftWeighted432.olean",
+      "sha": "05dcceb5b12416e826d58b04ef112e0003487a5e5b8099d6a473ebf357eb8a98"
+    },
+    "Step05ActualNativeLaurentShiftWeighted432": {
+      "path": "root-step05-laurent-weighted-v5/Step05ActualNativeLaurentShiftWeighted432.olean",
+      "sha": "073ec685203bddad97514bdb0d76591c9d375881fcfd68038f0ca1779939b159"
+    },
+    "Step05ActualNativeLaurentDependentSwapWeighted432": {
+      "path": "root-step05-laurent-weighted-v6/Step05ActualNativeLaurentDependentSwapWeighted432.olean",
+      "sha": "ef969cdae51b4f7fa0bad1679ec1d326d41aaea489ecc6f510d41a1474e37b6c"
+    },
+    "Step05ActualNativeLaurentContractWeighted432": {
+      "path": "root-step05-laurent-weighted-v6/Step05ActualNativeLaurentContractWeighted432.olean",
+      "sha": "9f8bff331cf9f4925f3298b666ae2828ebcdd218ae9f735659a9956f2195ca09"
+    },
+    "Step05ActualNativeLaurentEvaluateWeighted432": {
+      "path": "root-step05-laurent-weighted-v6/Step05ActualNativeLaurentEvaluateWeighted432.olean",
+      "sha": "017f9089f2d1d53337574347f64963182d907bb7b2a50888736cdff54548708d"
+    },
+    "Step05ActualNativeLaurentCoupledWeighted432": {
+      "path": "root-step05-laurent-weighted-v6/Step05ActualNativeLaurentCoupledWeighted432.olean",
+      "sha": "a4ac25d923659f97c4da0d98e077a21e62b65cddc6d019c534b3797b4d16646a"
+    },
+    "Step05ActualNativeLaurentPriorRouteLength432": {
+      "path": "root-step05-laurent-prior-split/Step05ActualNativeLaurentPriorRouteLength432.olean",
+      "sha": "181db625b679c2b54bb3504d86360e122dfe63f209ba96d49d1d7a17bf924ba3"
+    },
+    "Step05ActualNativeGenericWeightedFiniteTensor432": {
+      "path": "root-step05-laurent-prior-generic/Step05ActualNativeGenericWeightedFiniteTensor432.olean",
+      "sha": "b1f79c7b2fa044bfce46922b8a6ad8e5a9195474f5be8aad96d0579839c4881b"
+    }
+  }
+}

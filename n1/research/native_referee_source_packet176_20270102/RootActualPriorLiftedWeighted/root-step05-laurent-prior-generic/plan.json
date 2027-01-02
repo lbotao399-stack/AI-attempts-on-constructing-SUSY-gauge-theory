@@ -1,0 +1,47 @@
+{
+  "paths": [
+    "root-step05-laurent-weighted-v6",
+    "root-step05-laurent-weighted-v5",
+    "root-step05-laurent-weighted-v4",
+    "root-step05-laurent-weighted-v3",
+    "root-step05-laurent-weighted-v2",
+    "step05-lane/rebound-ell",
+    "author-lane",
+    "step05-lane/imports",
+    "cold2-lane/imports",
+    "u13-weak-independent",
+    "b1-resume/delta-donor",
+    "packet20-CanonicalUsedHeldGaussianSectorMassFromGram-clean",
+    "packet19-ScheduledSixCarryCanonicalUniformUsedHeld-clean",
+    "packet11-ScheduledSixCarryAllAnchors-clean",
+    "dag",
+    "ell-dag",
+    "author-presum-lane/mixed-jets-native/objects-step05-coherent",
+    "mathlib/.lake/build/lib/lean",
+    "mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "mathlib/.lake/packages/Qq/.lake/build/lib/lean",
+    "mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "toolchain/lib/lean"
+  ],
+  "sources": {
+    "Step05ActualNativeGenericWeightedFiniteTensor432": "5f199dd30d8d97fbe7410334fce6a1d9a2b551df01887629e032d47f0bb380ef"
+  },
+  "external": {
+    "Mathlib.Analysis.Normed.Ring.InfiniteSum": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Analysis/Normed/Ring/InfiniteSum.olean",
+      "sha": "a12ed5d33f898e0f25f2c716cb0e5a592f0570df734095ae52b54e3976fd1b28"
+    },
+    "Mathlib.Topology.Algebra.InfiniteSum.Real": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/InfiniteSum/Real.olean",
+      "sha": "997ed8faeed25211a3ac17630e56d3335115ff173b0958ce664786e39d256d3d"
+    },
+    "Mathlib.Tactic": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean",
+      "sha": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+    }
+  }
+}

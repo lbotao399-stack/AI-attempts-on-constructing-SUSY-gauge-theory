@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeOwnerAnnularNoiseCopiedWeak432": "fc2eca4cb2cb296f334e3d553afe64d0c86822a9a85a5f8e17e429a293046707"
+  },
+  "exit": 0,
+  "logSHA256": "5bf0543b5c69774e0f2a1951ecaf5a30fae8d206cf56f92d7d8ae554b8de9341",
+  "module": "ActualOldNativeOwnerAnnularNoiseCopiedWeakSites432",
+  "objectSHA256": "a1215d6fa042a711ee824ef9db500b2a7f4f76e178e50cdaf49bc04617c99f20",
+  "planSHA256": "af2bd38018152a52ca8803385f9a673b7c96c562dfc77e5ae52fbdefb961fb18",
+  "sourceSHA256": "59482fec815315a7b890d244dfc128bf1d1d6420a587a8444f00235f79a48c16",
+  "wallSeconds": 29.867014379997272
+}

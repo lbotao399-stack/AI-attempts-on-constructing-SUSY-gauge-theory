@@ -1,0 +1,23 @@
+b1-resume/ActualOldNativeMandatoryRawAffineSplit432.lean:35:36: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵s̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeMandatoryRawAffineSplit432.lean:40:36: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵s̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeMandatoryRawAffineSplit432.lean:35:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeMandatoryLiveEnergySplit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeMandatoryAllProductSplit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

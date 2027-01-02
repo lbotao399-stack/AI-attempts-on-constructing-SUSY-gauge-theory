@@ -1,0 +1,3 @@
+'Paper.actualPortBufferedHeatPairIndependent432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedHeatPairConst432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedHeatCueMass432' depends on axioms: [propext, Classical.choice, Quot.sound]
