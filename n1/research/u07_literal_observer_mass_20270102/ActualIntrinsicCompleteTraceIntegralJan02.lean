@@ -297,7 +297,7 @@ this receiver alone does not establish that equality.
 No arbitrary local value function occurs here. -/
 def actualIntrinsicCompleteLocalTraceOptionJan02
     (canonicalLocalEvent:Prop)(joinQuery:Finset RawSeed)
-    (guardMargin:∀G0:ActualIntrinsicGuardDecodeReceiptJan02 A (fun e:E=>mult (.inl e))
+    (guardMargin:canonicalLocalEvent→∀G0:ActualIntrinsicGuardDecodeReceiptJan02 A (fun e:E=>mult (.inl e))
       Klocal Eguards Kguards,
       let Q0:=actualIntrinsicPriorGuardGeometryJan02 A (fun e:E=>mult (.inl e)) Klocal
         (actualIntrinsicPriorGuardFromTraceJan02 A (fun e:E=>mult (.inl e)) Klocal Eguards Kguards G0)
@@ -306,7 +306,7 @@ def actualIntrinsicCompleteLocalTraceOptionJan02
         actualOldOccupiedHardProduct432 A χhard (Q0.Ehard c) z=1):
     Option (CoeffExt (Out:=Out)):=by
   classical
-  exact if canonicalLocalEvent then
+  exact if hEvent:canonicalLocalEvent then
     if h0:ownerKeys=actualIntrinsicLocalOwnersFromRowsJan02 D SLog rows∧
         Klocal=actualIntrinsicLocalKFromRowsJan02 D SLog rows∧
         opt=actualIntrinsicLocalOptionalFromRowsJan02 D SLog rows∧
@@ -335,7 +335,7 @@ def actualIntrinsicCompleteLocalTraceOptionJan02
                       S V T v cut Qcopy q r UF dchart cfrozen χfrozen raw colored y hy
                       ownerKeys KPacking Klocal axialDecode member decode δF δQ hδ a b
                       j0 β χowner rho δ W cchart χout CL dout opt h1 stages pot Cj declared extra hull
-                      χhard O0 χrare D SLog rows rareRows h3 G0 t χint (guardMargin G0)
+                      χhard O0 χrare D SLog rows rareRows h3 G0 t χint (guardMargin hEvent G0)
                       priorP W0 labels hRaw0 hSend0 words z0 h4 Wphys agree ho hc odd
                       h0.1 h0.2.1 h0.2.2.1 h0.2.2.2.1 h0.2.2.2.2.1 h0.2.2.2.2.2.1
                       joinQuery h0.2.2.2.2.2.2.1 h0.2.2.2.2.2.2.2)

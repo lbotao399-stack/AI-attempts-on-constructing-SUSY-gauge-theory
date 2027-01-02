@@ -40,6 +40,24 @@ def actualIntrinsicParseKGuardJan02:Guard→Option (ActualIntrinsicKGuardRecordJ
 -- The actual intrinsic local selected list already carries exact
 -- numbered role labels and its original guard record. Use actual
 -- E(copy) and K(k), no outside tag. Optional old role is scalar 1.
+/-- The exact stored guard record is recovered by the
+literal unique physical key. No numeric predicate or
+globally admitted representative affects this find. -/
+theorem actualIntrinsicGuardFindUniqueJan02{K V:Type}[DecidableEq K]
+    (rows:List (K×V))(p:K×V)(hu:(rows.map Prod.fst).Nodup)(hp:p∈rows):
+    rows.find? (fun r=>r.1=p.1)=some p:=by
+  induction rows with
+  | nil=>simp at hp
+  | cons a rows ih=>
+    simp only [List.map_cons,List.nodup_cons] at hu
+    rcases List.mem_cons.mp hp with rfl|hp
+    · simp
+    · have hn:a.1≠p.1:=by
+        intro h
+        apply hu.1
+        rw [h]; exact List.mem_map.mpr ⟨p,hp,rfl⟩
+      simp [hn,ih hu.2 hp]
+
 variable (Erows:List ((E×ℕ)×Guard))(Krows:List (K×Guard))
 
 def actualIntrinsicLookupEGuardJan02(c:Copy):Option (ActualIntrinsicEGuardRecordJan02 (N:=N)):=do
