@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldLocalSelectedAssignmentPayloadMeasurable432",
+  "sourceSHA256": "b2a6a879b79984fcef5c8670f32cb2b64fd4316257d50f552b9fcfe30093b1ab",
+  "logSHA256": "52021de596a041dc62892536320088a858e5f15aa8af1f27726531494f19967e",
+  "objectSHA256": "52d4cdb64bb701ef9b4d234c0feb35f7e6ba07ac59ba555b02c2130c6facf63c",
+  "exit": 0,
+  "wallSeconds": 46.12050848000217,
+  "directImports": {
+    "ActualOldLocalSelectedAssignmentPreSum432": "c3f202a0f744858f9e18c8429db050c7aa51881657da6d12f263d9720fd2c021"
+  }
+}

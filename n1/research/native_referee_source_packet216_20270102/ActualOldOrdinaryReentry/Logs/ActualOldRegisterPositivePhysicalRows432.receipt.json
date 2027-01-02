@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldRegisterPositivePhysicalRows432",
+  "sourceSHA256": "60c27e00feb163c424a65a44c4fb98d42eada9b946b16d4cb6b57601c76e9a29",
+  "logSHA256": "58b5864a76fed0c02e3561ff746aecdaac1bc457ece10a5267904a70c871c2e5",
+  "objectSHA256": "0decd8a7d8f40451611bdce26b71c9b70e169afc5472d3bb71df763a6e4988aa",
+  "exit": 0,
+  "wallSeconds": 83.99408870099796,
+  "directImports": {
+    "ActualOldRegisteredMixedLiteralDefs432": "458d446a2c132ec01160cae82b5f06b57f15757a79b54cde4367700ca4f50ef3"
+  }
+}
