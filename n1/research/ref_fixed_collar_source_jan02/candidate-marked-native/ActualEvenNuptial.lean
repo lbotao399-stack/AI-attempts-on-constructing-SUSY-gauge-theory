@@ -116,6 +116,23 @@ lemma cropEarnsEven (P:V_→ Lo→ Orbit ι→Cipher ι) (v:Extend p P (moonEven
  exact ⟨_, R₁.harvest (new_light_even Z hF) Z.request.boot (mist_m (x:=x)) (by positivity) (discount_pos M.patron) ⟨v.localP,v.lit,v.no,(fun t O V g=> (νure_even _ _ Z hF M hp V).trans (v.toll t O V g)), v.shape⟩⟩
 
 
+omit hp
+variable (hq:(β:ℂ)∈Ledge nₐ t (Scales.y SU.group R.L x))
+include hq
+abbrev xQEven : β∈Year R x:= Dialect.led hq
+local notation "Pq"=> (xQEven hq)
+lemma realFluxEven (A:Orbit ι) : moonEven Z hF (β:ℂ) K0 P0 A=(∫ i,Z.tinyEven K0 O' hF Pq A i∂Z.epoch Pq) := Z.precipRealEven K0 O' hF Pq A
+lemma zeroSpurEven : spur (x:=x) (V:=V) (D:=D) (w:=w) P0 (β:ℂ)=1:=by
+ funext i; let t:ℝ:= θ β; have e:=Z.toLid.scaling_p Pq; have he(xv:SU.group.Color): spur_raw (D:=D) (x:=x) (β:ℂ).re β xv=1:= by
+    unfold spur_raw; simp only [←Complex.ofReal_div,Complex.ofReal_re]; rw [← rune_s (Z.toLid.pos Pq) Z.toLid.night]; rw [flask,cupX_real,jug_real,cupB,Complex.ofReal_div]; refine div_self ((show (↑(Appel.Rate.cup ((θ β)^2) xv)/↑(n_cup (G:=G5) ((θ β)^2) Hm):ℂ) ≠0 from ?_)); rw [←Complex.ofReal_div]; exact Complex.ofReal_ne_zero.mpr (cupB_pos e Z.toLid.park xv).ne'
+ unfold spur grains; simp only [he,prod_const_one,Pi.one_apply]
+lemma keepLiveEven (U:Orbit ι)(g:U.1∈ Φ_): Integrable (Z.tinyEven K0 O' hF Pq U) (Z.epoch Pq):= by
+ let A:= communeEven Z hF; letI:= whirl Z M hq; let R₁:=Classical.choice (new_docket_even (Aq:=A) Z hF M hq); let T:= Z.peer Pq
+ let G0:= Z.patternEven K0 O' hF β (latticeFieldEstimatesB o β) U
+ have hv:= R₁.live P0 K0 (new_light_even Z hF) Z.request.boot (mist_m (x:=x)) U g
+ let Y:= Z.tinyEven K0 O' hF Pq U; apply ((Z.epoch_move Pq).symm.integrable_comp_emb T.measurableEmbedding).1; refine hv.congr ?_
+ filter_upwards [posed_ae (S:=S') (Z.toLid.scaling_p Pq) Z.toLid.park] with y₀ hx
+ change prep P0 K0 Hm _ _ U y₀= _; unfold prep; rw [Set.indicator_of_mem (show y₀∈ Brink S' Hm from hx)]; change spur (V:=V) (D:=D) (w:=w) (x:=x) P0 β y₀ • _=_; rw [zeroSpurEven _ Z M hq,Pi.one_apply,one_smul]; exact Z.patternRealEven K0 O' hF y₀ U Pq
 end Basin
 end Engine
 end Pitching
