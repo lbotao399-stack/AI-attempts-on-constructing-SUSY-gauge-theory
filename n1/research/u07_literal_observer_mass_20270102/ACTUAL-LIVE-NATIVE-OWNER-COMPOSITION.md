@@ -65,3 +65,34 @@ alone; the genuine same-source proof and constants are in the
 annular and local owner packets. This explicit extension prevents
 a bogus all-row requirement on an inactive actual numerical
 coordinate. It is source-only pending native coimport.
+
+## Live master domain to canonical native local-box donor
+
+The original tracked current actualGeneratedOwnerProduct and the
+original native actualOldNativeInstalledOwnerFactor have literally
+the same defining finite product after unfolding generatedFrozenRows.
+By the tracked actualGeneratedOwnerProductExact, their nonzero
+domain depends ONLY on the three physical support factors:
+frozen sg inverse occurrences, selected profile product, relative
+likelihood product. Determinant and raw/affine energy factors are
+complex exponentials, hence never zero. New source-only
+ActualNativeLiveOwnerNonzeroTransportJan02 gives this equivalence
+and the exact bridge with the old canonical native owner factor.
+This is a boolean-domain bridge explicitly not equality of the
+numerical weights.
+
+With the fresh actual native likelihood key and exact geometry
+selected by construction, the earlier untracked original numerical
+likelihood wrapper is no longer needed for this bridge. The previous
+same-held-field and native profile key/anchor/value receipt is still
+essential. Frozen set, its anchor, sg, selected profile keys,
+values and anchors, and the actual native likelihood keys, values
+and anchors must literally match. Current Bad and next Bad must
+not be interchanged; covered remains the exact selected K supports.
+For arbitrary current local owner nonzero this suffices to invoke
+the original native signed local box and fine closure, even before
+the full determinant/energy numerical row equivalence replay.
+But hNum on the current product still uses its own same actual
+raw row/support and signed current equality, so this simplifies
+the nonzero-domain step only. No globally nonzero reference
+predictor or mass-gap premise.
