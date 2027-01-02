@@ -1,0 +1,26 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-local-profile/ActualOldNativeOwnerLocalFineProfileNonzero432.lean:102:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeOwnerLocalFineProfileNonzero432`:
+  [DecidableEq TagA]
+  [Fintype Flag]
+  [DecidableEq Flag]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq TagA] [Fintype Flag] [DecidableEq Flag] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-local-profile/ActualOldNativeOwnerLocalFineProfileNonzero432.lean:103:5: warning: Variable name `hSites` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-local-profile/ActualOldNativeOwnerLocalFineProfileNonzero432.lean:109:5: warning: Variable name `hδ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-local-profile/ActualOldNativeOwnerLocalFineProfileNonzero432.lean:109:13: warning: Variable name `ht` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeOwnerLocalFineProfileNonzero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
