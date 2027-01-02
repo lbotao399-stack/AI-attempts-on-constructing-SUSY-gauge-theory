@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryHdenUniformStripActual432": "ea504b9c7aeff2f5f627fedc85ed864f8a047419f27612745a74702f97136b66",
+    "ActualOldOrdinaryProjectionAnalyticFromCone432": "d58580084cd8bab256bc2930f5479635a70dfb180351d1aedfd71b2ecda06380",
+    "ActualOldOrdinaryProjectionEntryCap432": "eb12472e168926d160257b6ce382880c2ec3b7712464d8c01567b317b3760939",
+    "ActualOldOrdinaryVariableHdenCapFromFilter432": "cb9ff1d4b4fccb05caa6dec06134e873b44d27c49dbbf51f1e71d58fcd90004a"
+  },
+  "exit": 0,
+  "logSHA256": "2ef8965e53f6c775eb63f6901fe683ecb92f9cc7414b3a01bc0862b30945846d",
+  "module": "ActualOldOrdinaryProjectionUniformStrip432",
+  "objectSHA256": "be70fc6b08caabb0021370749caad2746aca3a4fef5f1dd4737af62e5a151314",
+  "planSHA256": "d6216d9a420b1ea9427500a3140f129b96259457c44b1d8c4335785bc6eb31b8",
+  "sourceSHA256": "c8eec4b3735143c729422ddc4e86da1756e0949e870926ab59c10ac4debea08d",
+  "wallSeconds": 12.725289644004079
+}
