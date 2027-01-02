@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedReplicaCrossing432": "916b3b2dcf12754d47600cf19a0220a7a91b911c5d42d85c8cd3115c80aee34c",
+    "OriginalActualReplicaPlaquetteRebound851": "cca31170df6565bd665fe7d8fed86e69f9ce1fc7d22b082b27707f0a956d6502"
+  },
+  "exit": 0,
+  "logSHA256": "22cf1d1ff1072cd4d68c51383de217934b319b03e14d456afae2c4e0f7db3dfe",
+  "module": "ActualOldNativeAffineSignedReplicaCommute432",
+  "objectSHA256": "acc9310127e8ef07dcb6e0fb0347e4971afe8b833d3b8e6f845c3d89f6586afe",
+  "planSHA256": "96a29411d6b3f6a150e23f40fe25ab31fa971043cbb12bde1a0567253380d199",
+  "sourceSHA256": "6a4eac0713ded1a950c8f0f96ad973c605d7fb9699151e5b73bd213f5ea0a5df",
+  "wallSeconds": 12.483181929012062
+}

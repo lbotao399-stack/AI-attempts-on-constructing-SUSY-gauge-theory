@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeHaarGaussianConstant432": "7d1a254a762923087fa9b385cde8639f8495bc4569152054b728f632fd1c5973",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeRawReverseLikelihoodBoundUnconditional432": "c3940ee1b3ff7684ba265a8bcfd6c46015bbc36cb0111778847ca165dca1f78d",
+    "ActualOldOwnerHaarDeficit432": "3abb02f4fcb65a8f4b831415374d78ebd9e4f495682b2d2943c40786eb6a021e",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds": "682c06ea96436cb83c2bcf778c4eff240f4b920919b9c690cdfe7fe0625be450"
+  },
+  "exit": 0,
+  "logSHA256": "e2ad4394af78991bb2f776bf0eaa3f8ccb88a43c7e076ff8361c941ea12ac25c",
+  "module": "ActualOldNativeCanonicalAncillaryScalarProfile432",
+  "objectSHA256": "3b7a15083cfe99e09d4533d55f235e76c107c24e4efce09452bebad51c837242",
+  "sourceSHA256": "57920a9d41da121ed9ebede818e0e210bdcdff96a6c6e2944a74e9ff47aac0b2",
+  "wallSeconds": 8.636550588998944
+}

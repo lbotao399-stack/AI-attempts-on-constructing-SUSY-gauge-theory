@@ -1,0 +1,1 @@
+Strict original actual shared raw mask from complete read roster, exact physical gauge insertion, three-color return, DQ zero outside true path read support, exact original direction restriction and compact group sine quadratic. No final owner hBE.

@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeSameBorelSelectedDQReentry432": "86541937c833c80cc201b156e992ae80a0a238017a7694f8debac5cf94dc1c0e",
+    "ActualProtectedRecordRootedLinearCore432": "ba459be316ba34c981d97752db4c3e808b1a8cc2813e9e0722f3a19eba0cf4ce"
+  },
+  "exit": 0,
+  "logSHA256": "42d0b191ecca304142881cfaf82bc0747f9bedca73bd66d868b58263012aea35",
+  "module": "ActualOldNativeAnnularSameBorelRootedRecord432",
+  "objectSHA256": "990a6a3fa51856dda9b1540a30651f95eb6ce870a8d7901381c9920a3c67c9e0",
+  "planSHA256": "ff59a04fb0d212618673d7089bbde5c8214e12a45e7666046e4cfff81015021f",
+  "sourceSHA256": "abb7df5962253e78a7e4b3157a46c69bee77674378edfc4fc53be0eb9b825f85",
+  "wallSeconds": 19.23600448400248
+}

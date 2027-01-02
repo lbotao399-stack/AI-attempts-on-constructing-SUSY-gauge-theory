@@ -1,0 +1,18 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldFrameExpGauge432": "779c1c2f54e218e3e04ce58ea4a14d61f94e31f05b417e3a499c3b25494283ed",
+    "ActualOldFrameExpGroupCore432": "68cf7e80009ef7bd9274c2b5b092603a19ec4172e8ecd0e3a6e4d5f93d1cd941",
+    "ActualOldFramePathMatrixGauge432": "0b9b8bf01aef8430249738848c3c86b872afafdf426575df7d00878ca3027622",
+    "ActualOldLocalGaugeStoredTransportCore432": "8f3abf1bcdd921e39a1b944982442e862708cfd1d94aad030745759c97e219b8",
+    "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+    "ActualOldNativeSignedInputInsertionCore432": "04e8f32f07764ae5c287a584b17ea9f9bdf5d845746a6453e500fdc521cae19b"
+  },
+  "exit": 0,
+  "logSHA256": "d62363bc94c10a421b8666c795dfa86f7c9055ff60111a31b54eecc94ee27d4e",
+  "module": "ActualOldNativeAnnularGaugeInsertion432",
+  "objectSHA256": "ab0a1f7a09bd18ad7533e52d756b6d54aa3592c0b929b3a442b58bfe2b3321e1",
+  "planSHA256": "52d5a710af513f8ccff9f98c20c1b30098cf1ac6f2efcdecf19ce97c0a6ebc91",
+  "sourceSHA256": "6494421e566995ff69336e6bbdc4be9bb4badaf1c1b85d0c316e79295bee7ea0",
+  "wallSeconds": 11.158498306002002
+}

@@ -1,0 +1,2 @@
+'YM.CF.Buffered.env_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.env_mult' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'Paper.actualPortPhysicalGrassGenParity432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalGrassPairParity432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreLocalParity432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreMixedParity432' depends on axioms: [propext, Classical.choice, Quot.sound]

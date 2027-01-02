@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualCenteredCellLabelCount851": "19adfebcb218b00c9cfbd00fcb8df4de46810e37edce82d7077c0e4ff9e1e0f0"
+  },
+  "exit": 0,
+  "logSHA256": "f71002bc08b505ea09c5434e4313302bd9f245c383be442fe8c6176bca08fc13",
+  "module": "OriginalActualFineOwnerAncillaryCount851",
+  "objectSHA256": "46e51eefaeca1395859484611924d3ac9412447421ed123004bb42ac10564cb8",
+  "sourceSHA256": "acaf5278ae114090e9bd0c2b2150080f6dd57bda0f7ac44c7aef8b2a8a1d33bf",
+  "wallSeconds": 6.875321380008245
+}

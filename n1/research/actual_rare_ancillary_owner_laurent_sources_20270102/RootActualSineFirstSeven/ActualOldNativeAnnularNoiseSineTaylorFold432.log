@@ -1,0 +1,23 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-hbe-actual-sine-geometry/ActualOldNativeAnnularNoiseSineTaylorFold432.lean:15:22: warning: Variable name `hA0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-hbe-actual-sine-geometry/ActualOldNativeAnnularNoiseSineTaylorFold432.lean:15:32: warning: Variable name `hA1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-hbe-actual-sine-geometry/ActualOldNativeAnnularNoiseSineTaylorFold432.lean:15:42: warning: Variable name `hAs` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-hbe-actual-sine-geometry/ActualOldNativeAnnularNoiseSineTaylorFold432.lean:15:52: warning: Variable name `hAd` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAnnularNoiseSineTaylorFold432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

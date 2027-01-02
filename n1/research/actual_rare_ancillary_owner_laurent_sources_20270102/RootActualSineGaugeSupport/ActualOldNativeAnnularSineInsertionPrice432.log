@@ -1,0 +1,11 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-hbe-actual-sine-geometry-v6/ActualOldNativeAnnularSineInsertionPrice432.lean:64:10: warning: Variable name `hδ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAnnularSineExpPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAnnularSineInsertionPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

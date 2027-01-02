@@ -1,0 +1,8 @@
+ActualOldOrdinaryGramPhysicalZeroFourier432.lean:22:10: warning: Variable name `lo` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramPhysicalZeroFourier432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

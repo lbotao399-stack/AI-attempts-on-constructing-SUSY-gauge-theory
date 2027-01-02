@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualPhysicalLaurentExteriorLift432": "954747a85aff6753f32504004d405a9c169a7276a082a8731dbdf1a812d105f2",
+    "ActualStationaryLaurentDivisionRoster432": "009b42725a971408ec890cb785303b1f36c3bda7ee2461bd40be1fa46a46c1ef",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "logSHA256": "ee158c2e742f6113b17fa1fa79505173a568373ef671ea4607422abf8e3baa07",
+  "module": "Step05ActualNativeLaurentLength432",
+  "objectSHA256": "ffd82cc6171d5b0fdd13ee5eee286d86ef63dcfaefe4c0a977f3e917d2f87d72",
+  "planSHA256": "856c9d98e52432c3bea382f5634eff04425e0221d2dc4f7f6c9334fe25efa117",
+  "sourceSHA256": "771d71b650d632a47b8c4f8a3eb5a609eabc8f546d2c71c8de0950347652ca51",
+  "wallSeconds": 7.37815058400156
+}

@@ -1,0 +1,242 @@
+--- original-reentry/OriginalActualFineOwnerAncillaryCount851.lean
++++ strict-reentry/OriginalActualFineOwnerAncillaryCount851.lean
+@@ -35,7 +35,13 @@
+   calc
+     _≤∑ _p∈A.image parent,L^4*4:=by
+       apply Finset.sum_le_sum
+-      intro p _
++      intro p hp
++      obtain ⟨e, he, _⟩ := Finset.mem_image.mp hp
++      letI : NeZero n := ⟨Nat.ne_of_gt (Nat.zero_lt_of_lt e.1.1.isLt)⟩
++      letI : NeZero m := ⟨by
++        intro h
++        have hn0 : n = 0 := by simp [hn,h]
++        exact (NeZero.ne n) hn0⟩
+       exact nativeFineLinkCountPerCell L hL hn _ p (fun e he=>(Finset.mem_filter.mp he).2)
+     _≤_:=by
+       simp only [Finset.sum_const,nsmul_eq_mul,Nat.cast_id]
+--- original-reentry/ActualOldOwnerPhysicalDetCount432.lean
++++ strict-reentry/ActualOldOwnerPhysicalDetCount432.lean
+@@ -22,7 +22,7 @@
+ theorem actualOldDetPhysicalRepresentative432 (L:ℕ)(r:ℝ)(hr:1≤r)
+     (hstep:∀e:Link n,dist (nativeCenteredParent (m:=m) L e.1)
+       (nativeCenteredParent (m:=m) L (advance e.1 e.2))≤1):
+-    ∀e x,x∈actualOldDetPhysicalAnchors432 (m:=m) L e→
++    ∀ (e:Link n) (x:NativeSite m),x∈actualOldDetPhysicalAnchors432 (n:=n) (m:=m) L e→
+       dist (nativeCenteredParent (m:=m) L e.1) x≤38*r:=by
+   classical
+   intro e x hx
+@@ -36,17 +36,18 @@
+     (C0:originalFullSeedComponent851 sites r)
+     (b Ninc L:ℕ)(hL:0<L)(hn:n=L*m)(hb:500*r≤(b:ℝ))
+     (hi:∀s,(sites s).card≤Ninc):
+-    (generatedDetRows sites r C0 (actualOldDetPhysicalAnchors432 (m:=m) L)).card≤
++    (generatedDetRows sites r C0 (actualOldDetPhysicalAnchors432 (n:=n) (m:=m) L)).card≤
+       L^4*4*(Ninc*(2*b+1)^4*nativeOwnerCount sites r C0):=by
+   classical
+   have hstep:∀e:Link n,dist (nativeCenteredParent (m:=m) L e.1)
+       (nativeCenteredParent (m:=m) L (advance e.1 e.2))≤1:=by
+     intro e
++    change (ActualNativeFaceSelectorBall851.nativeSupDist (nativeCenteredParent (m:=m) L e.1) (nativeCenteredParent (m:=m) L (advance e.1 e.2)):ℝ) ≤ 1
+     exact_mod_cast ActualTypedSeedBall851.parentAdvanceNear (m:=m) L hn e.1 e.2
+-  let A:=generatedDetRows sites r C0 (actualOldDetPhysicalAnchors432 (m:=m) L)
++  let A:=generatedDetRows sites r C0 (actualOldDetPhysicalAnchors432 (n:=n) (m:=m) L)
+   have hc:=actualFineOwnerLinksCount L hL hn (actualOwnerBallUnion sites r C0 b) A
+     (fun e he=>actualRepresentativeNearOwnerBall sites r (by linarith) C0 b hb
+-      (fun _=>.pairedWindowLog) (actualOldDetPhysicalAnchors432 (m:=m) L)
++      (fun _=>.pairedWindowLog) (actualOldDetPhysicalAnchors432 (n:=n) (m:=m) L)
+       (fun e=>nativeCenteredParent (m:=m) L e.1)
+       (actualOldDetPhysicalRepresentative432 L r hr hstep) e he)
+   exact hc.trans (Nat.mul_le_mul_left _ (actualOwnerBallUnionCount sites r C0 b Ninc hi))
+--- original-reentry/ActualOldOwnerHaarDeficit432.lean
++++ strict-reentry/ActualOldOwnerHaarDeficit432.lean
+@@ -30,22 +30,26 @@
+       Real.exp_nat_mul,Real.exp_log hginv]
+     field_simp [hc.ne',hg.ne']
+   rw [actualOldOwnerChartSg432,←Complex.ofReal_inv,Complex.norm_real,
+-    abs_of_nonneg (inv_nonneg.mpr (by positivity))]
++    Real.norm_eq_abs, abs_of_nonneg (inv_nonneg.mpr (by positivity))]
+   change (c*g^3)⁻¹≤Real.exp _
+   rw [←he]
+-  exact Real.exp_le_exp.mpr (add_le_add_right (le_max_right _ _) _)
++  apply Real.exp_le_exp.mpr
++  change -Real.log c + 3*Real.log (1/g) ≤ max 0 (-Real.log c) + 3*Real.log (1/g)
++  linarith [le_max_right 0 (-Real.log c)]
+ 
+ /-- Actual real formula agrees with the physical Gaussian scale
+ (2πg²)^(3/2), not with one scalar per fine color. -/
+ theorem actualOldOwnerChartSgGaussian432 (j0 g:ℝ)(hj:0<j0)(hg:0<g):
+     actualOldOwnerChartSg432 j0 g=
+       (((2*Real.pi*g^2)^(3/2:ℝ))*j0:ℝ):=by
+-  norm_cast
+   unfold actualOldOwnerChartSg432
++  congr 1
+   rw [show (3/2:ℝ)=(1/2:ℝ)*3 by norm_num,
+     Real.rpow_mul (by positivity),←Real.sqrt_eq_rpow,
+-    Real.sqrt_mul (by positivity),Real.sqrt_sq hg.le,Real.rpow_natCast]
++    Real.sqrt_mul (by positivity : 0 ≤ 2*Real.pi),Real.sqrt_sq hg.le]
++  rw [Real.rpow_ofNat, mul_pow]
+   ring
+ 
+ end XuGap
+ #print axioms XuGap.actualOldOwnerChartSgBound432
++#print axioms XuGap.actualOldOwnerChartSgGaussian432
+--- original-reentry/ActualOldOwnerAncillaryAbsorb432.lean
++++ strict-reentry/ActualOldOwnerAncillaryAbsorb432.lean
+@@ -27,15 +27,20 @@
+   have hsq:cS^2*Real.exp ((Real.log x)^2/2)≤S^2:=by
+     have h:=pow_le_pow_left₀ (mul_nonneg hcS.le (Real.exp_pos _).le) hS 2
+     rw [mul_pow,←Real.exp_nat_mul] at h
+-    convert h using 2 <;> ring
++    have he : (2:ℝ) * ((Real.log x)^2/4) = (Real.log x)^2/2 := by ring
++    norm_num only [Nat.cast_ofNat] at h
++    rw [he] at h
++    exact h
+   have hg:=actualOldOwnerLogSquareGrowth432 x hx hlog
+-  have hcoef:4*C≤c*cS^2*x:=(div_le_iff₀ (mul_pos hc (sq_pos_of_pos hcS))).mp hSize
++  have hcoef:4*C≤c*cS^2*x:=by
++    simpa only [mul_comm x] using (div_le_iff₀ (mul_pos hc (sq_pos_of_pos hcS))).mp hSize
+   calc
+     _≤c*cS^2*x^10/4:=by
+       have h:=mul_le_mul_of_nonneg_right hcoef (show 0≤x^9 by positivity)
+       nlinarith [show x^10=x*x^9 by ring]
+     _≤c*(cS^2*Real.exp ((Real.log x)^2/2))/4:=by
+-      gcongr
++      have hh := mul_le_mul_of_nonneg_left hg (show 0≤c*cS^2 by positivity)
++      linarith
+     _≤_:=by gcongr
+ 
+ /-- Counts of actual frozen and paired blocks and likelihood rows
+--- original-reentry/ActualOldOwnerAncillaryCountDelay432.lean
++++ strict-reentry/ActualOldOwnerAncillaryCountDelay432.lean
+@@ -28,7 +28,7 @@
+     ((generatedFrozenRows sites r C0 frozen
+       (fun e=>nativeCenteredParent (m:=m) L e.1)).card:ℝ)≤
+       actualOldOwnerAuxPhysicalCount432 L b Ninc*(nativeOwnerCount sites r C0:ℝ) ∧
+-    ((generatedDetRows sites r C0 (actualOldDetPhysicalAnchors432 (m:=m) L)).card:ℝ)≤
++    ((generatedDetRows sites r C0 (actualOldDetPhysicalAnchors432 (n:=n) (m:=m) L)).card:ℝ)≤
+       actualOldOwnerAuxPhysicalCount432 L b Ninc*(nativeOwnerCount sites r C0:ℝ):=by
+   constructor
+   · have h:=actualGeneratedFrozenCount sites r C0 b Ninc L hL hn hb hi frozen
+@@ -52,12 +52,14 @@
+     calc
+       _≤((2*B0+1)*x^2)^4:=pow_le_pow_left₀ (by positivity) h _
+       _=_:=by ring
+-  constructor <;> unfold actualOldOwnerAuxPhysicalCount432 actualOldOwnerAuxTagCount432
+-  · push_cast
++  constructor
++  · unfold actualOldOwnerAuxPhysicalCount432
++    push_cast
+     calc
+       _≤4*(L:ℝ)^4*((Ninc:ℝ)*((2*B0+1)^4*x^8)):=by gcongr
+       _=_:=by ring
+-  · push_cast
++  · unfold actualOldOwnerAuxTagCount432
++    push_cast
+     calc
+       _≤5*((Ninc:ℝ)*((2*B0+1)^4*x^8)):=by gcongr
+       _=_:=by ring
+@@ -80,9 +82,9 @@
+   let t0:=5*(Ninc:ℝ)*(2*B0+1)^4
+   let A:=g0*f0+P*f0+H0*t0
+   have hCount:=actualOldOwnerAuxCountPolynomial432 L b Ninc x B0 hx hB hb
+-  have hPow:=actualOldOwnerAncillaryPolynomial432 x G P H0 _ _ _ _ g0 f0 f0 t0
+-    hx hG hP hH hg0 (by positivity) (by positivity) (by positivity)
+-    hGcap hCount.1 hCount.1 hCount.2 (by positivity) (by positivity) (by positivity)
++  have hPow:=actualOldOwnerAncillaryPolynomial432 x G P H0 _ _ _ g0 f0 f0 t0
++    hx hG hP hH hg0 (by dsimp [f0]; positivity) (by dsimp [f0]; positivity) (by dsimp [t0]; positivity)
++    hGcap hCount.1 hCount.1 hCount.2 (by unfold actualOldOwnerAuxPhysicalCount432; positivity) (by unfold actualOldOwnerAuxPhysicalCount432; positivity) (by unfold actualOldOwnerAuxTagCount432; positivity)
+   have hDelay:=actualOldOwnerActualScaleAbsorb432 x S c cS A hx hc hcS
+     (by dsimp [A,f0,t0]; positivity) hlog hSize hS
+   exact actualOldOwnerAncillaryBetaAbsorb432 g t S βre c _ hg hc ht hβ (hPow.trans hDelay)
+--- original-reentry/ActualOldNativeCanonicalAncillaryScalarProfile432.lean
++++ strict-reentry/ActualOldNativeCanonicalAncillaryScalarProfile432.lean
+@@ -42,14 +42,14 @@
+     refine ⟨sq_nonneg _,?_⟩
+     have h1:|Real.sin r/r|≤1:=by
+       rw [abs_div]
+-      exact (div_le_one (abs_pos.mpr h)).mpr (Real.abs_sin_le_abs _)
++      exact (div_le_one (abs_pos.mpr h)).mpr Real.abs_sin_le_abs
+     nlinarith [abs_nonneg (Real.sin r/r),sq_abs (Real.sin r/r)]
+ 
+ 
+ variable {F B C K:Type}[DecidableEq F][DecidableEq B]
+ variable {n m:ℕ}[NeZero n][NeZero m]
+ theorem actualOldNativeOwnerFullProfileBound432
+-    (X:Input (n:=n)(m:=m)(F:=F)(B:=B)(C:=C)(K:=K))
++    (X:Input (n:=n) (m:=m) (F:=F) (B:=B) (C:=C) (K:=K))
+     (χ rho:ℝ→ℝ)(δ W cchart:ℝ)
+     (Sf:Finset F)(Sn:Finset B)(covered bad:Site n→Bool)(active:Link n→Bool)
+     (rlink:Link n→ℝ)(hχ:∀x,0≤χ x∧χ x≤1)(hρ:∀x,0≤rho x∧rho x≤1)
+@@ -88,7 +88,8 @@
+     · simp [actualOldNativeOwnerProfileValue432,h]
+   · by_cases h:active e
+     · simpa [actualOldNativeOwnerProfileValue432,h,Complex.norm_real,
+-        abs_of_nonneg (hh (rlink e)).1] using (hh (rlink e)).2
++        abs_of_nonneg (hρ (rlink e)).1,
++        abs_of_nonneg (actualOldNativeOwnerHaarSincRatioBound432 (rlink e)).1] using (hh (rlink e)).2
+     · simp [actualOldNativeOwnerProfileValue432,h]
+ 
+ end
+--- original-reentry/ActualOldNativeSameWindowUniformResolventPrice432.lean
++++ strict-reentry/ActualOldNativeSameWindowUniformResolventPrice432.lean
+@@ -67,24 +67,24 @@
+       C/2*((∑i:I,(x i)^2)+(∑j:I,(y j)^2)):=by
+   calc
+     _≤∑i:I,|∑j:I,x i*A i j*y j|:=Finset.abs_sum_le_sum_abs _ _
+-    _≤∑i:I,∑j:I,|A i j|*((x i)^2+(y j)^2)/2:=by
++    _≤∑i:I,∑j:I,|A i j| *((x i)^2+(y j)^2)/2:=by
+       apply Finset.sum_le_sum
+       intro i _
+       refine (Finset.abs_sum_le_sum_abs _ _).trans ?_
+       apply Finset.sum_le_sum
+       intro j _
+       rw [abs_mul,abs_mul]
+-      have h:2*|x i|*|y j|≤(x i)^2+(y j)^2:=by nlinarith [sq_nonneg (|x i|-|y j|),sq_abs (x i),sq_abs (y j)]
++      have h:2*|x i| *|y j|≤(x i)^2+(y j)^2:=by nlinarith [sq_nonneg (|x i|-|y j|),sq_abs (x i),sq_abs (y j)]
+       nlinarith [mul_le_mul_of_nonneg_left h (abs_nonneg (A i j))]
+-    _=(1/2:ℝ)*((∑i:I,(x i)^2*∑j:I,|A i j|)+(∑j:I,(y j)^2*∑i:I,|A i j|)):=by
++    _=(1/2:ℝ)*((∑i:I,(x i)^2 * (∑j:I,|A i j|))+(∑j:I,(y j)^2 * (∑i:I,|A i j|))):=by
+       simp_rw [mul_add,add_div,Finset.sum_add_distrib,←Finset.sum_div]
+-      rw [Finset.sum_comm (f:=fun i j=>|A i j|*(y j)^2)]
++      rw [Finset.sum_comm (f:=fun i j=>|A i j| *(y j)^2)]
+       simp_rw [mul_comm (|A _ _|),←Finset.mul_sum]
+       ring
+     _≤_:=by
+-      have hx:(∑i:I,(x i)^2*∑j:I,|A i j|)≤C*∑i:I,(x i)^2:=by
++      have hx:(∑i:I,(x i)^2 * (∑j:I,|A i j|))≤C*∑i:I,(x i)^2:=by
+         rw [Finset.mul_sum]; exact Finset.sum_le_sum (fun i _=>by rw [mul_comm C];exact mul_le_mul_of_nonneg_left (hr i) (sq_nonneg _))
+-      have hy:(∑j:I,(y j)^2*∑i:I,|A i j|)≤C*∑j:I,(y j)^2:=by
++      have hy:(∑j:I,(y j)^2 * (∑i:I,|A i j|))≤C*∑j:I,(y j)^2:=by
+         rw [Finset.mul_sum]; exact Finset.sum_le_sum (fun j _=>by rw [mul_comm C];exact mul_le_mul_of_nonneg_left (hc j) (sq_nonneg _))
+       linarith
+ 
+--- original-reentry/ActualOldNativeCanonicalAncillaryCounts432.lean
++++ strict-reentry/ActualOldNativeCanonicalAncillaryCounts432.lean
+@@ -46,7 +46,7 @@
+     (hb:500*r≤(b:ℝ))(hi:∀s,(sites s).card≤Ninc)(frozen:Finset (Link n)):
+     ((generatedFrozenRows sites r owner frozen (fun e=>nativeCenteredParent (m:=m) L e.1)).card:ℝ)≤
+       actualOldOwnerAuxPhysicalCount432 L b Ninc*(nativeOwnerCount sites r owner:ℝ) ∧
+-    ((generatedDetRows sites r owner (actualOldNativeDetPhysicalAnchors432 (m:=m) L)).card:ℝ)≤
++    ((generatedDetRows sites r owner (actualOldNativeDetPhysicalAnchors432 (n:=n) (m:=m) L)).card:ℝ)≤
+       actualOldOwnerAuxPhysicalCount432 L b Ninc*(nativeOwnerCount sites r owner:ℝ) ∧
+     ((generatedLikelihoodRows sites r owner actualOldNativeReverseLikelihoodAnchors432).card:ℝ)≤
+       actualOldOwnerAuxTagCount432 b Ninc*(nativeOwnerCount sites r owner:ℝ):=by
+@@ -59,7 +59,7 @@
+ 
+ variable {F B C K:Type}[Fintype F][Fintype B][Fintype C][Fintype K]
+   [DecidableEq F][DecidableEq B][DecidableEq C]
+-variable (X:Input (n:=n)(m:=m)(F:=F)(B:=B)(C:=C)(K:=K))
++variable (X:Input (n:=n) (m:=m) (F:=F) (B:=B) (C:=C) (K:=K))
+ variable (Sf:Finset F)(Sn:Finset B)(Bad:Finset (NativeSite m))(r:ℝ)(L:ℕ)
+ /-- Actual original generated sites; type is literal same chosen seed roster.
+ The four-site incidence bound is independent of which actual Bad subset was chosen. -/
+@@ -70,7 +70,7 @@
+     (owner:originalFullSeedComponent851 sites r)(frozen:Finset (Link n)):
+     ((generatedFrozenRows sites r owner frozen (fun e=>nativeCenteredParent (m:=m) L e.1)).card:ℝ)≤
+       actualOldOwnerAuxPhysicalCount432 L b 4*(nativeOwnerCount sites r owner:ℝ) ∧
+-    ((generatedDetRows sites r owner (actualOldNativeDetPhysicalAnchors432 (m:=m) L)).card:ℝ)≤
++    ((generatedDetRows sites r owner (actualOldNativeDetPhysicalAnchors432 (n:=n) (m:=m) L)).card:ℝ)≤
+       actualOldOwnerAuxPhysicalCount432 L b 4*(nativeOwnerCount sites r owner:ℝ) ∧
+     ((generatedLikelihoodRows sites r owner actualOldNativeReverseLikelihoodAnchors432).card:ℝ)≤
+       actualOldOwnerAuxTagCount432 b 4*(nativeOwnerCount sites r owner:ℝ):=by

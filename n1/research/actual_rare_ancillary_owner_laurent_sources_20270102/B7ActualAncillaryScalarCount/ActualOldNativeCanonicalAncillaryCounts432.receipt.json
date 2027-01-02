@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeMandatoryProfileAnchorDiameter432": "83face4c2ac840cd3b8c996f571fd52c87e8f46cc94e6a2ccb48db13110aa716",
+    "ActualOldOwnerAncillaryCountDelay432": "331f5e8b869f9417a0a91ddefc1a72328da4c88d10cbd328b8fcc3d08764c3cb",
+    "OriginalActualGeneratedIncidentCard851": "45e9f241409f5c364b60dd91975522fd060b345b72cee4cdf277cc1c4516edd1"
+  },
+  "exit": 0,
+  "logSHA256": "204c6a3cc0f738b15aff68a59bd8f5b25f8540429d3729c5f1b1e2e2002b10f2",
+  "module": "ActualOldNativeCanonicalAncillaryCounts432",
+  "objectSHA256": "dae9add3e8eead92fd9aed74db0c380e2c486bbbd1d6b96e97a5959cbd3f3892",
+  "sourceSHA256": "4ed349f21aebf10c20c5792e915100ca4c318566e61e75a328c1ba0e69229ba6",
+  "wallSeconds": 12.151724872004706
+}

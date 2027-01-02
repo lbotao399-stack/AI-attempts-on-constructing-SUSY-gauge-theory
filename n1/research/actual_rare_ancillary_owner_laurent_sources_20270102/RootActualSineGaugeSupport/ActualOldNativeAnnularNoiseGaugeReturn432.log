@@ -1,0 +1,11 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-hbe-actual-sine-geometry-v5/ActualOldNativeAnnularNoiseGaugeReturn432.lean:31:52: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAnnularNoiseCurvatureGaugeReturn432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAnnularNoiseGaugeFold432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

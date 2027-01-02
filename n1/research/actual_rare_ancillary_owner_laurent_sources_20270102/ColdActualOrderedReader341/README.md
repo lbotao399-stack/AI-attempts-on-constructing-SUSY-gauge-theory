@@ -1,0 +1,1 @@
+Strict native original Buffered.Subst full original proof-body replay with only imports rebound to exact Mark prefix and true Stencil, plus named axiom queries. Literal byMode carries same physical cloth and feeL, Tset partition and actual source, subF whole Fine operator preserves creation/removal and ordered product, continuous finite geometry. Five named std3. No measured fit.

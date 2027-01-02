@@ -1,0 +1,4 @@
+ActualPaperNativeOriginalCarrierPrimitiveEval432.lean:44:13: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+'Paper.actualPaperNativeOriginalCarrierPrimitiveEval432' depends on axioms: [propext, Classical.choice, Quot.sound]

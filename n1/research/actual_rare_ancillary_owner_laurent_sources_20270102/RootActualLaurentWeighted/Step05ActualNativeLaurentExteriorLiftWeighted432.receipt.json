@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Step05ActualNativeLaurentPartialRosterWeighted432": "27e1900e9fd1c53381122d1d21d2b378ed6ac7edeedf9a8315b93dbe954fa634"
+  },
+  "exit": 0,
+  "logSHA256": "c29b1256a10afceff9b0048508cc49161d2df38fa6061ac3ecb0a56b1ec612df",
+  "module": "Step05ActualNativeLaurentExteriorLiftWeighted432",
+  "objectSHA256": "bd4076dbbba376adc8ce984b9290fffc5cfa428406541a11f63604815b5ed50d",
+  "planSHA256": "d5c66cbbb9ec6a0fdf364533f1dd4a4d5587761bc7018ac942fe96ee072777f1",
+  "sourceSHA256": "b9801520ba5633e1f377a4f93ae45c2c4c4b0f02d2aa4e4531397763bab9319d",
+  "wallSeconds": 5.555823510003393
+}

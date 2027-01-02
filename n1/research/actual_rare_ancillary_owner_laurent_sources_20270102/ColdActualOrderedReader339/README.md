@@ -1,0 +1,1 @@
+Native strict original Buffered.Borel body under light imports, exact fixed-geometry env_marginal and env_mult (same actual Env and probability; Girt.kitE replaced by prior proven equivalent continuous product envelope). No fitted bound.

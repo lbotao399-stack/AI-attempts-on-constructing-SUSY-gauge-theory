@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualGeneratedSeedGeometry851": "aad305bfeea5574043911b30a75fbebe96e81e82016afcacc36b146c8f2e819e",
+    "OriginalActualSeedOwnerCardinality851": "f612fe1a84feb10db453e608faa017e24e578068c6c7fae48e6476fec92eed39"
+  },
+  "exit": 0,
+  "logSHA256": "d8819723669671c8091c4d2e23e91d2846934b7cc2fac456d94ccda1f935db44",
+  "module": "OriginalActualOwnerBallCount851",
+  "objectSHA256": "1d531c6f4b16dade12a5c0c29448617a001eff2972284faabf8e0919467b6236",
+  "sourceSHA256": "62b34bdc54046f2ff49f3d2515bba092a7e7fae97a593b96742c2d9743d0980b",
+  "wallSeconds": 15.92758853099076
+}

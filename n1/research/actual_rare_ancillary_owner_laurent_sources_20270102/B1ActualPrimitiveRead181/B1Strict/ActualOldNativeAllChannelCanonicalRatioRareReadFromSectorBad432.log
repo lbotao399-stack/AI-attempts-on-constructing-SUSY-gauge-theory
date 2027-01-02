@@ -1,0 +1,8 @@
+b1-resume/ActualOldNativeAllChannelCanonicalRatioRareReadFromSectorBad432.lean:126:8: warning: Variable name `d` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelCanonicalRatioRareReadFromSectorBad432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

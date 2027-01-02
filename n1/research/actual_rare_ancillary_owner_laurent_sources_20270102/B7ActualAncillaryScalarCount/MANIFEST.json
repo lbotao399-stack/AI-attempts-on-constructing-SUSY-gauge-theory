@@ -1,0 +1,128 @@
+{
+  "baselineSourcePinsSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "executedSourcePins": {
+    "ActualOldNativeCanonicalAncillaryAbsorption432": "7cffe02f7f44784c6853335d10f118d96b563fc8830fc6fb309702c639677c4f",
+    "ActualOldNativeCanonicalAncillaryCounts432": "4ed349f21aebf10c20c5792e915100ca4c318566e61e75a328c1ba0e69229ba6",
+    "ActualOldNativeCanonicalAncillaryScalarProfile432": "57920a9d41da121ed9ebede818e0e210bdcdff96a6c6e2944a74e9ff47aac0b2",
+    "ActualOldNativeInstalledDetUniformAncillaryPrice432": "99f42ddc8a863c31ce902a0a4e60e2b17ce639b30c5a73afb543417acb9a1a42",
+    "ActualOldNativeSameWindowUniformResolventPrice432": "c096e05b6eb08577e327b1196b275960af12d68a6f8cc611b94b9e1d56c43ab6",
+    "ActualOldOwnerAncillaryAbsorb432": "bba2e2e5e8ce568749164d511719f5f4abbcaa72a9d470ba9d4c69955d16a814",
+    "ActualOldOwnerAncillaryCountDelay432": "04a9307fccd5768d6f8e4f470abdbb7a540a71d278ec14930bd2be3693d97288",
+    "ActualOldOwnerHaarDeficit432": "12efeadfa23088f5c3e2dc45f32878c162eecdd30ad32b6247c1b90533f4f420",
+    "ActualOldOwnerPhysicalDetCount432": "c7c303e7fbe9612a31a30d4cb779abd7c49420a37864021dfa30e032e8765d5e",
+    "OriginalActualFineOwnerAncillaryCount851": "acaf5278ae114090e9bd0c2b2150080f6dd57bda0f7ac44c7aef8b2a8a1d33bf",
+    "OriginalActualGeneratedAncillaryQueryCounts851": "a69cfecdeea15134bdbe1e156a3360d6d671d5178cc6c30a7a27adb76949ace7",
+    "OriginalActualGeneratedIncidentCard851": "967c42491621c5c21e9335d183b13d205d169ff84da3b1c5b26f7b1bfe03cd23",
+    "OriginalActualOwnerBallCount851": "62b34bdc54046f2ff49f3d2515bba092a7e7fae97a593b96742c2d9743d0980b"
+  },
+  "immutableSourceRef": "b4993db35abd74c013447fd8f2a050dabf066f4e",
+  "note": "Proof-only/API/parser changes in exact statements, plus typed actual same-sites count receiver replacing unavailable unrelated output proof; no other source claims. Original plan initial staged wrappers are recorded only for provenance. Actual values not included.",
+  "originalProvenance": {
+    "missing": {},
+    "records": {
+      "ActualOldOwnerAncillaryAbsorb432": {
+        "blob": "e3140d3ef880dfdf573d5c58ec452274c373b0d1",
+        "imports": [
+          "ActualOldOwnerHaarDeficit432",
+          "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+        ],
+        "path": "n1/research/dot_actual_signed_owner_registered_anchor_and_local_pressure_sources_20261231/ActualOldOwnerAncillaryAbsorb432.lean",
+        "sha256": "e4263b97af4c1550841e0ac8f24fc893af2fecd108b76044c2797dab23e3d208"
+      },
+      "ActualOldOwnerAncillaryCountDelay432": {
+        "blob": "a5d9915384b11d5a46c46c5bca337d309ed815a9",
+        "imports": [
+          "ActualOldOwnerPhysicalDetCount432",
+          "ActualOldOwnerAncillaryAbsorb432"
+        ],
+        "path": "n1/research/dot_actual_signed_owner_registered_anchor_and_local_pressure_sources_20261231/ActualOldOwnerAncillaryCountDelay432.lean",
+        "sha256": "5777612f81ca54be54a5d01c745c56cf646d25bad0e3849f6cc276b5a28d7654"
+      },
+      "ActualOldOwnerHaarDeficit432": {
+        "blob": "c1784f477b7749b2935da783ea875c88194e03c7",
+        "imports": [
+          "OriginalActualGeneratedOwnerData851",
+          "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+          "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+        ],
+        "path": "n1/research/dot_actual_signed_owner_registered_anchor_and_local_pressure_sources_20261231/ActualOldOwnerHaarDeficit432.lean",
+        "sha256": "2738d9288a5f3d5f2bfee1fa66e9e1ea9d6948a9176c9b221ff0662b94e34905"
+      },
+      "ActualOldOwnerPhysicalDetCount432": {
+        "blob": "010765a3772c3563ae2bf3179d4a8b5da84f2228",
+        "imports": [
+          "OriginalActualGeneratedAncillaryQueryCounts851",
+          "OriginalActualTypedSeedGeometry851"
+        ],
+        "path": "n1/research/dot_actual_signed_owner_registered_anchor_and_local_pressure_sources_20261231/ActualOldOwnerPhysicalDetCount432.lean",
+        "sha256": "32eaa8709bd3eddc5cf079dc79f264540bc9a51cdc239697732243942e76ffd6"
+      },
+      "OriginalActualFineOwnerAncillaryCount851": {
+        "blob": "4b5c9b51949ebcd2101f0260f065dba062b78b45",
+        "imports": [
+          "OriginalActualCenteredCellLabelCount851",
+          "Mathlib.Tactic"
+        ],
+        "path": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualFineOwnerAncillaryCount851.lean",
+        "sha256": "23ac6a4ac30cf34fe90ab77dd9cf6274438aea55e906dfdfbe9cd248b927a694"
+      },
+      "OriginalActualGeneratedAncillaryQueryCounts851": {
+        "blob": "0ba447af1908145389071fb75fa47967ff4f9114",
+        "imports": [
+          "OriginalActualGeneratedOwnerModulus851",
+          "OriginalActualGeneratedIncidentCard851",
+          "OriginalActualOwnerBallCount851",
+          "OriginalActualFineOwnerAncillaryCount851",
+          "Mathlib.Tactic"
+        ],
+        "path": "n1/research/u04_actual_generated_component_path_rows432_20261230/OriginalActualGeneratedAncillaryQueryCounts851.lean",
+        "sha256": "a69cfecdeea15134bdbe1e156a3360d6d671d5178cc6c30a7a27adb76949ace7"
+      },
+      "OriginalActualGeneratedIncidentCard851": {
+        "blob": "4081dc3c0a3c66d36ec7aed733eb4c7fa9f35923",
+        "imports": [
+          "OriginalActualGeneratedSeedGeometry851",
+          "Mathlib.Tactic"
+        ],
+        "path": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualGeneratedIncidentCard851.lean",
+        "sha256": "967c42491621c5c21e9335d183b13d205d169ff84da3b1c5b26f7b1bfe03cd23"
+      },
+      "OriginalActualOwnerBallCount851": {
+        "blob": "8d7454cd752f3c8373a4cb10ea1b09201148aa7f",
+        "imports": [
+          "OriginalActualGeneratedSeedGeometry851",
+          "OriginalActualSeedOwnerCardinality851",
+          "Mathlib.Tactic"
+        ],
+        "path": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualOwnerBallCount851.lean",
+        "sha256": "62b34bdc54046f2ff49f3d2515bba092a7e7fae97a593b96742c2d9743d0980b"
+      }
+    },
+    "ref": "b4993db35abd74c013447fd8f2a050dabf066f4e",
+    "seq": [
+      "OriginalActualGeneratedIncidentCard851",
+      "OriginalActualOwnerBallCount851",
+      "OriginalActualFineOwnerAncillaryCount851",
+      "OriginalActualGeneratedAncillaryQueryCounts851",
+      "ActualOldOwnerPhysicalDetCount432",
+      "ActualOldOwnerHaarDeficit432",
+      "ActualOldOwnerAncillaryAbsorb432",
+      "ActualOldOwnerAncillaryCountDelay432"
+    ]
+  },
+  "strictModules": [
+    "OriginalActualGeneratedIncidentCard851",
+    "OriginalActualOwnerBallCount851",
+    "OriginalActualFineOwnerAncillaryCount851",
+    "OriginalActualGeneratedAncillaryQueryCounts851",
+    "ActualOldOwnerPhysicalDetCount432",
+    "ActualOldOwnerHaarDeficit432",
+    "ActualOldOwnerAncillaryAbsorb432",
+    "ActualOldOwnerAncillaryCountDelay432",
+    "ActualOldNativeCanonicalAncillaryScalarProfile432",
+    "ActualOldNativeSameWindowUniformResolventPrice432",
+    "ActualOldNativeInstalledDetUniformAncillaryPrice432",
+    "ActualOldNativeCanonicalAncillaryCounts432",
+    "ActualOldNativeCanonicalAncillaryAbsorption432"
+  ]
+}
