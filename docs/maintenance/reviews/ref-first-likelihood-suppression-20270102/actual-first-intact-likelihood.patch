@@ -1,0 +1,66 @@
+--- ActualFirstSelectedMeasuredChartFromRaw432.lean
++++ ActualFirstSelectedMeasuredChartFromRaw432.lean
+@@ -1,3 +1,4 @@
++import ActualFirstLikelihoodProjectedPatch432
+ import ActualFirstNativeEllOptionalRegistry432
+ import ActualFirstPhysicalPrExactOptional432
+ import Step05ActualFirstOptionalSelectedKeyReentry432
+@@ -427,6 +428,58 @@
+         (Real.sqrt A.y)⁻¹ (fun z=>actualHeldCompletion A.used z A.unused)
+         haarOuter Sf Sn qEligible (fun z p=>eligible z (.inr (.inr (.inr p)))) prHard z0 p
+ 
++/-- The actual physical fine partition factor on same raw
++Input in V0, before optional default expansion. -/
++theorem actualFirstTrueDefaultProfile432 (z0:Z)(p:F)(hp:p∉Sf):
++    V0.profile z0 (.inl p)=
++      (smallProfile χ (δ*(Raw z0 actualFirstIdentityChannel432).t)
++        (chord ((Raw z0 actualFirstIdentityChannel432).fineGroup p)):ℂ):=by
++  simp [actualFirstTrueSelectedMandatoryValues432,
++    actualFirstHeldMandatoryPhysicalPrValues432,actualFirstHeldMandatoryValues432,
++    actualFirstHeldUsedOriginalPr432,actualFirstOriginalHeldPrValue432,
++    actualFirstOriginalPrValue432,actualFirstRawDefaultValue432,hp,
++    actualFirstHeldFullRawTaggedInput_used432,actualFirstTrueSelectedRawInput432]
++
++/-- Complete physical projected predictor proof patch from
++same copied structural input and exact first physical parents;
++all its actual raw proof-fill faces are included before
++asserting the minimizing-frame implication. -/
++def actualFirstTrueLikelihoodIncidence432(p:F):Finset (NativeSite M.val):=
++  actualFirstLikelihoodFineIncidence432 N M step.L cutF cutN XC actualFirstIdentityChannel432 p
++
++/-- Original exact before-default H1 suppression on the one
++same held chart. The actual geometric projected patch and
++same V0 values are built here; hActualMin is the fixed local
++raw weak-rectangle physical implication, not a second law
++or optional likelihood value. -/
++theorem actualFirstTrueIntactLikelihoodReplacement432 (z0:Z)(R0:ℝ)(hR:R0≤r)
++    (hδt:0<δ*(Raw z0 actualFirstIdentityChannel432).t)
++    (hχ:∀s,4≤s→χ s=0)
++    (hActualMin:∀k:ActualReferenceTag M,
++      (∀p∈actualFirstLikelihoodProofPatch432 G
++          (actualFirstTrueLikelihoodIncidence432 step hNM cutF cutN cutOut W T
++            axialDecode member decode δF δQ Cn hard soft v a b hδ rad) R0 k,
++        chord ((Raw z0 actualFirstIdentityChannel432).fineGroup p)<
++          2*(δ*(Raw z0 actualFirstIdentityChannel432).t))→V0.likelihood z0 k=1):
++    actualFirstIntactFineProduct432 (actualFirstHeldRegularPhysicalRoster432 A) V0 z0*
++      (∏k:ActualReferenceTag M,V0.likelihood z0 k)=
++    actualFirstIntactFineProduct432 (actualFirstHeldRegularPhysicalRoster432 A) V0 z0*
++      (∏k:ActualReferenceTag M,actualFirstLikelihoodRetained432 G V0 z0 k):=by
++  let inc:=actualFirstTrueLikelihoodIncidence432 step hNM cutF cutN cutOut W T
++    axialDecode member decode δF δQ Cn hard soft v a b hδ rad
++  have hSeed:∀p∈Sf,∀y∈inc p,∃s,y∈G.sites s:=by
++    intro p hp y hy
++    exact actualFirstLikelihoodActualSeedIncidence432 N M step.L cutF cutN XC
++      actualFirstIdentityChannel432 Sf Sn Bad p hp y hy
++  exact actualFirstIntactPrSuppressLikelihood432 (actualFirstHeldRegularPhysicalRoster432 A) G V0
++    Sf (Raw z0 actualFirstIdentityChannel432).t δ χ
++    (fun z p=>chord ((Raw z actualFirstIdentityChannel432).fineGroup p))
++    (actualFirstLikelihoodProofPatch432 G inc R0) z0 hδt (fun _=>Real.sqrt_nonneg _) hχ
++    (fun p hp=>actualFirstTrueDefaultProfile432 step hNM cutF cutN cutOut W T
++      axialDecode member decode δF δQ Cn hard soft v a b hδ rad Sf Sn Bad r tree
++      ε hε hsmall hWeak UF aCap χ used unused y hy sg selectedK originalSupport δ W0 chart haarExtension z0 p hp)
++    (actualFirstLikelihoodPatchOutside432 G Sf inc R0 hR hSeed) hActualMin
++
+ local notation "af" => actualFirstHeldUnweightedFine432 A z
+ local notation "ab" => actualFirstHeldUnweightedNoise432 A z
+ local notation "mf" => actualFirstHeldUnweightedMeanFine432 A
