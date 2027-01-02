@@ -6,6 +6,7 @@ import ActualCProtectedOuterHeldJan02
 import ActualCorrectedShortAffineTouchingRowsJan02
 import ActualCorrectedCurrentDirectRowsJan02
 import B7ActualOldAnalyticPairedRawEnergy432
+import ActualIntrinsicOptionalNearQueryJan02
 
 /-! Literal intrinsic local nonratio primitive current workers
 on the exact canonical local A and original shared chart.
@@ -195,6 +196,28 @@ local notation "Ticket"=>ExplicitGaugeOptionalTicket Pr (H×RawRow F B Cc Ccpl)
   (H×InputRow F B) Dlabel (Link N.val)
   (H×F×(ActualOldNativeEllColumn432×ActualOldNativeEllColumn432))
   (H×Cc×(ActualOldNativeEllColumn432×ActualOldNativeEllColumn432)) K2 K3 K4 Ratio
+/-- Exact non-C negative mandatory-complement query on the
+literal physical intrinsic ticket code. This is computed
+before any numeric value or local proof-subtype is selected. -/
+def actualIntrinsicCurrentNonCNearSitesJan02(p:Ticket):Finset (NativeSite M.val):=
+  match p with
+  | .default q=>actualIntrinsicDefaultNearSitesJan02 (M:=M) r OG q
+  | .rawShort q=>actualIntrinsicRawShortNearSitesJan02 (M:=M) r OG q
+  | .meanShort q=>actualIntrinsicMeanShortNearSitesJan02 (M:=M) r OG q
+  | .determinant q=>actualIntrinsicDetNearSitesJan02 (N:=N)(M:=M) C.gaugeStep.L r q
+  | .haar q=>actualIntrinsicHaarNearSitesJan02 (N:=N)(M:=M) C.gaugeStep.L r q
+  | _=>∅
+/-- Exact one typed reverse incidence; original current raw,
+profile/active and numerical legality remain in their own
+actual registered local source. -/
+def actualIntrinsicCurrentNonCNearSeedLabelsJan02(p:Ticket):Finset RawSeed:=
+  actualCReverseSeedLabels X C.gaugeStep.L id
+    (actualIntrinsicCurrentNonCNearSitesJan02 S V T v cut Qcopy q r KPacking Klocal p)
+
+def actualIntrinsicCurrentNonCNearHeldJan02(p:Ticket):Finset (Link M.val):=
+  (actualIntrinsicCurrentNonCNearSitesJan02 S V T v cut Qcopy q r KPacking Klocal p).biUnion
+    (fun y=>actualOldIncomingFlagCompleteReads432 (fromNativeSite y))
+
 variable (Cj:ℝ)(record:CKey→ActualCScalarRecord N)
 variable (declared:(q:CKey)→ActualCDeclaredGeometry A.cut (record q))
 variable (extra:ActualCExtraShortRead (M:=M) C.gaugeStep.L r Cj A.cut record declared)
