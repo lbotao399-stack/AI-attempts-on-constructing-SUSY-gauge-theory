@@ -1,0 +1,6 @@
+{
+  "source": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeUncutHtreeUniformFloor432.lean",
+  "sourceSHA256": "e7447f4638205e2cfecee2723fec0ff1ee301a94797a9ac805e6889c0ce1ff9c",
+  "bundleSHA256": "b1fe0d58beb9246df086285fae9c446a9f7058847992f010bac332a9c1b59363",
+  "scope": "exact native input matrix and uniform energy clients, import-only rebind"
+}

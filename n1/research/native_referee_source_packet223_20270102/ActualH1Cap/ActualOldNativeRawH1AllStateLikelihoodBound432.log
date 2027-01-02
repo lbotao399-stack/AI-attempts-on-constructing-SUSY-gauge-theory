@@ -1,0 +1,26 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-uniform-ordinary-rows/src/ActualOldNativeRawH1AllStateLikelihoodBound432.lean:24:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteBranchWeightBound432`:
+  [NeZero m]
+  [Fintype Patch]
+  [Fintype Order]
+  [Nonempty Order]
+  [Nonempty TagA]
+  [Fintype TagB]
+  [Nonempty TagB]
+  [Fintype Box]
+  [Nonempty Box]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  m] [Fintype
+  Patch] [Fintype
+  Order] [Nonempty Order] [Nonempty TagA] [Fintype TagB] [Nonempty TagB] [Fintype Box] [Nonempty Box] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-uniform-ordinary-rows/src/ActualOldNativeRawH1AllStateLikelihoodBound432.lean:58:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-uniform-ordinary-rows/src/ActualOldNativeRawH1AllStateLikelihoodBound432.lean:65:14: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawReverseLikelihoodKeyBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

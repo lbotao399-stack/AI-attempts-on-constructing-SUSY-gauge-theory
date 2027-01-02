@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeDirectAPWeakRegular432",
+  "sourceSHA256": "b269d61b8ce7ed6467c9492a54213a599ffe6a8309e811766ad6be661e604442",
+  "logSHA256": "e395096e59aee39d7c22976e1387dce36dd4b9f56b2920c85593a14963d65ac7",
+  "objectSHA256": "e390b1f032aaa62d38765d92e6a1b7999ddadc5d850ea0f1a2376801c9839aa3",
+  "directImportObjects": {
+    "ActualOldNativeDirectSignedWordExpOpSmooth432": "80e81c9e4800c677063d19002a9eb6980a7096b57f204533de6ed6c9b700ba5e"
+  },
+  "exit": 0,
+  "wallSeconds": 27.463604800999747
+}

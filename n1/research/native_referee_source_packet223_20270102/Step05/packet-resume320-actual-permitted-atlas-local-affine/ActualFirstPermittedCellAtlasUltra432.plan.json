@@ -1,0 +1,27 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualPermittedHardCellCoordinates432.lean",
+      "module": "ActualPermittedHardCellCoordinates432",
+      "sourceSHA256": "41849c8191efdbd2ec22b938bb994f818b9f2f57c589df0f435654a457debeb7",
+      "originalImports": [
+        "import ActualFirstHardGeometryAliasCore432",
+        "import Mathlib.Data.Fintype.EquivFin"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualPermittedMIDCellCoordinates432.lean",
+      "module": "ActualPermittedMIDCellCoordinates432",
+      "sourceSHA256": "1061391df986eb9f2711d474215cd4105a39b8434bcbf4fe3ad8bce701dcc88f",
+      "originalImports": [
+        "import ActualFirstMIDRootGridCore432",
+        "import Mathlib.Data.Fintype.EquivFin"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstPermittedRootGridUltra432",
+    "import Mathlib.Data.Fintype.EquivFin"
+  ],
+  "bundleSHA256": "074f1937b47adeb8adfa54f5c9147387f636facf1bf0154f58accded4ff38edb"
+}

@@ -1,0 +1,11 @@
+'Step17Source.Occupied.HardTwo.actualHardCellDecodeEncode432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHardCellEncodeSingle432' depends on axioms: [propext, Quot.sound]
+ActualFirstPermittedCellAtlasUltra432.lean:195:65: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵a̵p̵e̵r̵.̵L̵a̵t̵t̵i̵c̵e̵,̵A̵c̵t̵u̵a̵l̵M̵I̵D̵C̵e̵l̵l̵O̵f̵f̵s̵e̵t̵4̵3̵2̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵p̵r̵o̵d̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵h̵N̵M̵,̵m̵u̵l̵_̵p̵o̵w̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲P̲a̲p̲e̲r̲.̲L̲a̲t̲t̲i̲c̲e̲,̲ ̲A̲c̲t̲u̲a̲l̲M̲I̲D̲C̲e̲l̲l̲O̲f̲f̲s̲e̲t̲4̲3̲2̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲p̲r̲o̲d̲,̲ ̲h̲N̲M̲,̲ ̲m̲u̲l̲_̲p̲o̲w̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualMIDCellDecodeEncode432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualMIDCellSiteEquiv432' depends on axioms: [propext, Classical.choice, Quot.sound]

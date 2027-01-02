@@ -1,0 +1,37 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-native-ultra/ActualFirstPaperRouteLiteralCore432.lean",
+      "module": "ActualFirstPaperRouteLiteralCore432",
+      "sourceSHA256": "0e231546866ea8115c0c7b84337cdb22b873cac0e5af5d53e79617be4dd63761",
+      "originalImports": [
+        "import ActualFirstRawMIDPhysicalUltraCore432",
+        "import OriginalActualNativeCanonicalLiftPath851"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualFirstHardGeometryAliasCore432.lean",
+      "module": "ActualFirstHardGeometryAliasCore432",
+      "sourceSHA256": "67ba98f100585ebea20ad780e0994d39be330c2b8c4c88e79db4ac1c86a98e5d",
+      "originalImports": [
+        "import ActualFirstHardCompoundCrossingRebound432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualFirstMIDRootGridCore432.lean",
+      "module": "ActualFirstMIDRootGridCore432",
+      "sourceSHA256": "07a24de7f085cf6b3df2445b7794451f61faa380494a15ebdadbdec4410d61b5",
+      "originalImports": [
+        "import ActualFirstHardGeometryAliasCore432",
+        "import ActualFirstNativeFinEquivCast432",
+        "import ActualOldNativeFineCenterCore432"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstNativeHardPhysicalUltraBase432",
+    "import OriginalActualNativeCanonicalLiftPath851",
+    "import ActualOldNativeFineCenterCore432"
+  ],
+  "bundleSHA256": "622e02303c8e7caf482e598777acb5e98e98a8370e14b741052efdf83ed2bad4"
+}

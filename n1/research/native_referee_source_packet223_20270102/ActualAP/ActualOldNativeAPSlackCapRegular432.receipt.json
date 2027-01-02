@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeAPSlackCapRegular432",
+  "sourceSHA256": "4d18f4f75096b717dfa0fa9d2229085ba08b36dc045acb7669185a56d5f1f96d",
+  "logSHA256": "b4b543bc078bd8fb732286248e2285d948da68d5687c44ff49871fe042a1b0e8",
+  "objectSHA256": "3344a333b40463fd65e12a71ed385b5894e176116e6866a4e7f7ee59c65619b3",
+  "directImportObjects": {
+    "ActualOldNativeAPHSlackPlaqRebind432": "8fff3611e9bb0130e134267d62772b16a49e8c54893bf54b3d214d10ce4f2346",
+    "ActualNativeMatrixSubmatrixEquivOpNorm432": null
+  },
+  "exit": 0,
+  "wallSeconds": 105.48271886200018
+}
