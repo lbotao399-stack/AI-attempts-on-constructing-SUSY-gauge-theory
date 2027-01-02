@@ -130,6 +130,7 @@ import ActualCorrectedRegionPrioritySourceJan02
 import ActualCorrectedFiniteRegionWordsJan02
 import ActualCorrectedRegionWordPriceJan02
 import ActualExplicitOriginalRegionOrdinalJan02
+import ActualExplicitOriginalRegionIdentityExtensionJan02
 import ActualExplicitPickedRegionReadBridgeJan02
 import ActualExplicitComparisonFirstFilteredJan02
 import ActualExplicitGlobalMatchingFromFibersJan02
@@ -987,6 +988,64 @@ local notation "regionKeep"=>fun j:Fin q=>actualIntrinsicMasterRegionKeepJan02
 local notation "regionSelections"=>fun j:Fin q=>actualExplicitMasterRegionSelectionsFromKeepJan02
   m prior FcM VscM regionOf rFc rVsc query j (regionKeep j)
   (actualCorrectedRegionPhysicalHitJan02 (N:=N)(M:=M) regionCutF regionOf j)
+/-- Complete original region source: for an outside mandatory
+B key choose the literal original FromKeep empty word. Its
+complete owner guard survives. No extra region/optional role
+or numerical nonzero choice is introduced. -/
+def actualExplicitMasterOutsideIdentityOrdinalJan02(j:Fin q):Fin (regionSelections j).choices.length:=
+  actualExplicitMasterRegionIdentityIndexJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionKeep j) (actualCorrectedRegionPhysicalHitJan02 (N:=N)(M:=M) regionCutF regionOf j)
+
+theorem actualExplicitMasterOutsideIdentityWordJan02(j:Fin q):
+    let w:=actualExplicitMasterRegionWordJan02 m prior FcM VscM regionOf rFc rVsc query j
+      (regionSelections j) (actualExplicitMasterOutsideIdentityOrdinalJan02 j)
+    w.term=(1,[])∧w.reads=regionGuard j:=
+  actualExplicitMasterRegionIdentitySpecJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionKeep j) (actualCorrectedRegionPhysicalHitJan02 (N:=N)(M:=M) regionCutF regionOf j)
+
+def actualExplicitMasterExtendRegionOrdinalsJan02
+    (picked:∀j:Fin q,Option (Fin (regionSelections j).choices.length))(j:Fin q):
+    Fin (regionSelections j).choices.length:=
+  (picked j).getD (actualExplicitMasterOutsideIdentityOrdinalJan02 j)
+
+theorem actualExplicitMasterExtendRegionLocalExactJan02
+    (picked:∀j:Fin q,Option (Fin (regionSelections j).choices.length))(j:Fin q)
+    (i:Fin (regionSelections j).choices.length)(h:picked j=some i):
+    actualExplicitMasterExtendRegionOrdinalsJan02 picked j=i:=by
+  simp [actualExplicitMasterExtendRegionOrdinalsJan02,h]
+
+theorem actualExplicitMasterExtendRegionOutsideExactJan02
+    (picked:∀j:Fin q,Option (Fin (regionSelections j).choices.length))(j:Fin q)
+    (h:picked j=none):
+    let w:=actualExplicitMasterRegionWordJan02 m prior FcM VscM regionOf rFc rVsc query j
+      (regionSelections j) (actualExplicitMasterExtendRegionOrdinalsJan02 picked j)
+    w.term=(1,[])∧w.reads=regionGuard j:=by
+  simpa [actualExplicitMasterExtendRegionOrdinalsJan02,h] using
+    actualExplicitMasterOutsideIdentityWordJan02 j
+
+/-- In the exact same ordered physical raw input grammar,
+outside identity regions add no fermion letter, while every
+locally selected original numbered word is unchanged. The
+guard reads, unlike raw-letter list, are not erased. -/
+theorem actualExplicitMasterExtendRegionRawExactJan02
+    (picked:∀j:Fin q,Option (Fin (regionSelections j).choices.length))
+    (is:List (Fin q)):
+    is.flatMap (fun j=>actualExplicitMasterRegionRawJan02
+      m prior FcM VscM regionOf rFc rVsc query j (regionSelections j)
+        (actualExplicitMasterExtendRegionOrdinalsJan02 picked j))=
+    is.flatMap (fun j=>(picked j).elim [] (actualExplicitMasterRegionRawJan02
+      m prior FcM VscM regionOf rFc rVsc query j (regionSelections j))):=by
+  induction is with
+  | nil=>rfl
+  | cons j js ih=>
+    simp only [List.flatMap_cons,ih]
+    congr 1
+    cases h:picked j with
+    | none=>
+      have hw:=actualExplicitMasterExtendRegionOutsideExactJan02 picked j h
+      simpa [actualExplicitMasterRegionRawJan02,h] using congrArg Prod.snd hw.1
+    | some i=>simp [h,actualExplicitMasterExtendRegionLocalExactJan02 picked j i h]
+
 variable (hRegionComplete:∀z e,regionOf e=none→Fc z e=Vsc z e)
 local notation "regionWord" j i z=>actualExplicitMasterRegionPhysicalWordJan02
   m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) Fc Vsc i z
@@ -8322,6 +8381,33 @@ theorem actualExplicitMasterReverseRegionRowJan02(i:Fin regionsM.reverse.length)
         (revRegion i) (regionSelections (revRegion i))):=by
   rw [List.get_reverse']
   simp [actualExplicitMasterReverseRegionIndexJan02]
+
+/-- Extend the actual selected local region ordinals to one
+complete original reverse ordered word index. Every omitted
+outside real region receives its genuine FromKeep identity
+word. The original dependent indexed product (not a new word
+list) supplies the unique global choice. -/
+theorem actualExplicitMasterExtendGlobalRegionWordJan02
+    (picked:∀j:Fin q,Option (Fin (regionSelections j).choices.length)):
+    ∃u:Fin LwM.count,∀i:Fin regionsM.reverse.length,
+      (actualExplicitOriginalOrdinalAtJan02 () regionsM u).1.get
+        (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM u).symm i)=
+      (actualExplicitMasterExtendRegionOrdinalsJan02 picked (revRegion i)).val:=by
+  classical
+  let ords:=List.ofFn (fun i:Fin regionsM.reverse.length=>
+    (actualExplicitMasterExtendRegionOrdinalsJan02 picked (revRegion i)).val)
+  have hv:List.Forall₂ (fun (n:ℕ) xs=>n<xs.length) ords (regionsM.reverse.map Prod.snd):=by
+    apply List.forall₂_iff_get.mpr
+    refine ⟨by simp [ords],?_⟩
+    intro n hn hn'
+    let i:Fin regionsM.reverse.length:=⟨n,by simpa [ords] using hn⟩
+    have hrow:=actualExplicitMasterReverseRegionRowJan02 i
+    simpa [ords,i,hrow,actualExplicitMasterRegionStructuralWordsJan02] using
+      (actualExplicitMasterExtendRegionOrdinalsJan02 picked (revRegion i)).isLt
+  obtain ⟨u,hu⟩:=actualExplicitOriginalOrdinalAtExistsJan02 () regionsM ords hv
+  refine ⟨u,?_⟩
+  intro i
+  simp [hu,ords]
 
 def actualExplicitMasterRegionOrdinalTotalJan02(p:GB)(i:Fin regionsM.reverse.length):
     Fin (regionSelections (revRegion i)).choices.length:=by
