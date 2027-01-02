@@ -1,0 +1,2 @@
+'Paper.actualBufferedOppositePlaneAP432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualBufferedThetaParitySign432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+ActualPortBufferedFineCrumbParity432.lean:40:51: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [prod_const, ̲Finset.card_empty, ̲pow_zero,o̵n̵e̵_̵ ̲mul,̵m̵u̵l̵_one, ̲Matrix.smul_apply] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortBufferedFineCrumbParity432.lean:58:59: warning: This simp argument is unused:
+  one_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [Bool.false_eq_true, ̲if_false, ̲if_true, ̲one_mul,̵o̵n̵e̵_̵s̵m̵u̵l̵] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortBufferedFineFlakeSector432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedSectorCrumbParity432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedFineCrumbParity432' depends on axioms: [propext, Classical.choice, Quot.sound]

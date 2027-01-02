@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalShiftConfigTuple432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalShiftAdvance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalShiftPlaquette432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

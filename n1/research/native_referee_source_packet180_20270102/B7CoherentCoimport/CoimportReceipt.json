@@ -1,0 +1,36 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeOwnerLiteralT0AnnularFineTaylor432": "f552e206f14872de0d92f7d44a8b14a7f6c5091d713b2efa0227e7fa850254b3",
+    "ActualOldNativeOwnerLiteralT0AnnularNoiseTaylor432": "fd4586551cbe7f644968732ac3d4753e3f5d360619a24824e3f1c4c7235e1e31",
+    "ActualOldNativeOwnerLiteralT0PhysicalStageFromActualRoute432": "1e2f7ffbd82c3421b315339567688fa3fa3a16a499a7cfc6a039fa03a5db6b0c"
+  },
+  "exit": 0,
+  "logSHA256": "81e3d3987e71dd4a6d166a479ef7ca634ea9b30b8f06970ce719bb1e69dc381c",
+  "reusedExactHigherDirectPins": {
+    "ActualOldNativeOwnerLiteralT0OuterGeometryBudget432": {
+      "ActualOldNativeAnnularCoarseGoodSameSites432": "321784dfef9113fd26dc24ed6179d2a8ebc97f3ded7a449a4833a0a1a4dcea71",
+      "ActualOldNativeAnnularFineGood432": "30a2dbe022bc387262f37f638f5365e8e39f927f1fddb0c91dfabd11196fa1b3",
+      "ActualOldNativeAnnularPhysicalLossFromBudget432": "578757ef7496bb946350bb2fdda20851235eaa9612deda450b27a50a6f6cc618",
+      "ActualOldNativeLiteralT0OwnerWeakRouteBounds432": "db37f311b238b7ec9b60f32d8037258d3e56228ffadcf98eda724999d4edb3a0",
+      "ActualOldNativeOwnerAnnularTrueResidualPrice432": "194a3623ca7a59b93c924bde09cf4171471a7a00ca3658c71651c97dda12e704",
+      "ActualOldNativeOwnerAnnularUnaffectedAnchor432": "f6ae3c8a2cd55695124900e4ec6f90f80cd40cdd8d9e1e1480df01847ba64bf3",
+      "ActualOldNativeOwnerFullEnergyFromRows432": "40fc7f33f673f1ab35a2252fde65025e41332470babeb7caaa29088820e24bec",
+      "ActualOldNativeOwnerLiteralT0AnnularMismatchDefect432": "41c27f7a63a2c5c8f7edcedd1fc49cc3615f73fe0dc9965a3a0c32df5bb347b7",
+      "ActualOldNativeOwnerLiteralT0HeldWeakMismatchDefectBudget432": "56948abb949fe4220c24a25b0187db757c37371a4d73bfc369d99f04d6f87215",
+      "ActualOldNativeOwnerSignedOuterCardPrice432": "e3603019929c1d6010b6ea39dc308d1c51af2b3e5bf2c47da635be009bf59448",
+      "ActualOldNativeScheduledAffectedRowCaps432": "b32695bb84995a47d5a9aaf0b36118a0e5e0783b786af0c4aca857a94717eae2"
+    },
+    "ActualOldNativeOwnerLiteralT0PhysicalStageFromActualPrices432": {
+      "ActualOldNativeGenericFilledPrices432": "798e184805bcca1df4b910cfd2353b7d0f21400cf68e8030d9fa6e903b1223ac",
+      "ActualOldNativeOwnerAnnularTrueResidualPrice432": "194a3623ca7a59b93c924bde09cf4171471a7a00ca3658c71651c97dda12e704",
+      "ActualOldNativeOwnerLiteralT0AllInnerValueReserve432": "10d7be1ecddf7bb556a84fbcb58da6ee4e59b3653f3364535f7c9683596e0768",
+      "ActualOldNativeOwnerLiteralT0AnnularMismatchDefect432": "41c27f7a63a2c5c8f7edcedd1fc49cc3615f73fe0dc9965a3a0c32df5bb347b7",
+      "ActualOldNativeOwnerLiteralT0OuterGeometryBudget432": "a068282fe15176d2dd48d55b8d1a8ce0f5b72ec4bd35a417b4b3ec0ca4fee6a1",
+      "ActualOldNativeOwnerLiteralT0PhysicalStageFromRows432": "c58c79472d0a375d253a29126478ca17a66ceec7d21b0d7a448d9b89c57e4bec"
+    },
+    "ActualOldNativeOwnerLiteralT0PhysicalStageFromActualRoute432": {
+      "ActualOldNativeOwnerLiteralT0PhysicalStageFromActualPrices432": "f837008114837e24fd3a897b674cca8150860d527e37c081bd18c7e25a86a67e"
+    }
+  },
+  "sourceSHA256": "7437fd4ae79f5263b12e972edf7d3a4603bbc4aebfa9de18b2543f6c4626724d"
+}

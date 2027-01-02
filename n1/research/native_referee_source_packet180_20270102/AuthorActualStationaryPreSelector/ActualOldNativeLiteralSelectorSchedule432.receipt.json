@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic": "656120e3244f22051b500ef174161b39727316988343af7b688ec1f740b0694d",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "logSHA256": "1c0eb146013372a0b21d00e1f63425c8f26d3a523a742463364c0bb0b4434090",
+  "module": "ActualOldNativeLiteralSelectorSchedule432",
+  "objectSHA256": "ad1af2e025e77ddc3eb05070ec6545b721a60bddaf485c875557e0c52e8bf2ff",
+  "planSHA256": "b07b74f0f3e0ddcb34029609254973cc7042d9f0badc998cb0684cf9e40c541e",
+  "sourceSHA256": "8f5303b0cf70648da3aef91ab9e2f4836218e3144a0ba9696bc275b3298c2f45",
+  "wallSeconds": 89.56671566599107
+}

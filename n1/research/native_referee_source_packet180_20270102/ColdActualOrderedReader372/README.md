@@ -1,0 +1,1 @@
+Actual original arbitrary homogeneous Fine operator becomes creation Sector of the SAME parity after literal flake; canonical crumb coefficients of opposite subset-degree parity vanish exactly, both Bool cases. Native Lean 4.32 trust0 EXIT0 all three named roots standard3. No independent reflection phase or target-fit equality.

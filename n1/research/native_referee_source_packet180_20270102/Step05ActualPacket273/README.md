@@ -1,0 +1,1 @@
+Two actual unsigned physical F/E coefficient limits at each lifted root and numbered slot; true finite original residual C3 mesh nonanchor local divergence from literal finite numbered Ward. Three named standard3 roots, strict Lean4.32 trust0 and independently B1 accepted. No complete thermodynamic C3/C4 limit or Compared.

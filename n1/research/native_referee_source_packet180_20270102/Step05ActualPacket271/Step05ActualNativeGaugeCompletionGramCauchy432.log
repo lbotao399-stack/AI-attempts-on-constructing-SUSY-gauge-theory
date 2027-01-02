@@ -1,0 +1,9 @@
+Step05ActualNativeGaugeCompletionGramCauchy432.lean:124:73: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeGaugeCompletionGramCauchy432.lean:124:73: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.rawTopNativeGaugeCompletionGramCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

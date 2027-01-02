@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeLiteralT0RectAdmission432": "f646cae8035c8bbd6fea58937089026d58411b88716371aa1592ccd18e6fcc86",
+    "ActualOldNativeOwnerLiteralT0AnnularJointTaylorPrices432": "9ec9afbb910dbe56c6e21603b152e6591abbbf5646442d614cae82ad5667304e",
+    "ActualOldNativeOwnerLiteralT0PhysicalStageFromActualRoute432": "1e2f7ffbd82c3421b315339567688fa3fa3a16a499a7cfc6a039fa03a5db6b0c"
+  },
+  "exit": 0,
+  "logSHA256": "e238cf02399272c0b34ff775dc12fe1bc07dbdda6bf5b2b7a139a0a554599d30",
+  "module": "ActualOldNativeOwnerLiteralT0PhysicalStageFromActualTaylor432",
+  "objectSHA256": "0066d428b06ef55f6681906e8bc41c3a67cfafc747450d5bf636acd05ba06474",
+  "sourceSHA256": "fc582b1a739b1c48d2571d9a8a42cc04662461bb45a23202601ee2fcef0e7a2a",
+  "wallSeconds": 227.34264239099866
+}
