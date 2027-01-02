@@ -1,0 +1,7 @@
+# External Huber root source/native status
+
+- Exact main pin efa38049a1b4191cabece8660b2b4a24063448e4, original complete ChronologicalWickRouteJoin432 and ActualOutputDecoratedRead imports.
+- ActualHuberExternalRoute432.lean is a SOURCE-ONLY native typed candidate, not replayed with the real upstream imports. Its roster contains canonical oriented fine faces, a weight function with support in that actual roster, all complete actual decorated read lists and output carrier support. Actual physical source values/read-completeness are separate producer inputs, not inferred from Lean field types.
+- ExternalRootGraphCore.lean uses the verbatim original XuGap.mixedPackingGraph944 definition from ActualOriginalMixedPacking944.lean (original target_many_fields_20261231/research/XuGap/OriginalMixedPackingComponents944.lean on the pinned main). Strict Lean 4.32 replay started, NOT completed at the time of publication. No native theorem/receipt claimed absent actual replay.
+- Exact Python finite diagnostics verify 180 old adjacency/source-root and cross-disjoint cases, and true distinct ratio subset numerical upper bounds. These are not a substitute for native replay or actual physical ratio producer.
+- Concrete nonprincipal ordered ratio root price in HUBER_ACTUAL_RATIO_ATTACHMENT.md applies only to original actual supplied corrected finite chart/root labels and stronger same-law L8 endpoint delay; full actual all-role outer integration still absent. No score.
