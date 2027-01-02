@@ -105,3 +105,78 @@ theorem actualIntrinsicStaticRowsDecodedMembershipJan02
 
 end
 end Step17Source.Occupied.Marked
+
+namespace Step17Source.Occupied.Marked
+open Step17Source.Occupied.HardTwo
+open Step17Source.Occupied.IntrinsicRegionalScalarKeyJan02
+open OriginalActualCompletePathMatrix948
+noncomputable section
+variable {G Chart Seed Own E K Ticket Basis Mark:Type}
+ [Fintype G][DecidableEq G][Fintype Seed][DecidableEq Seed]
+ [Fintype E][DecidableEq E][DecidableEq K][DecidableEq Ticket]
+ [DecidableEq Own][DecidableEq Basis][DecidableEq Mark]
+variable (D0 S0:ActualHeldPathFamily Chart G G)(B R:PathMatrix G G)
+local notation "D"=>D0.shape
+local notation "S"=>S0.shape
+local notation "SI"=>intrinsicScalarShape (Seed:=Seed) B R
+local notation "ES"=>ActualStageExponentKey D SI E
+local notation "EA"=>ActualStageExponentKey D S E
+local notation "KS"=>Finset Seed⊕(K⊕(Option Ticket⊕(ES×ℕ)))
+local notation "KA"=>Finset Seed⊕(K⊕(Option Ticket⊕(EA×ℕ)))
+variable {q:ℕ}(P:Fin q→PathMatrix G G)(owner:Fin q↪OwnerKey Seed)
+variable (iso:∀u i j,(P u).Path i j≃R.Path i j)
+variable (split:∀i j,S.Path i j≃B.Path i j⊕(Σu:Fin q,(P u).Path i j))
+local notation "dec"=>actualIntrinsicStaticKeyDecodeJan02 D B R S P owner iso split
+local notation "eDec"=>actualIntrinsicStageExponentDecodeJan02 D B R S P owner iso split
+local notation "SF"=>KS×List (Option (KS×Finset Basis×Finset Mark))
+local notation "NF"=>KA×List (Option (KA×Finset Basis×Finset Mark))
+variable (rank:KA→ℕ)(static:List SF)(native:List NF)
+variable (hDecode:actualIntrinsicStaticFirstRowsLocalDecodeJan02 D B R S P owner iso split
+  rank static=some native)
+
+/-- The successful original whole row decoder, followed by fixed
+reference rank sorting, preserves exact membership under the same
+typed key inverse. It does not create or drop a physical key. -/
+theorem actualIntrinsicStaticSortedKeyMembershipJan02(k:KS):
+    k∈(static.map Prod.fst).toFinset↔
+      ∃u∈(native.map Prod.fst).toFinset,dec k=some u:=by
+  classical
+  unfold actualIntrinsicStaticFirstRowsLocalDecodeJan02 at hDecode
+  simp only [Option.bind_eq_some_iff] at hDecode
+  obtain ⟨rs,hrs,he⟩:=hDecode
+  have hn:=Option.some.inj he
+  have hp:List.Perm (native.map Prod.fst) (rs.map Prod.fst):=by
+    rw [←hn]
+    exact (List.mergeSort_perm rs _).map _
+  have hd:=actualIntrinsicStaticRowsMapKeysJan02 D B R S P owner iso split static rs hrs
+  rw [List.mem_toFinset]
+  simp only [List.mem_toFinset]
+  constructor
+  · intro hk
+    obtain ⟨u,hu,hk⟩:=(actualIntrinsicStaticRowsDecodedMembershipJan02 D B R S P owner iso split
+      (static.map Prod.fst) (rs.map Prod.fst) hd k).mp hk
+    exact ⟨u,hp.mem_iff.mpr hu,hk⟩
+  · rintro ⟨u,hu,hk⟩
+    exact (actualIntrinsicStaticRowsDecodedMembershipJan02 D B R S P owner iso split
+      (static.map Prod.fst) (rs.map Prod.fst) hd k).mpr ⟨u,hp.mem_iff.mp hu,hk⟩
+
+variable (actualOwners:Finset Own)(rawOwner:Own→Finset Seed)
+variable (header:ActualIntrinsicStaticLocalHeaderJan02 D0 S0 native actualOwners rawOwner)
+
+/-- Actual successful canonical local native header implies the
+original common physical exponent-prefix property, including the
+absent-region case. The only inputs are the exact actual decoder
+equation and its actual original complete native header. -/
+theorem actualIntrinsicStaticHeaderCommonCopyPrefixJan02(e:ES)(i:ℕ):
+    (.inr (.inr (.inr (e,i))):KS)∈(static.map Prod.fst).toFinset↔
+      i<actualIntrinsicStaticPhysicalMultiplicityJan02 D B R S P owner iso split
+        (actualIntrinsicLocalMultiplicityJan02 D0 S0 (native.map Prod.fst)) e:=
+  actualIntrinsicStaticPrefixTransportJan02 D B R S P owner iso split
+    (static.map Prod.fst).toFinset (native.map Prod.fst).toFinset
+    (actualIntrinsicLocalMultiplicityJan02 D0 S0 (native.map Prod.fst))
+    (actualIntrinsicStaticSortedKeyMembershipJan02 D0 S0 B R P owner iso split
+      rank static native hDecode)
+    (actualIntrinsicHeaderPhysicalCopyPrefixJan02 D0 S0 native actualOwners rawOwner header) e i
+
+end
+end Step17Source.Occupied.Marked
