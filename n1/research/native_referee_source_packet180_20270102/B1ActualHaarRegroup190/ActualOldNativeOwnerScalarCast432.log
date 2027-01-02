@@ -1,0 +1,25 @@
+b1-resume/ActualOldNativeOwnerScalarCast432.lean:9:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+b1-resume/ActualOldNativeOwnerScalarCast432.lean:15:27: warning: This simp argument is unused:
+  Complex.ofReal_exp
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵e̵x̵p̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeOwnerScalarCast432.lean:15:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+b1-resume/ActualOldNativeOwnerScalarCast432.lean:15:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+b1-resume/ActualOldNativeOwnerScalarCast432.lean:15:51: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeFrozenConstInvProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeOwnerPartitionCast432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

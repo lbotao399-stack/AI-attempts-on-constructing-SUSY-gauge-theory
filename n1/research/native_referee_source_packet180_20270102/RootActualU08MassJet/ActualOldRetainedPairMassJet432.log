@@ -1,0 +1,7 @@
+'B7ActualOldOriginalObsGauge.oldWord_affine_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRawRetainedPairMassReal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRawRetainedPairMassDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+Actual same original marked joint Integrable from literal AtSupport/drawn reader envelope and actual integrated-carrier Integrable. No all-orbit RelayZ needed: actual ht exactly the original integrated physical carrier, and the CLM reader bound from the same original Mark. Strict Lean 4.32 trust0 EXIT0 standard3. No fitted or normalized comparison claimed by this root alone.

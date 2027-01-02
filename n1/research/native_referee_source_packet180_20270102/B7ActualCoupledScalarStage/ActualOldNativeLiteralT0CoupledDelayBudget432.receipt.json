@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularOriginalLogBudget432": "3ddc16a4c973d9386eb73c9a60299ad4824477577d0764a5d755efaedc576067",
+    "ActualOldNativeLiteralT0RectAdmission432": "f646cae8035c8bbd6fea58937089026d58411b88716371aa1592ccd18e6fcc86",
+    "ActualOldNativeOriginalWeakScalarAdmissions432": "101681623a0a5a213b85e5423b0fe9dfd8ed8546e2be462cbf3a451175fbc6f0",
+    "ActualOldNativeOwnerStageCountBudget432": "01e2cebe6090f14a1f212e2fef2c48bc92f968c835747c7e62d2f44385538645"
+  },
+  "exit": 0,
+  "logSHA256": "039632949c591fec497d4b630bdef86f51ed53c9e6e401e34cb9c95539ff3dcb",
+  "module": "ActualOldNativeLiteralT0CoupledDelayBudget432",
+  "objectSHA256": "8d22863ccdb2a5d8399ecf519df851972b8e13cb84d415153c8c772a7fbe3291",
+  "sourceSHA256": "60643fc94abbdd07f734c01aa61a65847a5e256196c015a0776b9ecbfefcc105",
+  "wallSeconds": 23.440863715004525
+}

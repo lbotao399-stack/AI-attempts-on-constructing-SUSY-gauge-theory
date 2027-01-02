@@ -1,0 +1,16 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeC3ScheduledPositive432": "9dd6a62d2e694bee6466656d83c459e825ebfffe367e164dd4354cac5294f228",
+    "ActualOldNativeLiteralT0StageSupportBudget432": "c450d24f47bc4dd136259aea4373ebace373ca4d0b567a86ec6f804962b8ac6d",
+    "ActualOldNativeOwnerLiteralT0AnnularFineTaylor432": "f552e206f14872de0d92f7d44a8b14a7f6c5091d713b2efa0227e7fa850254b3",
+    "ActualOldNativeOwnerLiteralT0AnnularNoiseTaylor432": "fd4586551cbe7f644968732ac3d4753e3f5d360619a24824e3f1c4c7235e1e31",
+    "ActualOldUniformEllCoverRetry432": "a7348799d3ca33b8e08b9510bcd192dbae38929e079191a34a3c9d86461147fb",
+    "ActualOldUniformRowChoiceProducer432": "e2020c25a7a5e32e150059d0b7a0446110daa37e4fe5931451f9827fd93f5320"
+  },
+  "exit": 0,
+  "logSHA256": "01f6cba93165a7741d374067521e09058e9eae5d2a864f4956cbc9211c31dd84",
+  "module": "ActualOldNativeOwnerLiteralT0AnnularJointTaylorPrices432",
+  "objectSHA256": "9ec9afbb910dbe56c6e21603b152e6591abbbf5646442d614cae82ad5667304e",
+  "sourceSHA256": "9702fadfd89c6a5eec35cbfe33575b806b313ca371ba3c3115a915b828341c8f",
+  "wallSeconds": 529.5844024999969
+}

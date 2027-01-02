@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeScheduledFiveContourRates432": "05b13b74a9efefdb817becf3147944f380a88e3820be7b2f0429ef03149bcc2b"
+  },
+  "exit": 0,
+  "logSHA256": "c7d0ce86f4cee4c11449e9c5dd652bbe87935e033379a8fff9dc79e57679f047",
+  "module": "ActualOldNativeScheduledBeforeLScalarPrices432",
+  "objectSHA256": "1ebd8ce421a20a6a63e7387fc5e04bb83121ab289e7c5d8ccd0b4c59580b3bae",
+  "planSHA256": "656fd313490a27a3945d09b9093f7ec51de60e9b88088831dedf041b97fc6b42",
+  "sourceSHA256": "cf3c2026e8edb3e74ea525795a21e8a0e090dad4f1db30749480d89d2f3d2157",
+  "wallSeconds": 201.33490010999958
+}

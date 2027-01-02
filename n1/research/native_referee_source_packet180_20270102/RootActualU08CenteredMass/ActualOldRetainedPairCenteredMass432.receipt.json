@@ -1,0 +1,31 @@
+{
+  "module": "ActualOldRetainedPairCenteredMass432",
+  "sourceSHA256": "19e8c84ff7499ce122591e3d1d39bf1f04f8050d119626628e60883e08a54171",
+  "logSHA256": "fc1ab15c27b5171e5be24ff51ff8d6ab6f502ca6da329a460a0e8d9a7d38927f",
+  "objectSHA256": "0859b53e5916ad2bd2923e6f86fe78f694a406af1010047d18638082e9041628",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedPairMassJet432.olean",
+      "sha256": "6b464b26e916a4655fc144e86cbd3a330e3664538622ce47f28cb03aba2df48c"
+    },
+    {
+      "name": "B7ActualOldOriginalAPTwoWordWick432.olean",
+      "sha256": "4e64d2d61b682ce57dbb1d77c1aa90e80f9f71cb1675e6fc7299abba9764e7a9"
+    },
+    {
+      "name": "B7ActualOldOriginalAPLocalWick432.olean",
+      "sha256": "a274afa7938f52ead0f63f6294f0b1b2de95cf5954bdc91b0b7d782c810c7aaf"
+    },
+    {
+      "name": "ActualOldRetainedPairCenteredMass432.lean",
+      "sha256": "19e8c84ff7499ce122591e3d1d39bf1f04f8050d119626628e60883e08a54171"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Original one-grid finite retained ordered source, no analytic bound or score"
+}

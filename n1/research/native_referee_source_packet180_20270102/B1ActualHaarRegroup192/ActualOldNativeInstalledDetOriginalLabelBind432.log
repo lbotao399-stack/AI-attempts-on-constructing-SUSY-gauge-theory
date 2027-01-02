@@ -1,0 +1,21 @@
+b1-resume/ActualOldNativeInstalledDetOriginalLabelBind432.lean:49:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeInstalledDetOriginalLabelBind432`:
+  [Fintype Seed]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Seed] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeInstalledDetDiagonalBind432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeInstalledDetOriginalLabelBind432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeInstalledDetOriginalLocalProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeInstalledDetLocalPairRealBind432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeInstalledDetLocalSumRealBind432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
