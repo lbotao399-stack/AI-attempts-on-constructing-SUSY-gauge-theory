@@ -1,6 +1,7 @@
 import ActualIntrinsicReferenceResolvedWickJan02
 import ActualExplicitSelectedScalarRootRebindJan02
 import B7ActualOldNativeCoarseSelectedPost432
+import ActualExplicitIntrinsicRegionalScalarKeyJan02
 
 /-! Actual D and base scalar finite root transports between one
 fixed pre-sector reference and reconstructed sample chart.
@@ -88,6 +89,22 @@ def actualIntrinsicNativePostShapeJan02:
       (actualOldNativeCoarseHeldPath432 M cut B).shape:=
   fun i j=>u (actualOldNativeAuthorCoarseSlot432 M cut i) (actualOldNativeAuthorCoarseSlot432 M cut j)
 end Native
+
+section IntrinsicScalar
+open Step17Source.Occupied.IntrinsicRegionalScalarKeyJan02
+variable {Seed Z:Type}[Fintype Seed][DecidableEq Seed]
+variable (Base0 Base1 Reg0 Reg1:PathMatrix Z Z)
+variable (base:ActualIntrinsicFiniteShapeIsoJan02 Base0 Base1)
+variable (reg:ActualIntrinsicFiniteShapeIsoJan02 Reg0 Reg1)
+/-- The genuine pre-sector regional syntax owner key is retained.
+No comparison of current physical region ranks or zeros. -/
+def actualIntrinsicReferenceScalarShapeJan02:
+    ActualIntrinsicFiniteShapeIsoJan02
+      (intrinsicScalarShape (Seed:=Seed) Base0 Reg0)
+      (intrinsicScalarShape (Seed:=Seed) Base1 Reg1):=
+  fun i j=>Equiv.sumCongr (base i j)
+    (Equiv.prodCongr (Equiv.refl _) (reg i j))
+end IntrinsicScalar
 
 end
 end Step17Source.Occupied.Marked

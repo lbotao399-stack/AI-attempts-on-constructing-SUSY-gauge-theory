@@ -1,6 +1,7 @@
 import ActualIntrinsicReferenceMeasuredKeepJan02
 import ActualIntrinsicReferenceResolvedWickJan02
 import ActualIntrinsicReferenceResolvedPostJan02
+import ActualExplicitOutputRawUnitSclJan02
 
 /-! Direct canonical sampled structural master: derive actual
 assigned pad, original raw/repair/column/held registries and
@@ -88,6 +89,40 @@ def actualIntrinsicCanonicalSampleResolvedWickShapeJan02:
     ActualIntrinsicResolvedWickShapeJan02 WR WA:=
   actualIntrinsicResolvedWickShapeFromReferenceJan02 u.wick eR eA K
     C.spinStep.L C.cutF C.cutC
+
+section Post
+open Step17Source.Occupied.ExplicitSelectedScalarRootRebindJan02
+open Paper.ActualAuthorGeneratedExteriorRead432
+variable (meshes:ActualFlagshipBareRectangleMeshFamily432 Sref.template.common.gaugeStep)
+variable (X3:ActualClassicalC3CoverKey432 M×ActualStationaryHChannel→Finset (Paper.Lattice M))
+variable (X4:ActualClassicalC4CoverKey432 M×ActualStationaryHChannel→Finset (Paper.Lattice M))
+variable (SclKeep:Finset (ActualOldOutputSclKey432 M))
+variable (wR wA:ActualOldOutputSclKey432 M→ℝ)
+variable (hR:∀k,0≤wR k)(hA:∀k,0≤wA k)
+
+/-- Scl actual path roots depend on fixed gauge cut and true
+classical prior+appended geometry, not the sampled forest.
+The physical scalar values and weights are not deferred to
+this identity, and may differ. -/
+def actualIntrinsicSampleSclRootShapeJan02:
+    ActualIntrinsicFiniteShapeIsoJan02
+      (actualExplicitOutputSclSelectedPathJan02 Sref meshes V v X3 X4 SclKeep wR hR)
+      (actualExplicitOutputSclSelectedPathJan02 S meshes V v X3 X4 SclKeep wA hA):=
+  fun i j=>Equiv.refl _
+
+variable (Rin:ActualStationaryScalarTensor N)
+variable (keepRi:Finset (ScalarRootKey N))(keepJi:Finset (UnitRootKey N))
+variable (σ:ℝ)(oldR oldA:Paper.GaugeField N)
+local notation "Iin" U=>explicitScalarParentBank
+  (explicitIBank Rin U keepRi keepJi C.cutF 1 C.a C.gaugeHs σ) C.spinStep C.cutF C.cutC
+
+/-- Same old R/J key, same diagonal root and prescribed
+physical parent. Own-field old/new copy does not alter the
+finite inherited scalar parent path type. -/
+def actualIntrinsicSampleIncomingScalarShapeJan02:
+    ActualIntrinsicFiniteShapeIsoJan02 (Iin oldR) (Iin oldA):=
+  fun _ _=>Equiv.refl _
+end Post
 
 end
 end Step17Source.Occupied.Marked
