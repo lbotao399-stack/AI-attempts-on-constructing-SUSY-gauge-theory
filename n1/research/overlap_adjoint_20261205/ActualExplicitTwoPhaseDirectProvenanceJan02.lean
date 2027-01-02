@@ -2557,7 +2557,8 @@ def actualExplicitMasterPostStencilRoleJan02(u:PostRole):Finset (NativeSite M.va
      positiveTests:=∅,negativeTests:=∅,priorityReads:=∅,repairReads:=∅,tagLawReads:=∅,
      windowReads:=((actualOldComponentCoordinates432 wMaster rr ∅).biUnion wMaster.patch).image
        (fun a=>a.1.1),frozenReads:=∅,
-     outputSupport:={actualExplicitMasterPostRootRoleJan02 u}}
+     outputSupport:={actualExplicitMasterPostRootRoleJan02 u}∪
+       (actualExplicitMasterPostExteriorSitesRoleJan02 u).image toNativeSite}
   ordinaryOutputCompleteSupport C.gaugeStep.L
     (actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L rs rr cr xiF xiC cF cC B)
 
@@ -2714,7 +2715,10 @@ def actualExplicitMasterPostQuerySupportRoleJan02(u:PostRole):Finset (NativeSite
     -- Register as site incidence only, not a new U or hard factor.
     ((actualExplicitMasterPostFullFineRoleJan02 u).biUnion fun e=>
       {nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1,
-       nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2)})
+       nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2)})∪
+    -- Both actual exterior D endpoints, even for a structurally
+    -- zero/pathless long label; this is site incidence only.
+    (actualExplicitMasterPostExteriorSitesRoleJan02 u).image toNativeSite
 
 def actualExplicitMasterPostQueryReadsRoleJan02(u:PostRole):List Read:=
   let q:=actualExplicitMasterPostQuerySupportRoleJan02 u
@@ -13331,6 +13335,21 @@ theorem actualExplicitMasterPostQueryProjectedJan02(anchor:Key)(σ:Signature)
     ((GlobalTable p).keyCoarse k) C.gaugeStep.L (fromNativeSite x)
     (actualExplicitMasterPostQueryReadInCompleteJan02 p k hp hNames x hx)
   simpa using h
+
+/-- Both actual original D exterior endpoints are in the full
+projected key support, independently of the selected coefficient
+and independently of the short/long test. This is needed for
+unique output basis allocation in signed global reassembly. -/
+theorem actualExplicitMasterPostExteriorProjectedJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (hNames:Function.Injective regionNames)(k:Key)(x:Site M.val)
+    (hx:x∈actualExplicitMasterPostExteriorSitesJan02 k):
+    toNativeSite x∈projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+      (actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF
+        (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).table.decorated k):=by
+  apply actualExplicitMasterPostQueryProjectedJan02 anchor σ ls hNames k
+  unfold actualExplicitMasterPostQuerySupportJan02 actualExplicitMasterPostQuerySupportRoleJan02
+  exact Finset.mem_union_right _ (Finset.mem_image_of_mem _ hx)
 
 /-- The original complete remote failure carries a real
 mandatory owner in precisely this selected local component.

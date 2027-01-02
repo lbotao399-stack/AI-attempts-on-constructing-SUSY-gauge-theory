@@ -31,3 +31,20 @@ This includes all zero cases because the coefficient calculation uses the unique
 On the actual selected union of color-saturated Used sets, the original held covariance is block diagonal by the true window support separation. The exact same complex normalized principal marginal factors over these disjoint coordinate blocks; the remaining active coordinates are first integrated by the original principal marginal identity, not divided by another scalar. The existing actual branch local product integral then applies to this pointwise signed product, assuming the true integrability receipts. At fixed genuine outer sample this gives epsilon_I epsilon_U times the product of the local resolved normalized integrals. The outer reference law remains shared and is not factorized without the original genuine local restriction law.
 
 This source proof relies on the actual admitted-branch structural replay, the already constructed genuine previous q local-read induction, original combined marked parity, and actual one-Gaussian integrability. It is not a proof of the all-Config local population, the weighted rooted estimate or the fitted chronological induction; no gate credit or main merge is claimed.
+
+### Explicit exterior endpoint incidence repair
+
+The fresh master now adds both actual D output endpoint sites to the post
+structural stencil and query support **independently** of the length test,
+including the long/pathless structural case. The original selected D
+path read need not itself contain both sites, especially a zero-length
+identity path. This site-only registration is before the genuine
+component graph and changes no numerical hard/profile factors, no
+physical coefficient, no additional Gaussian coordinate. For regular
+long labels the true output-good stencil now includes both endpoints;
+for short labels the same genuine rectangle test applies. The exact
+actual `actualExplicitMasterPostExteriorProjectedJan02` theorem derives
+the endpoint projection through the existing complete read and decorated
+graph path. Thus exterior support of a selected D word is owned by its
+original component without a numerical nonzero filter. This is a fresh
+source repair before fitting, not a claim of unchanged earlier fitted law.
