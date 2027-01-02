@@ -25545,3 +25545,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [BareBound](n1/research/overlap_adjoint_20261205/SelectedSector/BareBound/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/257760914e9a5d25f0ddfcf4a17991a9b6ed7c0e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c54e7ddff4be778793f27197db0063d3041df297). Bound the actual Majorana matrix on all link arrays and integrated bounded marked requests in both orders. The strictly positive U02 partition and normalized retained marginal give the full interacting vacuum split. The factorial price is volume dependent. Next attach the original conditional frame and bond law and normalized gauge noise.
 
 Staged trust-zero replay covered 1,732 modules, 14,736 constants and 6,809 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Global frame growth and measurable original predictor tags
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/NativeTags/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[NativeTags](n1/research/overlap_adjoint_20261205/SelectedSector/NativeTags/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/75a8ba4307c1e26dda7de57dbbca22bdb892ee7c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a1b083359315a86548ce5be002c01087adbc25fa). Proved a global growth estimate with explicit coefficient, rooted uniqueness and stability. Applied it to Borel dependence of the shared raw predictor and likelihoods under finite path and numerical conditions. Next integrate the Wilson noise and those same tags with the finite source law.
+
+Staged trust-zero replay covered 1,776 modules, 15,153 constants and 6,932 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
