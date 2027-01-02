@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualWickPathPayload851.lean",
+  "tracked_source_git_blob": "45848724e3ff39c2d16803d7be8c1942649232a1",
+  "scope": "Exact tracked original Wick path payload signed term and full bound. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "fb5f077b7b98cdba0b4ba35862823756d468ee299ddb6de3decfbd89f4a33b10",
+  "log_sha256": "88fe073de6db460a19d5eb12037860040f0a25ff0e16e7bbbc323d58a4b38894",
+  "axiom_reports": 3,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
