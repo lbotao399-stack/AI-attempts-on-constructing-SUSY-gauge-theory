@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinarySpinGraphAliasSeam432": "13d8aab7121b2fc2e5889a9643c2f756b0c4b922adbefc97c3539b104adf2e4a",
+    "ActualOldOrdinaryVariableBandGraphParameters432": "7a793ef415503939c0dd3dadf3b1f2bc601480b802c7a27e69517eabf782bc59"
+  },
+  "exit": 0,
+  "logSHA256": "1ce42c70750c77748f9be10fc840a3936aba35796e138bc5cef34411bd5908a7",
+  "module": "ActualOldOrdinaryProjectionSeamPuncture432",
+  "objectSHA256": "2c824012e25cde00e34071915cd85e84f145bdd3a6d1c69268d174e105fee545",
+  "planSHA256": "343fc6059488728a4ad2804d69c40ebd60f8835189799cb975f1c486fee4081b",
+  "sourceSHA256": "f1f6c2c19eb4192bc2c25054da0bc39223b6f6f04c4f832c38779b8e6dd9c113",
+  "wallSeconds": 161.08392456300498
+}

@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryVariableSpinPrincipalSplit432": "496806f8dc19a090746ff93c7221811115c2129e48804504849077ef259881aa",
+    "ActualOldOrdinaryWilsonComplexConeKernel432": "ea85dfb08682a47d313dd7786d45cb693cb9a3762c3fa10e7ff88d5f36ad81a5"
+  },
+  "exit": 0,
+  "logSHA256": "4485aead3572e60191fdf57590f3cb964f53f3c74e1bf4169d5a77d46f5a8204",
+  "module": "ActualOldOrdinaryPrincipalDComplexConeNonzero432",
+  "objectSHA256": "9a6c9ffec9c9f740d729f02bb0ea923a8d5c49400d0e27fd4993b74cc9be757e",
+  "planSHA256": "343fc6059488728a4ad2804d69c40ebd60f8835189799cb975f1c486fee4081b",
+  "sourceSHA256": "986d17bab1b0bb21119d717e7f8f4ed494b5256acda8bbe0cb770229b355366a",
+  "wallSeconds": 60.75331680299132
+}

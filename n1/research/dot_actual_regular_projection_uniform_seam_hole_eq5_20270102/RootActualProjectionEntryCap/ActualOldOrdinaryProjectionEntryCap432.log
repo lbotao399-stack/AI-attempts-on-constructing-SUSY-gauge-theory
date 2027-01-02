@@ -1,0 +1,15 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-u13-next-v13/ActualOldOrdinaryProjectionEntryCap432.lean:64:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryGammaEntryCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryGammaFiveEntryCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryOneEntryCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperProjectionEntryCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
