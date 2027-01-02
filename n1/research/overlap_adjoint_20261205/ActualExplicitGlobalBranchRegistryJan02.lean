@@ -160,6 +160,20 @@ def actualExplicitGlobalBranchDecoratedBaseJan02(k:Key)(rs:List Read):
   | .inl o=>{H with outputSupport:=H.outputSupport∪actualOldGlobalFullOwnerHull432 sites r o}
   | _=>H
 
+/-- The actual complete registered prior/query support is
+preserved by every physical repair/read decorator and the
+original mandatory owner halo addition. This is set support,
+not a second numerical factor. -/
+theorem actualExplicitGlobalPriorSupportInBaseJan02(k:Key)(rs:List Read):
+    priorSupport k⊆(actualExplicitGlobalBranchDecoratedBaseJan02 D SLog mult sites r Kset O
+      L cutN read0 mandatoryPacket optionalPacket priorPacket priorSupport w
+      globalRaw globalCoarse RF RC forest xiF xiC cF cC k rs).outputSupport:=by
+  classical
+  intro x hx
+  unfold actualExplicitGlobalBranchDecoratedBaseJan02 actualRHSDecorateOwnerWithMargin
+    actualOldRHSDecorateOwnerRead432 actualOldOrdinaryDecorateOwnerRead432
+  rcases h:k.val with o|⟨j|⟨p|v⟩⟩ <;> simp [h,hx]
+
 local notation "Table"=>ActualOldLaterRegisteredBranchTable432 (N:=N)(M:=M) DP SP mult Bset Kset O
 
 /-- Exact original whole-site tensor term, label and geometric

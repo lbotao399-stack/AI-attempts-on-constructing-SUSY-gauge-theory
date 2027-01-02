@@ -3906,7 +3906,13 @@ local notation "MasterPriorWithOrbit" l I cs j a b d bs choices=>fun k:Key=>
         (OrbitFullRaw l I cs j a b d bs e))
   | _=>P
 local notation "MasterPriorWithOrbitSupport" l I cs j a b d bs=>fun k:Key=>
-  let B:=MasterPriorSupport l I cs j a b d bs k∪MasterPriorMaskSupport l I cs j a b d bs k
+  let ords:=actualExplicitMasterRegionOrdinalsAtJan02 j k
+  let labels:=actualExplicitMasterOwnedAbsoluteLabelsJan02 j a b d bs k
+  let Q:=actualExplicitMasterAssignmentOperandSeedsJan02 k ords labels∪
+    actualExplicitMasterRegionOperandSeedsJan02 k ords∪
+    actualExplicitMasterRegionOwnerBoundaryAtJan02 seedIso regionNameIso ords
+  let B:=MasterPriorSupport l I cs j a b d bs k∪MasterPriorMaskSupport l I cs j a b d bs k∪
+    actualRegionQuerySupportJan02 Xseed C.gaugeStep.L Q
   match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
   | some (.inl e)=>B∪explicitWholeSiteCompleteRemoteSupportJan02 (fun e:E=>mult (.inl e))
       C.gaugeStep.L r Tree (globalRemote l I cs j a b d bs) (OrbitFullRaw l I cs j a b d bs) e
@@ -5698,6 +5704,102 @@ def actualExplicitMasterIdentityMandatoryFootprintJan02(o:Owner):Finset (NativeS
       actualIntrinsicRegionBoundaryFootprintJan02 Xseed C.gaugeStep.L r
         (actualIntrinsicRawOwnerJan02 seedIso o)
     else ∅)
+
+/-- Actual original mandatory B owner joins a genuine
+component whenever its registered projected support meets
+that component. This uses only original physical graph
+connectivity, even for the identity comparison word and zero
+exterior coefficients. -/
+theorem actualExplicitMasterOwnerHitJoinJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)(o:{o:Owner//o∈Bset})(x:NativeSite M.val)
+    (hx:x∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).support)
+    (ho:x∈projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+      (actualOldOrdinaryProjectedGraphAdapter432 C.cutF ((GlobalTable p).table.decorated
+        (actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o)))):
+    actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o∈
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members:=by
+  classical
+  let σ:=actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor
+  let bkey:=actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o
+  obtain ⟨k,hk,hxk⟩:=Finset.mem_biUnion.mp hx
+  have hjoin: (actualProjectedDecoratedComponents N M C.gaugeStep.L C.cutF
+      (fun k=>actualOldOrdinaryProjectedGraphAdapter432 C.cutF ((GlobalTable p).table.decorated k))).Reachable k bkey:=
+    actualProjectedSharedRead_join N M C.gaugeStep.L C.cutF _ k bkey x hxk ho
+  exact (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
+    (((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hk).trans hjoin)
+
+/-- Every actual selected raw-seed incident site already
+belongs to its mandatory B H500 hull. Consequently an actual
+joining query witness in the component support forces that
+same original owner key, without any source numeric test. -/
+theorem actualExplicitMasterSelectedSeedSiteJoinJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)(hr:0≤r)(s:Seed)(x:NativeSite M.val)
+    (hx0:x∈sites s)
+    (hx:x∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).support):
+    actualOldGlobalFullOwnerGasKey432 sites r mult Kset O
+      ⟨originalFullSeedOwner851 sites r s,Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩∈
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members:=by
+  classical
+  let o:{o:Owner//o∈Bset}:=⟨originalFullSeedOwner851 sites r s,
+    Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩
+  let bkey:=actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o
+  have hhalo:x∈originalFullSeedHalo851 sites r s:=by
+    unfold originalFullSeedHalo851
+    exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,x,hx0,by rw [dist_self]; positivity⟩
+  have hh:x∈actualOldGlobalFullOwnerHull432 sites r o.val:=
+    (actualOldGlobalFullOwnerHull_mem432 sites r o.val x).mpr ⟨s,rfl,hhalo⟩
+  have ho:x∈((GlobalTable p).table.decorated bkey).outputSupport:=
+    (GlobalTable p).ownerHullRead ha bkey o.val rfl hh
+  apply actualExplicitMasterOwnerHitJoinJan02 p anchor ha o x hx
+  rw [actualOldOrdinaryProjectedGraphAdapter_support432]
+  exact Finset.mem_union_right _ ho
+
+/-- A true selected seed in a raw owner boundary query is
+already in that exact original H500 owner. The boundary is
+the one genuine potential adjacency layer, including
+negative bits; this proof does not enumerate independently
+positive outside raw memberships. -/
+theorem actualExplicitMasterRawOwnerBoundarySelectedJan02(o:Owner)(s:Seed)
+    (hSites:∀t:Seed,sites t=seedSitesActual (seedIso t))
+    (hs:(seedIso s).val∈XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualOwnerBoundaryQueryJan02
+      (XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id) r)
+      (actualIntrinsicRawOwnerJan02 seedIso o)):
+    originalFullSeedOwner851 sites r s=o:=by
+  classical
+  unfold XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualOwnerBoundaryQueryJan02 at hs
+  rcases Finset.mem_union.mp hs with hm|ha
+  · unfold actualIntrinsicRawOwnerJan02 at hm
+    obtain ⟨t,ht,he⟩:=Finset.mem_image.mp hm
+    have hts:t=s:=seedIso.injective (Subtype.ext he)
+    exact hts ▸ (Finset.mem_filter.mp ht).2
+  · obtain ⟨a,ha,hAdj⟩:=(Finset.mem_filter.mp ha).2
+    unfold actualIntrinsicRawOwnerJan02 at ha
+    obtain ⟨t,ht,he⟩:=Finset.mem_image.mp ha
+    subst a
+    have heq:originalFullSeedOwner851 sites r t=o:=(Finset.mem_filter.mp ht).2
+    have hGraph:(XuGap.mixedPackingGraph944 (originalFullSeedHalo851 sites r)).Adj t s:=by
+      refine ⟨?_,?_⟩
+      · intro h
+        exact hAdj.1 (congrArg (fun u=>(seedIso u).val) h)
+      · have hT:originalFullSeedHalo851 sites r t=
+            originalFullSeedHalo851 (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id)
+              r (seedIso t).val:=by
+          simp [originalFullSeedHalo851,hSites t,actualCorrectedPossibleSeedSitesJan02,generatedSeedSites]
+        have hS:originalFullSeedHalo851 sites r s=
+            originalFullSeedHalo851 (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id)
+              r (seedIso s).val:=by
+          simp [originalFullSeedHalo851,hSites s,actualCorrectedPossibleSeedSitesJan02,generatedSeedSites]
+        rw [hT,hS]
+        exact hAdj.2
+    have hOwner:originalFullSeedOwner851 sites r t=originalFullSeedOwner851 sites r s:=
+      SimpleGraph.ConnectedComponent.eq.mpr hGraph.reachable
+    exact hOwner.symm.trans heq
 
 /-- Exact original H500 owner hull erases only the selected-subtype
 proof; all true incident sites remain in the raw-key seed geometry. -/
@@ -10303,6 +10405,168 @@ theorem actualExplicitMasterTraceCompleteReadEqJan02(p:GB)(k:Key)
     actualExplicitMasterTraceInputSitesOfValidJan02 p hv k,
     actualExplicitMasterTraceOwnedReadsOfValidJan02 p hv k]
   simp only [List.append_assoc]
+
+/-- A literal completed coarse-site query in one original
+member key is in that actual component support. This direct
+source lemma is valid for seed tests which are metadata only;
+it neither adds a numeric held field nor tests a coefficient. -/
+theorem actualExplicitMasterCoarseQueryInComponentJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)(k:Key)
+    (hk:k∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members)
+    (x:NativeSite M.val)(hx:(.coarseSite (fromNativeSite x):Read)∈(GlobalTable p).keyRead k):
+    x∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).support:=by
+  classical
+  have hr:=actualOldOrdinaryDecorateOwnerCoarseSite432 ((GlobalTable p).keyBase k)
+    ((GlobalTable p).keyRead k) ((GlobalTable p).keyRaw k) ((GlobalTable p).keyCoarse k)
+    C.gaugeStep.L (fromNativeSite x) hx
+  have hp:x∈projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+      (actualOldOrdinaryProjectedGraphAdapter432 C.cutF ((GlobalTable p).table.decorated k)):=by
+    rw [actualOldOrdinaryProjectedGraphAdapter_support432,(GlobalTable p).decoratedExact ha k]
+    simpa using hr
+  exact Finset.mem_biUnion.mpr ⟨k,hk,hp⟩
+
+/-- The original complete potential-row own-window mask query
+has each queried seed incident site registered as a final
+coarse-site token. Therefore each true selected seed found
+by that literal query carries its actual mandatory B owner
+IN this component. No outside witness or numerical prune. -/
+theorem actualExplicitMasterWindowSeedJoinJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hNames:Function.Injective regionNames)(hr:0≤r)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (k:Key)(hk:k∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members)
+    (s:Seed)(hs:(seedIso s).val∈actualEmittedWindowMaskSeedsJan02 T cut wMaster Xseed r
+      ((SkeletonOf p).keyRaw k) ((SkeletonOf p).keyZ k))
+    (x:NativeSite M.val)(hx0:x∈sites s):
+    actualOldGlobalFullOwnerGasKey432 sites r mult Kset O
+      ⟨originalFullSeedOwner851 sites r s,Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩∈
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members:=by
+  classical
+  have hx1:x∈actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id (seedIso s).val:=by
+    simpa [hSites s,actualCorrectedPossibleSeedSitesJan02,generatedSeedSites] using hx0
+  have hm0:x∈MaskOf p k:=by
+    unfold actualExplicitMasterKeyWindowMaskSupportJan02 actualEmittedWindowMaskSupportJan02
+    exact Finset.mem_union_left _ (Finset.mem_union_right _
+      (Finset.mem_biUnion.mpr ⟨_,hs,hx1⟩))
+  have hread:(.coarseSite (fromNativeSite x):Read)∈(GlobalTable p).keyRead k:=by
+    rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames]
+    unfold actualExplicitMasterTraceCompleteReadJan02
+    simp only [List.mem_append,List.mem_map,Finset.mem_toList]
+    aesop
+  exact actualExplicitMasterSelectedSeedSiteJoinJan02 p anchor ha hr s x hx0
+    (actualExplicitMasterCoarseQueryInComponentJan02 p anchor ha k hk x hread)
+
+/-- Actual prior E/K complete mask queries have every original
+possible typed seed's incident sites in the registered prior
+support. This support is preserved by original current/RHS
+decorators before the final graph, so actual positive
+membership joins its exact mandatory B owner. -/
+theorem actualExplicitMasterPriorMaskSeedJoinJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hr:0≤r)(hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (k:Key)(hk:k∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members)
+    (s:Seed)(hs:(seedIso s).val∈actualIntrinsicPriorQuerySeedLabelsJan02 C.gaugeStep Xseed
+      (actualExplicitGlobalOwnerTraceJan02 p k).maskQuery.1)
+    (x:NativeSite M.val)(hx0:x∈sites s):
+    actualOldGlobalFullOwnerGasKey432 sites r mult Kset O
+      ⟨originalFullSeedOwner851 sites r s,Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩∈
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members:=by
+  classical
+  let Q:= (actualExplicitGlobalOwnerTraceJan02 p k).maskQuery
+  have hx1:x∈actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id (seedIso s).val:=by
+    simpa [hSites s,actualCorrectedPossibleSeedSitesJan02,generatedSeedSites] using hx0
+  have hxQ:x∈actualIntrinsicPriorQuerySupportJan02 C.gaugeStep Xseed Q.1 Q.2:=
+    actualIntrinsicPriorQuerySeedSitesIncludedJan02 C.gaugeStep Xseed Q.1 Q.2
+      (seedIso s).val hs hx1
+  have hxQ':x∈MasterPriorMaskSupport p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k:=by
+    exact hxQ
+  have hbase:x∈((GlobalTable p).keyBase k).outputSupport:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
+    rw [dif_pos hv]
+    apply actualExplicitGlobalPriorSupportInBaseJan02
+    apply Finset.mem_union_left
+    rcases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k
+      with _|⟨e|⟨q|q⟩⟩ <;> simp [h,hxQ']
+  have hproj:x∈projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+      (actualOldOrdinaryProjectedGraphAdapter432 C.cutF ((GlobalTable p).table.decorated k)):=by
+    rw [actualOldOrdinaryProjectedGraphAdapter_support432,(GlobalTable p).decoratedExact ha k]
+    exact Finset.mem_union_right _ (Finset.mem_union_left _ hbase)
+  have hcomp:x∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).support:=
+    Finset.mem_biUnion.mpr ⟨k,hk,hproj⟩
+  exact actualExplicitMasterSelectedSeedSiteJoinJan02 p anchor ha hr s x hx0 hcomp
+
+/-- Actual current C reverse typed query and actual D/SL
+pregraph reverse typed query register every incident seed
+site before the original completed component graph. Positive
+membership therefore joins the actual mandatory owner. -/
+theorem actualExplicitMasterCurrentPostSeedJoinJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hNames:Function.Injective regionNames)(hr:0≤r)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (k:Key)(hk:k∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members)
+    (s:Seed)
+    (hs:(seedIso s).val∈(match k.val with
+      | .inr (.inr (.inl q))=>match CkeyOfOptional q with
+        | none=>∅
+        | some p=>actualExplicitMasterCReverseLabelsJan02 p
+      | _=>∅)∨
+      (seedIso s).val∈actualCReverseSeedLabels Xseed C.gaugeStep.L id
+        (actualExplicitMasterPostSeedQueryRoleJan02 (postKey k)∪
+          actualExplicitMasterPostClassificationQueryRoleJan02 (postKey k)∪
+          actualExplicitMasterPostLongGoodQueryRoleJan02 (postKey k)))
+    (x:NativeSite M.val)(hx0:x∈sites s):
+    actualOldGlobalFullOwnerGasKey432 sites r mult Kset O
+      ⟨originalFullSeedOwner851 sites r s,Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩∈
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members:=by
+  classical
+  have hx1:x∈actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id (seedIso s).val:=by
+    simpa [hSites s,actualCorrectedPossibleSeedSitesJan02,generatedSeedSites] using hx0
+  have hread:(.coarseSite (fromNativeSite x):Read)∈(GlobalTable p).keyRead k:=by
+    rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames]
+    unfold actualExplicitMasterTraceCompleteReadJan02
+    rcases hs with hsC|hsPost
+    · have hc:x∈actualExplicitMasterCQuerySupportJan02 k:=by
+        unfold actualExplicitMasterCQuerySupportJan02
+        rcases h:k.val with o|⟨q|⟨q|v⟩⟩ <;> simp [h] at hsC ⊢
+        cases he:CkeyOfOptional q with
+        | none=>simp [he] at hsC
+        | some c=>
+          simp [he] at hsC ⊢
+          exact Finset.mem_union_left _ (Finset.mem_union_right _
+            (Finset.mem_biUnion.mpr ⟨_,hsC,hx1⟩))
+      have hC:(.coarseSite (fromNativeSite x):Read)∈actualExplicitMasterCQueryReadsJan02 k:=by
+        exact List.mem_map.mpr ⟨x,Finset.mem_toList.mpr hc,rfl⟩
+      simp only [List.mem_append]
+      aesop
+    · have hp:x∈actualExplicitMasterPostQuerySupportJan02 k:=by
+        unfold actualExplicitMasterPostQuerySupportJan02 actualExplicitMasterPostQuerySupportRoleJan02
+        exact Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_union_left _
+          (Finset.mem_union_left _ (Finset.mem_union_right _
+            (Finset.mem_biUnion.mpr ⟨_,hsPost,hx1⟩)))))
+      have hpRead:(.coarseSite (fromNativeSite x):Read)∈actualExplicitMasterPostQueryReadsJan02 k:=by
+        unfold actualExplicitMasterPostQueryReadsJan02 actualExplicitMasterPostQueryReadsRoleJan02
+        exact List.mem_append_left _ (List.mem_map.mpr ⟨x,Finset.mem_toList.mpr hp,rfl⟩)
+      simp only [List.mem_append]
+      aesop
+  exact actualExplicitMasterSelectedSeedSiteJoinJan02 p anchor ha hr s x hx0
+    (actualExplicitMasterCoarseQueryInComponentJan02 p anchor ha k hk x hread)
 
 /-- Actual numerical guard/rare/explicit-coordinate packet is
 a literal function of its original local guard trace. The coarse
