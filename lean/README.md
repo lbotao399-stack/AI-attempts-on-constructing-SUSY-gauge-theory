@@ -48,6 +48,21 @@ existing XuGap build. Use the [XuGap verifier](../n1/research/mass_gap_formal_20
 for a fresh proof replay. The [4.32 port](../formal/README.md) has its own
 upstream assembly and a separate compiler receipt.
 
+For a fresh build of both source directories in one temporary directory,
+install the pinned Mathlib packages, then run
+
+```sh
+python3 -I -B -W error lean/check_project.py
+```
+
+[The combined check](check_project.py) compiles the 21 foundations and
+reuses the two shared roots in the XuGap inventory. It checks each source
+pin, builds each remaining XuGap module and the umbrella with
+`--trust=0`, and imports every module together. The last check compares
+the original Xu proof inventory and scorecard. The existing local build
+is excluded from the search path. This command leaves the November port
+and its receipt unchanged.
+
 ## Reproduce the pilot
 
 For individual commands below, select the shared Elan toolchain in the shell.
