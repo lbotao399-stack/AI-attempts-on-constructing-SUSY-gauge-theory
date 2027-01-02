@@ -1,0 +1,36 @@
+ActualOldOrdinaryGramAliasL2Maps432.lean:17:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldOrdinaryGramAliasUpL2432`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldOrdinaryGramAliasL2Maps432.lean:25:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldOrdinaryGramAliasSliceL2432`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldOrdinaryGramAliasL2Maps432.lean:32:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldOrdinaryGramAliasDownL2432`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldOrdinaryGramAliasL2Maps432.lean:48:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldOrdinaryGramAliasDiagL2432`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramAliasUpL2432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramAliasSliceL2432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramAliasDownL2432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramAliasDiagL2432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

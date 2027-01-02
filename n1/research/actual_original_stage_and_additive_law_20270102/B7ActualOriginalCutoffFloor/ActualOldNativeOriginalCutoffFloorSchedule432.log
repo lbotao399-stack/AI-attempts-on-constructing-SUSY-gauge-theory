@@ -1,0 +1,10 @@
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-floor-schedule/ActualOldNativeOriginalCutoffFloorSchedule432.lean:1:0: warning: 
+'Mathlib.Data.Real.Archimedean' has been deprecated: please replace this import by
+
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+'Step17Source.Occupied.Marked.actualOldNativeOriginalCutoffFloor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeOriginalCutoffSchedule432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
