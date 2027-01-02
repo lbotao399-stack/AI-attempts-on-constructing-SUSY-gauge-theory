@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualHistoryCompactBoxCore432": "430650f4964a6eb5236a18d8062e1e8a85c63eda88443230e549d2f87e2d3343",
+    "Mathlib.Analysis.Complex.Schwarz": "af09c3ce07cefda2580b0502e15a6f79ef0a99f0776f385db17028f15c5f55eb"
+  },
+  "exit": 0,
+  "logSHA256": "3532f9b7e77251c95049acfb7f8825415c2ddf90702a68cfd483a2a3e26e9674",
+  "module": "ActualOldOrdinaryBandStripSchwarz432",
+  "objectSHA256": "f99e8c08bb7592c06767d00edb6f46602288b6635961fafd628b34f8bbd8c743",
+  "planSHA256": "bfeb24c0ecd20666c6238eb64d19dd895eddcb074bc9eb4176ea21625918afe8",
+  "sourceSHA256": "b0a747df189f7dc00b6ae587495abcd14bc2fa199fdb33994c7f254711ec32d7",
+  "wallSeconds": 358.2754568980017
+}

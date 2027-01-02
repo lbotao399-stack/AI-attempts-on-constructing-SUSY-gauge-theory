@@ -1,0 +1,16 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-u13-next-v5/ActualOldOrdinaryBandStripSchwarz432.lean:15:47: warning: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-u13-next-v5/ActualOldOrdinaryBandStripSchwarz432.lean:35:13: warning: Variable name `hB0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryBandStripBall432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryBandStripSchwarz432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
