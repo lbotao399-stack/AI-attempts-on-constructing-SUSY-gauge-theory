@@ -1,0 +1,16 @@
+{
+  "directImportObjects": {
+    "Mathlib.Data.Real.Archimedean": "f372c091e0682b4200c95dbcf3540a030473929bbd521cd490d5dc8c72eef420",
+    "Mathlib.Order.Filter.AtTopBot.Basic": "1629061653628a292b350c5b7f7b0b1f858ebedf97fc4c56df5996e463b2651e",
+    "Mathlib.Tactic.Linarith": "bbe0c9d1f3d5471ae115ccd10d9ef2f6dc5ec645bad49ee5a04830c178e42091",
+    "Mathlib.Tactic.Positivity": "2cc0157fed7329f829258ec4d02d8a507b75db2dbe35836992c0781ab860f91c",
+    "Mathlib.Tactic.Push": "ad72cf748a5e0f8f5ca80fa73a8404a96eea92fbdfd54179d1a6a68d44c7beaa",
+    "Mathlib.Tactic.Ring": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4"
+  },
+  "exit": 0,
+  "logSHA256": "3f17d915a84e23f6723ed2ff9a47fbcb423ccb6a34f5a9c0fac7bb7512c4d35c",
+  "module": "ActualOldNativeOriginalCutoffFloorSchedule432",
+  "objectSHA256": "61d0c887b6b40ed2882830bbe51cda58c2a4c68eba6a679fb060bfc0600f8a69",
+  "sourceSHA256": "77f2f183eafc1cd3544912eebb1f603edcf56068e67030519c5a50d09bebcd5d",
+  "wallSeconds": 11.677862744996673
+}

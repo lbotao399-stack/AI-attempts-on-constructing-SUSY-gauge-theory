@@ -1,0 +1,1 @@
+ACTUAL literal additive ordinary matrix CFC target heat integral equals the same raw doubled U Haar integral through exact actual measurable gauge equivalence, same target Wilson scalar (already literal, no extra exp), heat time/mass/charge and arbitrary physical U-dependent separated coefficient roster. Exact normalized ratio with same empty. Strict EXIT0 two std3.

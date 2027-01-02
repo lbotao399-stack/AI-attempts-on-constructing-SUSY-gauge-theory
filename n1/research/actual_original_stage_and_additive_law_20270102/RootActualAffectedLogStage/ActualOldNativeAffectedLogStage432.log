@@ -1,0 +1,11 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-affected-log-stage-v2/ActualOldNativeAffectedLogStage432.lean:10:59: warning: Variable name `hLfr` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-affected-log-stage-v2/ActualOldNativeAffectedLogStage432.lean:41:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeAffectedLogStage432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
