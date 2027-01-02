@@ -1,0 +1,1 @@
+Exact whole actual old reflected physical generator after literal inverse sigma basis equals i times true target IsMirror of same generator, with exact partner geometry and color support. Strict one std3. Before selected AP seam and whole degree chord.

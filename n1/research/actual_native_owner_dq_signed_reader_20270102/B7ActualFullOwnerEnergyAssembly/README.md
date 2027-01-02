@@ -1,0 +1,5 @@
+# Actual original owner energy from physical inner and annular row receipts
+
+Actual registered physical row types, original canonical selected parent and actual signed fine/noise/coarse/complement/affine anchors. The caller supplies the original moving Input bank and its stated local/annular physical row receipts. This uses the same original rawOwned and outerOwner masks, exact local reserve, weighted native annular inequality, literal one 1/384 channel sum, selected affine congruence and no-inner selector, then yields the genuine original selected energy product modulus bound. The intermediate hInner/hAnn are derived rather than supplied. The positive mean is retained. Actual physical hFE/hBE and scalar/admission population, ancillary frozen/determinant/tag/profile costs and normalized hierarchy remain separate; no score or complete owner claim.
+
+Exact source, log and object hashes and direct native import pins in the receipt. Native Lean 4.32 trust=0 exit0, one theorem standard three axioms. Replay on the same coherent baseline.

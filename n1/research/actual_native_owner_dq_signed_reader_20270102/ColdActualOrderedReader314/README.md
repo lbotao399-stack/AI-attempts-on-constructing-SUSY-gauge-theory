@@ -1,0 +1,1 @@
+Actual original conditional whole reader history defined recursively from one initial fine reader using literal original forest carrier CLM on each rung; exact normalized endpoints under actual original RelayZ and evaluated/CLM integrability at each rung. One std3. No independent hRead per rung, no Past or fitted discrepancy.

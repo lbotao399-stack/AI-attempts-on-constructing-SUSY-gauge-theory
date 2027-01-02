@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Analysis.Normed.Module.FiniteDimension": "9d91dec298c86029e49453845481fe063a737c1c7111f89528014a44c31a8635",
+    "Step05ActualOriginalNormalizedMeanGeneric432": "bedf4d42a4e9c43ab48dc7c4fde91726d68093fbab62b980fd8108f9cffa9228"
+  },
+  "exit": 0,
+  "logSHA256": "8bcc6d8ca5cd7d609c692ef6fba4ce5b3e0b8928a723c1a2e77a81ce7e7cd2e2",
+  "module": "ActualOldCompactNormalizedDQBound432",
+  "objectSHA256": "fa0cd28a7f8f3e40b2cb89407417120d3579b782d2f81c4fc7113d266d3b5737",
+  "sourceSHA256": "e4d751eb1b2b2388956a628e1f080a6e24dc11fc2681a04f3b79e4493d312de3",
+  "wallSeconds": 7.81906687899027
+}

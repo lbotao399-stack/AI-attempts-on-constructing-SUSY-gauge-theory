@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldBasedVelocityWeakComparison432": "0b3a849db2b710b8b157e61b46098ab6c9eb380350a5cd5d4e2b0306174831fc",
+    "ActualOldFiniteConnectorBank432": "cd7b9ada109bbef99f489b4c7678acecad49d07c83d1d82c0f2e527f3596b036",
+    "ActualOldNativeAnnularBasedVelocityCore432": "ed5d0101d6e19d8e851a0996d2c31725b5c33a6ddf807b93b454ab85575d16fa",
+    "ActualOldNativeAnnularBasedWeakOperatorLinear432": "d20932411ff480f49653388a0f8e87dd3cd0ea818d6a172ca598e84f27f517b7",
+    "ActualOldNativeAnnularNormalizedDQLinear432": "a3367260d04b886bc01629c797df93b99fd7b74a9be4946dcf378be8c11d40e4"
+  },
+  "exit": 0,
+  "logSHA256": "c0673fda3fa1242ee503758eade8b4c548026f86ec7b7c6cdb1924f24972fd68",
+  "module": "ActualOldNativeAnnularDQBankLinearThin432",
+  "objectSHA256": "7ee95b663170c6379b29c92b935778ae9621de1d695b6ed38c60122f046618e0",
+  "sourceSHA256": "12196910b620baee1cbcd1892f95bf30d256736edf5479add01f1381938f0bdf",
+  "wallSeconds": 73.151621994999
+}

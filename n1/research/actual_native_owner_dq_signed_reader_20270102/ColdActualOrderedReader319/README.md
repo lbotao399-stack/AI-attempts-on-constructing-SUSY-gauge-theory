@@ -1,0 +1,1 @@
+Exact finite physical past roster after coefficient integration, actual Past support and measurable bounded evaluations under stated envelopes; exact ordered whole-half factorization at fixed finer links ONLY when actual conditional two-half draw law registered product. Five std3; no physical actual carrier factorization or fitted W.

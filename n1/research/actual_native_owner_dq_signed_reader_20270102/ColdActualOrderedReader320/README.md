@@ -1,0 +1,1 @@
+Actual original whole reflected physical generator word with BOTH selected AP seam factors for each occurrence, actual original-to-real inverse map, whole degree chord, one actual proper pi-turn: equals literal target θ of turned word. Genuine half support, repeats allowed. One std3. Physical strength/local bilinear and fitted comparison separate.

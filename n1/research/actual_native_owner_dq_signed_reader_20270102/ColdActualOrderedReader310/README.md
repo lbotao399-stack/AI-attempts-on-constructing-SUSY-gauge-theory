@@ -1,0 +1,1 @@
+Exact actual old whole reflected physical generator after BOTH input and output opposite selected AP seam signs is -i times literal target mirror of same generator on genuine half support (site or true reflected partner strict past). Real seam signs and actual square partner. Three std3. Whole old chord/proper turn cancellation separate.

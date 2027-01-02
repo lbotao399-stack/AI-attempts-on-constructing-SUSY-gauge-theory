@@ -1,0 +1,1 @@
+Actual original conditional coarse reader is defined by the Bochner integral of the fine whole reader composed with the exact literal forest CLM (not independently chosen). Evaluation gives actual hRead and one-step normalized marked transport under original RelayZ and actual evaluated/CLM integrability. Strict two std3. No Past or fitted discrepancy supplied.

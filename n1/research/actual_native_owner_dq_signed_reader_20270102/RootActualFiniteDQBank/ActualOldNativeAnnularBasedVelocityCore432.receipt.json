@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldActualFrameHInverseFromUniform432": "29e749b567b7f980019b366ae3538f82a53c24941c066d71ff75fe545c5b7098",
+    "ActualOldNativeRawQLocalComplete432": "44c42b782f27b63c4eda5c350b52cca1ed8345ebecc5f140df572dd36e87523d"
+  },
+  "exit": 0,
+  "logSHA256": "c999a401200e14856039ec4ed29f4c2616535b3dd303ecb74f974c5af5b3a496",
+  "module": "ActualOldNativeAnnularBasedVelocityCore432",
+  "objectSHA256": "ed5d0101d6e19d8e851a0996d2c31725b5c33a6ddf807b93b454ab85575d16fa",
+  "sourceSHA256": "d1f40b141f147e05cb440fc30e3b1e8e755d588cfa8b311f4c212d6d644b300e",
+  "wallSeconds": 9.451357337005902
+}

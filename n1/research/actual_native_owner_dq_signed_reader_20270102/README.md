@@ -1,0 +1,7 @@
+# Exact native selected owner, finite DQ bank, signed Gaussian and physical read sources
+
+Scoped strict native receipts, including the literal original selected affine energy and compulsory owner exponential, exact canonical original direct outer mismatch/defect, actual fixed-local and finite bank directional DQ bounds, and the signed complex Gaussian exponential tilt with the exact original partition functions. Actual selected row and complete ordered RatioLabel physical field locality retain the actual geometry, true row constraints and original full reads. The DQ finite-bank quantitative bound has its fixed ambient finite data and small increments stated explicitly; physical same-Borel path and final hBE Taylor composition are separate. The tilt preserves complex phase and is not by itself a physical fitted law.
+
+Original reconstructed physical mixed-cell contour inverse and weighted corrector row/column bounds on the same true paths, source endpoint counts and spare exponential. Cold native actual ordered reflected word, signed proper turn, finite conditional history, unequal-block Berezin/Gaussian factorization and actual carrier conditional reader under their exact hypotheses. Step05 original selected center/connector/predictor fine support and root-pin C3/C4 inputs, not the transfer comparison.
+
+Exact sources and native logs/receipts; no blanket closure of native work, continuum existence, mass gap or author score. No score change.

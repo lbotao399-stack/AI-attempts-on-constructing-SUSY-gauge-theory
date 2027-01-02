@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "Step05ActualNativeFiniteWindowSum432": "90e5e84d86418c3cdf4a69133f3422dcb84fb218ae4548e88fa2a83050b69b8a",
+    "Step05ActualNativeNumberedTensorForce432": "7bc1408b50ea26466d94007c7c15bea2051d92125663163245c6be89a3ce5190",
+    "Step05ActualNativeTensorPinnedSubstitution432": "c0da13ba0be3a831fd833d4a187e4de4a4fc16cc8e7bddb95f0c0511e1ccb39d"
+  },
+  "exit": 0,
+  "logSHA256": "b979221bea2684941cc16c2db0fae34a840f831dc405398f4893cd749712900a",
+  "module": "Step05ActualNativeTensorZeroExtension432",
+  "objectSHA256": "e847f161d40eb6818306ae1fc5d51a9e4b0ee7f1ffd1135b5ab09ef1dc01469d",
+  "sourceSHA256": "25a8737fc02311ad7e2bcd988b5f90982fe77b7a453f2a2cf1fd7a7ceb70b9a8",
+  "wallSeconds": 8.157305922999512
+}

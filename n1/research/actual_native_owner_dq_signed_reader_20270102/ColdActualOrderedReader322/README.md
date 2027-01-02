@@ -1,0 +1,1 @@
+Exact ordered concatenation of actual centered contact split expansion including every auxiliary/retained cross inversion, same shared aux copy. One std3. Actual half reference factorization separately.

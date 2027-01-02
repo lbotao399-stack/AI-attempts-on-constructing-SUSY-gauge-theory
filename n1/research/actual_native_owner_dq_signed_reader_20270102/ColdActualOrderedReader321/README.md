@@ -1,0 +1,1 @@
+Actual local reflected PRE strength after selected seam equals -i θ of same local strength on exact reflected raw links, true signed square (not forward replacement); target reversing mirror on two physical generators gives exact antiswap. Two std3. No fitted or ordinary contact duplicate.

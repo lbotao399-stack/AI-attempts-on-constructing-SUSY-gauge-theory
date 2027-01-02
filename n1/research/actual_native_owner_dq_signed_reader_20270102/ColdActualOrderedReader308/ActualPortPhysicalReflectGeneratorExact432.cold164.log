@@ -1,0 +1,16 @@
+ActualPortPhysicalReflectGeneratorExact432.lean:22:75: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵C̵o̵l̵o̵r̵C̵h̵a̵n̵g̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵a̵j̵o̵r̵a̵n̵a̵C̵o̵l̵o̵r̵U̵n̵i̵t̵4̵3̵2̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲C̲o̲l̲o̲r̲C̲h̲a̲n̲g̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲a̲j̲o̲r̲a̲n̲a̲C̲o̲l̲o̲r̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortPhysicalReflectGeneratorExact432.lean:73:50: warning: This simp argument is unused:
+  star_star
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mul_sum, ̲star_mul, ̲star_neg,s̵t̵a̵r̵_̵s̵t̵a̵r̵,̵ ̲hT, ̲Complex.star_def, ̲Complex.conj_I, ̲neg_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortOriginalSigmaInverseCoeffEntry432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalReflectGenPartner432' depends on axioms: [propext, Classical.choice, Quot.sound]

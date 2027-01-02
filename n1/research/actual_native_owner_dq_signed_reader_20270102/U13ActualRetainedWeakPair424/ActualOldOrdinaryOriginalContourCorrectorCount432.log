@@ -1,0 +1,19 @@
+ActualOldOrdinaryOriginalContourCorrectorCount432.lean:17:47: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵F̵i̵n̵e̵S̵p̵i̵n̵4̵3̵2̵,̵H̵i̵s̵t̵A̵l̵i̵a̵s̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵p̵r̵o̵d̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲A̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲F̲i̲n̲e̲S̲p̲i̲n̲4̲3̲2̲,̲ ̲H̲i̲s̲t̲A̲l̲i̲a̲s̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲p̲r̲o̲d̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲ at hp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalContourCellCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalContourTargetCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalContourSourceCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalCorrectorCompletePrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
