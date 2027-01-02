@@ -31,7 +31,7 @@ variable (hRatio:∀g,ratioKey g∈opt)
 The actual local physical ticket provides all three
 classes and chooses each ratio label once. -/
 def actualIntrinsicNonRatioJan02:Finset Optional:=
-  optFinset.univ.image ratioKey
+  opt \ (Finset.univ.image ratioKey)
 
 def actualIntrinsicLocalBaseJan02(v:Optional→(ι→ℝ)→ℂ)(rare:(ι→ℝ)→ℂ)(z:ι→ℝ):ℂ:=
   (∏q∈actualIntrinsicNonRatioJan02 opt ratioKey,v q z)*rare z
