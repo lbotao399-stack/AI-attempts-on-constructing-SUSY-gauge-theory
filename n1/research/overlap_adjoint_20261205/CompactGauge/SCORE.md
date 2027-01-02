@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**52.66/100** · 54/103 obligations · 缺乏交叉检验
+**55.9/100** · 56/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -8,8 +8,8 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
-| B | 5.46 | 12 | 8/21 |
-| C | 23.4 | 32 | 15/19 |
+| B | 5.7 | 12 | 9/21 |
+| C | 26.4 | 32 | 16/19 |
 | D | 2 | 16 | 8/20 |
 | E | 9.8 | 20 | 14/24 |
 | F | 0 | 8 | 0/10 |
@@ -35,7 +35,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | B08.1 | 0.6 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
 | B08.2.1 | 0.3 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
 | B08.2.2.1 | 0.06 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
-| B08.2.2.2 | 0.24 | Open | 缺乏交叉检验 |
+| B08.2.2.2 | 0.24 | Accepted in [refit.md](proofs/refit.md), [mass.md](proofs/mass.md) | 缺乏交叉检验 |
 | B08.3.1 | 0.03 | Open | 缺乏交叉检验 |
 | B08.3.2 | 0.03 | Open | 缺乏交叉检验 |
 | B08.3.3 | 0.12 | Open | 缺乏交叉检验 |
@@ -62,7 +62,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | C14.1 | 0.4 | Accepted in [means.md](proofs/means.md), [passages.md](proofs/passages.md), [pressure.md](proofs/pressure.md), [heat.md](proofs/heat.md) | 缺乏交叉检验 |
 | C14.2 | 1.6 | Open | 缺乏交叉检验 |
 | C15 | 3 | Accepted in [two_steps.md](proofs/two_steps.md), [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md), [extraction.md](proofs/extraction.md) | 缺乏交叉检验 |
-| C16 | 3 | Open | 缺乏交叉检验 |
+| C16 | 3 | Accepted in [frame.md](proofs/frame.md), [history.md](proofs/history.md), [step.md](proofs/step.md), [fit.md](proofs/fit.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
 | C17 | 3 | Open | 缺乏交叉检验 |
 | C18 | 1 | Open | 缺乏交叉检验 |
 | D01.1 | 0.3 | Accepted in [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
