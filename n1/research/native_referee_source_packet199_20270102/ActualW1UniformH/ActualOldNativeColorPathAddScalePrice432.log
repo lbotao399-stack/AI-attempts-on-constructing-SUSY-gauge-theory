@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldNativeColorPathScaleRowPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeColorPathScaleColPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeColorPathAddRowPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeColorPathAddColPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,51 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeSmoothColumnFullPrice432.lean:22:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSmoothHitResidue432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeSmoothColumnFullPrice432.lean:85:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSmoothCoarseHitInjective432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeSmoothLastDrawUnique432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSmoothFineHitInjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSmoothCoarseHitInjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSmoothFineHitCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSmoothCoarseHitCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeSmoothColumnFullPrice432.lean:186:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSmoothColumnOnePrice432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeSmoothColumnOnePrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeSmoothColumnFullPrice432.lean:248:47: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeSmoothColumnFullPrice432.lean:260:47: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeSmoothColumnFullPrice432.lean:248:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeSmoothColumnFullPrice432.lean:260:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeSmoothColumnFullPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

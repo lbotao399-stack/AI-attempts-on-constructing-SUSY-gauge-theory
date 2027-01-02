@@ -1,0 +1,21 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeFirstW1SmoothPurePointPrice432.lean:16:51: warning: 'group' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeFirstW1SmoothPurePointPrice432.lean:17:67: warning: 'group' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeFirstW1SmoothPurePointPrice432.lean:16:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeFirstW1SmoothPurePointPrice432.lean:17:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.ActualOldNativeAlignedScheduledRepair432.pureRawReferenceTransport432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldNativeAlignedScheduledRepair432.pureRawSmoothEndpoint432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldNativeAlignedScheduledRepair432.rawColumnSmoothPureOnePrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

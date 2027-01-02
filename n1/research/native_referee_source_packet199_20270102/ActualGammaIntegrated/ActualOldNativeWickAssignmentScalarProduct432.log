@@ -1,0 +1,13 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeWickAssignmentScalarProduct432.lean:24:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeWickRecordScalarProduct432`:
+  [(i : Fin n) → Fintype (O i)]
+  [(i j : Fin n) → Fintype (P i j)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : Fin n) → Fintype (O i)] [(i j : Fin n) → Fintype (P i j)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeWickRecordScalarProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeWickAssignmentScalarProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

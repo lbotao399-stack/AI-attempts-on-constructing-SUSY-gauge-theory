@@ -1,0 +1,119 @@
+[
+  {
+    "module": "ActualOldNativeColorPathProductPrice432",
+    "sourceSHA256": "c2e6399869e0888074e89954e4a32543484fbb00dcd552e86b929bccc01f0c5a",
+    "logSHA256": "5c72be4f6325529e152f9b633b60f4e3e375e54b0e8c5f7cacde7a93851906e5",
+    "objectSHA256": "294503643a43883e2ffa6c71f415390272287b26c7041e70d814e7526bf9f6da",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOccupiedCountableColourPath432",
+      "Mathlib.Topology.Algebra.InfiniteSum.ENNReal",
+      "Mathlib.Data.ENNReal.BigOperators"
+    ]
+  },
+  {
+    "module": "ActualOldNativeColorPathRowColPrice432",
+    "sourceSHA256": "82219018e38012aee77e223303615a94d91fed52d11ec1945429f5357b44ad07",
+    "logSHA256": "13c4e89608697f0bec33845f65b07ccd403a5f4087ba27947f5577c0acc9a727",
+    "objectSHA256": "0d7ca12e124d18dbb5926b20eedd88b47fd2212bae2dbe6ba03dd1d2ba2a9e40",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeColorPathProductPrice432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeColorPathPowSeriesPrice432",
+    "sourceSHA256": "adb712a1136808e465db1a0cca6d3a2248d4593e0fe357436e47f000233d23ea",
+    "logSHA256": "d9b0678bfa3111610f06634d0db29f999e475567dc7219b80aebf896acb0e595",
+    "objectSHA256": "ec5e5a4f35fa331790894d60df8f1df7a527c8d05ee8ef7278a46c0e9b1c21d0",
+    "axiomReports": 4,
+    "imports": [
+      "ActualOldNativeColorPathRowColPrice432",
+      "Mathlib.Analysis.SpecificLimits.Basic"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandBinomialSeriesPrice432",
+    "sourceSHA256": "43dfd7fe89110d1b4f207d6d3e508ca5aa91a582c61108745ec2e017c4503a5a",
+    "logSHA256": "0b1084a4c8056432ceeff955beb1a1b87308d6954aa12fe01a97f676fbcad777",
+    "objectSHA256": "9f083f9e3e0616afa3ffc33a0c5f75384e0396dfc30fd2bcae2178cae67e700d",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeColorPathPowSeriesPrice432",
+      "ActualOldNativeBandErrorCompleteRows432",
+      "Mathlib.Data.Nat.Choose.Bounds"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandTransportPathPrice432",
+    "sourceSHA256": "fb1ac3c7c347b4d3ffc7b77ebfca30afb462c53784f2ed62ad58ff6bbea87cd2",
+    "logSHA256": "2b71bda547d18d40cf4b546c14316ccdaba8844bb96ff69aa8dd8a09c20b89a3",
+    "objectSHA256": "da913025f2f51092dc04b09710ba27d2da3544be62115756f3258d5fa9e31ef9",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeBandErrorEnvelopeFactor432",
+      "ActualOldNativeBandFourierBudgetProduct432",
+      "ActualOldNativeFirstW1CorrectorFullRow432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandTransportCompletePrice432",
+    "sourceSHA256": "31462f269e4f8a9eac65e5df37bdd10deff022f090e89755f27f856d4fd6ac95",
+    "logSHA256": "494192f04b6656fc957e88a3952f8415d80d5779b7c479a6718444dcc437adc8",
+    "objectSHA256": "656d6c2e8c845b5314de541e34ee428c4c9bb93891f8ce57b64f86a2c5fc1713",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeBandTransportPathPrice432",
+      "ActualOldNativeColorPathRowColPrice432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeColorPathAddScalePrice432",
+    "sourceSHA256": "5556894cd03f52662eeb8c8494873916984464735860599a600763f930a88ac4",
+    "logSHA256": "314b2c08ecd906dd6d8fe5c8b2433b6aac879e402f515d14809802a40b0128cd",
+    "objectSHA256": "2f52d82804a07076cc43d1b069c5f2dc3b61773fc0b78fc33a288c3fcf56e309",
+    "axiomReports": 4,
+    "imports": [
+      "ActualOldNativeColorPathRowColPrice432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1GroupedHCompletePrice432",
+    "sourceSHA256": "f3e07deeddd8b3b8444b8cf10955379e8dc04413b0ad45f5100068caebb4cb61",
+    "logSHA256": "b02464ac05065314bc32ec30cfea357d65d1df5ee8eab5b986f3e00727f837b7",
+    "objectSHA256": "f03cef37146f0aa77428bf27fc6654ec4e0866bd9774e46ed05d0d2aa6dfe518",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeBandTransportCompletePrice432",
+      "ActualOldNativeBandBinomialSeriesPrice432",
+      "ActualOldNativeColorPathAddScalePrice432",
+      "ActualOldNativeBandErrorChooseSmall432",
+      "ActualOldNativeFirstW1BandFourierUniform432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1GroupedHUniformPrice432",
+    "sourceSHA256": "516bb3d9d8606d826af81d71cc2d60e3419d1ea3b26b12e64800f9d35a39331d",
+    "logSHA256": "9d8135abee0c539b23764c93b263fdb91e7239733343c3006807bc8802645c6c",
+    "objectSHA256": "40d9daede874f2a462a74ac78ae469c97ebf16d4b608b916d9ceaea176f82f93",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeBandTransportCompletePrice432",
+      "ActualOldNativeBandBinomialSeriesPrice432",
+      "ActualOldNativeColorPathAddScalePrice432",
+      "ActualOldNativeBandFourierMomentUniform432",
+      "ActualOldNativeFirstW1BandFourierUniform432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandFourierMomentUniform432",
+    "sourceSHA256": "65f3159ff7f2d4e87fd75da89ba07e538aed26870529c4e673759cbbfa114347",
+    "logSHA256": "b5bed69218f47725f84f321d236aac05ddc235b8b35d9ca962a942fbbd18ad8f",
+    "objectSHA256": "958236d3f2bcaf148d2bd5bfb7686af3c2e429a812c605f8293c50cddf91c99a",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeBandFourierBudgetProduct432",
+      "ActualOrdinaryEllCoverGeomCore432"
+    ]
+  }
+]
