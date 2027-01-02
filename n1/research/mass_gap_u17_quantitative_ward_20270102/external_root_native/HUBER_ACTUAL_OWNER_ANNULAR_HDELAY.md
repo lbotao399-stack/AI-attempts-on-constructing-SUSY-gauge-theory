@@ -1,0 +1,42 @@
+# Explicit same-owner annular hDelay arithmetic
+
+Exact original `OriginalActualWeightedAnnularNative851.lean` tracked main45ce403 blob98f3e697f600e1b5ca70f39068ef1a8010d505d0; actual live physical cap construction from formal lane ACTUAL-LIVE-OWNER-ANNULAR-PRICE.md blob898c917f12a523ec0d3acac9148d712ecbab1688. The current actual master `actualExplicitMasterOwnerNumericsFromEnergyJan02` uses exactly this X and its same selected current. This closes the explicit one-channel normalized delay algebra conditional on the stated literal physical cap and row-cardinality receipts. It does not reprove the genuine old local predictor/annulus domain or assert native replay.
+
+For each actual selected owner set O and signed channel h, let m=the original nativeOwnerCount sites r O (not a count of selected rows). F_h, B_h, C_h denote the cardinalities of the ORIGINAL `rawOwned outer` fine, noise and coarse row families. The exact original `annularPhysicalLoss` is
+
+  6 A E F_h + 3 A E B_h
+   + (cdc_h tc_h^4/8 + 6 V Dm + 3 V² Dg) C_h.
+
+There is no extra channel factor; the subsequent weighted sum uses true nonnegative weights summing to one.
+
+Use the actual formal lane cap receipts on all selected physical annular rows and the proof-only unselected affine extension (error zero there). Fix before the delay positive constants a,e,v,k,d,Cdc at the chosen stage. Set t=v.t, W=exp(−eta rt/2) from the original actual localized signed mismatch estimate, and take true common caps
+  A=a t,
+  E=e(r² t²+W),
+  V=v t,
+  Dm=k(r² t²+W),
+  Dg=d(r t+W),
+  0<=cdc_h<=Cdc,
+  0<=tc_h<=2t.
+
+These are exactly the scaling forms established by the genuine physical comparison in the formal lane note, using actual physical raw/held/selected fields and fixed source parameters. They are not arbitrary upper bounds for unprotected fields; require the genuine all-live same-chart original fine/noise/carry/mismatch/defect premises. On unselected rows extend affine only for proof as in that note, do not replace the actual selected numeric current.
+
+Require the original true outer row anchors inside the actual full seed halo, with genuine uniform per-site anchor incidences. Write
+  F_h <= f B m,   B_h <= bN B m,   C_h <= c B m,
+where B<=C_B(1+r)^4 includes the original seed-site incidence and its true halo radius. If the exact signed anchors are the centered parent of the signed physical fine face start, signed coarse positive bond start, and signed coarse face start, respectively, then f=6 L^4, bN=4, c=6 follow by true periodic translation/reflection/permutation bijections, L^4 fine preimages per coarse site, and 6 oriented-positive plane choices or 4 link directions. Any genuine alternative bounded anchor offset must be included in the actual halo/incidence count; no assumption that an arbitrary callback has that cardinal bound. This count needs the native current signed-row anchor crosswalk, and may use larger verified constants instead of these sharp candidates.
+
+Substitute each nonnegative term, using tc_h^4<=16 t^4:
+  6 A E F_h <= B m t² * 6 f a e (r² t+W/t),
+  3 A E B_h <= B m t² * 3 bN a e (r² t+W/t),
+  6 V Dm C_h <= B m t² * 6 c v k (r² t+W/t),
+  cdc_h tc_h^4 C_h/8 <= B m t² * 2 c Cdc t²,
+  3 V² Dg C_h <= B m t² * 3 c v² d (r t+W).
+
+Thus for every channel the ORIGINAL loss is at most
+  m t² B [ K1(r²t+W/t) + K2 t² + K3(rt+W) ],
+  K1=6 f a e+3 bN a e+6 c v k, K2=2 c Cdc, K3=3 c v² d.
+
+This also includes m=0 directly, because each row cardinal vanishes then; no division by owner size. For positive actual t the algebra is exact and the common constants are independent of h/fill/owner size if the stated genuine row caps are uniform.
+
+At the original delayed fixed-stage source t lies between gbar and C_t gbar exp((log log(gbar^-2))²), gbar→0, r=O(log²(gbar^-2)), rt>=κ log²(gbar^-2), κ>0 fixed at that stage. Then every term in B times the bracket tends to zero, uniformly in m/h. Indeed B r² t is bounded by a fixed polynomial of log(gbar^-2) times gbar times exp((log log(gbar^-2))²), which tends to zero; same for B r t and B t². B W/t <= C(1+r)^4 exp(-eta κ log²(gbar^-2)/2)/gbar tends to zero faster than any power of gbar, as does B W. For any genuine c0>0 from actual inner reserve choose the actual delay such that this explicit bracket times B is <=c0/4, or c0/8 to reserve extra slack. This supplies exactly hDelay for each channel in the current live owner constructor, not merely some small averaged error. The same strict original delay can simultaneously meet the separate owner ancillary logarithmic reserve; do not infer hDelay only from arbitrary compact all-fill bounds.
+
+Native source adoption may use the displayed termwise inequalities and positivity (nlinarith after substituting products), the exact actual row-card bounds, and the stage threshold. No independent hAnn or new stochastic law. The genuine physical cap/row-incidence, original live hLocal lower reserve, hAbsorb ancillary values, full selected fit and native replay are still required. No mass gap or score.
