@@ -10,6 +10,7 @@ namespace Step17Source.Occupied.Marked
 open Step17Source.Occupied.HardTwo
 open XuGap XuGap.NativeSchwartz XuGap.ActualGeneratedSeedGeometry851
   XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualCorrectedOwnerBoundaryReplayJan02
+  XuGap.ActualReplicaPlaquette851
 noncomputable section
 variable {N M:ℕ+}
 local instance : NeZero N.val:=⟨N.ne_zero⟩
@@ -147,11 +148,12 @@ theorem actualRegularBadFlagEndpointDistJan02(q:Y)(y:Site M.val)
   have hq:fromNativeSite q∈actualOldIncomingFaceVertices432 p:=(Finset.mem_filter.mp hp).2
   have h1:=actualRegularFaceVertexNearJan02 p (fromNativeSite q) hq
   have h2:=actualRegularFaceEndpointNearJan02 p e he y hy
-  have hq0:toNativeSite (fromNativeSite q)=q:=by simp
-  rw [←hq0,dist_comm] at h1
-  -- Rewrite only the round-trip, not the actual stored links.
+  have hq0:toNativeSite (fromNativeSite q)=q:=by
+    funext i
+    exact fromNativeSiteCoord _ i
   rw [hq0] at h1
-  exact (dist_triangle q (toNativeSite p.1) (toNativeSite y)).trans (by linarith)
+  have h1':dist q (toNativeSite p.1)≤2:=by rwa [dist_comm]
+  exact (dist_triangle q (toNativeSite p.1) (toNativeSite y)).trans (by linarith [h1'])
 
 /-- Exact per-Bad mandatory identity footprint. H500
 and one potential boundary layer including all its held
@@ -181,7 +183,7 @@ theorem actualRegularBadIdentityFootprintHaloJan02(x y:Y)
       have hdist:dist x q≤1000*r:=by
         unfold actualOwnerBoundaryQueryJan02 at hB
         rcases Finset.mem_union.mp hB with h|h
-        · have hxy:x=q:=by simpa using h
+        · have hxy:q=x:=by simpa using h
           subst q; simp; linarith
         · obtain ⟨t,ht,ha⟩:=(Finset.mem_filter.mp h).2
           rw [Finset.mem_singleton] at ht
@@ -220,6 +222,36 @@ theorem actualRegularBadReadHaloFromFinalRegistryJan02
   · obtain ⟨y,hy,hY⟩:=(actualIntrinsicMandatoryIdentityHitQueryMemJan02 X L r Xout (bad x)).mp hh
     exact ⟨y,hY,(actualRegularBadIdentityFootprintHaloJan02 X L hNM r x y hy (by linarith)).trans
       (by linarith)⟩
+
+/-- In a truly regular activity every owned Bad site would
+lie in its actual original mandatory identity footprint.
+The exact original Bad∩Xout=empty guard then contradicts a
+positive local Bad answer. This uses actual own-footprint
+receipt, not an independent owner roster. -/
+theorem actualRegularBadYesEmptyJan02
+    (Xout BadSet:Finset Y)(Q owners:Finset RawSeed)
+    (hOwn:∀s∈owners,actualIntrinsicMandatorySeedIdentityFootprintJan02 X L r s⊆Xout)
+    (hBad:actualIntrinsicBadPresenceJan02 (actualIntrinsicSeedBitsFromOwnersJan02 Q owners) BadSet)
+    (hReg:BadSet∩Xout=∅)(hr:0≤r):
+    (actualIntrinsicSeedBitsFromOwnersJan02 Q owners).badYes=∅:=by
+  classical
+  apply Finset.eq_empty_iff_forall_notMem.mpr
+  intro x hx
+  have hs:bad x∈owners∩Q:=(actualSeedBadPartMemJan02 (owners∩Q) x).mp hx
+  have hBx:x∈BadSet:=by
+    unfold actualIntrinsicBadPresenceJan02 at hBad
+    rw [←hBad] at hx
+    exact (Finset.mem_inter.mp hx).1
+  have hX:x∈Xout:=by
+    apply hOwn _ (Finset.mem_inter.mp hs).1
+    unfold actualIntrinsicMandatorySeedIdentityFootprintJan02
+    apply Finset.mem_union_left
+    unfold originalFullSeedHalo851
+    exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,x,
+      by simp [actualCorrectedPossibleSeedSitesJan02],by simp; linarith⟩
+  have hc: x∈BadSet∩Xout:=Finset.mem_inter.mpr ⟨hBx,hX⟩
+  rw [hReg] at hc
+  exact Finset.notMem_empty _ hc
 
 end
 end Step17Source.Occupied.Marked
