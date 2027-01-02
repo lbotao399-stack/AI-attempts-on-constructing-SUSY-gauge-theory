@@ -284,6 +284,8 @@ bound on the physical excitation energy.
 
 ## Remaining comparisons for Step 05
 
+The [zero-index probability](ZeroSector.md) is now controlled at the massive comparison scale. Paired small singular values in that sector still require an estimate.
+
 The [mass estimate](MassBounds.md) still has to be proved on the
 specific law used in the comparison. The target law uses $W_\beta\,dX$.
 One must bound the change of the normalized marked observables on

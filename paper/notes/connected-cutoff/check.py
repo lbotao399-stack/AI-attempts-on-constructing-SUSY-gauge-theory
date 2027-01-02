@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "SectorSlope", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -204,7 +204,20 @@ AUDIT = {
        heatMoment_vacuum_pos lowCount_spectrum lowCount_weight lowCount_continuous
        lowCount_integrable lowCount_integral_bound mass_slope_lowCount lowCount_on_event
        mass_slope_count_power lowCount_of_gram overlap_gram_of_return free_return hop_dist
-       overlap_gram_near overlap_gram_fine lowCount_of_return""",
+       overlap_gram_near overlap_gram_fine lowCount_of_return pairedSource_axial
+       pairGenerating_axial axialMass_pairGenerating sigma_mass_complex axialMass_eq_complex
+       axialMass_eq pairGenerating_angular_mass axial_frequency axial_fourier
+       axialMass_projector axialMass_integrable angularReading_zero zeroSector_projector
+       zeroSector_lower zeroSector_probability twisted_gram twisted_gram_shift
+       twistedPhase_pairs twistedPhase_split twistedPhase_star twistedPhase_mul
+       twistedPhase_one_sub twistedPhase_gram twistedPhase_charge_skew twisted_shift_skew
+       twisted_mass_gram twisted_shift_gram twist_schur twistElimEntry_pairs
+       twistElimR_pairs twistElimR_sub twistElimT_ratio twistElimL_charge twistElimL_det
+       twistElimQ_det twistElimR_inverse twistElim_congr twistElim_source twisted_grade
+       twisted_minor_four twisted_minor_bound pairGenerating_shift pairGenerating_physical
+       polarMass_norm polarMass_ne_one axialMass_physical twist_perturbation
+       twisted_heat_bound angular_error_small angular_heat_error angular_heat_lower
+       angular_heat_probability""",
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
@@ -371,7 +384,10 @@ AUDIT = {
        familyWeight_compact familyWeight_timeOrdered family_axial_sign schwinger_axial_sign
        weightLaw_regular weightLaw_integral weightLaw_vacuum strip_weightLaw_vacuum
        weightLaw_lattice weightLaw_expectation thermal_integral transferMoment_vacuum
-       transferMoment_quotient strip_slope_of_event strip_slope_of_return""",
+       transferMoment_quotient strip_slope_of_event strip_slope_of_return twisted_form
+       twisted_gaussian_split twistedHalf_sector theta_twistedHalf twisted_gaussian_pair
+       twisted_thermal_nonneg twisted_heat_nonneg wilson_zero_sector strip_zero_sector
+       strip_zero_sector_power strip_zero_sector_ratio""",
     "Paper.OrderedCumulants": """norm_sign connected_eq expand expansion_bound tendsto_iff
        scalar_sum retained_limit all_moments subword_univ subword_expand subword_bound
        lattice_expand lattice_expansion_bound lattice_limit""",
