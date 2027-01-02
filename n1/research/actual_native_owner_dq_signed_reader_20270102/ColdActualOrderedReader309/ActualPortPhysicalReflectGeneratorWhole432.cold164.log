@@ -1,0 +1,8 @@
+ActualPortPhysicalReflectGeneratorWhole432.lean:29:10: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵Ne.symm hca]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPhysicalReflectGeneratorWhole432' depends on axioms: [propext, Classical.choice, Quot.sound]

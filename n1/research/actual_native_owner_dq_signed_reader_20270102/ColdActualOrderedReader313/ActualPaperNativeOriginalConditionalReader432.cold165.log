@@ -1,0 +1,4 @@
+'Paper.actualPaperNativeOriginalConditionalReaderApply432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalConditionalReaderNormalized432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

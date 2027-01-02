@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.ContDiff.Comp": "a08f2460feee37ea809d3803e45faedf5149acf0649cb26306e7cfaf6ac9b4b1",
+    "Mathlib.Analysis.Calculus.MeanValue": "95dcb0d3b9771455903187704d4a2fe145277af13382ec260cf0c2c2f47937fd",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension": "9d91dec298c86029e49453845481fe063a737c1c7111f89528014a44c31a8635"
+  },
+  "exit": 0,
+  "logSHA256": "a2f4345769e1dcd59957773c8411edc0281acbdf295ef6768df0f6420625bf0f",
+  "module": "ActualOldNativeAnnularFixedLocalLipschitz432",
+  "objectSHA256": "67857cc4d7dece426cecc332e881103dacb1a60a9a5c774c04f7424409de65b0",
+  "sourceSHA256": "6f79dca3e50edc67fc17675fe3349bd360c1cc39071a3197fc04cdd5c3c0327e",
+  "wallSeconds": 8.457893775004777
+}

@@ -1,0 +1,23 @@
+ActualOldOrdinaryOriginalContourCellGeometry432.lean:113:97: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalSmoothRootInjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalContourSiteIndexInjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalContourOffsetBound432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalContourLiftLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalContourTargetInjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalContourSourceInjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

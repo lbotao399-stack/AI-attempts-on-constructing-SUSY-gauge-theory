@@ -1,0 +1,22 @@
+Step05ActualNativeRootedTensorPolarization432.lean:21:13: warning: `MultilinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+Step05ActualNativeRootedTensorPolarization432.lean:21:38: warning: `MultilinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+Step05ActualNativeRootedTensorPolarization432.lean:18:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeRootedTensorMLRead432`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeRootedTensorPolarization432.lean:39:58: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeRootedTensorPolarization432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

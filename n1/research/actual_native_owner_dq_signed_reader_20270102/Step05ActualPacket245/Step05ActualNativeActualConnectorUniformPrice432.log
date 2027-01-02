@@ -1,0 +1,18 @@
+Step05ActualNativeActualConnectorUniformPrice432.lean:91:160: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵a̵w̵T̵o̵p̵P̵h̵y̵s̵i̵c̵a̵l̵R̵e̵a̵l̵F̵r̵a̵m̵e̵4̵3̵2̵,̵P̵i̵.̵z̵e̵r̵o̵_̵a̵p̵p̵l̵y̵,̵m̵u̵l̵_̵z̵e̵r̵o̵,̵o̵n̵e̵_̵m̵u̵l̵,̵U̵0̵]̵[̲r̲a̲w̲T̲o̲p̲P̲h̲y̲s̲i̲c̲a̲l̲R̲e̲a̲l̲F̲r̲a̲m̲e̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲P̲i̲.̲z̲e̲r̲o̲_̲a̲p̲p̲l̲y̲,̲ ̲m̲u̲l̲_̲z̲e̲r̲o̲,̲ ̲U̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeActualConnectorUniformPrice432.lean:126:13: warning: This simp argument is unused:
+  ds
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵t̵,̵d̵s̵,̵y̵L̵,̵y̵R̵,̵x̵L̵,̵x̵R̵]̵[̲h̲t̲,̲ ̲y̲L̲,̲ ̲y̲R̲,̲ ̲x̲L̲,̲ ̲x̲R̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeActualConnectorUniformPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

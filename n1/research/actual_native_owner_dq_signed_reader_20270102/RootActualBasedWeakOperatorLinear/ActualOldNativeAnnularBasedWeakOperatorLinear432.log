@@ -1,0 +1,30 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-annular-quantitative-dq-v2/ActualOldNativeAnnularBasedWeakOperatorLinear432.lean:24:34: warning: This simp argument is unused:
+  ContinuousLinearMap.comp_apply
+
+Hint: Omit it from the simp argument list.
+  simp [LinearMap.toMatrix'_apply,̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-annular-quantitative-dq-v2/ActualOldNativeAnnularBasedWeakOperatorLinear432.lean:50:67: warning: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+/workspace/scratch/8020d1d0ddba/restore-native/root-annular-quantitative-dq-v2/ActualOldNativeAnnularBasedWeakOperatorLinear432.lean:50:36: warning: This simp argument is unused:
+  ContinuousLinearMap.comp_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵t̵o̵M̵a̵t̵r̵i̵x̵'̵_̵a̵p̵p̵l̵y̵,̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵,̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵]̵[̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲t̲o̲M̲a̲t̲r̲i̲x̲'̲_̲a̲p̲p̲l̲y̲,̲ ̲C̲o̲n̲t̲i̲n̲u̲o̲u̲s̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-annular-quantitative-dq-v2/ActualOldNativeAnnularBasedWeakOperatorLinear432.lean:50:67: warning: This simp argument is unused:
+  ContinuousLinearMap.sub_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵t̵o̵M̵a̵t̵r̵i̵x̵'̵_̵a̵p̵p̵l̵y̵,̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵,̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵]̵[̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲t̲o̲M̲a̲t̲r̲i̲x̲'̲_̲a̲p̲p̲l̲y̲,̲ ̲C̲o̲n̲t̲i̲n̲u̲o̲u̲s̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲c̲o̲m̲p̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldNativeBasedJacobianRestriction432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeBasedWeakOperatorLinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

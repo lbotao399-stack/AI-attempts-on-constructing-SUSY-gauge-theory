@@ -1,0 +1,1 @@
+Actual old reflected physical generator after exact original→real Majorana sigma inverse: true partner coefficient +i T(d,b) δ_ac. Genuine native postC, reflected path site, actual symmetry-pair color contraction TpairT^T; no independent sign. Two std3. Before selected AP seam relocation and whole chord.

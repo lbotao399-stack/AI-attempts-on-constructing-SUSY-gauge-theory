@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldActualFrameHInverseFromUniform432": "29e749b567b7f980019b366ae3538f82a53c24941c066d71ff75fe545c5b7098",
+    "ActualOldNativeAnnularBasedVelocityCore432": "ed5d0101d6e19d8e851a0996d2c31725b5c33a6ddf807b93b454ab85575d16fa"
+  },
+  "exit": 0,
+  "logSHA256": "133940e163f875a9e4c7d1e6a7deebad2e48d48c1bf1644d2d0eeb65ea90d0a0",
+  "module": "ActualOldBasedVelocityWeakComparison432",
+  "objectSHA256": "0b3a849db2b710b8b157e61b46098ab6c9eb380350a5cd5d4e2b0306174831fc",
+  "sourceSHA256": "687b3832d5dcd88e725c57df324e0c7d0b11534248d82d421d800df9a7329316",
+  "wallSeconds": 12.631635199009907
+}

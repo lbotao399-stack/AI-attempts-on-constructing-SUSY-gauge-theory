@@ -1,0 +1,18 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-step05-thin-small-v3/Step05ActualNativeRootPinAlgebra432.lean:70:49: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵T̵e̵n̵s̵o̵r̵F̵i̵n̵i̵t̵e̵C̵o̵m̵b̵i̵n̵a̵t̵i̵o̵n̵4̵3̵2̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵b̵o̵o̵l̵,̵a̵d̵d̵_̵c̵o̵m̵m̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲T̲e̲n̲s̲o̲r̲F̲i̲n̲i̲t̲e̲C̲o̲m̲b̲i̲n̲a̲t̲i̲o̲n̲4̲3̲2̲,̲ ̲a̲d̲d̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-step05-thin-small-v3/Step05ActualNativeRootPinAlgebra432.lean:70:66: warning: This simp argument is unused:
+  add_comm
+
+Hint: Omit it from the simp argument list.
+  simp [rawTopNativeTensorFiniteCombination432, ̲Fintype.sum_bool,̵a̵d̵d̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeRootPinWeak432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeRootPinConcat432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeRootPinAdd432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeRootPinSum432' depends on axioms: [propext, Classical.choice, Quot.sound]

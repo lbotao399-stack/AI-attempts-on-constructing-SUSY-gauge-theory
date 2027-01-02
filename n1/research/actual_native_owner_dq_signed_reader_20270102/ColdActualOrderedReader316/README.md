@@ -1,0 +1,1 @@
+Actual literal conditional reader operator envelope price and difference linearity on same exact carrier, recursive same-reader difference. Explicit measurable/integrable operator pricing; no uniform fitted bound. Three std3.

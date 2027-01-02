@@ -1,0 +1,53 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-step05-thin-small-v3/Step05ActualNativeTensorZeroExtension432.lean:16:24: warning: Variable name `q` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-step05-thin-small-v3/Step05ActualNativeTensorZeroExtension432.lean:16:26: warning: Variable name `q'` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-step05-thin-small-v3/Step05ActualNativeTensorZeroExtension432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeTensorZeroExtendRead432`:
+  [Fintype R]
+  [Fintype W]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype W] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-step05-thin-small-v3/Step05ActualNativeTensorZeroExtension432.lean:31:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeTensorZeroExtendOutside432`:
+  [Fintype R]
+  [Fintype W]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype W] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-step05-thin-small-v3/Step05ActualNativeTensorZeroExtension432.lean:67:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeTensorZeroExtendAbs432`:
+  [Fintype R]
+  [Fintype W]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype W] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-step05-thin-small-v3/Step05ActualNativeTensorZeroExtension432.lean:103:17: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵e̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵T̵e̵n̵s̵o̵r̵S̵l̵o̵t̵E̵m̵b̵e̵d̵4̵3̵2̵]̵[̲h̲e̲,̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲T̲e̲n̲s̲o̲r̲S̲l̲o̲t̲E̲m̲b̲e̲d̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeTensorZeroExtendPolynomial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeTensorZeroExtendRootMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeTensorZeroExtendPinnedMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeTensorZeroExtendPinnedOutside432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

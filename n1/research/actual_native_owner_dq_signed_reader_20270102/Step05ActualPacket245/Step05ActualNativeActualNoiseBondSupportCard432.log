@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.rawTopNativeActualNoiseBondSupportCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeActualNoisePinnedBondCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

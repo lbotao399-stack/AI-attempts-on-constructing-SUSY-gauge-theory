@@ -1,0 +1,1 @@
+Actual AE original same carrier conditional reader history, and literal original Fixed.Test initial evalNormalized, exact same empty denominator. Actual ht/hOut/hBeam/kernel and evaluated/CLM integrability remain explicit; hRead derived. Two std3.

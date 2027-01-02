@@ -1,0 +1,1 @@
+Literal original Scree.carrier and integrated on same coarse denZ are exact continuous-linear maps of ANY coarse ket, composed from actual original density, scaleZ, fire and cartsL, and same uniform finite forest sum. Strict two std3. No additional fitted/read map or operator bound. Actual conditional dual integration is downstream.

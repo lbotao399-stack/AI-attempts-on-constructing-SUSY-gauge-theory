@@ -1,0 +1,17 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-annular-normalized-dq-v2/ActualOldNativeAnnularNormalizedDQLinear432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldNativeNormalizedMeanDirColorC1432`:
+  [FiniteDimensional ℝ A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-annular-normalized-dq-v2/ActualOldNativeAnnularNormalizedDQLinear432.lean:59:10: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.HardTwo.actualOldNativeNormalizedMeanDirColorC1432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeNormalizedMeanDirColorLinearRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,14 @@
+ActualOldOrdinaryContourPathMoment432.lean:9:71: warning: Variable name `ha` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryContourPathMoment432.lean:40:45: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryContourPathMoment432.lean:40:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryContourPathMoment432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

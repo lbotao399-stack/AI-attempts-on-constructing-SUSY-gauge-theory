@@ -1,0 +1,1 @@
+Literal original Scree.scaleZ on entire actual Fock space exactly continuous linear map of same exp(-plankP Q), same skyGlow/actual mateK reset scalar. Strict one std3. No operator uniform bound or fit.

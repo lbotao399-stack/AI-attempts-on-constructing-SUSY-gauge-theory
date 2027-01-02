@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Step05ActualNativeTensorConcat432": "fd1384cf66605d572a17579bfba2f64ec6a36cd2871d54234ba7af953281d2cc",
+    "Step05ActualNativeTensorFiniteCombination432": "316cf8c39339fc7f4b825bdf176efa9217e1a75ceb286d795b15855ec2eeee01"
+  },
+  "exit": 0,
+  "logSHA256": "f147ef9f3882967ea61dd967a3888b15b37880c9b1c9f25c65f79de62e726fea",
+  "module": "Step05ActualNativeRootPinAlgebra432",
+  "objectSHA256": "ce223c761f255e28fa09f8df7438e9c6facee28ba5bc6391a33a2a25d1c73e35",
+  "sourceSHA256": "44ded248293c3d288dfab92529b9b9c0e2c5bda117c46f452fe5e46afa137443",
+  "wallSeconds": 8.77205905399751
+}
