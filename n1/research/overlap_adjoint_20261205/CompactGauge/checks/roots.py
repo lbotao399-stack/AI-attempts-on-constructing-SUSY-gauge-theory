@@ -128,6 +128,11 @@ def check():
         for k in range(1,n+1):
             if n%k==0:
                 assert (Q(n-1,n)*(n//k)**2).denominator == k//gcd(k,n//k)
+    orbital=-4*(Q(4,24)-Q(1,4))
+    majorana=2*(Q(8,24)-Q(2,4)-Q(4,4)+1+Q(2,4))
+    assert orbital-4==Q(-11,3) and majorana==Q(2,3)
+    assert orbital-4+majorana==-3
+    assert [3*data(t,r)[1] for t,r in families[-5:]]==[36,54,90,27,12]
     counts = [0]*6
     for a,b,c,d,e,f in product(range(3),repeat=6):
         pf = a*f-b*e+c*d

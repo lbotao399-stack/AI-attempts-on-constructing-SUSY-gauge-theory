@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**38.46/100** · 33/103 obligations · 缺乏交叉检验
+**44.46/100** · 35/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -9,7 +9,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
 | B | 4.46 | 12 | 7/21 |
-| C | 14 | 32 | 11/19 |
+| C | 20 | 32 | 13/19 |
 | D | 0 | 16 | 0/20 |
 | E | 8 | 20 | 6/24 |
 | F | 0 | 8 | 0/10 |
@@ -54,11 +54,11 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | C06 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
 | C07 | 1 | Accepted in [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md) | 缺乏交叉检验 |
 | C08 | 1 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
-| C09 | 3 | Open | 缺乏交叉检验 |
+| C09 | 3 | Accepted in [running.md](proofs/running.md) | 缺乏交叉检验 |
 | C10 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
 | C11 | 2 | Accepted in [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md) | 缺乏交叉检验 |
 | C12 | 3 | Accepted in [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md) | 缺乏交叉检验 |
-| C13 | 3 | Open | 缺乏交叉检验 |
+| C13 | 3 | Accepted in [extraction.md](proofs/extraction.md) | 缺乏交叉检验 |
 | C14.1 | 0.4 | Open | 缺乏交叉检验 |
 | C14.2 | 1.6 | Open | 缺乏交叉检验 |
 | C15 | 3 | Open | 缺乏交叉检验 |
