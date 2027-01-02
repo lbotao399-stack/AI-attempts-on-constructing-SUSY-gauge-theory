@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeOriginalMeshLift432",
+  "sourceSHA256": "677d30d50a6eea6e44b7f544e9fb0dc39038148a7f665be8d095edc94b6b9da5",
+  "logSHA256": "01474cc263d18ad2f1f162a68523ec0ad6a1e3655701cff47193c1849fbdda95",
+  "objectSHA256": "c1d102c54ce71d0f5b2294e306991a3da49df1895e846c05fcb734e0dda9101c",
+  "exit": 0,
+  "wallSeconds": 39.698858394000126,
+  "directImports": {
+    "ActualOldNativeOriginalOneMeshAdjust432": "3959f5b8c3d22d27d6eb73c61c3dc1cf4d44351532e9f31bf1093f8a1f63b17f"
+  }
+}

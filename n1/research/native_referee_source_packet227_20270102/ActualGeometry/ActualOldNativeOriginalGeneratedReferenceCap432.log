@@ -1,0 +1,22 @@
+'XuGap.ActualRepairedGaugeFrame851.gaugeFrameStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairedGaugeFrame851.gaugeFrameRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairedGaugeFrame851.gaugeFramePlaquetteChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairedGaugeFrame851.gaugeFrameRootRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceCell851.passOwner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceCell851.passingCellRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceCell851.repairedWholeCellFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceCell851.repairedReferencePlaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairReferenceSchedule851.firstFitGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceSchedule851.lowerLinkUnchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceSchedule851.scheduleFitThrough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceGenerated851.actualCellFitPlaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairReferenceGenerated851.generatedReferenceCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairReferenceGenerated851.generatedReferencePassingRaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

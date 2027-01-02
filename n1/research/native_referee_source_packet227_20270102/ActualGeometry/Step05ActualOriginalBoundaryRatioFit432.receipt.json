@@ -1,0 +1,13 @@
+{
+  "module": "Step05ActualOriginalBoundaryRatioFit432",
+  "sourceSHA256": "28586c82243ea594d3ec7e33e6dc1144709541e02b091d5330c1f78b20cbf629",
+  "logSHA256": "1797cb06dcac8df12e285ecd4883b4eac23b1e7c86dbe769ab00b93baec1cda7",
+  "objectSHA256": "0858aa0446eb474bd170636e89b66d2d00f5285fa9dd8b59f8b0bb35f316b550",
+  "exit": 0,
+  "wallSeconds": 7.3433736029983265,
+  "directImports": {
+    "OriginalActualRepairPathCompatibility851": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de",
+    "ActualOldNativeOriginalRepairLocalNet432": "5b67318cd53ba1f585474b2fde351921caf41b6f9f0a225611af1812d15e978a",
+    "OriginalActualNativeQuaternionChord851": "e35ac726037c6529e245a0fbaa7d65b36d4303a2dc0391e79f6ec62f024ff877"
+  }
+}

@@ -1,0 +1,6 @@
+'XuGap.ActualRepairRectCuts432.actualRepairPeriodicOneMesh432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRepairPeriodicPhysicalNetApprox432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
