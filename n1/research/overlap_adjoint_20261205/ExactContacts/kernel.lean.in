@@ -96,6 +96,10 @@ def main (args : List String) : IO UInt32 := do
       (`ExactContacts.Fluctuation.contact_small, [`ExactContacts.Fluctuation.defect_visible, `ExactContacts.Fluctuation.frame_close, `ExactContacts.Fluctuation.visible_small, `ExactContacts.Fluctuation.defect_control, `ExactContacts.Fluctuation.near_mean, `ExactContacts.Fluctuation.raw_section, `ExactContacts.Fluctuation.site_mean, `ExactContacts.Fluctuation.trial_few]),
       (`ExactContacts.Fluctuation.scatter_lower, [`ExactContacts.Fluctuation.contact_lower, `ExactContacts.Fluctuation.scatter_read, `ExactContacts.Fluctuation.contact_small]),
       (`ExactContacts.Fluctuation.scatter_upper, [`ExactContacts.Fluctuation.scatter_cost, `ExactContacts.Fluctuation.site_mean]),
+      (`ExactContacts.Fluctuation.exponential_loss, [`ExactContacts.Fluctuation.stride_few, `ExactContacts.Fluctuation.layers, `ExactContacts.Fluctuation.inverse_block, `ExactContacts.Fluctuation.charged_trial, `ExactContacts.Fluctuation.packing_exp, `ExactContacts.Fluctuation.seam_deficit, `ExactContacts.Fluctuation.penalty_total]),
+      (`ExactContacts.Fluctuation.physical_tests, [`ExactContacts.Fluctuation.exponential_loss, `ExactContacts.Fluctuation.common_product, `ExactContacts.Fluctuation.trimmed_disk, `ExactContacts.Fluctuation.local_signal, `ExactContacts.Fluctuation.square_trace, `ExactContacts.Fluctuation.face_family]),
+      (`ExactContacts.Fluctuation.contact_log, [`ExactContacts.Fluctuation.defect_visible, `ExactContacts.Fluctuation.defect_control, `ExactContacts.Fluctuation.zeros_null, `ExactContacts.Fluctuation.absolute_move, `ExactContacts.Fluctuation.exponential_loss, `ExactContacts.Fluctuation.limit_loss]),
+      (`ExactContacts.Fluctuation.contact_disk, [`ExactContacts.Fluctuation.defect_visible, `ExactContacts.Fluctuation.words_rejected, `ExactContacts.Fluctuation.trimmed_disk]),
       (`ExactContacts.Marked.outside_tubes, [`ExactContacts.Marked.tree_numerator,
         `ExactContacts.Marked.tree_empty, `ExactContacts.Marked.tube_volume])] do
     let used ← closure s.info [n]

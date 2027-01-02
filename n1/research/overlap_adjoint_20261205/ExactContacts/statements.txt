@@ -1774,3 +1774,362 @@ ExactContacts.Fluctuation.scatter_upper :
                             ExactContacts.Curvature.weight false β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n ≤
                       C * ExactContacts.Curvature.mass false b.n β
 'ExactContacts.Fluctuation.scatter_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.stride_few {d J : ℕ} {R : ℝ} {M K : ℕ} {x : ℝ} {f : ℝ → ℂ} {D : ℝ → ℝ} [NeZero J] (p : 1 ≤ R)
+  (j : Fin 4) (h : |x| ≤ 1) (w : 1 ≤ D x)
+  (v : ∀ (i : Fin J), 0 ≤ D (ExactContacts.Fluctuation.trial R j i) ∧ D (ExactContacts.Fluctuation.trial R j i) ≤ 7)
+  (u : ExactContacts.Fluctuation.Section D d f) (b : J = K * M) :
+  {i | ExactContacts.Fluctuation.price d K R * ‖f (ExactContacts.Fluctuation.trial R j i)‖ < ‖f x‖}.card ≤ 2 * d * M
+'ExactContacts.Fluctuation.stride_few' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.layers {J : ℕ} {A : ℝ} {m : ℕ} [NeZero J] {f : Fin J → ℝ} (a : 0 ≤ A) (v : ℕ)
+  (t : ∀ k < m, ↑{i | A * 2 ^ k < f i}.card ≤ ↑v / 4 ^ k * ↑J) :
+  (ExactContacts.Fluctuation.avg fun i => min (f i) (A * 2 ^ m)) ≤ A * (1 + 2 * ↑v - 2 * ↑v / 2 ^ m)
+'ExactContacts.Fluctuation.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.inverse_block {n d J : ℕ} {R B r η : ℝ} {m : ℕ}
+  {F : XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ} (e : ExactContacts.Fluctuation.OnCurves d F) (p : 1 ≤ R)
+  (b : 1 ≤ B) (y : 0 ≤ r) (t : 0 < η) (u₀ : J = 4 ^ m) (q₀ : max 1 (r / η) ≤ 2 ^ m)
+  (A U : XuGap.ActualFiniteSU2OverlapU01.Config n) (s : Finset (XuGap.ActualFiniteSU2OverlapU01.Link n))
+  (reach : ∀ l ∈ s, ExactContacts.Fluctuation.Reaches R B (A l) (U l)) :
+  (ExactContacts.Fluctuation.avg fun z =>
+      ExactContacts.Fluctuation.inverseTest d r η (F (ExactContacts.Fluctuation.randomize R A U s z))) ≤
+    (ExactContacts.Fluctuation.rowPrice d B ^ 4) ^ s.card * ExactContacts.Fluctuation.inverseTest d r η (F A)
+'ExactContacts.Fluctuation.inverse_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.row_penalty {α : ℝ} (d K m : ℕ) (p : 0 < α) :
+  ∃ C,
+    1 ≤ C ∧
+      ∀ (H : ℝ),
+        0 ≤ H →
+          Real.exp (-(α * H)) * (ExactContacts.Fluctuation.rowPrice d (2 + ↑(8 * m) * (2 * (H + 1)) + 4) ^ 4) ^ K ≤ C
+'ExactContacts.Fluctuation.row_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.charged_trial {α : ℝ} (d m : ℕ) (p : 0 < α) :
+  ∃ C,
+    1 ≤ C ∧
+      ∀ (n : ℕ) [inst : NeZero n],
+        2 * m + 1 < n →
+          ∀ (β : ℝ),
+            0 ≤ β →
+              ∀ (r η : ℝ),
+                0 ≤ r →
+                  0 < η →
+                    ∀ (k : ℕ),
+                      max 1 (r / η) ≤ 2 ^ k →
+                        ∀ (x : XuGap.ActualFiniteSU2OverlapU01.Site n)
+                          (F : XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ),
+                          ExactContacts.Fluctuation.OnCurves d F →
+                            ExactContacts.Fluctuation.Supported (ExactContacts.Fluctuation.region x m) F →
+                              ExactContacts.Fluctuation.Visible (√(β + 1)) r F →
+                                ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+                                  (ExactContacts.Fluctuation.avg fun z =>
+                                      Real.exp
+                                        (ExactContacts.Fluctuation.charged d r η α F
+                                          (ExactContacts.Fluctuation.penalty β (ExactContacts.Fluctuation.origin x m)
+                                            (8 * m))
+                                          (ExactContacts.Fluctuation.randomize (√(β + 1)) U U
+                                            (ExactContacts.Fluctuation.enlarged x m) z))) ≤
+                                    C
+'ExactContacts.Fluctuation.charged_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.packing_exp {n : ℕ} [NeZero n] {K : ℕ} {T : Finset (XuGap.ActualFiniteSU2OverlapU01.Site n)}
+  (g h : XuGap.ActualFiniteSU2OverlapU01.Site n → ℝ) (c : n ^ 4 ≤ T.card * (K ^ 2 + 1))
+  (a : ∀ (i : XuGap.ActualFiniteSU2OverlapU01.Site n), 0 ≤ g i)
+  (b : ∀ (i : XuGap.ActualFiniteSU2OverlapU01.Site n), 0 ≤ h i) :
+  Real.exp ((∑ i, g i) / (↑K ^ 2 + 1)) ≤
+    Real.exp (∑ i, h i) *
+      ExactContacts.Fluctuation.avg fun y => Real.exp (∑ x ∈ ExactContacts.Fluctuation.slidePack T y, (g x - h x))
+'ExactContacts.Fluctuation.packing_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.seam_deficit {n : ℕ} [NeZero n] (P : Bool) (U : XuGap.ActualFiniteSU2OverlapU01.Config n) :
+  ExactContacts.Curvature.deficit false (ExactContacts.Fluctuation.periodic P U) ≤
+    ExactContacts.Curvature.deficit P U + 2 * ↑n ^ 2
+'ExactContacts.Fluctuation.seam_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.penalty_total {n : ℕ} [NeZero n] {β : ℝ} (P : Bool)
+  (x : XuGap.ActualFiniteSU2OverlapU01.Site n) (m : ℕ) (g : 1 ≤ β) (k : β ≤ ↑n ^ 2)
+  (U : XuGap.ActualFiniteSU2OverlapU01.Config n) :
+  ∑ z,
+      ExactContacts.Fluctuation.debit m *
+        ExactContacts.Fluctuation.penalty β x m
+          ((ExactContacts.Fluctuation.shift z).cfg (ExactContacts.Fluctuation.periodic P U)) ≤
+    ↑n ^ 4 + β / 2 * ExactContacts.Curvature.deficit P U
+'ExactContacts.Fluctuation.penalty_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.exponential_loss (d m : ℕ) :
+  ∃ B,
+    1 ≤ B ∧
+      ∀ (n : ℕ) [inst : NeZero n],
+        2 * m + 1 < n →
+          ∀ (β : ℝ),
+            1 ≤ β →
+              β ≤ ↑n ^ 2 →
+                ∀ (r : ℝ),
+                  0 ≤ r →
+                    ∀ (x : XuGap.ActualFiniteSU2OverlapU01.Site n)
+                      (F : XuGap.ActualFiniteSU2OverlapU01.Site n → XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ),
+                      ExactContacts.Fluctuation.localFamily d m β r x F →
+                        ∀ (P : Bool) (η : ℝ),
+                          0 < η →
+                            ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+                                Real.exp
+                                    (ExactContacts.Fluctuation.fraction d m *
+                                      ExactContacts.Fluctuation.losses F r η (ExactContacts.Fluctuation.periodic P U)) *
+                                  ExactContacts.Curvature.bare P β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+                              ExactContacts.Curvature.scale n β * B ^ n ^ 4
+'ExactContacts.Fluctuation.exponential_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.product_loss {n : ℕ} [NeZero n] {r : ℝ}
+  (F : XuGap.ActualFiniteSU2OverlapU01.Site n → XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ) (p : 0 < r) (L : ℝ)
+  (U : XuGap.ActualFiniteSU2OverlapU01.Config n)
+  (h : ExactContacts.Fluctuation.productAt F r U ≤ (r * Real.exp (-L)) ^ n ^ 4) :
+  ↑(n ^ 4) * L ≤ ExactContacts.Fluctuation.losses F r (r / Real.exp (↑(n ^ 4) * L)) U
+'ExactContacts.Fluctuation.product_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.product_rare (d m : ℕ) :
+  ∃ B,
+    1 ≤ B ∧
+      ∀ (n : ℕ) [inst : NeZero n],
+        2 * m + 1 < n →
+          ∀ (β : ℝ),
+            1 ≤ β →
+              β ≤ ↑n ^ 2 →
+                ∀ (r : ℝ),
+                  0 < r →
+                    ∀ (x : XuGap.ActualFiniteSU2OverlapU01.Site n)
+                      (F : XuGap.ActualFiniteSU2OverlapU01.Site n → XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ),
+                      ExactContacts.Fluctuation.localFamily d m β r x F →
+                        ∀ (P : Bool) (L : ℝ),
+                          ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n) in ExactContacts.Fluctuation.thin P F r L,
+                              ExactContacts.Curvature.bare P β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+                            ExactContacts.Curvature.scale n β *
+                              (Real.exp (-(ExactContacts.Fluctuation.fraction d m * L)) * B) ^ n ^ 4
+'ExactContacts.Fluctuation.product_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.common_product (d m : ℕ) {q H : ℝ} (p : 0 < q) (v : 0 < H) :
+  ∃ L, 1 ≤ L ∧ ExactContacts.Fluctuation.vacuum_product d m q H L ∧ ExactContacts.Fluctuation.pair_product d m q H L
+'ExactContacts.Fluctuation.common_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.words_rejected {n : ℕ} [NeZero n] {d : ℕ} {β : ℝ} {m : ℕ} {q L r : ℝ}
+  {F : XuGap.ActualFiniteSU2OverlapU01.Site n → XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ}
+  {x : XuGap.ActualFiniteSU2OverlapU01.Site n} (e : Even n)
+  (a : ExactContacts.Fluctuation.product_test d m q 2 L n β (ExactContacts.Curvature.mass false n β)) (y : 0 < r)
+  (h : ExactContacts.Fluctuation.localFamily d m β r x F) (w : List (XuGap.ActualFiniteSU2OverlapU01.Slot n)) :
+  ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n) in ExactContacts.Fluctuation.thin false F r L,
+      ExactContacts.Fluctuation.insertion β w U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+    q ^ n ^ 4 * ‖XuGap.ActualFiniteSU2OverlapU01.denominator β 0‖
+'ExactContacts.Fluctuation.words_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.trimmed_disk (tr : LatticeGap.Trajectory) (i : ℕ)
+  (S :
+    (N : ℕ) →
+      List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N)) →
+        Set (XuGap.ActualFiniteSU2OverlapU01.Config (tr.size i N)))
+  (a :
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ (w : List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N))),
+        MeasurableSet (S N w) ∧
+          ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config (tr.size i N)) in S N w,
+              ExactContacts.Fluctuation.insertion (tr.β i N) w
+                U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (tr.size i N) ≤
+            ‖PairedWords.denominatorA tr i N‖) :
+  SeaDisk.Exclusion tr i ↔ ExactContacts.Fluctuation.retained tr i S
+'ExactContacts.Fluctuation.trimmed_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.local_disk (d m : ℕ) {L : ℝ} (a : ExactContacts.Fluctuation.vacuum_product d m (1 / 2) 2 L)
+  (tr : LatticeGap.Trajectory) (i : ℕ) (r : (N : ℕ) → List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N)) → ℝ)
+  (F :
+    (N : ℕ) →
+      List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N)) →
+        XuGap.ActualFiniteSU2OverlapU01.Site (tr.size i N) → XuGap.ActualFiniteSU2OverlapU01.Config (tr.size i N) → ℂ)
+  (h :
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ (w : List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N))),
+        0 < r N w ∧ ∃ x, ExactContacts.Fluctuation.localFamily d m (tr.β i N) (r N w) x (F N w)) :
+  SeaDisk.Exclusion tr i ↔
+    ExactContacts.Fluctuation.retained tr i fun N w => ExactContacts.Fluctuation.thin false (F N w) (r N w) L
+'ExactContacts.Fluctuation.local_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.thin_comparison {d : ℕ} {P : LatticeGap.Programme} {m : ℕ} {L : ℝ}
+  (v : ExactContacts.Fluctuation.vacuum_product d m (1 / 2) 2 L)
+  (h : ExactContacts.Fluctuation.pair_product d m (1 / 2) 2 L) (X : LatticeGap.Xi.Auxiliary P) :
+  ∃ r,
+    0 < r ∧
+      ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop,
+        ∀ (y : ℝ),
+          0 < y →
+            ∀ (x : XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))
+              (F :
+                XuGap.ActualFiniteSU2OverlapU01.Site (X.size N) →
+                  XuGap.ActualFiniteSU2OverlapU01.Config (X.size N) → ℂ),
+              ExactContacts.Fluctuation.localFamily d m (P.tr.β i N) y x F →
+                let S := ExactContacts.Fluctuation.thin true F y L;
+                ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) in S,
+                      ExactContacts.Curvature.weight true (P.tr.β i N)
+                        U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N) ≤
+                    1 / 2 * ExactContacts.Curvature.mass true (X.size N) (P.tr.β i N) ∧
+                  ∀ (R : ℝ),
+                    ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) in S,
+                        ExactContacts.Marked.spreadDensity (P.tr.β i N) R
+                          U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N) ≤
+                      1 / 2 * ExactContacts.Marked.spread (X.size N) (P.tr.β i N) r
+'ExactContacts.Fluctuation.thin_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.local_signal {d : ℕ} {P : LatticeGap.Programme} {m : ℕ} {L : ℝ}
+  (v : ExactContacts.Fluctuation.vacuum_product d m (1 / 2) 2 L)
+  (h : ExactContacts.Fluctuation.pair_product d m (1 / 2) 2 L) (X : LatticeGap.Xi.Auxiliary P)
+  (S : ℕ → (N : ℕ) → Set (XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)))
+  (a :
+    ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop,
+      ∃ y,
+        0 < y ∧
+          ∃ x F,
+            ExactContacts.Fluctuation.localFamily d m (P.tr.β i N) y x F ∧
+              S i N = ExactContacts.Fluctuation.thin true F y L) :
+  ExactContacts.Marked.Preserved X S
+'ExactContacts.Fluctuation.local_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.square_trace {n : ℕ} [NeZero n] (P : Bool) (U : XuGap.ActualFiniteSU2OverlapU01.Config n)
+  (x : XuGap.ActualFiniteSU2OverlapU01.Site n) :
+  ExactContacts.face (ExactContacts.Fluctuation.periodic P U) x 0 1 =
+    4 - XuGap.ActualFiniteSU2OverlapU01.traceReal (ExactContacts.Curvature.face P U x 0 1) ^ 2
+'ExactContacts.Fluctuation.square_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.face_family {n : ℕ} [NeZero n] {β : ℝ} (he : Even n) (p : 1 ≤ β)
+  (z : XuGap.ActualFiniteSU2OverlapU01.Site n → ℂ) :
+  ExactContacts.Fluctuation.localFamily 8 1 β (1 / (2 * (β + 1))) 0 fun x =>
+    ExactContacts.Fluctuation.faceDifference (z x)
+'ExactContacts.Fluctuation.face_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.physical_tests :
+  ∃ L, 1 ≤ L ∧ ExactContacts.Fluctuation.faceDisk L ∧ ExactContacts.Fluctuation.faceSignal L
+'ExactContacts.Fluctuation.physical_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.bulk_mean (d m : ℕ) :
+  ∃ C,
+    0 < C ∧
+      ∃ N,
+        ∀ (b : XuGap.ActualFiniteSU2OverlapU01.Geometry),
+          N ≤ b.n →
+            ∀ (β : ℝ),
+              1 ≤ β →
+                β ≤ ↑b.n ^ 2 →
+                  ∀ (r : ℝ),
+                    0 ≤ r →
+                      ∀ (x : XuGap.ActualFiniteSU2OverlapU01.Site b.n)
+                        (F : XuGap.ActualFiniteSU2OverlapU01.Site b.n → XuGap.ActualFiniteSU2OverlapU01.Config b.n → ℂ),
+                        ExactContacts.Fluctuation.localFamily d m β r x F →
+                          ∀ (η : ℝ),
+                            0 < η →
+                              ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+                                  ExactContacts.Fluctuation.losses F r η U *
+                                    ExactContacts.Curvature.weight false β
+                                      U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n ≤
+                                C * ↑b.n ^ 4 * ExactContacts.Curvature.mass false b.n β
+'ExactContacts.Fluctuation.bulk_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.one_loss (d m : ℕ) :
+  ∃ C,
+    0 < C ∧
+      ∃ N,
+        ∀ (b : XuGap.ActualFiniteSU2OverlapU01.Geometry),
+          N ≤ b.n →
+            ∀ (β : ℝ),
+              1 ≤ β →
+                β ≤ ↑b.n ^ 2 →
+                  ∀ (r : ℝ),
+                    0 < r →
+                      ∀ (x : XuGap.ActualFiniteSU2OverlapU01.Site b.n)
+                        {F : XuGap.ActualFiniteSU2OverlapU01.Config b.n → ℂ},
+                        Continuous F →
+                          ExactContacts.Fluctuation.OnCurves d F →
+                            ExactContacts.Fluctuation.Supported (ExactContacts.Fluctuation.region x m) F →
+                              ExactContacts.Fluctuation.Visible (√(β + 1)) r F →
+                                ∀ (η : ℝ),
+                                  0 < η →
+                                    ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+                                        ExactContacts.Fluctuation.shortfall r η (F U) *
+                                          ExactContacts.Curvature.weight false β
+                                            U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n ≤
+                                      C * ExactContacts.Curvature.mass false b.n β
+'ExactContacts.Fluctuation.one_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.limit_loss {n : ℕ} {r A : ℝ} {F : XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ}
+  {W : XuGap.ActualFiniteSU2OverlapU01.Config n → ℝ} (a : Continuous F) (w : Continuous W)
+  (y : ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n), 0 ≤ W U) (p : 0 ≤ A)
+  (h :
+    ∀ (η : ℝ),
+      0 < η →
+        ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+            ExactContacts.Fluctuation.shortfall r η (F U) * W U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+          A) :
+  MeasureTheory.Integrable (fun U => ExactContacts.Fluctuation.shortfall r 0 (F U) * W U)
+      (XuGap.ActualFiniteSU2OverlapU01.linkMeasure n) ∧
+    ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+        ExactContacts.Fluctuation.shortfall r 0 (F U) * W U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+      A
+'ExactContacts.Fluctuation.limit_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.loss_tail {n : ℕ} {r A : ℝ} {F : XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ}
+  {W : XuGap.ActualFiniteSU2OverlapU01.Config n → ℝ} (a : Continuous F) (w : Continuous W)
+  (y : ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n), 0 ≤ W U) (p : 0 < r)
+  (h :
+    ∀ (η : ℝ),
+      0 < η →
+        ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+            ExactContacts.Fluctuation.shortfall r η (F U) * W U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+          A)
+  (s : ℝ) :
+  s *
+      ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n) in {U | ‖F U‖ ≤ r / Real.exp s},
+        W U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+    A
+'ExactContacts.Fluctuation.loss_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.zeros_null {n : ℕ} {r A : ℝ} {F : XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ}
+  {W : XuGap.ActualFiniteSU2OverlapU01.Config n → ℝ} (a : Continuous F) (w : Continuous W)
+  (y : ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n), 0 ≤ W U) (p : 0 < r)
+  (h :
+    ∀ (η : ℝ),
+      0 < η →
+        ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+            ExactContacts.Fluctuation.shortfall r η (F U) * W U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+          A) :
+  ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n) in {U | F U = 0},
+      W U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n =
+    0
+'ExactContacts.Fluctuation.zeros_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.visible_log (d m : ℕ) :
+  ∃ C,
+    0 < C ∧
+      ∃ N,
+        ∀ (b : XuGap.ActualFiniteSU2OverlapU01.Geometry),
+          N ≤ b.n →
+            ∀ (β : ℝ),
+              1 ≤ β →
+                β ≤ ↑b.n ^ 2 →
+                  ∀ (r : ℝ),
+                    0 < r →
+                      ∀ (x : XuGap.ActualFiniteSU2OverlapU01.Site b.n)
+                        {F : XuGap.ActualFiniteSU2OverlapU01.Config b.n → ℂ},
+                        Continuous F →
+                          ExactContacts.Fluctuation.OnCurves d F →
+                            ExactContacts.Fluctuation.Supported (ExactContacts.Fluctuation.region x m) F →
+                              ExactContacts.Fluctuation.Visible (√(β + 1)) r F →
+                                ExactContacts.Fluctuation.logarithmic b β r C F
+'ExactContacts.Fluctuation.visible_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.contact_log (d : ℕ) :
+  ∃ C,
+    0 < C ∧
+      ∃ N,
+        ∀ (b : XuGap.ActualFiniteSU2OverlapU01.Geometry),
+          N ≤ b.n →
+            ∀ (β : ℝ),
+              1 ≤ β →
+                β ≤ ↑b.n ^ 2 →
+                  ∀ (a : ℝ),
+                    0 < a →
+                      ∀ (x : XuGap.ActualFiniteSU2OverlapU01.Site b.n),
+                        ∀ P ∈ LatticeGap.rawDim d,
+                          ∀ (z : ℂ),
+                            ExactContacts.Fluctuation.logarithmic b β (a ^ (-7) / (8 * (β + 1))) C
+                              (ExactContacts.Fluctuation.defect a x P z)
+'ExactContacts.Fluctuation.contact_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Fluctuation.contact_disk (d : ℕ) :
+  ∃ L,
+    1 ≤ L ∧
+      ∀ (tr : LatticeGap.Trajectory) (i : ℕ) (a : ℕ → ℝ),
+        (∀ (N : ℕ), 0 < a N) →
+          ∀
+            (P :
+              (N : ℕ) →
+                List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N)) →
+                  XuGap.ActualFiniteSU2OverlapU01.Site (tr.size i N) → LatticeGap.Raw)
+            (z :
+              (N : ℕ) →
+                List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N)) →
+                  XuGap.ActualFiniteSU2OverlapU01.Site (tr.size i N) → ℂ),
+            (∀ (N : ℕ) (w : List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N)))
+                (j : XuGap.ActualFiniteSU2OverlapU01.Site (tr.size i N)), P N w j ∈ LatticeGap.rawDim d) →
+              (SeaDisk.Exclusion tr i ↔
+                ExactContacts.Fluctuation.retained tr i fun N w =>
+                  ExactContacts.Fluctuation.thin false
+                    (fun j => ExactContacts.Fluctuation.defect (a N) 0 (P N w j) (z N w j))
+                    (a N ^ (-7) / (8 * (tr.β i N + 1))) L)
+'ExactContacts.Fluctuation.contact_disk' depends on axioms: [propext, Classical.choice, Quot.sound]

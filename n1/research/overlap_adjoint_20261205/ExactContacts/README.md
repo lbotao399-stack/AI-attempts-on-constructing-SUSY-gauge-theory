@@ -61,7 +61,11 @@ The normalized pair now has a linear variation bound $2D^{n^4}m$ times its massl
 
 [Action bounds](ACTION.md) give one cutoff-independent window for the action deficit per site times the coupling. Removing its complement preserves the signal and separated upper tests. Both massless vacua and the marked law have uniform exponential moments at this scale. The physical energy is exactly the difference of the P and A mean deficits times the original coefficient. A common zero-free disk in the bare coupling has radius a constant times $\beta/n^4$.
 
-## 8. Conditional endpoint and reproduction
+## 8. Logarithmic losses and small products
+
+[Product estimates](PRODUCTS.md) give a uniform bound on the mean logarithmic loss for the dimension-seven discrepancy on A. Its zero fibre has zero weighted mass. A common lower cutoff on the product of clipped local measurements preserves the sparse-word criterion, the magnetic lower test and all separated pair bounds. The physical squared traces allow arbitrary complex offsets site by site, including at the flux crossing.
+
+## 9. Conditional endpoint and reproduction
 
 `derived_massless` concludes `LatticeGap.Existence ∧ LatticeGap.FinalMassless` from the declared lattice family, disk, `PressureFive`, almost-everywhere condition and `AfterSelection ... FromTests`. The open-mass result also needs the comparison in `FromTestsWithMass`. [The interface](DerivedRoot.lean) quantifies over actual seed data and choices. Its sixteen fields are printed in [the recorded statements](statements.txt). They include field bounds, reflection positivity, rotations, flux, sector and frame limits, charge, expansion, the two Ward conditions, measured law, magnetic signal, periodic estimates, null comparison and common expansion. Field counts describe the interface only.
 
