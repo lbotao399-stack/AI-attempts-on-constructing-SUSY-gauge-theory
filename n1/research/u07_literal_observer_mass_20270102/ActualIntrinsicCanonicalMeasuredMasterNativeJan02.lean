@@ -1,5 +1,6 @@
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicTracePhysicalChartJan02
+import ActualIntrinsicCompleteTraceIntegralJan02
 import ActualIntrinsicHeaderAssignedReplayJan02
 import ActualIntrinsicAbsoluteLabelTransportJan02
 import ActualIntrinsicLocalOuterLegalJan02
@@ -1531,7 +1532,7 @@ local notation "Rfinal" j=>actualIntrinsicCanonicalLocalFinalBranchJan02
     (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=hCStencil) (hCLift:=hCLift)
     (current:=current) (regions:=regions) j
 
-/-- Actual all-Config local selection on one fixed static
+/- Actual all-Config local selection on one fixed static
 trace and measured auxiliary sample. The exact native
 header, prior source, actual regional picks and whole-site
 geometry are regenerated; the original fixed stage and
@@ -1540,7 +1541,7 @@ skeleton and final complete graph and the exact emitted
 physical data/seed-query/no-outside-hit test. This is the
 actual local event source, not an image of globally
 admitted coefficient records. -/
-def actualIntrinsicCanonicalLocalPresentJan02:Prop:=
+local notation "CanonicalEvent" => (
   let source:=actualIntrinsicCanonicalLocalSourceInputsExactJan02
     (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
     (b:=b) (priority:=priority) (d0:=d0) (χ:=χ) (prior:=prior) (priorScalar:=priorScalar)
@@ -1605,7 +1606,172 @@ def actualIntrinsicCanonicalLocalPresentJan02:Prop:=
     (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=hCStencil) (hCLift:=hCLift)
     (current:=current) (regions:=regions) (Xout:=Xout)
     (completeReads:=completeReads) (rawFinal:=rawFinal) (heldCurrent:=heldCurrent) (heldEmitted:=heldEmitted) (coloredFinal:=coloredFinal) (seedQueries:=seedQueries)
-      G0 G1
+      G0 G1)
+
+def actualIntrinsicCanonicalLocalPresentJan02:Prop:=CanonicalEvent
+
+
+section SameCanonicalActualNumerics
+open XuGap.ActualExteriorCoefficientRead851
+open Step17Source.Occupied.ExplicitRawC234Jan02
+open OriginalActualThreeListArgumentMatrices948
+variable (auxFrames:ActualOldRHSFramePair432 N.val M.val→SU2)
+variable (dchart cfrozen:ℝ)(χfrozen:ℝ→ℝ)(hy:0<y)
+local notation "rawUF"=>actualExplicitOuterSampleFrozenFieldJan02 sample
+local notation "An"=>actualIntrinsicTraceChartJan02 T V T0 v cut Qcopy bits (b:ℝ)
+  rawUF dchart cfrozen χfrozen rawFinal coloredFinal y hy
+local notation "Dnum"=>actualIntrinsicCanonicalPhysicalGraphJan02
+  (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+  (b:=b) (d0:=d0) (χ:=χ) (prior:=prior) (ω:=ω)
+  (T0:=T0) (UF:=rawUF) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+  (rawFinal:=rawFinal) (coloredFinal:=coloredFinal) (y:=y) (hy:=hy)
+  (auxFrames:=auxFrames) (C0F:=C0F) (C0C:=C0C) (radiusF:=radF) (radiusC:=radC)
+  (RF:=RF) (RC:=RC)
+  (keepG:=keepG)
+local notation "SLnum"=>actualIntrinsicCanonicalPhysicalScalarJan02
+  (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+  (b:=b) (d0:=d0) (χ:=χ) (prior:=prior) (ω:=ω)
+  (T0:=T0) (UF:=rawUF) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+  (rawFinal:=rawFinal) (coloredFinal:=coloredFinal) (y:=y) (hy:=hy)
+  (auxFrames:=auxFrames) (C0F:=C0F) (C0C:=C0C) (radiusF:=radF) (radiusC:=radC)
+  (RF:=RF) (RC:=RC)
+  (priority:=priority) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi)
+  (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi) (keepRo:=keepRo) (keepJo:=keepJo)
+  (meshes:=meshes) (X3:=X3) (X4:=X4) (SclKeep:=SclKeep)
+local notation "Wnum0"=>actualIntrinsicCanonicalPhysicalWickAtZeroJan02
+  (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+  (b:=b) (d0:=d0) (χ:=χ) (prior:=prior) (ω:=ω)
+  (T0:=T0) (UF:=rawUF) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+  (rawFinal:=rawFinal) (coloredFinal:=coloredFinal) (y:=y) (hy:=hy)
+  (auxFrames:=auxFrames) (C0F:=C0F) (C0C:=C0C) (radiusF:=radF) (radiusC:=radC)
+  (RF:=RF) (RC:=RC)
+  (commonKeep:=commonKeep)
+local notation "Wnum" z=>actualIntrinsicCanonicalPhysicalWickJan02
+  (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+  (b:=b) (d0:=d0) (χ:=χ) (prior:=prior) (ω:=ω)
+  (T0:=T0) (UF:=rawUF) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+  (rawFinal:=rawFinal) (coloredFinal:=coloredFinal) (y:=y) (hy:=hy)
+  (auxFrames:=auxFrames) (C0F:=C0F) (C0C:=C0C) (radiusF:=radF) (radiusC:=radC)
+  (RF:=RF) (RC:=RC)
+  (commonKeep:=commonKeep) z
+local notation "Wagree" z=>actualIntrinsicCanonicalPhysicalWickAgreementJan02
+  (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+  (b:=b) (d0:=d0) (χ:=χ) (prior:=prior) (ω:=ω)
+  (T0:=T0) (UF:=rawUF) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+  (rawFinal:=rawFinal) (coloredFinal:=coloredFinal) (y:=y) (hy:=hy)
+  (auxFrames:=auxFrames) (C0F:=C0F) (C0C:=C0C) (radiusF:=radF) (radiusC:=radC)
+  (RF:=RF) (RC:=RC)
+  (commonKeep:=commonKeep) z
+local notation "NumericExp"=>ActualStageExponentKey Dnum.shape SLnum.shape E
+local notation "NumericKey"=>Finset RawSeed⊕(K⊕(Option PhysTicket⊕(NumericExp×ℕ)))
+local notation "NumericRows"=>List (NumericKey×List (Option (NumericKey×Basis×Finset Mark)))
+
+/- Actual numerical bank retains the exact same original
+master path labels. Only coefficient/physical read values
+change. Rebind the genuine static typed physical ticket via
+its actual type equality, never by coefficient or hash. -/
+local notation "numericKey" k=>match (k:KA) with
+  | .inl a=> (.inl a:NumericKey)
+  | .inr (.inl k)=>.inr (.inl k)
+  | .inr (.inr (.inl p))=>.inr (.inr (.inl (p.map (fun p=>physical p))))
+  | .inr (.inr (.inr (e,j)))=>.inr (.inr (.inr (cast (by rfl:ExpActual=NumericExp) e,j)))
+def actualIntrinsicCanonicalNumericKeyJan02(k:KA):NumericKey:=numericKey k
+local notation "nRows"=>(rows.map (fun row=>(numericKey row.1,row.2.map
+    (fun a=>a.map (fun p=>(numericKey p.1,p.2))))):NumericRows)
+def actualIntrinsicCanonicalNumericRowsJan02:NumericRows:=nRows
+local notation "nRare"=>(H.keys.map (fun k=>⟨numericKey k.val,(payload k).1,(payload k).2.1,
+  (payload k).2.2.1⟩):List (ActualIntrinsicCompleteRareRowJan02 (K:=K) Dnum SLnum))
+def actualIntrinsicCanonicalNumericRareRowsJan02:
+    List (ActualIntrinsicCompleteRareRowJan02 (K:=K) Dnum SLnum):=nRare
+local notation "O0master"=>(actualOldResolvedOpen432 N M W0).bank
+local notation "C0master"=>(actualOldResolvedPair432 N M W0).bank
+local notation "O0physical"=>(actualOldResolvedOpen432 N M Wnum0).bank
+local notation "C0physical"=>(actualOldResolvedPair432 N M Wnum0).bank
+local notation "nLabels"=>(cast (by rfl:List (ActualExplicitAbsoluteSlotLabelJan02 O0master C0master)=
+    List (ActualExplicitAbsoluteSlotLabelJan02 O0physical C0physical)) labels)
+def actualIntrinsicCanonicalNumericAbsoluteLabelsJan02:
+    List (ActualExplicitAbsoluteSlotLabelJan02 O0physical C0physical):=nLabels
+
+local notation "Ractual" p z=>actualIntrinsicCanonicalPhysicalRegionWordJan02
+  (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+  (b:=b) (d0:=d0) (χ:=χ) (prior:=prior)
+  (T0:=T0) (UF:=rawUF) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+  (rawFinal:=rawFinal) (coloredFinal:=coloredFinal) (y:=y) (hy:=hy)
+  (auxFrames:=auxFrames) (C0F:=C0F) (C0C:=C0C) (radiusF:=radF) (radiusC:=radC)
+  (RF:=RF) (RC:=RC)
+  (priority:=priority) (regionLength:=regionLength) (regionPower:=regionPower)
+  (regionAd:=regionAd) (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree) p z
+-- Genuine actual selected word price, not an outside global
+-- word supremum or a value-based selection. Only the fixed
+-- picked list requires this quantitative original receipt.
+variable (wordPrice:↥picked.toFinset→ℝ)
+variable (wordCap:∀p:↥picked.toFinset,∀z:An.used→ℝ,‖(Ractual p.val z).term.1‖≤wordPrice p)
+local notation "nWords"=>(  picked.attach.map (fun p=>actualIntrinsicCanonicalPhysicalRegionPricedJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+  (b:=b) (d0:=d0) (χ:=χ) (prior:=prior)
+  (T0:=T0) (UF:=rawUF) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+  (rawFinal:=rawFinal) (coloredFinal:=coloredFinal) (y:=y) (hy:=hy)
+  (auxFrames:=auxFrames) (C0F:=C0F) (C0C:=C0C) (radiusF:=radF) (radiusC:=radC)
+  (RF:=RF) (RC:=RC)
+    (priority:=priority) (regionLength:=regionLength) (regionPower:=regionPower)
+  (regionAd:=regionAd) (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree) p.val (wordPrice ⟨p.val,List.mem_toFinset.mpr p.property⟩)
+      (wordCap ⟨p.val,List.mem_toFinset.mpr p.property⟩)):List (ActualOldPricedNumberedWord432 FS Read (An.used→ℝ)))
+def actualIntrinsicCanonicalNumericWordListJan02:
+    List (ActualOldPricedNumberedWord432 FS Read (An.used→ℝ)):=nWords
+local notation "nAgree"=>fun z:An.used→ℝ=>fixedRoleAgree (m:=M.val) RF C.forest
+  (An.rawNative 0) (An.rawNative z)
+local notation "nOpen"=>fun z:An.used→ℝ=>(Wagree z).physicalOpen
+local notation "nPair"=>fun z:An.used→ℝ=>(Wagree z).physicalPair
+local notation "nMult"=>actualIntrinsicLocalMultiplicityJan02 Dnum SLnum (nRows.map Prod.fst)
+local notation "nOwners"=>actualIntrinsicLocalOwnersFromRowsJan02 Dnum SLnum nRows
+local notation "nK"=>actualIntrinsicLocalKFromRowsJan02 Dnum SLnum nRows
+local notation "nOpt"=>actualIntrinsicLocalOptionalFromRowsJan02 Dnum SLnum nRows
+local notation "Eguards"=>nRare.filterMap (fun p=>match p.key with
+  | .inr (.inr (.inr (.inl e,j)))=>some ((e,j),p.guard)
+  | _=>none)
+local notation "Kguards"=>nRare.filterMap (fun p=>match p.key with
+  | .inr (.inl k)=>some (k,p.guard)
+  | _=>none)
+variable (j0:ℝ)(χowner rho:ℝ→ℝ)(δ Wscale:ℝ)
+variable (χout:ℝ→ℝ)(χhard χrare χint:Link N.val→ℝ→ℝ)
+variable (odd:Mark→Bool)
+variable (priorRaw:Config N.val→Q→Finset Mark→Basis→ℂ)
+variable (priorPrice:Config N.val→Q→Finset Mark→Basis→ℝ)
+variable (priorPriceBound:∀U q,q∈oldShape.keys→∀I B,‖priorRaw U q I B‖≤priorPrice U q I B)
+local notation "priorP"=>actualExplicitPriorEmissionJan02 oldShape priorRaw priorPrice priorPriceBound
+local notation "Cdecl"=>actualIntrinsicCurrentCDeclaredJan02 S V T0 v cut Qcopy bits (b:ℝ)
+  KPacking KK axialDecode member decode δF δQ ratioKeep stages
+local notation "CExt"=>actualIntrinsicCurrentCExtraJan02 S V T0 v cut Qcopy bits (b:ℝ)
+  KPacking KK axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift
+local notation "CHull"=>actualIntrinsicCurrentCOuterHullJan02 S stages
+local notation "potential"=>fun _ q=>actualExplicitFreshPredictorPotentialJan02 C.gaugeStep cut q
+variable (guardMargin:∀G0:ActualIntrinsicGuardDecodeReceiptJan02 An (fun e:E=>nMult (.inl e))
+      nK Eguards Kguards,
+      let Q0:=actualIntrinsicPriorGuardGeometryJan02 An (fun e:E=>nMult (.inl e)) nK
+        (actualIntrinsicPriorGuardFromTraceJan02 An (fun e:E=>nMult (.inl e)) nK Eguards Kguards G0)
+      ∀c z,Q0.remote c=true→actualOldOccupiedIntProduct432 An χint (Q0.Eint c) z≠0→
+        actualOldOccupiedIncomingGood432 (An.rawNative z) v.t (Q0.ESupport c)=true∧
+        actualOldOccupiedHardProduct432 An χhard (Q0.Ehard c) z=1)
+
+/-- SINGLE Option numerical producer on the original intrinsic
+local event. Same exact event as LocalPresent above, actual
+sample's UF/site/bond values, same selected physical bank,
+actual current C geometry, deterministic original guards,
+previous rooted q emitter and complete one-Gaussian
+coefficient. No arbitrary separate present/value callback.
+The genuine prior margin and selected regional source norm
+remain analytic source hypotheses; the dependent native
+coimport still requires replay. -/
+def actualIntrinsicCanonicalCompleteLocalOptionJan02:Option (CoeffExt (Out:=SignedSlot NS)):=
+  actualIntrinsicCompleteLocalTraceOptionJan02 S V T0 v cut Qcopy bits (b:ℝ)
+    rawUF dchart cfrozen χfrozen rawFinal coloredFinal y hy
+    nOwners KPacking nK axialDecode member decode δF δQ δQle
+    (actualExplicitOuterSampleSiteTagJan02 sample) (actualExplicitOuterSampleBondTagJan02 sample)
+    j0 β χowner rho δ Wscale cchart χout CLout dOut nOpt stages potential Cj Cdecl CExt CHull χhard χrare
+    Dnum SLnum nRows nRare v.t χint priorP Wnum0 nLabels nWords 0
+    (fun z=>Wnum z) nAgree nOpen nPair odd CanonicalEvent hitQ guardMargin
+
+end SameCanonicalActualNumerics
 
 end ActualAllConfigEvent
 end FixedActualStage
