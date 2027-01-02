@@ -1,0 +1,5 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareSignGroupedSeriesRows432.lean:77:9: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareSignGroupedSeriesRows432.lean:91:9: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualOldNativeBareSignGroupedSeriesRows432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

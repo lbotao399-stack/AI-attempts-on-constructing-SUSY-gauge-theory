@@ -1,0 +1,38 @@
+[
+  {
+    "module": "ActualOldNativeCommonWeakParentReadRadius432",
+    "sourceSHA256": "912c48af33e77bd0128537164910dee075b780b780f9675c961645935243edda",
+    "logSHA256": "4b5db456842ddb0ae6811dc93aa58e1839524f42872cd63ad41465fb7780eaab",
+    "objectSHA256": "8cc4bba060468660266507c4f1e4872358a4ba3100b1774a6d0bdd33f31c979b",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeCommonWeakParentReadRadius432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeCommonWeakParentReadRadius432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeCommonRectangleGauge432",
+    "sourceSHA256": "38bda07ad8abde2babc22bc43d28e25dd8ba34b9e88fdc1e8e7849bd4ff0951c",
+    "logSHA256": "32edb8d10747d7a8877726724a0b3658eb88acffe6d6fbfb18945fa814cb2fe2",
+    "objectSHA256": "e30bbc8849957e8d2eefcadb9c111b2c08a17952e70751f6c3225bdd452521ec",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeCommonRectangleGauge432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeCommonRectangleGauge432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeCommonRectanglePathReads432",
+    "sourceSHA256": "5c413e01d3d614b70e4bb662bf379fed5624fe5e57b8bbce47e331383812c40b",
+    "logSHA256": "dacfe8fc45be82027f222afa63b56bd34b6fc9f7c3eb62a5a61cd0671310fe6e",
+    "objectSHA256": "c0d7dec002d9811b7a7828045862af47563b25d20380212f3d5fe30a5c81ca19",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeCommonRectanglePathReads432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeCommonRectanglePathReads432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeFirstW1CorrectorCoarsePurePrice432",
+    "sourceSHA256": "5f96985a95c68f4b058c9f63ab3b460e3a7b9687bedbeff5ab4fe915b692a52e",
+    "logSHA256": "768d1f1e2fb408e109f68aed6daaaa8aa22f3454094deef09bfbdc92eb31916d",
+    "objectSHA256": "cea9be82fe1cc57f0224df3f3d25d922dcb4db6160cfa6ad83dbb35632baf2a0",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeFirstW1CorrectorCoarsePurePrice432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeFirstW1CorrectorCoarsePurePrice432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  }
+]

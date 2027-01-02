@@ -1,0 +1,16 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/B7ActualOldPhysicalColorGaugeDet432.lean:14:19: warning: This simp argument is unused:
+  Matrix.star_eq_conjTranspose
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵d̵M̵a̵t̵r̵i̵x̵,̵M̵a̵t̵r̵i̵x̵.̵s̵t̵a̵r̵_̵e̵q̵_̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲d̲M̲a̲t̲r̲i̲x̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲j̲T̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/B7ActualOldPhysicalColorGaugeDet432.lean:14:48: warning: This simp argument is unused:
+  Matrix.conjTranspose_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵d̵M̵a̵t̵r̵i̵x̵,̵M̵a̵t̵r̵i̵x̵.̵s̵t̵a̵r̵_̵e̵q̵_̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲d̲M̲a̲t̲r̲i̲x̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲t̲a̲r̲_̲e̲q̲_̲c̲o̲n̲j̲T̲r̲a̲n̲s̲p̲o̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldPhysicalColorGauge.full_det_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldPhysicalColorGauge.filled_two_spin_det_one' depends on axioms: [propext, Classical.choice, Quot.sound]

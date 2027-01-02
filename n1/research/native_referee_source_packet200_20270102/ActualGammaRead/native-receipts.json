@@ -1,0 +1,74 @@
+[
+  {
+    "module": "ActualOldNativeIntegratedPrimitiveProduct432",
+    "sourceSHA256": "e320579c0a3de298b2e000ef89138edfb6d7038e006cab1bf738382d0854728d",
+    "logSHA256": "6656498ed4a6d4df23bd716279e0dd799882228b5636854c62cd4aa5fae4a032",
+    "objectSHA256": "87e1c2ea7f0401952b020ded51bdc1538d914f8d7290068aae8cece189b2689c",
+    "sourceOrigin": "native-recovery-ordinary-graph/src/ActualOldNativeIntegratedPrimitiveProduct432.lean",
+    "logOrigin": "native-recovery-ordinary-graph/logs/ActualOldNativeIntegratedPrimitiveProduct432-next9.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeGraphScheduledHeldPairCompleteRead432",
+    "sourceSHA256": "bfdd1e1fc078409e2d977aeb6dbe62c5e33f5caa68fbc4f99c56d1d280196a8c",
+    "logSHA256": "d62c778a0bec86bde84be76695f1bc8c63cc9126ba6947fa186a39643502b084",
+    "objectSHA256": "adabc6b19d0fb643507e1c32c574b62adf3b341cb407aa1c5889673f52004a22",
+    "sourceOrigin": "native-recovery-ordinary-graph/src/ActualOldNativeGraphScheduledHeldPairCompleteRead432.lean",
+    "logOrigin": "native-recovery-ordinary-graph/logs/ActualOldNativeGraphScheduledHeldPairCompleteRead432-next9.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativePacketRawTokenAgreement432",
+    "sourceSHA256": "74841d7349bd6d88445649f8b4db13310b4a72d335b1ba67a2d93fcb19a576e4",
+    "logSHA256": "05fce79030de085bc384f5ae79b7540bd87b0ad937960a545f712be6762ab0a0",
+    "objectSHA256": "536456e3b02a648832fa539a7ac21518ec33a159b742d8a395f7681d63ab7533",
+    "sourceOrigin": "native-recovery-ordinary-graph/src/ActualOldNativePacketRawTokenAgreement432.lean",
+    "logOrigin": "native-recovery-ordinary-graph/logs/ActualOldNativePacketRawTokenAgreement432-next8.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeRatioEndpointCore432",
+    "sourceSHA256": "4027bfb26964907280200983c3558c3cfe01c7ba4c517be63be9bd76572c7bc8",
+    "logSHA256": "b1cb3e3c8086fd092e8a363357e3af87b22587a06457b1d8d6264406cf345df3",
+    "objectSHA256": "6c5f23ca87cedf0279127df99e452a5b1eb5fdef0cb9673c40cd4971e4062996",
+    "sourceOrigin": "native-recovery-ordinary-graph/src/ActualOldNativeRatioEndpointCore432.lean",
+    "logOrigin": "native-recovery-ordinary-graph/logs/ActualOldNativeRatioEndpointCore432-next8.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeRatioPacketReadEq432",
+    "sourceSHA256": "e6ce0547dbc059619462d1f1112b1c546d027179c3d2ede17e24cad949e3309a",
+    "logSHA256": "09bbdcfd0c3a27dd77413e4bcb6787a7cebc2ef646fa3361e8d59b9292467c72",
+    "objectSHA256": "6a5d6b945c298cacaa8855f10b23ca152aa82b980f48783b758d201dfecf0c48",
+    "sourceOrigin": "native-recovery-ordinary-graph/src/ActualOldNativeRatioPacketReadEq432.lean",
+    "logOrigin": "native-recovery-ordinary-graph/logs/ActualOldNativeRatioPacketReadEq432-next8.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeOwnerFiber432",
+    "sourceSHA256": "c7565999f6a7bd494e0c1dc210fd382f06b14ada4552df972903867c9219c8d0",
+    "logSHA256": "f5e4c657c8695300947b9ac62dbfb905b804740c59b0e578720dc8c701c72cfd",
+    "objectSHA256": "d5d73dec8065acaf65748ac9bcc4aefa6471fad34f4b47a7bb6ac1577081826b",
+    "sourceOrigin": "native-recovery-ordinary-graph/src/ActualOldNativeOwnerFiber432.lean",
+    "logOrigin": "native-recovery-ordinary-graph/logs/ActualOldNativeOwnerFiber432-next7.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeFilteredRoleInverse432",
+    "sourceSHA256": "c62d3ff1e7c04631b44fca36db456210535ee76dd5725cc4a6c29bed7e43bde2",
+    "logSHA256": "63806d787063663179467117237f2110716f4e5c709d1232aeb378c8c9d26cc3",
+    "objectSHA256": "de888722f19e772646be6f7f647f79e050c8a5a0d908e22930a07e28047e60d2",
+    "sourceOrigin": "native-recovery-ordinary-graph/src/ActualOldNativeFilteredRoleInverse432.lean",
+    "logOrigin": "native-recovery-ordinary-graph/logs/ActualOldNativeFilteredRoleInverse432-next7.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeOccupiedGammaCurrentOptionalRaw432",
+    "sourceSHA256": "60c2769da28f0830019db0de02d654cd3306741bec9da7f64a9c7afc989fe906",
+    "logSHA256": "8108a000e7595ce603a4f22fe3f9ae19fabe037d1a7c193c32fa97ae969583c8",
+    "objectSHA256": "5a5d8ec6b4119a7c659101723dec70feddce665ccca968a0ef8826dd4dddfa8a",
+    "sourceOrigin": "native-recovery-ordinary-graph/src/ActualOldNativeOccupiedGammaCurrentOptionalRaw432.lean",
+    "logOrigin": "native-recovery-ordinary-graph/logs/ActualOldNativeOccupiedGammaCurrentOptionalRaw432-next8.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  }
+]

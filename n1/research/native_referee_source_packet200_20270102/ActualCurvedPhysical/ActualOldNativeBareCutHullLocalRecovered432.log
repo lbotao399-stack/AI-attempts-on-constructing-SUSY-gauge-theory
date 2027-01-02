@@ -1,0 +1,28 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareCutHullLocalRecovered432.lean:101:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeBareSiteBlockMul432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareCutHullLocalRecovered432.lean:168:42: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵B̵a̵r̵e̵S̵i̵t̵e̵B̵l̵o̵c̵k̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵x̵y̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲B̲a̲r̲e̲S̲i̲t̲e̲B̲l̲o̲c̲k̲4̲3̲2̲,̲ ̲h̲x̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.ActualOldNativeBareBlockRange432.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldNativeBareBlockRange432.pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBareCutHRange432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBareCutSlackRange432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBareCutCappedPowerBlockLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
