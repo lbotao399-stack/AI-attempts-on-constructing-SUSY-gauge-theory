@@ -1,0 +1,13 @@
+ActualOldNativeRectangularOrderedWeighted432.lean:22:0: warning: automatically included section variable(s) unused in theorem `XuGap.OriginalActualMixedPhysicalRows432.actualRectangularOrderedWeightedPoint432`:
+  [Fintype R]
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.OriginalActualMixedPhysicalRows432.actualRectangularOrderedWeightedPoint432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRows432.actualRectangularOrderedWeightedRows432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeRectangularOrderedProduct432": "5184808236224446cee2215ca6d13d2d9aaca5bb3c04fc898985b98834a6ec99",
+    "Mathlib.Analysis.Complex.Exponential": "43155a7680c51e2e721cf6af791ed64315159df39369428bbaeee18be18a6058"
+  },
+  "exit": 0,
+  "logSHA256": "52d1aef33b84db4e2461dc0d3a4b020f461c3b3fc42d7368323137107b27c09b",
+  "module": "ActualOldNativeRectangularOrderedWeighted432",
+  "objectSHA256": "80ebedc23cebd722d7213aa9b3473153e2e7cb0c47b7ce939ac674a06130d4a8",
+  "sourceSHA256": "f285baeb1e62084fd345ed976cc9eb704d7c9b13e69310c44d81dd52716d14fd",
+  "wallSeconds": 67.23127370199654
+}

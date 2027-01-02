@@ -1,0 +1,18 @@
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullConnectorLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullPredictorLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullSiteBranchLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullLikelihoodLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullLikelihoodKeyLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullLikelihoodOwnerLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

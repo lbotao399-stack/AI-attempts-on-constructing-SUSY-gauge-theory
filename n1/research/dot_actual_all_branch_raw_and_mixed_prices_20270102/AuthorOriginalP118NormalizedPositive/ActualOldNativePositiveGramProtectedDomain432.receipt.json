@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Matrix.Order": "3025e65c7952a2a694f7a1b0157305b65f16f85a08783b2c7c1b95cbc82ef8cb",
+    "Mathlib.Topology.Instances.Matrix": "23c4beccf40de6851907e8648c581925ff13356b0164328e56c74363096888cf",
+    "OriginalActualFullGramEnergy851": "fba1d9687426e4a7b938e213b495c75b0e2539c859ffec0a7dcb1ce93fa2744c"
+  },
+  "exit": 0,
+  "logSHA256": "f145bfe3ff9bc43389dfe8f323aad074b6c7ff21d9ed70d6a1d4a2c930516e74",
+  "module": "ActualOldNativePositiveGramProtectedDomain432",
+  "objectSHA256": "093d8fa30d073ea032c5a40da3f8b8f289cec18ad4131505983aff34b11a9fd1",
+  "sourceSHA256": "137c82f0c1adb1cc34cba7f97e775f323e5a94ce75b7c4dbdf9aa5bf81684952",
+  "wallSeconds": 55.25119965299382
+}

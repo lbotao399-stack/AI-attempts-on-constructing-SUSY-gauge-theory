@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.Deriv.Mul": "84b06e0d4ca0d1931ebab4a28fe00546fe0a605fc1a236a0e178915db5c91717",
+    "OriginalActualMixedPhysicalRowsBudget432": "7fecb9ca1cd90312d7b0e25414dbd9fd61e0ffa332394befe7eded9ad03cacc0"
+  },
+  "exit": 0,
+  "logSHA256": "c00ed617e954bd7d87a970c3eafb7d23edf1132f6ebfc155f803bb0dc9453e3b",
+  "module": "ActualOldNativeRectangularOrderedProduct432",
+  "objectSHA256": "5184808236224446cee2215ca6d13d2d9aaca5bb3c04fc898985b98834a6ec99",
+  "sourceSHA256": "f9239fdda8ad06b2becd14927766f3248098f874c92c17fa9b9a3a4417dc151c",
+  "wallSeconds": 8.394860578002408
+}

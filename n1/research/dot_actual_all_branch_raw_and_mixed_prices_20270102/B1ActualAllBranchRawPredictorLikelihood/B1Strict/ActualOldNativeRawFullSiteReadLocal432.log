@@ -1,0 +1,9 @@
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullSiteTestLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullEligibilityLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullSelectedFrameLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
