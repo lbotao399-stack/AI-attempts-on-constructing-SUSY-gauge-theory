@@ -1,3 +1,4 @@
+import ActualCorrectedPostBadOwnerJoinJan02
 import ActualExplicitColorEntryEnvelopeMajorantJan02
 import ActualOldNativeRawReverseLikelihoodKeys432
 import ActualCorrectedPostSignedAxialChordJan02
@@ -2374,7 +2375,13 @@ def actualExplicitMasterPostQuerySupportRoleJan02(u:PostRole):Finset (NativeSite
         (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id)∪
     ((actualOldPhysicalLinkEndpoints432 (actualExplicitMasterPostFreezeQueryRoleJan02 u)).image
         (nativeCenteredParent (m:=M.val) C.gaugeStep.L))∪
-    ((actualCPhysicalTreeTagReads C.gaugeStep (actualExplicitMasterPostFreezeQueryRoleJan02 u)).image toNativeSite)
+    ((actualCPhysicalTreeTagReads C.gaugeStep (actualExplicitMasterPostFreezeQueryRoleJan02 u)).image toNativeSite)∪
+    -- These are the true projected endpoints of the complete
+    -- numerical/read-closure fine links, also on a LONG label.
+    -- Register as site incidence only, not a new U or hard factor.
+    ((actualExplicitMasterPostFullFineRoleJan02 u).biUnion fun e=>
+      {nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1,
+       nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2)})
 
 def actualExplicitMasterPostQueryReadsRoleJan02(u:PostRole):List Read:=
   let q:=actualExplicitMasterPostQuerySupportRoleJan02 u
@@ -8104,6 +8111,168 @@ theorem actualExplicitMasterExponentReadInCompleteJan02(p:GB)(k:Key)(v:Read)
   rw [actualExplicitMasterTraceCompleteReadEqJan02 p k h0 hm hNames]
   unfold actualExplicitMasterTraceCompleteReadJan02
   simp [hv]
+
+/-- The actual failed/long query token was registered in the
+literal completed original key read BEFORE the owner graph. -/
+theorem actualExplicitMasterPostQueryReadInCompleteJan02(p:GB)(k:Key)
+    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
+    (x:NativeSite M.val)(hx:x∈actualExplicitMasterPostQuerySupportJan02 k):
+    (.coarseSite (fromNativeSite x):Read)∈(GlobalTable p).keyRead k:=by
+  have h0:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k h0 hm hNames]
+  have hq:(.coarseSite (fromNativeSite x):Read)∈actualExplicitMasterPostQueryReadsJan02 k:=by
+    unfold actualExplicitMasterPostQueryReadsJan02 actualExplicitMasterPostQueryReadsRoleJan02
+    apply List.mem_append_left
+    apply List.mem_map.mpr
+    exact ⟨x,by simpa [actualExplicitMasterPostQuerySupportJan02] using hx,rfl⟩
+  unfold actualExplicitMasterTraceCompleteReadJan02
+  simp [hq]
+
+/-- Actual local rebound projected graph contains the true
+registered coarse query token. No extra owner inferred from
+an unregistered field or from the representative value. -/
+theorem actualExplicitMasterPostQueryProjectedJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (hNames:Function.Injective regionNames)(k:Key)(x:NativeSite M.val)
+    (hx:x∈actualExplicitMasterPostQuerySupportJan02 k):
+    x∈projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+      (actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF
+        (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).table.decorated k):=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=(Finset.mem_filter.mp
+    (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls)).2.1
+  rw [actualExplicitReboundReadExactJan02 DMn SLMn mult sites r Kset O C.cutF globalOrder
+    (GlobalTable p) hp,actualOldOrdinaryProjectedGraphAdapter_support432,
+    (GlobalTable p).decoratedExact hp k]
+  have h:=actualOldOrdinaryDecorateOwnerCoarseSite432
+    ((GlobalTable p).keyBase k) ((GlobalTable p).keyRead k) ((GlobalTable p).keyRaw k)
+    ((GlobalTable p).keyCoarse k) C.gaugeStep.L (fromNativeSite x)
+    (actualExplicitMasterPostQueryReadInCompleteJan02 p k hp hNames x hx)
+  simpa using h
+
+/-- The original complete remote failure carries a real
+mandatory owner in precisely this selected local component.
+It is not an independent small-activity bad event. -/
+theorem actualExplicitMasterPostFailedLocalOwnerJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (hNames:Function.Injective regionNames)(hr:0≤r)
+    (k:Key)(hk:k∈σ.members)
+    (hl:actualExplicitMasterPostLengthEligibleJan02 k=true)
+    (hf:actualExplicitMasterPostShortJan02 k=false):
+    ∃o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,True:=by
+  obtain ⟨s,x,hs,hx⟩:=actualExplicitMasterPostFailedOwnerJan02 k hl hf
+  refine ⟨(actualCorrectedSeedFullOwnerJan02 sites r s).val,?_,trivial⟩
+  unfold actualExplicitMasterLocalOwnersJan02
+  apply actualCorrectedPostSeedTouchOwnerJan02
+    sites r mult Kset O C.gaugeStep.L C.cutF _ _ k
+    (by rw [actualExplicitMasterReboundMembersJan02 anchor σ ls]; exact hk)
+    s x hs _ hr
+  apply actualExplicitMasterPostQueryProjectedJan02 anchor σ ls hNames k x
+  unfold actualExplicitMasterPostQuerySupportJan02 actualExplicitMasterPostQuerySupportRoleJan02
+  exact Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_union_left _
+    (Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_union_left _ hx)))))
+
+/-- For an ordinary long member of an owner-free component,
+the true registered output Bad(V) query is necessarily clear.
+No extra multiplicative numerical good factor is introduced. -/
+theorem actualExplicitMasterLongPostRawGoodJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (hNames:Function.Injective regionNames)(hr:0≤r)
+    (hfree:actualExplicitMasterLocalOwnersJan02 anchor σ ls=∅)
+    (hBad:BadSelected=actualExplicitMasterRawBadSitesJan02)
+    (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
+    (k:Key)(hk:k∈σ.members)(q0:RegisteredFace M.val)
+    (hq:toNativeSite (Xseed.cx q0)∈actualExplicitMasterPostLongGoodQueryRoleJan02 (postKey k)):
+    chord (Xseed.coarseGroup q0)≤v.tc:=by
+  by_contra! hb
+  obtain ⟨s,hs⟩:=actualExplicitMasterRawBadSeedJan02 hBad hSites q0 hb
+  let x:=toNativeSite (Xseed.cx q0)
+  have hx:x∈actualExplicitMasterPostQuerySupportJan02 k:=by
+    unfold actualExplicitMasterPostQuerySupportJan02 actualExplicitMasterPostQuerySupportRoleJan02
+    exact Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_union_left _
+      (Finset.mem_union_left _ (Finset.mem_union_right _ hq))))
+  have hj:=actualCorrectedPostSeedTouchOwnerJan02 sites r mult Kset O C.gaugeStep.L C.cutF
+    (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).table.decorated
+    (actualExplicitMasterReboundComponentJan02 anchor σ ls) k
+    (by rw [actualExplicitMasterReboundMembersJan02 anchor σ ls]; exact hk)
+    s x hs (actualExplicitMasterPostQueryProjectedJan02 anchor σ ls hNames k x hx) hr
+  change (actualCorrectedSeedFullOwnerJan02 sites r s).val∈
+    actualExplicitMasterLocalOwnersJan02 anchor σ ls at hj
+  simpa [hfree] using hj
+
+/-- Both endpoint parents of each true complete fine role
+read have been included in the same selected key query. -/
+theorem actualExplicitMasterPostFineEndpointsInQueryJan02(k:Key)(e:Link N.val)
+    (he:e∈actualExplicitMasterPostFullFineRoleJan02 (postKey k)):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1∈actualExplicitMasterPostQuerySupportJan02 k∧
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2)∈
+      actualExplicitMasterPostQuerySupportJan02 k:=by
+  unfold actualExplicitMasterPostQuerySupportJan02 actualExplicitMasterPostQuerySupportRoleJan02
+  exact ⟨Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨e,he,by simp⟩),
+    Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨e,he,by simp⟩)⟩
+
+/-- This is the exact original frozen bit, evaluated on every
+actual required fine link of an owner-free post member. -/
+theorem actualExplicitMasterPostOwnerFreeNoFrozenJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (hNames:Function.Injective regionNames)(hr:0≤r)
+    (hfree:actualExplicitMasterLocalOwnersJan02 anchor σ ls=∅)
+    (k:Key)(hk:k∈σ.members)(e:Link N.val)
+    (he:e∈actualExplicitMasterPostFullFineRoleJan02 (postKey k)):
+    actualFrozenLink sites C.gaugeStep.L r Tree e=false:=by
+  have hq:=actualExplicitMasterPostFineEndpointsInQueryJan02 k e he
+  exact actualCorrectedPostOwnerFreeNoFrozenJan02 sites r mult Kset O C.gaugeStep.L C.cutF
+    (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).table.decorated
+    (actualExplicitMasterReboundComponentJan02 anchor σ ls) hfree k
+    (by rw [actualExplicitMasterReboundMembersJan02 anchor σ ls]; exact hk) e Tree hr
+    (actualExplicitMasterPostQueryProjectedJan02 anchor σ ls hNames k _ hq.1)
+    (actualExplicitMasterPostQueryProjectedJan02 anchor σ ls hNames k _ hq.2)
+
+/-- The assigned centered link belongs to its true projected
+native parent anchor, not the displaced uncentered cut. -/
+theorem actualExplicitMasterCenteredAssignedAnchorJan02(e:Link N.val)
+    (hEnd:(siteEquiv N regionCutF e.1)∈actualMidLinkEndSites432
+      (siteEquiv N regionCutF e.1,e.2)):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1∈
+      actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF
+        (siteEquiv N regionCutF e.1,e.2):=by
+  classical
+  unfold actualMIDOwnerAdjacencyProjection432 actualMIDOwnerAdjacencySite432
+  apply Finset.mem_image.mpr
+  exact ⟨siteEquiv N regionCutF e.1,Finset.mem_filter.mpr ⟨Finset.mem_univ _,Or.inl hEnd⟩,
+    by rw [Equiv.symm_apply_apply]⟩
+
+/-- Owner-free complete post link lies outside the actual
+declared repair mask. The one original link-start membership
+receipt is geometric (from actualMidLinkEndSites432), not a
+numerical field or a choice of another owner. -/
+theorem actualExplicitMasterPostOwnerFreeOutsideAssignedJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ))
+    (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
+    (hAssigned:assigned=actualExplicitMasterAssignedFromDeclaredJan02 seedIso)
+    (hfree:actualExplicitMasterLocalOwnersJan02 anchor σ ls=∅)
+    (k:Key)(hk:k∈σ.members)(e:Link N.val)
+    (he:e∈actualExplicitMasterPostFullFineRoleJan02 (postKey k))
+    (hEnd:(siteEquiv N regionCutF e.1)∈actualMidLinkEndSites432
+      (siteEquiv N regionCutF e.1,e.2)):
+    e∉assigned:=by
+  rw [hAssigned,actualExplicitMasterAssignedFromDeclaredMemJan02 seedIso]
+  apply actualCorrectedPostOwnerFreeOutsideDeclaredJan02 sites r mult Kset O C.gaugeStep.L C.cutF
+    (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).table.decorated
+    (actualExplicitMasterReboundComponentJan02 anchor σ ls) declaredStencil
+    (actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF)
+    (fun s f hf=>by rw [hr]; exact actualExplicitMasterDeclaredPadCoverJan02 hSites s f hf)
+    hfree k (by rw [actualExplicitMasterReboundMembersJan02 anchor σ ls]; exact hk)
+    _ (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)
+    (actualExplicitMasterCenteredAssignedAnchorJan02 e hEnd)
+  exact actualExplicitMasterPostQueryProjectedJan02 anchor σ ls hNames k _
+    (actualExplicitMasterPostFineEndpointsInQueryJan02 k e he).1
 
 local notation "Ex" => ActualStageExponentKey DMn.shape SLMn.shape E
 local notation "copyKey" e i => actualIncomingCopyKey mult Bset Kset O e i
