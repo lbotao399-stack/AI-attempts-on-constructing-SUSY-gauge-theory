@@ -963,6 +963,14 @@
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/MoveRow.lean",
     "sha256": "4d6777543e8f569e9783f764142d7ff16431c8560df400164cb7fa707a64445e"
   },
+  "Su2Construction.Network": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Network.lean",
+    "sha256": "cc3a6633aee0e9b7cf1b1fa8d8aabe8b10226bfe6c4b6a0708096674a2e685c5"
+  },
+  "Su2Construction.NetworkStatement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/NetworkStatement.lean",
+    "sha256": "eab99d383e9cb163b93a3bd34ba4b51564473a5926a4f73b9649547aa5cb7b12"
+  },
   "Su2Construction.Normalization": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Normalization.lean",
     "sha256": "f7ae2a1644c121c3093f8223dd7f2ec8722af695c81302932c8c510310cd7a62"
@@ -1686,6 +1694,162 @@
   "Su2Mass.Variation": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Mass/Variation.lean",
     "sha256": "536d67d2e7a1ade2a6776349a3235e5139b9a1b2dfbc5896fb13dfa39896e847"
+  },
+  "Su2Network.Average": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Average.lean",
+    "sha256": "56827fa0002e0038711ecec1e3b214559299593cd3ccc038d7c206876c0134a1"
+  },
+  "Su2Network.Background": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Background.lean",
+    "sha256": "0f59f4cd3c70ceab277edc1402150f2e07ce29cae26137cf0aab4901ef60d13f"
+  },
+  "Su2Network.Binomial": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Binomial.lean",
+    "sha256": "00c508b800d760a57e0a3c5e0d9b82d37c618a2850e6d357c2cb2dbb7e88696f"
+  },
+  "Su2Network.Bracket": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Bracket.lean",
+    "sha256": "c974bc9d4978bfc842ae01721fc67488cf7560b7ec507fa29dab96ee47e4b029"
+  },
+  "Su2Network.Cell": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Cell.lean",
+    "sha256": "24f5e0623a6314fad81deebe9a0c57988d0996dfb4f0386ddcb11deeb301bcc0"
+  },
+  "Su2Network.Collect": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Collect.lean",
+    "sha256": "f4934cb9026eea06a66dca071d1bf8d3fa3a704abc2d5bc6d002563a943299a1"
+  },
+  "Su2Network.Conjugation": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Conjugation.lean",
+    "sha256": "c75ed3295c69976fa154898d55dbb1028cfe29cf028908d67a4066d6f2b537ba"
+  },
+  "Su2Network.Diagonal": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Diagonal.lean",
+    "sha256": "d2ec56a732ede24e0245e3833aeb7adfbc92b46810fc7e661c0b6135134b4579"
+  },
+  "Su2Network.Distance": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Distance.lean",
+    "sha256": "5dbe7059090d4cc07a91a495b497b6f2cd8fe92028351c1c1a7979237131f53d"
+  },
+  "Su2Network.Entry": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Entry.lean",
+    "sha256": "7749e0dcfe7d05b0194cf2c734930920670747ab7994dd3f043876d1815f0675"
+  },
+  "Su2Network.Exponential": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Exponential.lean",
+    "sha256": "1dad7cf3f788e198fe9290a638538834ed0b9cd5c2d4bbeb96af352b20ae6ab5"
+  },
+  "Su2Network.Fundamental": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Fundamental.lean",
+    "sha256": "cdf814b8b490161eba487a57e9063327c2ae0ad937e1892f0d3f01ba0c7d8e39"
+  },
+  "Su2Network.Hopping": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Hopping.lean",
+    "sha256": "019378671fcd2edfe253e5da995e7bedb1513b4a5bf8ec843c821ea0298e06c3"
+  },
+  "Su2Network.Order": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Order.lean",
+    "sha256": "85b235cf1e871e91da6e1c09d032704d70919cee1736e2307ca1b689247d5613"
+  },
+  "Su2Network.Orientation": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Orientation.lean",
+    "sha256": "a4ab57e81f8e9f4434da13aa91c78be901c42139b36d90aa8eed7211aff74eb1"
+  },
+  "Su2Network.Overlap": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Overlap.lean",
+    "sha256": "9c74426ff288cebd7622915a15aa88d6870763267f33a10d06d392eed187ca8b"
+  },
+  "Su2Network.Permutations": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Permutations.lean",
+    "sha256": "cc7a62b69824dacac7c78006758e552e06e3041fb299ece5235b8ec6b80e1be1"
+  },
+  "Su2Network.Perturbation": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Perturbation.lean",
+    "sha256": "9734014231eaa7f79ad4485ef82ec25f95d87b377c8bfd0270206aeb5af31633"
+  },
+  "Su2Network.Physical": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Physical.lean",
+    "sha256": "c14676e8236ff84f4816770f3c81c3aae005449b82d753b345efb8c6ddd5828f"
+  },
+  "Su2Network.Polynomial": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Polynomial.lean",
+    "sha256": "52c1dc617b88f1d1ddca12edcbcf7c948b425219f68e4ace70c5ce5223901fd1"
+  },
+  "Su2Network.Product": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Product.lean",
+    "sha256": "5fc74b7667d765c93634245e68e2a0c9995e6373f40c48471613d568f936e034"
+  },
+  "Su2Network.Proof": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Proof.lean",
+    "sha256": "5dc419254a4f23fea557ac0fe3b64f300b09eb1423ab9f738b3083ab149da603"
+  },
+  "Su2Network.Radius": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Radius.lean",
+    "sha256": "7a3e0bdc4095bd0104f761e4189efe7c5552a6254b3a4aebe45d9e326a9c38cb"
+  },
+  "Su2Network.Remainder": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Remainder.lean",
+    "sha256": "6641c6525d07d0f22c7981d6ab5d238d222d126c996d3d5194cb80e0b1d572f5"
+  },
+  "Su2Network.Root": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Root.lean",
+    "sha256": "31eea5c531223ccd37980d19027a24dbaa3631332c336b7480e19ef9709e15dc"
+  },
+  "Su2Network.Rows": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Rows.lean",
+    "sha256": "59540e9c956a90b9f3d5dc182d002a0a18f528ff07a459d12db42c113b50e991"
+  },
+  "Su2Network.Series": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Series.lean",
+    "sha256": "015c7a04cdb9ea782df1c9a38fa2968b1512e892793264d5593a629ccbc1f8e0"
+  },
+  "Su2Network.Shell": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Shell.lean",
+    "sha256": "aa0aa914ef50bb5c312be9d910423bbc863d69f930543b2fba83902f169a4bfa"
+  },
+  "Su2Network.Slack": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Slack.lean",
+    "sha256": "9b0dca291c8f1355645f2c6de3ebb58d3f8d84b4f453673ec114588f7a7c306f"
+  },
+  "Su2Network.Span": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Span.lean",
+    "sha256": "4948986118facba3c66bd2e325deacf5f235e6f7c1c4103de3c934c19b046e36"
+  },
+  "Su2Network.Sparse": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Sparse.lean",
+    "sha256": "ca45c9257f7fe95797195a2c10b29cd02a714a3940d89fd97b0eef4b9883d3f9"
+  },
+  "Su2Network.Statement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Statement.lean",
+    "sha256": "de26837ef04c02556fbd4389c40a8641b68129b48e22df25162513e9c4bc946e"
+  },
+  "Su2Network.Taylor": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Taylor.lean",
+    "sha256": "fca8dc2218bec1ff5152ad84df440162701cc7c850b369170f2fa0fc9124f336"
+  },
+  "Su2Network.Telescoping": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Telescoping.lean",
+    "sha256": "bd4577b2340ae34eddd5f1b49f42d493b80c5ec804cce919b3229f10053fc1dd"
+  },
+  "Su2Network.Trace": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Trace.lean",
+    "sha256": "7d6683294e28afd4476ede4ea9b0a91c4dcefcd791c1a1409a37435c48a1d537"
+  },
+  "Su2Network.Tree": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Tree.lean",
+    "sha256": "373cecbcf5fb1ca5647761a0812724ef9ee4df4fa2d3115342f5ad33640e84fc"
+  },
+  "Su2Network.Variation": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Variation.lean",
+    "sha256": "3604b4efea7f28ad74e007e617e5ad0db32136644f8c971e68acf0b703882a69"
+  },
+  "Su2Network.Walk": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Walk.lean",
+    "sha256": "e01d380a15628942818241a8ea59f03830ebacc5a9eb35571443cde81564f943"
+  },
+  "Su2Network.Wilson": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Network/Wilson.lean",
+    "sha256": "d7b983605486128a4bfe7950a0a1483bf5905acdb1ad946872e554cdb04ec668"
   },
   "Su2Scalar.Density": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Scalar/Density.lean",

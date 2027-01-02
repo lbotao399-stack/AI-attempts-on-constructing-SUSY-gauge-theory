@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.scalar_construction
-def entry := `Su2Construction.Scalar
-def statement := `XuGap.Su2Construction.ScalarConstruction
+def theoremName := `XuGap.Su2Construction.network_construction
+def entry := `Su2Construction.Network
+def statement := `XuGap.Su2Construction.NetworkConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -314,7 +314,38 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Scalar.Power,
   `Su2Scalar.Ratio,
   `Su2Scalar.Statement,
-  `Su2Construction.ScalarStatement]
+  `Su2Construction.ScalarStatement,
+  `Su2Network.Distance,
+  `Su2Network.Shell,
+  `Su2Network.Walk,
+  `Su2Network.Entry,
+  `Su2Network.Rows,
+  `Su2Network.Background,
+  `Su2Network.Orientation,
+  `Su2Network.Exponential,
+  `Su2Network.Perturbation,
+  `Su2Network.Hopping,
+  `Su2Network.Wilson,
+  `Su2Network.Slack,
+  `Su2Network.Overlap,
+  `Su2Network.Cell,
+  `Su2Network.Tree,
+  `Su2Network.Average,
+  `Su2Network.Variation,
+  `Su2Network.Radius,
+  `Su2Network.Span,
+  `Su2Network.Root,
+  `Su2Network.Trace,
+  `Su2Network.Collect,
+  `Su2Network.Taylor,
+  `Su2Network.Permutations,
+  `Su2Network.Order,
+  `Su2Network.Polynomial,
+  `Su2Network.Fundamental,
+  `Su2Network.Bracket,
+  `Su2Network.Conjugation,
+  `Su2Network.Statement,
+  `Su2Construction.NetworkStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -638,7 +669,34 @@ def suppliers := [
   (`XuGap.Su2Construction.Scalar.reassemble, `Su2Scalar.Subtraction),
   (`XuGap.Su2Construction.Scalar.normalized_factor, `Su2Scalar.Subtraction),
   (`XuGap.Su2Construction.Scalar.normalize_noise, `Su2Scalar.Subtraction),
-  (`XuGap.Su2Construction.proveScalarLaw, `Su2Construction.Scalar)]
+  (`XuGap.Su2Construction.proveScalarLaw, `Su2Construction.Scalar),
+  (`XuGap.Su2Construction.scalar_construction, `Su2Construction.Scalar),
+  (`XuGap.Su2Construction.Network.basis_bracket, `Su2Network.Bracket),
+  (`XuGap.Su2Construction.Network.conjugation, `Su2Network.Conjugation),
+  (`XuGap.Su2Construction.Network.chart_adjoint, `Su2Network.Conjugation),
+  (`XuGap.Su2Construction.Network.real_chart, `Su2Network.Conjugation),
+  (`XuGap.Su2Construction.Network.startSU2, `Su2Network.Conjugation),
+  (`XuGap.Su2Construction.Network.det_exp_two, `Su2Network.Fundamental),
+  (`XuGap.Su2Construction.Network.generator_skew, `Su2Network.Orientation),
+  (`XuGap.Su2Construction.Network.generator_norm, `Su2Network.Orientation),
+  (`XuGap.Su2Construction.Network.span_skew, `Su2Network.Orientation),
+  (`XuGap.Su2Construction.Network.move_reverse, `Su2Network.Orientation),
+  (`XuGap.Su2Construction.Network.vertex_permutations, `Su2Network.Permutations),
+  (`XuGap.Su2Construction.Network.log_zero, `Su2Network.Physical),
+  (`XuGap.Su2Construction.Network.physical_power, `Su2Network.Physical),
+  (`XuGap.Su2Construction.Network.uniform_vertices, `Su2Network.Physical),
+  (`XuGap.Su2Construction.Network.homogeneous_sum, `Su2Network.Polynomial),
+  (`XuGap.Su2Construction.Network.proveRealChartLaw, `Su2Network.Proof),
+  (`XuGap.Su2Construction.Network.proveSeriesLaw, `Su2Network.Proof),
+  (`XuGap.Su2Construction.Network.proveRootedLaw, `Su2Network.Proof),
+  (`XuGap.Su2Construction.Network.room, `Su2Network.Radius),
+  (`XuGap.Su2Construction.Network.rooted_tail, `Su2Network.Remainder),
+  (`XuGap.Su2Construction.Network.first_four, `Su2Network.Remainder),
+  (`XuGap.Su2Construction.Network.extent_realized, `Su2Network.Span),
+  (`XuGap.Su2Construction.Network.power_series, `Su2Network.Taylor),
+  (`XuGap.Su2Construction.Network.logarithm_local, `Su2Network.Trace),
+  (`XuGap.Su2Construction.Network.relative_rows, `Su2Network.Variation),
+  (`XuGap.Su2Construction.proveNetworkLaw, `Su2Construction.Network)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -719,10 +777,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Scalar || m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Network || m.getRoot == `Su2Scalar || m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.ScalarStatement &&
+  unless s.origin[statement]? == some `Su2Construction.NetworkStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

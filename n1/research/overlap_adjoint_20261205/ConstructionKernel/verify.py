@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Scalar"
+ENTRY = "Su2Construction.Network"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -175,12 +175,43 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Scalar.Power",
          "Su2Scalar.Ratio",
          "Su2Scalar.Statement",
-         "Su2Construction.ScalarStatement")
-LOCK = "52192e9ab50b63982a0eebef5eb56ca8ac662a89c9d405008c2cd291d785636c"
-REPLAY = "904f8f43717f94c07f0d6786a0f9ffff58b229ce5590ef47e4afd842cdc80874"
+         "Su2Construction.ScalarStatement",
+         "Su2Network.Distance",
+         "Su2Network.Shell",
+         "Su2Network.Walk",
+         "Su2Network.Entry",
+         "Su2Network.Rows",
+         "Su2Network.Background",
+         "Su2Network.Orientation",
+         "Su2Network.Exponential",
+         "Su2Network.Perturbation",
+         "Su2Network.Hopping",
+         "Su2Network.Wilson",
+         "Su2Network.Slack",
+         "Su2Network.Overlap",
+         "Su2Network.Cell",
+         "Su2Network.Tree",
+         "Su2Network.Average",
+         "Su2Network.Variation",
+         "Su2Network.Radius",
+         "Su2Network.Span",
+         "Su2Network.Root",
+         "Su2Network.Trace",
+         "Su2Network.Collect",
+         "Su2Network.Taylor",
+         "Su2Network.Permutations",
+         "Su2Network.Order",
+         "Su2Network.Polynomial",
+         "Su2Network.Fundamental",
+         "Su2Network.Bracket",
+         "Su2Network.Conjugation",
+         "Su2Network.Statement",
+         "Su2Construction.NetworkStatement")
+LOCK = "29f83f53d5cdb9de5c8764a0efaddebefd3f23116b495dac0f93c0c9455bd57e"
+REPLAY = "39a33cb48fefb147050652026c7e395d3d6d688597d4e15ac39d5b60d042682a"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.scalar_construction"
-GOAL = "XuGap.Su2Construction.ScalarConstruction"
+TARGET = "XuGap.Su2Construction.network_construction"
+GOAL = "XuGap.Su2Construction.NetworkConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -238,7 +269,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "Su2Weighted", "Su2Scalar", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "Su2Weighted", "Su2Scalar", "Su2Network", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -288,7 +319,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Scalar.", "Su2Weighted.", "Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Network.", "Su2Scalar.", "Su2Weighted.", "Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 

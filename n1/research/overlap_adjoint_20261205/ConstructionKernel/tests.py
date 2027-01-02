@@ -42,9 +42,10 @@ rejects(calculate, weights, clauses, {**baseline, "C05": {1, 2}}, complete, comp
 if "C06" not in complete or reviewed["C06"] != {1, 2, 3}:
     raise RuntimeError("repeated blocking")
 rejects(calculate, weights, clauses, {**baseline, "C06": {1, 2}}, complete, complete)
-if "C03" in complete or reviewed["C03"] != {2}:
+if "C03" not in complete or reviewed["C03"] != {1, 2, 3}:
     raise RuntimeError("the trace identity does not bound the rooted sum")
-rejects(calculate, weights, clauses, baseline, complete, complete | {"C03"})
+rejects(calculate, weights, clauses, {**baseline, "C03": {2}}, complete, complete)
+rejects(calculate, weights, clauses, {**baseline, "C03": {1, 3}}, complete, complete)
 if "C02" not in complete or reviewed["C02"] != {1, 2}:
     raise RuntimeError("marked trace ideals and separation")
 rejects(calculate, weights, clauses, {**baseline, "C02": {1}}, complete, complete)
@@ -60,7 +61,7 @@ rejects(calculate, weights, clauses, {**baseline, "C08": {1, 3}}, complete, comp
 if "A09" in complete or "A09" not in score["COMPONENTS"]:
     raise RuntimeError("missing nonzero-flux comparison")
 rejects(calculate, weights, clauses, baseline, complete, complete | {"A09"})
-if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(2051, 120):
+if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(2143, 120):
     raise RuntimeError("finite scope")
 rejects(calculate, weights, clauses, baseline, empty, {"A01"})
 rejects(calculate, weights, clauses, baseline, complete, {"E15.2"})
@@ -74,4 +75,4 @@ with tempfile.TemporaryDirectory() as temp:
     rejects(verify["checked"], fake, verify["LOCK"])
     fake.write_bytes((HERE / "Replay.lean").read_bytes() + b" ")
     rejects(verify["checked"], fake, verify["REPLAY"])
-print("PASS baseline, connected scope, all-gates ceiling, sixteen invalid scope cases and two modified inputs")
+print("PASS baseline, connected scope, all-gates ceiling, seventeen invalid scope cases and two modified inputs")

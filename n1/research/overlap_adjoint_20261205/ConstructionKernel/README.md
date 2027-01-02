@@ -23,9 +23,10 @@ the [joint density norm](Su2Joint/Statement.lean),
 the [physical first lift](Su2Fine/Statement.lean),
 the [marked locality laws](Su2Weighted/Statement.lean),
 the [finite Pfaffian normalization](Su2Scalar/Statement.lean),
-the [combined statement](Su2Construction/ScalarStatement.lean), its [joint proof](Su2Construction/Scalar.lean)
+the [rooted logarithm](Su2Network/Statement.lean),
+the [combined statement](Su2Construction/NetworkStatement.lean), its [joint proof](Su2Construction/Network.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.scalar_construction : ScalarConstruction` takes no inputs.
+`XuGap.Su2Construction.network_construction : NetworkConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -514,9 +515,53 @@ L_m(Z)-L_m(U)=-\frac12\sum_{\substack{k\ge 1\\\mathrm{trace\ powers}}}
 \frac{\operatorname{Tr}(X^k)}k .
 $$
 
-This verifies clause 2. The expansion is in powers of the full matrix
-increment. Proving absolute summability over the individual link labels
-with a fixed root and controlling the fifth-order tail are separate steps.
+### Summation over the link derivatives
+
+The [real rotation](Su2Network/Fundamental.lean) on each link is right
+multiplication by the exponential of the real linear combination of the
+three color basis matrices divided by two. Its determinant is one.
+[Conjugating each basis matrix](Su2Network/Conjugation.lean) identifies
+its adjoint with the exponential used in the complex chart. This applies
+to every link simultaneously, including the reversed paths.
+
+For $0\le m\le M$ the [window](Su2Network/Radius.lean) has rate $s=R/2$
+and radius $r=1/(2\,\mathtt{total}(s,M))$, with $R$ from C02.
+The [relative perturbation](Su2Network/Variation.lean) has row bound
+$r\,\mathtt{relativeCost}(s,M)\le 1/2$ in the full series norm.
+For a fixed link and generator, [rooting the trace](Su2Network/Root.lean)
+uses half the decay to sum over the initial spin, color and site.
+[Summing the wrapped distances](Su2Network/Shell.lean) costs at most
+
+$$
+\mathtt{slotCost}(s/2)=12\left(\frac{2}{1-e^{-s/2}}\right)^4.
+$$
+
+For an ordered list of link and generator labels,
+[extent](Su2Network/Span.lean) is the shortest closed walk visiting
+the listed link origins with one unit charged per visited label.
+Its minimum is attained and only the set of labels matters.
+[The derivative](Su2Network/Permutations.lean) sums the series
+coefficients over **all** permutations, including repeats.
+
+Fix one label. In [rootedDegree](Su2Network/Order.lean) the degree-$k$
+sum runs over every ordered list containing that label. Each term is
+the absolute derivative times $\exp(s\,\mathtt{extent}/2)/k!$.
+For $0\le t\le r$ the [tail](Su2Network/Remainder.lean) obeys, for
+every starting degree $k$,
+
+$$
+\sum_{\substack{j\ge k\\\mathrm{Taylor\ degrees}}}
+t^j\,\mathtt{rootedDegree}(j)
+\le \mathtt{slotCost}(s/2)\,r\,\mathtt{relativeCost}(s,M)(t/r)^k.
+$$
+
+At a [real admitted endpoint](Su2Network/Physical.lean) with all
+coordinates bounded by $t$, the convergent sum is exactly the difference
+of the two subtracted logarithms. For degrees one through four the
+[polynomial](Su2Network/Polynomial.lean) uses these same derivatives.
+Its **scalar** error is at most $12V\,r\,\mathtt{relativeCost}(s,M)(t/r)^5$.
+Only the scalar error carries the volume. Holomorphy here concerns the
+lifted fermion matrix, leaving the smooth gauge cutoff outside the series.
 
 ## Independent research metric
 
@@ -535,7 +580,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 92 covered clause slots include
+settles the choice in clause 1 through clause 2. The 94 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -557,11 +602,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{455}{120}+\frac{57}{10}+\frac{38}{5}+0=\frac{2051}{120}.
+\frac{463}{120}+6+8+0=\frac{2143}{120}.
 $$
 
-[Current table](score.tsv) · eighteen gates A01–A08, B01, B04–B06, C01–C02, C05–C06, C08 and C10 of combined weight 19.
-The joint replay covers these eighteen and the stated A09, B03, B07 and C03 components. The full-theory award remains zero.
+[Current table](score.tsv) · nineteen gates A01–A08, B01, B04–B06, C01–C03, C05–C06, C08 and C10 of combined weight 20.
+The joint replay covers these nineteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -577,11 +622,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 756 project modules
+[Verification log](receipt.txt). The full command rebuilt 797 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 56,156 constants from 4,624 modules through an empty kernel environment.
+sent 57,035 constants from 4,668 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the
