@@ -25777,3 +25777,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [HeightBalance](n1/research/overlap_adjoint_20261205/SelectedSector/HeightBalance/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9fe067395dbb224d10f05f0e051c78f4e9145c58) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/572d606b74c6a92821dd6284c4f3183869fc2689). The product inequality trades among the actual singular heights in source order. The selected variation has a uniform normalized estimate at exactly zero mass, including the equality boundary. Its complement still requires estimates.
 
 Staged trust-zero replay covered 2,073 modules, 21,124 constants and 8,453 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Exact Pfaffian order and kernel saturation
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/KernelOrder/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[KernelOrder](n1/research/overlap_adjoint_20261205/SelectedSector/KernelOrder/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a949dfc47058a9e6431aef9136b94ad90c38c6ea) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6e7d403d1a1bedf57bb6540e37b758051dfa1224). The order at zero of the oriented mass polynomial is half the Gram nullity. Its first surviving coefficient is the product of the nonzero Gram fourth roots. Every nonzero sharp assignment uses precisely the full nullity in gluino positions at height zero. The fixed-nullity coefficient integrals are Borel and finite. Uniform control remains open.
+
+Staged trust-zero replay covered 2,076 modules, 21,264 constants and 8,495 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
