@@ -1,0 +1,46 @@
+# Independent local proof replay
+
+The finite-grid result is independent of the historical Lean 4.19
+research-package union. Run it with the following exact dependency
+environment:
+
+- Lean 4.32.0, commit `8c9756b28d64dab099da31a4c09229a9e6a2ef35`,
+  x86-64 Linux Release.
+- Lean executable SHA256:
+  `e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550`.
+- Mathlib Git revision:
+  `81a5d257c8e410db227a6665ed08f64fea08e997`.
+- Exact library dependency lock: [lake-manifest.json](lake-manifest.json),
+  SHA256 `357c14078b3355546494d9a1b9a48fc3759fd2ccc15d0adb9ca59a1ac7a83826`.
+
+From the repository root, set `LEAN_PATH` to the build library roots of
+that dependency lock and run (no existing project objects are required):
+
+```sh
+d=n1/research/u1_same_raw_word_graph_20270102
+sha256sum -c "$d/SOURCES.sha256"
+lean --trust=0 -j1 -DwarningAsError=true -o /tmp/U11DiscreteTaylor.olean "$d/Discrete/Taylor.lean"
+```
+
+The recorded run used a fresh output path and exited zero. The ten
+printed declarations, including `grid_limit` and
+`derivative_from_grid`, depend only on `propext`, `Classical.choice`
+and `Quot.sound`. See [CHECK.log](CHECK.log). There are no `sorry`,
+`admit`, custom axioms or compiled numerical oracles. The source
+normalizes the inequality with real (a_n>0), complex word moments,
+eventually local grid bounds, and both positive and negative
+displacements; no global estimate across a coincident insertion is
+needed.
+
+The output object SHA256 is
+`eef7f3b7cc0e3e5b16a9c5754bc626cacaba8c4ce430298d73044ee3b378ab2e`
+and the literal CHECK.log SHA256 is
+`09a76cb20e62ff3f043e665c76d8145ffed6f403b2ceb5bada527d074d09328c`.
+The object is not committed. This records a local Lean elaboration and
+kernel check at trust zero, not a second independent full library
+checker, and not an actual lattice bound. The proposed 4.19 raw-flux
+union was not replayed and is not included in this evidence packet.
+
+Research index regeneration is pending integration on a full checkout;
+this bounded work-branch submission does not modify the shared index,
+assessment, or other collaborators' files.
