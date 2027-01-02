@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**77.6/100** · 79/103 obligations · 缺乏交叉检验
+**79.6/100** · 81/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -12,8 +12,8 @@ See also the [separate SU(3) assessment](SU3.md).
 | A | 12 | 12 | 9/9 |
 | B | 12 | 12 | 21/21 |
 | C | 32 | 32 | 19/19 |
-| D | 11.8 | 16 | 16/20 |
-| E | 9.8 | 20 | 14/24 |
+| D | 12.8 | 16 | 17/20 |
+| E | 10.8 | 20 | 15/24 |
 | F | 0 | 8 | 0/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
@@ -81,7 +81,7 @@ See also the [separate SU(3) assessment](SU3.md).
 | D06.2 | 0.8 | Accepted in [covariance.md](proofs/covariance.md), [motion.md](proofs/motion.md), [local_motion.md](proofs/local_motion.md), [moved_grids.md](proofs/moved_grids.md), [incident_rows.md](proofs/incident_rows.md), [reduction.md](proofs/reduction.md), [line.md](proofs/line.md), [multiplet.md](proofs/multiplet.md), [inversion.md](proofs/inversion.md), [periodic.md](proofs/periodic.md), [all_scales.md](proofs/all_scales.md), [trace.md](proofs/trace.md), [balance.md](proofs/balance.md), [selection.md](proofs/selection.md), [one_cone.md](proofs/one_cone.md), [one_rotation.md](proofs/one_rotation.md), [two_planes.md](proofs/two_planes.md), [surface.md](proofs/surface.md), [plateaux.md](proofs/plateaux.md) | 缺乏交叉检验 |
 | D07.1 | 0.4 | Accepted in [spectral.md](proofs/spectral.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | D07.2 | 1.6 | Accepted in [positive_limit.md](proofs/positive_limit.md), [translations.md](proofs/translations.md) | 缺乏交叉检验 |
-| D08 | 1 | Open | 缺乏交叉检验 |
+| D08 | 1 | Accepted in [full_cone.md](proofs/full_cone.md), [slabs.md](proofs/slabs.md), [boosts.md](proofs/boosts.md) | 缺乏交叉检验 |
 | D09 | 1 | Open | 缺乏交叉检验 |
 | D10.1 | 0.3 | Accepted in [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md) | 缺乏交叉检验 |
 | D10.2 | 1.2 | Accepted in [tiled_jets.md](proofs/tiled_jets.md), [source_limit.md](proofs/source_limit.md), [positive_limit.md](proofs/positive_limit.md) | 缺乏交叉检验 |
@@ -97,7 +97,7 @@ See also the [separate SU(3) assessment](SU3.md).
 | E07.2 | 1.8 | Open | 缺乏交叉检验 |
 | E08.1 | 0.4 | Accepted in [breakings.md](proofs/breakings.md), [poles.md](proofs/poles.md) | 缺乏交叉检验 |
 | E08.2 | 1.6 | Open | 缺乏交叉检验 |
-| E09 | 1 | Open | 缺乏交叉检验 |
+| E09 | 1 | Accepted in [current.md](proofs/current.md), [line.md](proofs/line.md), [rank.md](proofs/rank.md), [plateaux.md](proofs/plateaux.md) | 缺乏交叉检验 |
 | E10.1 | 0.2 | Accepted in [forces.md](proofs/forces.md), [neutral.md](proofs/neutral.md) | 缺乏交叉检验 |
 | E10.2 | 0.8 | Open | 缺乏交叉检验 |
 | E11 | 1 | Open | 缺乏交叉检验 |
