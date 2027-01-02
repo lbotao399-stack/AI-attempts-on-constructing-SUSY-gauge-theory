@@ -25705,3 +25705,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [BalancedMass](n1/research/overlap_adjoint_20261205/SelectedSector/BalancedMass/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d1d4494c64e10b6bae95d992ffcef178a1b4153c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/88104f933513a5631974de790a5c426a937166a9). Reduced the largest necessary mass power in the finite bound from 2k to ⌊(k+3)/2⌋ and restored the physical powers of spacing. Next localize the comparison to at most k small modes and test the volume dependence of the global coefficient bound.
 
 Staged trust-zero replay covered 2,039 modules, 19,850 constants and 8,132 named roots, with 53 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · A spectral criterion for the massless comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/CappedModes/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[CappedModes](n1/research/overlap_adjoint_20261205/SelectedSector/CappedModes/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ef76629d72ee2c83eb057967857f12945f8ef054) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/410e7500bc85fc5df2f0ebc698f6d173d0ceddc0). The original massless requests through k unrestricted positions admit a common density with at most k replacements. Its uniformity is equivalent to a positive lower quantile for the smallest singular value under the capped weight. The quantile remains open. Next test whether the coefficient ceiling can supply it.
+
+Staged trust-zero replay covered 2,044 modules, 20,074 constants and 8,180 named roots, with 54 skipped compiler-generated partial recursors. No U1 grade change.
