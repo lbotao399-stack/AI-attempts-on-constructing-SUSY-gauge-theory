@@ -61,3 +61,12 @@ basis shuffle remain once. This describes the genuine selected branch
 reassembly, conditional on the actual per-role source read equality,
 local combined parity and original population/compatibility receipts.
 The source candidate is uncompiled; no U score is claimed.
+
+The actual selected post type is precisely Option (graph key ⊕ scalar
+key). The additional ActualExplicitSelectedPostEvenProductJan02
+source derives each actual original role as its physical coefficient
+times its fixed word, with graph word [creation row, annihilation col]
+and scalar/identity empty. Its list permutation theorem uses pair-word
+commutation, not a commutative exterior algebra assumption. Thus original
+numbered post lists can be regrouped across the same actual component
+fibers once their pre-existing literal read equality is supplied.
