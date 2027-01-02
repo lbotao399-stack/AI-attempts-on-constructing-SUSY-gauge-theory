@@ -127,6 +127,43 @@ $$
 =\int h(U)\,h(RU)\,e^L F_u\,d\mu.
 $$
 
+## The doubled gauge integral
+
+[Plaquette reflection](MirrorFace.lean) keeps the two-link convention.
+A space-space face is reflected at its original base point. An ordered
+space-time face is carried to a conjugate of the inverse plaquette
+based at the reflected upper endpoint. The real trace in the fundamental
+representation is preserved, so both the cutoff and its exponential
+Wilson factor agree.
+
+[The decomposition](MirrorGauge.lean) partitions independent oriented
+links. Spatial links based at $0,N$ are shared. Spatial links at
+$0<t<N$ and time links based at $0\le t<N$ belong to the positive
+side. Draw three independent copies $G,X,Y$ from the original product
+Haar law. Read the shared links from $G$, the positive links from $X$,
+and all other links from $RY$. This spliced field $U(G,X,Y)$ has
+exactly the input law, and reflection exchanges $X,Y$. The proof
+uses right invariance and inversion invariance of probability Haar
+on the compact noncommutative group.
+
+Each nontrivial ordered face has its time direction last when it
+contains one. The product over faces therefore splits with no crossing
+factors. Let $W_0(G)$ be the product over shared faces and $W_+(G,X)$
+the product over positive faces. With the interior factor $h$ above,
+
+$$
+W_\beta(U)h(U)h(RU)
+=W_0(G)\,[W_+(G,X)h(X)]\,[W_+(G,Y)h(Y)].
+$$
+
+For a reading continuous on the regular set, identifying it with
+the mixed evolution on configurations of nonzero Wilson weight
+suffices for positivity. Absorb the two square-bracketed scalars into
+the corresponding vectors $v_X,v_Y$ before the sample sum. Multiply
+by $W_0(G)\ge 0$ and integrate over the shared links. Compactness
+of the regular set gives integrability also for the diagonal sample.
+No condition on the values at excluded links is required.
+
 ## Physical identifications still needed
 
 Derive the mixed channels and endcaps of the paired evolution with the

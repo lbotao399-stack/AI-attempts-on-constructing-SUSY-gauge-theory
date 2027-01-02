@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -130,7 +130,20 @@ AUDIT = {
        mirror_hopping traceSite_cut traceSite_reflect traceInterior_swap
        traceStrip_invariant traceStrip_reflected_factor traceSum_continuous
        stripWeight_continuous halfWeight_continuous stripLaw_regular stripLaw_ae
-       stripLaw_vacuum_pos stripLaw_integral heat_strip_formula""",
+       stripLaw_vacuum_pos stripLaw_integral heat_strip_formula faceWeight_nonneg
+       wilsonWeight_eq plaquette_mirror_space plaquette_mirror_time faceWeight_mirror
+       wilsonWeight_mirror mem_positiveEdges mem_negativeEdges mem_boundaryEdges
+       edge_partition edgeMirror_twice mirrorFineLinks_edge fineMirror_step_val
+       fineMirror_val mem_positiveEdges_mirror edgeMirror_boundary mirrorFineLinks_boundary
+       mem_positiveFaces mem_negativeFaces mem_boundaryFaces faceEdge_mirror
+       faceMirror_twice mem_positiveFaces_mirror face_partition face_prod_split
+       mem_upper_edges positive_plaquette_congr boundary_plaquette_congr linkPatch_haar
+       mirrorFineLinks_haar splice_haar splice_boundary splice_positive splice_negative
+       splice_mirror mirrorFineLinks_continuous splice_continuous splice_integral
+       planeWeight_nonneg sideWeight_nonneg planeWeight_splice sideWeight_splice
+       wilsonWeight_splice halfWeight_splice reflectedWeight_splice
+       reflectedWeight_continuous pairedReading_scale reflected_integrable
+       reflected_positive""",
     "Paper.OrderedCumulants": """norm_sign connected_eq expand expansion_bound tendsto_iff
        scalar_sum retained_limit all_moments subword_univ subword_expand subword_bound
        lattice_expand lattice_expansion_bound lattice_limit""",
