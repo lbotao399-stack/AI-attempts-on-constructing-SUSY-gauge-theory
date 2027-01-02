@@ -113,5 +113,47 @@ theorem actualAffineRelaxedBallInFullColumnJan02
   apply actualAffineCarryReadInOffsetJan02 cutC R tc rsel a q hq
   exact actualAffineCarryPotentialFaceReadJan02 (N:=N) (step:=step) R tc rsel q hmode p hp e he
 
+/-- The actual one-shot Used fold retains every requested column's
+full held read. This is exact monotonicity of the original union
+and involves no extra variables or second window closure. -/
+theorem actualAffineFullColumnInUsedHeldJan02(U:Finset J)(i:J)(hi:i∈U)
+    (e:Link M.val)
+    (he:e∈(actualOldAffineColumnFullCurrent432 T cutC R sites r tree tc rsel w (w.loc i)).held):
+    e∈(actualEmittedUsedWindowPacketJan02 T cutC R sites r tree tc rsel w U).held:=by
+  classical
+  unfold actualEmittedUsedWindowPacketJan02
+  let F:=fun j:J=>actualOldAffineColumnFullCurrent432 T cutC R sites r tree tc rsel w (w.loc j)
+  let Pkt:=ActualOldCurrentReadPacket432 N.val M.val J
+  have retain (ls:List J)(P:Pkt)
+      (h:e∈P.held):
+      e∈(ls.foldl (fun a j=>actualOldCurrentReadPacketUnion432 a (F j)) P).held:=by
+    induction ls generalizing P with
+    | nil=>exact h
+    | cons j ls ih=>
+      apply ih
+      exact Finset.mem_union_left _ h
+  have add (ls:List J)(P:Pkt)(h:i∈ls):
+      e∈(ls.foldl (fun a j=>actualOldCurrentReadPacketUnion432 a (F j)) P).held:=by
+    induction ls generalizing P with
+    | nil=>simp at h
+    | cons j ls ih=>
+      rcases List.mem_cons.mp h with h|h
+      · subst j
+        apply retain
+        exact Finset.mem_union_right _ he
+      · exact ih _ h
+  exact add U.toList {} (by simpa using hi)
+
+/-- The pregraph closure is the actual color-saturated Used fold
+and a separate physical copy-held union; therefore the selector
+ball read already belongs to the closure on the same U. -/
+theorem actualAffineUsedHeldInClosureJan02(raw:Finset (Link N.val))(zs:Finset J)
+    (e:Link M.val)
+    (he:e∈(actualEmittedUsedWindowPacketJan02 T cutC R sites r tree tc rsel w
+      (actualOldUsedColorSaturated432 w raw zs)).held):
+    e∈(actualEmittedKeyWindowClosureJan02 T cutC R sites r tree tc rsel w raw zs).held:=by
+  unfold actualEmittedKeyWindowClosureJan02
+  exact Finset.mem_union_left _ he
+
 end
 end Step17Source.Occupied.Marked
