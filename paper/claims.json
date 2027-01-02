@@ -37,7 +37,11 @@
     "family": "Google",
     "verdict": "accept",
     "commit": "dc75842b0b39",
-    "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8230063577"
+    "reviewed_head": "dc75842b0b393cc431b46d10f2410dca4ed4cd5c",
+    "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8230063577",
+    "evidence": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/f029f477e260808803f0832e4812d5bb145f5b44/paper/reviews/gemini-review-20261230.md",
+    "scope": "Google Gemini AI review of the statement Paper.SuperYangMills at the linked revision, section 1. The target is unchanged. Later proofs of the tests and subsequent article edits are outside this review.",
+    "target_blob": "967fa99dc901bf0d66349b641fde1156cf62364c"
    }
   ]
  },
@@ -414,6 +418,12 @@
      "commit": "8a0524454",
      "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8222093457",
      "resolved": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639#issuecomment-8223410232"
+    },
+    {
+     "family": "GPT",
+     "verdict": "accept",
+     "commit": "b3112c580",
+     "link": "https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/89b84d6036fd21b0d1627201eba6a866ab430daf/paper/reviews/b3112c580-step11.md"
     },
     {
      "family": "GPT",

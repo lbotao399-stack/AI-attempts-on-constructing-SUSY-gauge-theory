@@ -1,21 +1,55 @@
-# Lean proof: port of a chiral gauge theory proof to SU(2) with an adjoint fermion
+# Checking the SU(2) construction in Lean
 
-N = 1 supersymmetric SU(2) Yang–Mills theory is SU(2) gauge theory with one
-left-handed Weyl fermion in the adjoint representation. OpenAI's published Lean
-proof treats SU(5) with one left-handed Weyl fermion in three copies of
-10 ⊕ 5̄. The two have the same structure, so this directory changes the group and
-the matter in that proof and repairs what breaks.
+The gluino in four-dimensional N = 1 Yang–Mills theory is one Weyl
+fermion in the adjoint, equivalently a Majorana field. The November
+chiral SU(5) construction uses three copies of 10 ⊕ 5̄. This directory
+assembles a project from the [pinned SU(5) sources](upstream.json),
+the changes to those sources and the new SU(2) proofs.
 
-**State: incomplete.** Steps 01 to 04, 06 to 13 and 24 of the [article](../paper/main.pdf)
-are theorems in `overlay/Paper/StepNN.lean`, with Lean's three standard axioms only.
-`receipt.json` records which of them the plain compiler has checked. The full theorem is
-not proved yet.
+**The target is open.** The [receipt](receipt.json) covers Steps
+01–04, 06, 07, 11 and 24 in the [status table](../paper/STATUS.md).
+See [how to replay all eight proofs in two kernels](../paper/verification.md)
+and [which November inputs occur in Step 2](../paper/november.md#how-to-replay-the-proof).
 
-`YM.CF.Index.Section.index_mod_four` (in `overlay/YM/CF/Index/`) proves that the
-rank of the adjoint chiral projector is the same modulo four for every
-admissible gauge field. It uses only Lean's three standard axioms. It makes the
-rotation λ → iλ an exact symmetry of the lattice measure, and that symmetry
-forbids the gluino mass.
+[Flow.lean](overlay/Paper/Flow.lean) and the files for Steps 08–10,
+12 and 13 treat a different weight. Compare the hard threshold and
+filled vector in `bareDensity` with the smooth plaquette cutoff and
+Berezin integral in [Target.lean](overlay/Paper/Target.lean).
+The [initial projection](overlay/Paper/ColorBasis.lean) fills positive
+modes. See the [correction to the article](../paper/occupied.md).
+[The ordered source identity](overlay/Paper/ConeWord.lean) keeps
+the target gauge weight. The [sharp version](overlay/Paper/HardRoof.lean)
+keeps the closed plaquette set of the flow, including its boundary.
+The [earlier build](../paper/reviews/40d-unchanged-closure-revalidation.md)
+did not verify the five ports.
+
+[PlaquettePrice](overlay/Paper/PlaquettePrice.lean) computes the
+fourth derivative used in the port. [GaugeTransfer](overlay/Paper/GaugeTransfer.lean)
+compares the two normalized integrals at fixed spacing.
+[TraceShift](overlay/Paper/TraceShift.lean) matches the quadratic
+coefficients. [SupportLimit](overlay/Paper/SupportLimit.lean)
+exhibits a test of the full gauge laws whose expectations separate.
+See [the calculation](../paper/gauge-weights.md) and [its scope](../paper/support.md).
+[ReadWeights](overlay/Paper/ReadWeights.lean) integrates out all links
+other than the ten matrices per site used by the sources. The
+[remaining weight](../paper/readings.md) still has a divergent
+normalized second moment on the specified mesh.
+
+[Step 4](overlay/Paper/Step04.lean) uses a period divisible by $2B$,
+a sufficiently large $B$ and a small plaquette cap depending on $B$.
+The index is a multiple of four. The angle $\pi/2$ in the
+[original field rotation](../paper/sources.md#axial-rotation) has
+generator $\gamma_5(1-D)$. On the doubled field the rotation is
+$\mathrm i^{\gamma_5}$. [Step 11](overlay/Paper/Step11.lean) excludes
+the equal-chirality quadratic coefficient from the weight, and from its
+interaction when a logarithm exists. The [all-period proof](../paper/index-four.md)
+uses a different construction and the explicit cap $2^{-30}$.
+
+For [small singular values](../paper/low-modes.md), start with
+[the two pointwise bounds](overlay/Paper/LowModes.lean) and the
+[trace of the massive inverse square](overlay/Paper/Valence.lean).
+The mass enters the observable only. [The common free limit](../paper/valence.md)
+uses a separate written argument.
 
 ## The target
 
@@ -36,7 +70,8 @@ uses only Mathlib and the 60 definitions listed in the
 | `setup.sh` | installs the pinned Lean and assembles the project in one command |
 | `Statement.lean` | lists every definition that the target theorem uses |
 | `receipt.py` | compiles the finished steps and the target, and records the result |
-| `check.sh` | compiles chosen modules of that project and prints the errors |
+| `check.sh` | compiles chosen modules and preserves the compiler exit status |
+| `one.sh` | recompiles a single module with its imports already built |
 | `tools/` | a plugin that compiles the ported files about ten times faster |
 
 The upstream repository has no licence, so its text is not copied here. To read
@@ -47,6 +82,12 @@ sh formal/setup.sh /tmp/work
 diff -r /tmp/work/upstream /tmp/work/project
 sh formal/check.sh /tmp/work YM.CF.Index.Mod4
 ```
+
+Both commands use [the same diagnostic filter](compile.py). A compiler
+failure, timeout, panic or admitted proof fails the command. The single
+module command writes a fresh object before replacing the previous
+one. [Negative controls](../paper/test_compile.py) exercise quiet failures
+and old build products. Neither command issues a proof receipt.
 
 The ported files declare long lists of variables and many local notations. Lean
 elaborates the whole list again for each of them, which takes most of the time.
@@ -94,30 +135,39 @@ the center and need a new proof here:
    - a flat background near such a field is itself at distance `δ/2` (`good_medal`),
      and its fermion factor is at least a power of `δ` (`amplitude`).
 
-   Taking `δ` as a small power of `1/(n β θ²)` costs nothing. The resulting share is
-   not constant, but it is much larger than every error term. The constant share is
-   replaced in the modules that use it. **Still open:** some of these modules do not
-   compile yet.
-3. **Reflection positivity.** Upstream's positivity is exact because the pairing in
-   its Wilson term depends on a random unit vector. The constant adjoint pairing has
-   no such vector, and with it the positivity statement `ExactTop` is false. *Plan:*
-   embed the adjoint in sixteen Weyl fields. The three adjoint fields are the only
-   ones that couple to the gauge field; the thirteen others are free. A pairing of all
-   sixteen can depend on two unit vectors, and then upstream's proof of positivity
-   applies. The pairing is constructed. It is gauge covariant, symmetric, unitary with
-   determinant one, smooth, covariant under charge conjugation and under signed
-   permutations of the spectators. All its values are unitarily congruent, so the free
-   theory does not see the vectors. The law of the vectors and all weights are invariant
-   under these symmetries.
-   **Open:** the block flow with this pairing is being compiled, module by module.
-   With the constant pairing all of `YM/SU5` compiles: the cutoff limit, infinite volume,
-   reconstruction and vacuum sectors. Positivity there rests on the placeholder below.
+   The lower bound for this share must dominate the errors in the
+   same estimates, with a common choice of `δ`. This comparison lies
+   outside the receipt.
+3. **Reflection positivity.** The chiral construction uses a random unit
+   vector in the Wilson pairing. For a constant adjoint pairing the
+   finite fifth direction generates a mass. The [calculation of the
+   crossing terms](../paper/reflection.md) explains both the role of
+   finite length and the scalar left by [projection](../paper/fock.md).
+   [One proposal](../n1/research/overlap_adjoint_20261205/overlap_gram_pair_dec25.md)
+   tunes an auxiliary mass along a second flow. Another embeds the
+   three adjoint components in sixteen Weyl fields. Only the three
+   adjoint components couple to the gauge field. The proposed pairing
+   uses two unit vectors. A symmetry of the pairing alone would still
+   require controlling the interacting flow and eliminating the thirteen
+   spectators in every normalized observable.
 
-   **Placeholder.** Until then `ExactTop` is an axiom, named `exactTop_missing`. Any
-   theorem that uses it proves nothing about the physical theory, and none is counted.
-   The receipt lists the axioms of every step; none of the steps above uses it.
+   **False assumption.** The [positivity file](overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positivity.lean)
+   declares `YM.CF.Py.Rate.exactTop_missing` and installs it as an
+   instance of `ExactTop`. It identifies the bare density with a
+   finite-length comparison. The [empty and reference coefficients](../paper/finite-column.md)
+   cannot both match, even allowing an arbitrary scalar. This is a
+   statement about the adjoint port. The November pairing varies
+   with the frame.
+   Importing the file and using the axiom are different questions.
+   Every theorem that depends on this axiom is excluded from the
+   receipt. A proof with `[ExactTop]` as a hypothesis also needs an
+   independent construction of the instance. The [header check](../paper/check_imports.py)
+   finds no path from the selected files to this instance. The
+   [finite reflection test](../paper/reflection-test.md) concerns
+   the link algebra at a fixed period. Step 5 requires an estimate
+   along refinement for fixed physical insertions.
 
-A third place turned out not to matter. Upstream also proves a lower bound for the
+Upstream also proves a lower bound for the
 partition function with a constant color field (`YM.CF.BPress`, `YM.CF.BProof`), where
 the center of SU(5) suppresses walls between vacua. That statement is false for the
 adjoint, but the final theorem does not use it: the bound it needs comes from

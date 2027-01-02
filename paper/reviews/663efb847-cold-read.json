@@ -1,0 +1,15 @@
+{
+ "tex": "791d416661184eef6c9cab42b2c3c0f6014b2865a6ac315c6bd011c6770794a8",
+ "correct": 19,
+ "questions": 20,
+ "date": "2026-12-30",
+ "reader": "GPT-6, independent reading of the exact PDF and twenty prompts without the key or project context",
+ "status_table": "a090776d5b2c4e7c163c295839db8b3f9702f6a3ea845ac89ec413853d5f1a16",
+ "key": "1d03e9a7416a6d5f0a406a8f733fdc963b54cf62ab8114d8cdcf3624fb25fed9",
+ "prompts": "52d16a898e211eed5614813ecda3c9cfc6638e6c542ddeb79df950f422711a1e",
+ "incomplete": [
+  15
+ ],
+ "evidence": "reviews/663efb847-cold-read.md",
+ "pdf": "13fb4ad2f90d4632aa71778449a8e6c5212f7d9de3f99c92252c60736245a845"
+}

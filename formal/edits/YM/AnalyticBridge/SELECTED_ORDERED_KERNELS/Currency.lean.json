@@ -1,0 +1,2 @@
+{"upstream": "9736d5e76f1852e1d237615cb256964ffea3927b3fcfb26557bfb9fca4408e34", "result": "76505d3585e87d9cebb261b5ed19177212e93b65851c849fffed7c1600aa2186", "edits": [[1, 113, 113, ".Tactic"],
+ [2, 0, 0, "import Mathlib.Topology.Order.IntermediateValue\n"]]}

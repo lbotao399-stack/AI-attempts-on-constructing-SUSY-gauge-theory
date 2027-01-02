@@ -95,7 +95,24 @@ lemma sigma_expand (Y : Matrix (Fin 2) (Fin 2) ℂ) : Y = ∑ μ, (trace (sigma 
   · linear_combination (Y 1 0 - Y 0 1)/2 * h
   · ring
 lemma sigma_adjoint (μ : Fin 4) : (sigma μ)ᴴ = sigma μ := by
-  fin_cases μ <;> ext i j <;> fin_cases i <;> fin_cases j <;> simp [sigma,pauli]
+  have h (i : Fin 3) : (pauli i)ᴴ = pauli i := by
+    ext j k
+    fin_cases i <;> fin_cases j <;> fin_cases k <;> simp [pauli]
+  fin_cases μ
+  · exact h 0
+  · exact h 1
+  · exact h 2
+  · exact Matrix.conjTranspose_one
+
+/-- Only the time component survives the spin trace. -/
+lemma sigma_diagonal (μ : Fin 4) :
+    sigma μ 0 0 + sigma μ 1 1 = if μ = 3 then (2:ℂ) else 0 := by
+  fin_cases μ
+  · exact add_zero _
+  · exact add_zero _
+  · exact add_neg_cancel _
+  · exact one_add_one_eq_two
+
 lemma sigma_transform (A : SpecialLinearGroup (Fin 2) ℂ) (ν : Fin 4) :
     A.val * sigma ν * A.valᴴ = ∑ μ, ((metric μ * metric ν * lorentz A μ ν : ℝ) : ℂ) • sigma μ := by
   have m (μ : Fin 4) : metric μ * metric μ = 1 := by unfold metric; split_ifs <;> norm_num
@@ -138,7 +155,7 @@ theorem test_spinor (A : SpecialLinearGroup (Fin 2) ℂ) (ν : Fin 4) :
     have c : (A⁻¹).val = adjugate A.val := Matrix.SpecialLinearGroup.coe_inv A
     rw [c]; exact congrArg (fun X => X * adjugate (sigma ν) * adjugate A.val) (adjugate_conjTranspose A.val).symm
   have l (c : Fin 4 → ℂ) : adjugate (∑ μ, c μ • sigma μ) = ∑ μ, c μ • adjugate (sigma μ) := by
-    simp only [adjugate_fin_two]; ext i j; fin_cases i <;> fin_cases j <;> simp [Matrix.sum_apply,Fin.sum_univ_four] <;> ring
+    simp only [adjugate_fin_two]; ext i j; fin_cases i <;> fin_cases j <;> simp [Matrix.sum_apply,Fin.sum_univ_four]
   have t := sigma_transform A ν
   have u := (congrArg adjugate t).symm.trans a
   rw [l] at u
@@ -159,7 +176,7 @@ theorem test_tube {k : ℕ} (y : Fin k → Space) (h : ∀ i j, i < j → y j 3 
   have := h i j hij
   constructor
   · rw [e,if_pos rfl]; linarith
-  · simp_rw [e]; simp [lorentzForm,metric,Fin.sum_univ_four]; nlinarith
+  · simp_rw [e]; simp [lorentzForm,metric]; nlinarith
 
 /-- The adjoint of the adjoint of a field is the field. -/
 theorem test_conjugation (l n : Field) : ∑ m, star (conjugation l m) * conjugation m n = if l = n then 1 else 0 := by
@@ -208,7 +225,8 @@ theorem test_classical_trace (ρ σ : Fin 4) (h : ρ ≠ σ) :
     simp only [Matrix.sub_mul,Matrix.mul_sub,Matrix.mul_smul,Matrix.smul_mul,Matrix.mul_one,Matrix.one_mul]
     rw [← Matrix.mul_assoc,← Matrix.mul_assoc,q]
     simp only [Matrix.smul_mul,Matrix.one_mul,smul_sub,smul_smul,m,one_smul]
-    by_cases a : σ = μ <;> by_cases b : ρ = μ <;> simp [a,b,mul_left_comm _ (2:ℂ),m] <;> abel
+    by_cases a : σ = μ <;> by_cases b : ρ = μ <;> simp [a,b,mul_left_comm _ (2:ℂ),m]
+    abel
   simp only [e,Finset.sum_add_distrib,Finset.sum_sub_distrib,ite_smul,zero_smul,Finset.sum_ite_eq,Finset.mem_univ,if_true]
   rw [c σ ρ,if_neg h.symm]; simp only [zero_smul,zero_sub,Finset.sum_const,Finset.card_univ,Fintype.card_fin]
   module
@@ -237,8 +255,10 @@ theorem test_gaussian_rejected (h : IsWightman T)
 theorem test_energy (S : Supersymmetry T) (ψ : T.domain) :
     ∑ α, (‖S.Qstar α ψ‖^2 + ‖S.Q α ψ‖^2) = 4 * (⟪(ψ:T.H), T.momentum 3 ψ⟫_ℂ).re := by
   have h := congrArg Complex.re (congrArg₂ (·+·) (S.algebra 0 0 ψ ψ) (S.algebra 1 1 ψ ψ))
-  simp only [Fin.sum_univ_two,Fin.sum_univ_four] at h ⊢
-  simp [sigma,pauli,← ofReal_pow] at h
+  rw [← mul_add, ← Finset.sum_add_distrib] at h
+  simp only [← add_mul,sigma_diagonal,ite_mul,zero_mul,Finset.sum_ite_eq',Finset.mem_univ,if_true] at h
+  rw [Fin.sum_univ_two]
+  simp [← ofReal_pow] at h
   linarith
 end
 end Paper

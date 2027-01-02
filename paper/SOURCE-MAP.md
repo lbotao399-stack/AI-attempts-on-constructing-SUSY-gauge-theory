@@ -1,16 +1,70 @@
-# Reading map for the construction
+# How to check the thirty steps
 
-The paper states the target and the thirty steps. The longer calculations are in [details.pdf](details.pdf). This map locates the proof source for each group of steps and identifies the inputs of the remaining reductions, without making the reader search the research archive.
+[Article](main.pdf) · [Longer derivations](details.pdf) · [Lean target](../formal/overlay/Paper/Target.lean#L250) · [Verification](verification.md) · [Score](STATUS.md)
+
+The numbers below open the exact statements in the article.
+**Checked** links to a theorem in the [Lean receipt](../formal/receipt.json).
+**Port** links to a theorem on the sharp cutoff awaiting verification.
+A dash means there is no complete named Lean proof in this project.
+For the order of the argument see [the continuum dependencies](main.tex#L247-L252).
+The last column identifies what to check before using the result.
 
 ## Regulator and notation
 
-Three related finite laws occur in the proof. Keep their field prescriptions and their vacuum normalizations fixed within each calculation.
+| Gauge law | Gluino and sources | Where it enters |
+|---|---|---|
+| [Smooth cutoff](../formal/overlay/Paper/Target.lean#L31) | One adjoint gluino hop uses two fine links. The strength insertion uses one fine plaquette. | The [normalized integral](../formal/overlay/Paper/Target.lean#L46) in the target theorem. See the [written source chain](notes/actual-source-chain.md). |
+| [Sharp cutoff](../formal/overlay/Paper/Flow.lean#L38) | The same two-link shifts with the [positive Wilson modes filled](occupied.md). The plaquette radius shrinks with the coupling. | The Lean files for Steps 08–10, 12 and 13. The comparison belongs to Step 14. |
+| [Original construction](details.tex#L526) | The research notes follow centered fields and their insertions through successive block averages. | Check the field map and vacuum normalization before using these estimates on the doubled lattice. |
 
-1. **Target law:** the doubled fine-link lattice of the article, literal two-hop fermion links, and fixed smooth plaquette cutoff. This is the law in `Paper.Target`.
-2. **Original adjoint-overlap law:** the centered/coarse regulator and the physical marked-source hierarchy of the notes. Several source estimates and operator identities are proved in this convention.
-3. **Flow port:** the original hard running gauge cutoff used in the imported gauge-flow proof. Its gauge and matter flow are the basis for Steps 08–13 in Lean.
+The [connected regulator transfer identity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/00ba24ca72af20dfcb0ae7992821272e3dd23cdb/n1/research/native_referee_source_packet113_20261230/Regulator-transfer-normalized-connected-source-dec30.md) expresses the needed normalized comparison directly, without dividing by a cutoff at its zeros.
 
-A finite identity or an analytic estimate on one law can be transferred to another by an explicit common-source comparison with the same fitted trajectory and physical field readings. The [connected regulator transfer identity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/00ba24ca72af20dfcb0ae7992821272e3dd23cdb/n1/research/native_referee_source_packet113_20261230/Regulator-transfer-normalized-connected-source-dec30.md) expresses the needed normalized comparison directly, without dividing by a cutoff at its zeros.
+## Calculations for the doubled lattice
+
+### The finite theory and the flow
+
+| Article | Lean | Calculation and scope |
+|---|---|---|
+| [01](main.tex#L139) | [Checked](../formal/overlay/Paper/Step01.lean#L100) | [Adjoint traces](november.md#color-and-masses) give the quadratic factor four and zero cubic trace. Color alone permits a gluino mass. |
+| [02](main.tex#L143) | [Checked](../formal/overlay/Paper/Step02.lean#L181) | [Fine plaquettes and signed hops](regulator.md) give the Wilson gap. The [November proof terms](ported-terms.md) agree through their dependencies. |
+| [03](main.tex#L148) | [Checked](../formal/overlay/Paper/Step03.lean#L15) | Keep the [ordered numerator](sources.md) through a zero mode. The massless vacuum is positive after integration. Check the [occupied-state formula](fock.md) and [sign](occupied.md). |
+| [04](main.tex#L153) | [Checked](../formal/overlay/Paper/Step04.lean#L16) | The [index modulo four](index-four.md) controls a quarter turn. The Lean theorem requires a multiple of twice a sufficiently large block size and a small plaquette cap. |
+| [05](main.tex#L171) | — | [Wilson link reflection](qcd-reflection.md) uses nearest neighbors. [Auxiliary evolution](reflection.md) has a [positive vacuum](auxiliary.md) and a [mass that cancels both means](auxiliary-mass.md). [Two readings](finite-column.md) disprove the full adjoint equality. [Removing the diagonal factors](plane-weight.md) leaves a [surface term](plane-deficit.md). Its normalized covariance is open. The [finite counterexample](reflection-test.md) uses cutoff-dependent link polynomials. The [physical comparison](notes/step05-finite-comparison.tex) fixes the fields. |
+| [06](main.tex#L177) | [Checked](../formal/overlay/Paper/Step06.lean#L18) | Iterate deterministic averages on cells of side three. The [flow averages](README.md#how-to-check-the-finite-theory) also integrate fresh noise. |
+| [07](main.tex#L200) | [Checked](../formal/overlay/Paper/Step07.lean#L29) | Distinguish [constraints from penalties](quadratic.md) in the [gluino](fluctuation.md) and [gauge](gauge-fluctuation.md) quadratic forms. |
+| [08](main.tex#L208) | [Port](../formal/overlay/Paper/Step08.lean#L172) | On small fields, check which two [quadratic coefficients](details.tex#L47) are removed, as well as the bound on the remaining local terms. |
+| [09](main.tex#L215) | [Port](../formal/overlay/Paper/Step09.lean#L13) | At [fixed retained links](retained.md), a [pointwise denominator can vanish](flat-modes.md). Compare the [volume bound](large-fields.md) with the [conditional local bound](conditional.md). |
+| [10](main.tex#L218) | [Port](../formal/overlay/Paper/Step10.lean#L78) | The [integral over the fine field](../formal/overlay/Paper/Flow.lean#L88) includes the forest average. Check the [smaller interval for comparing two inputs](tuning.md). |
+| [11](main.tex#L220) | [Checked](../formal/overlay/Paper/Step11.lean#L85) | The [subtracted chiral bilinear](sources.md#which-bilinear-is-odd) has zero expectation under the index hypotheses. The [logarithm](reviews/b3112c580-step11.md) needs a nonzero constant term. |
+| [12](main.tex#L238) | [Port](../formal/overlay/Paper/Step12.lean#L61) | Distinguish the [bare gluino loop](screening.md) and its [momentum sum](mesh.md) from the [gauge endpoint term](gauge-endpoint.md) and the change of the coupling on a fitted trajectory. |
+| [13](main.tex#L241) | [Port](../formal/overlay/Paper/Step13.lean#L105) | Fix the final coupling before choosing the period and cutoff. The [fit](tuning.md) controls [each coupling derivative](tuning.md#how-large-is-the-holomorphic-disk) with the same corrections. The [six-flavor QCD fit](qcd.md) degenerates for one gluino. |
+
+### The two limits and the fields
+
+| Article | Lean | Calculation and scope |
+|---|---|---|
+| [14](main.tex#L258) | — | At fixed period [choose the depths](selection.md#first-choose-the-depths). [Separate the allowed indices](ordered.md) and compare [normalized words](gauge-weights.md) there. The [full laws](support.md) and [retained matrices](readings.md) separate. Compare the [positive-mass test](valence.md) with the [massless susceptibility](susceptibility.md) and [closed walks](walk-bound.md). |
+| [15](main.tex#L262) | — | A [uniform exponential moment](selection.md) allows selection of common periods, given a lower point on each box. [Selecting the vacuum normalization](notes/vacuum-selection.tex) is a separate requirement. |
+| [16](main.tex#L269) | — | Extend separated correlations to [joint test functions](details.tex#L514). Local terms can change on coincident points. |
+| [17](main.tex#L272) | — | [Rotations](details.tex#L526) must act on the same field labels as the limit. The lattice symmetry group alone is finite. |
+| [18](main.tex#L280) | — | Use the [positivity estimate](details.tex#L546) first at fixed period, then pass to infinite volume. For fixed-cutoff link polynomials see [the opposite sign](reflection-modes.md). |
+| [19](main.tex#L282) | — | Separate [reconstruction](../formal/overlay/Paper/Target.lean#L142) into positive energy, the forward spectrum and Poincaré covariance. The article uses the charge algebra for the cone. |
+| [20](main.tex#L288) | — | Check energy bounds and [generation](notes/generation-source.tex) on the common domain for the fields in the target. |
+| [21](main.tex#L291) | — | [Sector selection](details.tex#L570) requires the same identities almost everywhere. Uniqueness of the vacuum in a sector allows a mixture of sectors. |
+| [22](main.tex#L297) | — | [Finite positivity](chiral-weights.md) alone leaves both [interaction tests](interaction.md) open. Exclude a pure power limit and exhibit a four-point function violating Wick factorization. |
+| [23](main.tex#L306) | — | Identify the [local translation flux](main.tex#L307-L310) and then its spatial integral with the translation generator. |
+
+### From the lattice identity to the charges
+
+| Article | Lean | Calculation and scope |
+|---|---|---|
+| [24](main.tex#L316) | [Checked](../formal/overlay/Paper/Step24.lean#L247) | Vary the finite [normalized integral](ward/README.md) and retain the explicit breaking term. |
+| [25](main.tex#L319) | — | Use one [set of mixing coefficients](ward/LatticeTest.lean) for every separated insertion. A separate cancellation for each test is insufficient. |
+| [26](main.tex#L323) | — | Match the [two current structures](ward/WickBridge.lean) and establish convergence and conservation on the same sequence. |
+| [27](main.tex#L326) | — | Flux around one field and [products at coincident points](details.tex#L680) require compatible contact terms. |
+| [28](main.tex#L331) | — | Use [matrix elements on the word domain](charges.md) for every allowed time profile. A norm limit is stronger than the target. |
+| [29](main.tex#L337) | — | Check the [action on both bilinears](details.tex#L679), including a nonzero transformation coefficient and Weyl covariance. |
+| [30](main.tex#L339) | — | Compare the [one-plane twist](twist.md) with the [energy moment](selection.md#from-the-logarithm-to-an-exponential-moment). [Zero energy](details.tex#L750) and the [operator algebra](../formal/overlay/Paper/Target.lean#L212) must hold in the same sectors. |
 
 ## Occupied transfer: common frame and intrinsic readings (31 December)
 

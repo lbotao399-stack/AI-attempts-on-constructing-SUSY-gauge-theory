@@ -24146,3 +24146,13 @@ part of [Kernels](n1/research/overlap_adjoint_20261205/overlap_order_kernels_dec
 supplies the slot cost, and tests its powers on independently built columns. The curved part rests
 on Curvature, Stationary, Repair and Screening, which are still to be read by a second family.
 AI review, not human refereeing. No grade change. Keep #305 open.
+
+## 2 January 2027 UTC · #305 · Joint foundation and XuGap verification
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Adjoint overlap, PR #2040.
+At `c30b067e94c9ea4815836412314d6cd4ec399902`, the [clean in-tree build](lean/JOINT-REPLAY.md)
+compiled 21 foundation modules and checked 1,347 XuGap inventory entries,
+including two shared objects. All 1,367 imports passed together.
+The unconditional theorem is absent. The Lean 4.32 construction and
+its verification receipt are separate. OpenAI Codex GPT-6
+`/root/window_scope_review` reviewed the two logs and source pins.

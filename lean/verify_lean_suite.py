@@ -189,15 +189,21 @@ def check_joint(lean_bin, out, env):
     print(f"JOINT IMPORT PASSED: {len(MODULES)} foundation modules and XuGap")
 
 
-def main() -> int:
-    if sys.argv[1:] not in ([], ["--joint"]):
-        raise SystemExit("usage: python3 -I lean/verify_lean_suite.py [--joint]")
+def foundation_env(out: Path):
+    env = {k: v for k, v in os.environ.items() if not k.startswith("LEAN")}
+    env.update(LEAN_PATH=str(out), LEAN_NUM_THREADS="1")
+    return env
+
+
+def compile_suite(out: Path) -> dict[str, str]:
+    """Build into the caller’s empty project output. Return reports for the shared roots."""
+    if any(out.iterdir()):
+        raise ValueError("expected an empty output directory")
+    reports = {}
     lean_bin = find_lean_binary()
     toolchain = (PROJECT / "lean-toolchain").read_text(encoding="utf-8").strip()
-    if toolchain != "leanprover/lean4:v4.19.0":
-        raise RuntimeError(f"Unexpected XuGap toolchain: {toolchain}")
     ver = subprocess.check_output([lean_bin, "--version"], cwd=PROJECT, text=True).strip()
-    if "version 4.19.0," not in ver or "6caaee842e94" not in ver:
+    if toolchain != "leanprover/lean4:v4.19.0" or "version 4.19.0," not in ver or "commit 6caaee842e94," not in ver:
         raise RuntimeError(f"Expected pinned toolchain {toolchain} (4.19.0), got: {ver}")
 
     disk_lean = sorted(p.name for p in LEAN_DIR.glob("*.lean"))
@@ -206,82 +212,90 @@ def main() -> int:
             f"Module list mismatch: MODULES={sorted(MODULES)} vs disk={disk_lean}"
         )
 
+    env = foundation_env(out)
     total_checked_axioms = 0
-    with tempfile.TemporaryDirectory(prefix="xu-foundations-") as scratch:
-        out = Path(scratch).resolve()
-        env = {k: v for k, v in os.environ.items() if not k.startswith("LEAN")}
-        env.update(LEAN_PATH=str(out), LEAN_NUM_THREADS="1")
-        for mod in MODULES:
-            src_path = LEAN_DIR / mod
-            raw = src_path.read_text(encoding="utf-8")
-            cleaned = strip_lean_comments_and_strings(raw)
-            bad = FORBIDDEN_TOKENS.findall(cleaned)
-            if bad:
-                raise RuntimeError(f"{mod}: forbidden token(s) in source: {bad}")
 
-            olean = out / (src_path.stem + ".olean")
-            res = subprocess.run(
-                [lean_bin, "-j1", "--trust=0", "-R", str(LEAN_DIR), "-o", str(olean), str(src_path)],
-                cwd=PROJECT,
-                env=env,
-                capture_output=True,
-                text=True,
-                timeout=120,
+    for mod in MODULES:
+        src_path = LEAN_DIR / mod
+        raw = src_path.read_text(encoding="utf-8")
+        cleaned = strip_lean_comments_and_strings(raw)
+        bad = FORBIDDEN_TOKENS.findall(cleaned)
+        if bad:
+            raise RuntimeError(f"{mod}: forbidden token(s) in source: {bad}")
+
+        olean = out / (src_path.stem + ".olean")
+        res = subprocess.run(
+            [lean_bin, "-j1", "--trust=0", "-R", str(LEAN_DIR), "-o", str(olean), str(src_path)],
+            cwd=PROJECT,
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=120,
+        )
+        if res.returncode != 0:
+            raise RuntimeError(
+                f"{mod}: lean exited with {res.returncode}\n{res.stdout}\n{res.stderr}"
             )
-            if res.returncode != 0:
-                raise RuntimeError(
-                    f"{mod}: lean exited with {res.returncode}\n{res.stdout}\n{res.stderr}"
-                )
-            if res.stderr.strip():
-                raise RuntimeError(f"{mod}: unexpected stderr/warnings:\n{res.stderr}")
+        if res.stderr.strip():
+            raise RuntimeError(f"{mod}: unexpected stderr/warnings:\n{res.stderr}")
 
-            audited_short_names = set()
-            mod_axioms = 0
-            merged_lines = []
-            for raw_line in res.stdout.splitlines():
-                if not raw_line.strip():
-                    continue
-                if raw_line[0].isspace() and merged_lines:
-                    merged_lines[-1] = merged_lines[-1] + " " + raw_line.strip()
-                else:
-                    merged_lines.append(raw_line.strip())
-            for line in merged_lines:
-                m_none = re.match(r"^'([^']+)' does not depend on any axioms$", line)
-                if m_none:
-                    audited_short_names.add(m_none.group(1).split(".")[-1])
-                    mod_axioms += 1
-                    continue
-                m = re.match(r"^'([^']+)' depends on axioms: \[([^\]]*)\]$", line)
-                if not m:
-                    raise RuntimeError(f"{mod}: unexpected compiler output line: {line}")
-                decl, ax_str = m.group(1), m.group(2)
-                axs = {a.strip() for a in ax_str.split(",") if a.strip()}
-                disallowed = axs - ALLOWED_AXIOMS
-                if disallowed:
-                    raise RuntimeError(f"{mod}: {decl} uses disallowed axioms: {disallowed}")
-                audited_short_names.add(decl.split(".")[-1])
+        audited_short_names = set()
+        mod_axioms = 0
+        merged_lines = []
+        for raw_line in res.stdout.splitlines():
+            if not raw_line.strip():
+                continue
+            if raw_line[0].isspace() and merged_lines:
+                merged_lines[-1] = merged_lines[-1] + " " + raw_line.strip()
+            else:
+                merged_lines.append(raw_line.strip())
+        for line in merged_lines:
+            m_none = re.match(r"^'([^']+)' does not depend on any axioms$", line)
+            if m_none:
+                audited_short_names.add(m_none.group(1).split(".")[-1])
                 mod_axioms += 1
+                continue
+            m = re.match(r"^'([^']+)' depends on axioms: \[([^\]]*)\]$", line)
+            if not m:
+                raise RuntimeError(f"{mod}: unexpected compiler output line: {line}")
+            decl, ax_str = m.group(1), m.group(2)
+            axs = {a.strip() for a in ax_str.split(",") if a.strip()}
+            disallowed = axs - ALLOWED_AXIOMS
+            if disallowed:
+                raise RuntimeError(f"{mod}: {decl} uses disallowed axioms: {disallowed}")
+            audited_short_names.add(decl.split(".")[-1])
+            mod_axioms += 1
 
-            if mod_axioms == 0:
-                raise RuntimeError(f"{mod}: zero `#print axioms` declarations verified")
+        if mod_axioms == 0:
+            raise RuntimeError(f"{mod}: zero `#print axioms` declarations verified")
 
-            if mod in STRICT_PUBLIC_COVERAGE_MODULES:
-                public_thms = set(PUBLIC_THEOREM_DECL.findall(cleaned))
-                missing = sorted(public_thms - audited_short_names)
-                if missing:
-                    raise RuntimeError(
-                        f"{mod}: public theorem(s) missing `#print axioms`: {missing}"
-                    )
+        if mod in STRICT_PUBLIC_COVERAGE_MODULES:
+            public_thms = set(PUBLIC_THEOREM_DECL.findall(cleaned))
+            missing = sorted(public_thms - audited_short_names)
+            if missing:
+                raise RuntimeError(
+                    f"{mod}: public theorem(s) missing `#print axioms`: {missing}"
+                )
 
-            total_checked_axioms += mod_axioms
-            print(f"  [PASS] {mod}: {mod_axioms} audited declarations (0 sorry, 0 custom axioms)")
-        if sys.argv[1:] == ["--joint"]:
-            check_joint(lean_bin, out, env)
+        total_checked_axioms += mod_axioms
+        print(f"  [PASS] {mod}: {mod_axioms} audited declarations (0 sorry, 0 custom axioms)")
+        reports[src_path.stem] = res.stdout
 
     print(
         f"LEAN SUITE VERIFIED: {len(MODULES)} modules, "
         f"{total_checked_axioms} kernel-checked declarations under {ver}"
     )
+    return reports
+
+
+def main() -> int:
+    if sys.argv[1:] not in ([], ["--joint"]):
+        raise SystemExit("usage: python3 -I lean/verify_lean_suite.py [--joint]")
+    with tempfile.TemporaryDirectory(prefix="xu-foundations-") as scratch:
+        out = Path(scratch).resolve()
+        compile_suite(out)
+        if sys.argv[1:] == ["--joint"]:
+            check_joint(find_lean_binary(), out, foundation_env(out))
     return 0
 
 
