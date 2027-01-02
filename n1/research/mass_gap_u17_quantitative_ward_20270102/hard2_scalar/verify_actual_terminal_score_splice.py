@@ -46,3 +46,17 @@ for _ in range(100):
             enumerate(ms),F(1))) for ms in product(range(d+1),repeat=n) if sum(ms)==d)
         assert native==sum(qs)**d/factorial(d)
 print('PASS 100 exact source closed-key trace and factorial coefficient reentry checks')
+for _ in range(80):
+    n=r.randint(1,6)
+    # b=e^q-1 positive source score, tested exactly as rational b.
+    bs=[F(r.randrange(0,8),r.randint(1,30)) for i in range(n)]
+    from functools import reduce
+    from operator import mul
+    def prod(xs):return reduce(mul,xs,F(1))
+    exact=sum(prod(bs[i] for i,t in enumerate(mask) if t) for mask in product(range(2),repeat=n))
+    assert exact==prod(1+b for b in bs)
+    cap=F(r.randint(1,9))
+    diverse=sum(cap*F(r.randint(0,10),10)*prod(bs[i] for i,t in enumerate(mask) if t)
+                for mask in product(range(2),repeat=n))
+    assert diverse<=cap*exact
+print('PASS 80 exact positive source subset and common full-cover envelope checks')

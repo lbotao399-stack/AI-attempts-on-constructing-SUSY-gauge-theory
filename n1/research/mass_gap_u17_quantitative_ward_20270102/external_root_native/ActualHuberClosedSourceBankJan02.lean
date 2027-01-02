@@ -1,4 +1,5 @@
 import ActualCorrectedRegionalClosedScalarJan02
+import ActualOldCumulativeGraphScalarHeldFamily432
 
 /-! A genuine zero-letter closed scalar source key per actual
 physical external face, hosted at its actual parent slot. This
@@ -6,6 +7,7 @@ is source-only until the corrected terminal dispatcher and
 native imports replay. No old graph-edge anchor is fabricated. -/
 noncomputable section
 namespace Step17Source.Occupied.ActualHuberClosedSourceBankJan02
+open Step17Source.Occupied.Marked Step17Source.Occupied.HardTwo
 open Paper.ActualAuthorGeneratedExteriorRead432 OriginalActualCompletePathMatrix948
 open scoped BigOperators Matrix
 variable {M:ℕ+} {Src Read:Type} [Fintype Src] [DecidableEq Src]
@@ -46,6 +48,21 @@ theorem sourceTrace_exact [Fintype PS]:
   unfold Matrix.trace signed
   rw [←Fintype.sum_sigma]
   exact Fintype.sum_equiv (sourceDiagonalEquiv anchor q price hprice) _ _ (fun _=>rfl)
+
+
+/-- Actual live held-family shape is independent of the active
+coordinates. Coefficient is the literal physical score in the
+same old completed chart; price uses the true fixed read rate. -/
+def sourceHeldFamily {Chart:Type}(z0:Chart)(qLive:Chart→Src→ℂ) :
+    ActualHeldPathFamily Chart PS PS where
+  shape:=sourceBank anchor (qLive z0) price hprice
+  coeff z i j f:=qLive z f.val
+
+theorem sourceBankWeightGEOne (hOne:∀f,1≤price f)
+    (i j:PS)(f:(sourceBank anchor q price hprice).Path i j):
+    1≤(sourceBank anchor q price hprice).weight i j f :=
+  hOne f.val
+
 
 end Step17Source.Occupied.ActualHuberClosedSourceBankJan02
 #print axioms Step17Source.Occupied.ActualHuberClosedSourceBankJan02.sourceTrace_exact
