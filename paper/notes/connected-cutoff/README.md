@@ -42,8 +42,10 @@ The measure may vary with $N$ and must give full measure to regular backgrounds.
 Tilted integrability follows from continuity on that set and the uniform bound.
 If the last ratio is bounded by $C N^p$, the right side is at most
 $786456C/N$ for $N\ge786456$ and the preceding logarithmic threshold.
-Proving that growth bound for physical marks and matching the retained term
-under the flow remain open. The two flat backgrounds in
+[MinorBounds.md](MinorBounds.md) reduces the growth bound for all fixed
+physical columns with polynomial row sums to a single massive-to-massless
+partition ratio at polynomial inverse mass. That ratio and the matching
+of the retained term under the flow remain open. The two flat backgrounds in
 [FlatHolonomy.md](FlatHolonomy.md) exclude deleting the heat factor by
 pointwise scalar and plaquette retuning alone.
 
@@ -105,6 +107,7 @@ export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
 cd "$work/project"
 lake build YM.CF.Lattice.Overlap YM.CF.Lattice.Local YM.CF.Index.Mod4 YM.CF.Matter.Rep
 lake build YM.Extra.WILSON_STARTUP.Design YM.CF.Reef.Pole YM.CF.Thera.Lawn
+lake build YM.CF.Fock.Volume YM.CF.Fock.PfMinor
 lake build YM.CF.Fock.Salary YM.CF.Sedge.Craft YM.CF.Sedge.Pause YM.CF.Lattice.Reference
 lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake build YM.CF.Spire.City YM.CF.Tap.Gamin YM.CF.Skye.Snap YM.RG.Block

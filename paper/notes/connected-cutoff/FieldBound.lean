@@ -35,7 +35,7 @@ theorem fieldStrength_bound (U : GaugeField (N*2)) (x : Lattice N)
   exact (div_le_iff₀ (by norm_num : (0:ℝ) < 2)).mpr (by rw [one_mul]; exact ht)
 
 set_option maxHeartbeats 600000 in
-private theorem chiral_sum (u : Bool) :
+theorem chiral_sum (u : Bool) :
     (∑ α, ∑ β, ‖(chargeConj * ((1/2:ℂ) •
       (1 + (if u then 1 else -1 : ℂ) • gammaFive))) α β‖) = 2 := by
   let A := chargeConj * ((1/2:ℂ) • (1 + (if u then 1 else -1 : ℂ) • gammaFive))

@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -43,10 +43,20 @@ AUDIT = {
        contracted_integral read_links_preserve orbit_integral first_marked_step roof_guard
        roof_reading roof_integral forest_native forest_stove forest_scalar forest_vector
        forest_lattice forest_vacuum forest_expectation forest_correlation raw_car
-       raw_single_norm raw_word_bound fieldStrength_bound raw_bilinear_bound
+       raw_single_norm raw_word_bound fieldStrength_bound chiral_sum raw_bilinear_bound
        raw_strength_bound raw_field_bound raw_mixed_field_bound raw_column_bound
        amplitude_le_raw amplitude_column_bound generator_norm field_bound column_bound
-       tested_bound integral_bound""",
+       tested_bound integral_bound overlap_gram_complement overlap_gram_le massive_gram
+       charge_gram massive_gram_det creation_vector creation_gen creation_reading
+       berezin_pf_norm berezin_minor minor_diagonal quant_spectral_diag_re
+       quant_grade_mass_bound minor_grade_bound principal_grade_bound berezin_det_norm
+       mass_integral_norm amplitude_minor mass_word mass_pairs mass_word_bound
+       minorFieldFactor_nonneg minorFieldFactor_le minor_field_word_bound
+       minor_mixed_word_bound minor_column_weighted minor_column_bound mass_column
+       mass_berezin mass_integral_bound massive_functional_norm mass_reading_bound
+       mass_expectation_bound mass_correlation_bound amplitude_integrable
+       gluino_mass_integrable mass_partition_value mass_moment mass_moment_power
+       mass_heat_limit""",
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
