@@ -1,0 +1,15 @@
+{
+  "module": "ActualNativePhysicalBareSmoothStrengthenedJetBudget432",
+  "sourceSHA256": "58ca9135c2e06e1ba3dc3f9ff17e9dd6affa2491016852ff256eee47bbffecc8",
+  "logSHA256": "68d321fc987dc891e58333ad36f567083bb7d17370216b4fba1093a83fd9c1ae",
+  "objectSHA256": "9a24b3e36b8466933a4389d10cec2e6f8b35e58b2651c4b33bdd60956072e6b7",
+  "directImportObjects": {
+    "ActualNativePhysicalLeafReachRate432": "541ad639597f3a143260e724f28b6b2340bf4419fb8dc743ae1052e4d0b3553a",
+    "ActualNativePhysicalLeafEnvelopeRate432": "1ac78bca13b3e8f84205e711a9877489280b1e828e7db9d717b673436d08291c",
+    "ActualNativeStrengthenedLeafJetBudget432": "4ffd8de0fe84dba0beb09065aeeed35f56fbe2a6a677882440ee73eb665cd2f5",
+    "ActualOldNativeSmoothCorrectorCommonJetBudget432": "925fe1efc7efc7324f1b35cdd95bb03e4e06600a64b7c68618e38e7ffe815ff6",
+    "ActualOldNativeFirstW1CommonCoarseBandJetBudgetBeforeL432": "e0eeeb1477fcff9ca7694c735e8fe6d0a90d3123d21dbb0394d017ba3c9a65fa"
+  },
+  "exit": 0,
+  "wallSeconds": 8.66203902000052
+}

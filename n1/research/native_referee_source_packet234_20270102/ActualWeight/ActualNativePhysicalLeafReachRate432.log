@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualNativePhysicalBareBlockReachRate432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePhysicalSmoothReachRate432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePhysicalCorrectorReachRate432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePhysicalBandTransportReachRate432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePhysicalBandErrorReachRate432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

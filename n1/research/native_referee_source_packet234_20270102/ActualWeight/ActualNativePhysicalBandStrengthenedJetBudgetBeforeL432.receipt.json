@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativePhysicalBandStrengthenedJetBudgetBeforeL432",
+  "sourceSHA256": "92d5fd1ca74194630c5285f80d4a44973f65bbc5a7b2d684e3b57014b47722d0",
+  "logSHA256": "baf27e673ed28dcdd440c004b46443c2300db0410070fade315656f6e878cc4a",
+  "objectSHA256": "a15773790ad80b98afc84522112eabdc6cda022ff7e547b829c8213d9de99496",
+  "directImportObjects": {
+    "ActualNativePhysicalBareSmoothStrengthenedJetBudget432": "9a24b3e36b8466933a4389d10cec2e6f8b35e58b2651c4b33bdd60956072e6b7"
+  },
+  "exit": 0,
+  "wallSeconds": 8.2019814209998
+}

@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalContourStrengthenedJetBudget432",
+  "sourceSHA256": "328f9f8c54512e7fe3226a17bdce50fbbe081865530b163d681640b0066e35cf",
+  "logSHA256": "9e4e4806ac39453c9b41fd03a2d35b6c75bfcde7cd9a8bbe31dd3b2079dd5f11",
+  "objectSHA256": "ad2ca3057a485cde2b7694edb80678708fd572284941056b172e82299c6ac46f",
+  "directImportObjects": {
+    "ActualNativePhysicalBareSmoothStrengthenedJetBudget432": "9a24b3e36b8466933a4389d10cec2e6f8b35e58b2651c4b33bdd60956072e6b7",
+    "ActualOldNativeFirstW1ContourCorrectorCommonJetBudget432": "b17a601b949227539333e0bc4ae83e8ca1c8a70f158f4f01c35f59b3f0db5d04"
+  },
+  "exit": 0,
+  "wallSeconds": 8.959450377999019
+}
