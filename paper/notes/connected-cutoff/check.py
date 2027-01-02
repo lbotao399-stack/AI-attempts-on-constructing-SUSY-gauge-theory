@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenColumn", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -129,7 +129,8 @@ AUDIT = {
        meshReading_eq mesh_limit_event mesh_common_limit common_subseq_dual common_subseq
        orbit_countablyGenerated city_separable orbit_L1_secondCountable orbit_L1_separable
        retainedRatio_normalized retainedFunctional_norm_le retainedFunctional_apply
-       retainedFunctional_toL1 orbit_operator_subsequence jointSource_tame jointSource_sharp
+       retainedFunctional_toL1 compensatedFunctional_norm_le compensatedFunctional_toL1
+       orbit_operator_subsequence jointSource_tame jointSource_sharp
        retained_integrable_of_vector_bound orbit_projected_error_integrable
        orbit_projected_error_L1 orbit_level_normalized_bound
        orbit_expectation_retained_integrable orbit_expectation_retained_L1
@@ -195,7 +196,13 @@ AUDIT = {
        chiralFunctional_eval chiralFunctional_bound chiral_dense_comparison signedPair_eq
        signedPair_sum signedPair_pow sigma_fiber_integrable sigmaMoment_sites
        sigmaMoment_of_sites sigmaMoment_site_growth massCoeff_of_sites
-       mass_ratio_site_growth sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
+       mass_ratio_site_growth compensated_subsequence compensated_vacuum
+       compensated_normalize compensated_vector_bound mesh_same_partition
+       mesh_compensated_limit price_chain path_price_upper mesh_compensated_bound mesh_frost
+       mesh_frost_ledger mesh_frost_bound mesh_paid_chain mesh_site_sum mesh_price_per_site
+       mesh_per_site_bound mesh_uniform_bound mesh_compensated_error mesh_local_subsequence
+       hidden_temp hidden_flow_separation sharpLaw_sigmaMoment_sites
+       sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root

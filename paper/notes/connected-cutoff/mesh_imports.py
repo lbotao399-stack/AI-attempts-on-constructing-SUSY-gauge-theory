@@ -1,4 +1,4 @@
-"""Narrow five Mathlib imports for a scratch component replay.
+"""Narrow five Mathlib imports and remove one unused namespace for a scratch component replay.
 
 Run only on the disposable project from formal/setup.sh. Never run this
 on a working tree used for a formal receipt. The pinned original and
@@ -21,6 +21,10 @@ import Mathlib.Tactic.WLOG
 
 
 HEADERS = {
+    "YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Beam/Docket.lean": (
+        "0be6356fc627b53b74cff423afd1ec3b407f0791736628eaa7efb56f12f1afe3",
+        "9f54478aaedfa81b68e1b4eb57d08dff04d2cb0c82babb35cfafa3bf320286b2",
+    ),
     "YM/AnalyticBridge/RESET_INCOME_PORT/BulkFare.lean": (
         "5793f8d561c731e00837fa8475b65aeabc2e1f1e9ad8d947ba4ae6d2dd54f997",
         "0b5b8f045e4d61bcbb783973f426ccabe525114f6f1737876ecdf3e8fbecddf6",
@@ -55,7 +59,10 @@ def verify(project, apply=False):
         if digest != original:
             raise SystemExit(f"Unexpected input in {path}")
         replacement = REPLACE if name.endswith("/Root.lean") else ""
-        if data.startswith(b"import Mathlib\n"):
+        if name.endswith("/Docket.lean"):
+            result = data.replace(b"Blaze.March Captain Silica Height Brim",
+                                  b"Blaze.March Captain Silica Brim", 1)
+        elif data.startswith(b"import Mathlib\n"):
             result = data.replace(b"import Mathlib\n", replacement.encode(), 1)
         else:
             result = data.replace(b" import Mathlib\n", b"\n", 1)

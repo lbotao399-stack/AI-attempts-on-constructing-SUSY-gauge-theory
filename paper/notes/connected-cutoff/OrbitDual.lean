@@ -105,5 +105,25 @@ theorem retainedFunctional_toL1 {F : Orbit N → Ops} (hF : Integrable F (city N
   filter_upwards [hF.coeFn_toL1] with u hu
   rw [hu]
 
+
+/-- Compensation before division. The partition can even vanish here. -/
+def compensatedFunctional (c : ℂ) (bound : ∀ᵐ u ∂city N, ‖c • v u‖ ≤ b) : (Marks) →L[ℂ] ℂ :=
+  pairCLM (fun u => c • v u) (hv.const_smul c) bound
+
+theorem compensatedFunctional_norm_le (c : ℂ) (bound : ∀ᵐ u ∂city N, ‖c • v u‖ ≤ b) :
+    ‖compensatedFunctional v hv c bound‖ ≤ b :=
+  pairCLM_norm (fun u => c • v u) (hv.const_smul c) bound
+
+theorem compensatedFunctional_toL1 (c : ℂ) (bound : ∀ᵐ u ∂city N, ‖c • v u‖ ≤ b)
+    {F : Orbit N → Ops} (hF : Integrable F (city N)) :
+    compensatedFunctional v hv c bound (hF.toL1 F) =
+      c * orbitValue (fun u => acts (F u) (v u)) := by
+  change (∫ u, beamZ N (acts (hF.toL1 F u) (c • v u)) ∂city N) =
+    c * ∫ u, beamZ N (acts (F u) (v u)) ∂city N
+  rw [← integral_const_mul]
+  apply integral_congr_ae
+  filter_upwards [hF.coeFn_toL1] with u hu
+  simp only [hu,map_smul,beamZ,inner_smul_right]
+
 end
 end Paper.Occupied

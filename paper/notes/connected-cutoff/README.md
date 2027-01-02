@@ -56,6 +56,11 @@ gauge test under an eventual bound on the coupling times the penalty at
 each retained level. The limit marginal and gauge Haar measure have
 the same null sets at that level.
 
+[Compensation.md](Compensation.md) derives a bound before division from the
+finite action estimates. It yields a common subsequence for the compensated
+partition and all retained operator numerators, with the normalized
+conclusion at periods where the limiting partition is nonzero.
+
 [MeshOperator.lean](MeshOperator.lean) and
 [MeshAgreement.lean](MeshAgreement.lean) extend the same subsequence
 to integrable Fock operators under a uniform normalized vector bound.
@@ -265,16 +270,19 @@ lake build Mathlib.Algebra.Ring.Parity Mathlib.Topology.CompactOpen Mathlib.Topo
 lake build Mathlib.MeasureTheory.Integral.Bochner.Set Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 lake build Mathlib.MeasureTheory.Measure.SeparableMeasure Mathlib.Analysis.Normed.Module.WeakDual Mathlib.Topology.MetricSpace.Cauchy
 lake build Mathlib.MeasureTheory.Function.ContinuousMapDense Mathlib.MeasureTheory.Measure.Prokhorov Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
+lake build YM.CF.Continuum.Block YM.CF.Vale.Sail YM.CF.Vale.Archer YM.SectorNext.LARGE_FIELD_REMAINDERS.Delay
 lake build YM.CF.Vale.Basil YM.CF.Girt.Bridge YM.CF.Girt.Quay YM.CF.Skye.Bent YM.Push.SECTOR_MEASURE.Decompose YM.CF.Vale.Spur
 lake env python3 -I -B "$note/check.py" "$PWD"
 python3 -I -B "$note/flat_spectrum.py"
+python3 -I -B "$note/flat_gram.py"
 ~~~
 
 The mesh replay above uses a separate scratch project.
 [mesh_imports.py](mesh_imports.py) checks the complete original and
-resulting digests for five headers, removes four umbrella Mathlib
-imports and narrows a fifth. No theorem body changes. Omit that command
-to use the original headers with the full Mathlib build. A formal
+resulting digests for six files. It removes four umbrella Mathlib
+imports, narrows a fifth and removes the unused namespace `Height`
+from one `open` command in `Beam.Docket` on the import path of
+`Continuum.Billhead`. No theorem body changes. A formal
 receipt requires its own unmodified project from the corresponding
 repository revision.
 
