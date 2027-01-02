@@ -127,5 +127,56 @@ theorem actualMandatoryProfileHardBroadJan02
     ((dist_triangle (nativeCenteredParent (m:=M.val) step.L e.1) x y).trans (by
       rw [dist_comm (nativeCenteredParent (m:=M.val) step.L e.1) x];linarith))
 
+/-- Literal original H1 likelihood's complete moving raw U
+read within4r of any of its actual site/bond anchors. The
+same full tag tuple is held; no extra tag sample. -/
+theorem actualMandatoryLikelihoodRawAnchorRadiusJan02
+    (k:ActualOldReverseLikelihoodKey432 M.val)
+    (x:NativeSite M.val)(hx:x∈actualOldReverseLikelihoodAnchors432 k)
+    (e:Link N.val)(he:e∈rawLikelihoodCompleteReads432 G k):
+    dist x (nativeCenteredParent (m:=M.val) step.L e.1)≤4*r:=by
+  classical
+  rcases k with ⟨u,k⟩
+  cases k with
+  | none=>
+    have h0:x=u:=by simpa [actualOldReverseLikelihoodAnchors432] using hx
+    subst x
+    have ht:=actualFreshLiteralRawFrameRadiusJan02 cutF V order hs
+      axialDecode member decode δF δQ Cn (actualOldLikelihoodStoredSite432 u) e he
+    rw [actualOldLikelihoodStoredSite_toNative432] at ht
+    exact ht.trans (by push_cast at ht hDelay ⊢;linarith)
+  | some μ=>
+    let b:Link M.val:=(actualOldLikelihoodStoredSite432 u,μ)
+    obtain ⟨y,hy,ht⟩:=actualFreshLiteralRawBondRadiusJan02 cutF V order hs
+      axialDecode member decode δF δQ Cn b e he
+    have hx':x=toNativeSite b.1∨x=toNativeSite (advance b.1 b.2):=by
+      simpa [actualOldReverseLikelihoodAnchors432,b,actualOldLikelihoodStoredSite_toNative432] using hx
+    obtain ⟨u',hu',rfl⟩:∃u':Site M.val,
+      (u'=b.1∨u'=advance b.1 b.2)∧toNativeSite u'=x:=by
+      rcases hx' with h|h
+      · exact ⟨_,Or.inl rfl,h.symm⟩
+      · exact ⟨_,Or.inr rfl,h.symm⟩
+    have hb:=actualProfileBondEndpointMetricJan02 b u' y hu' hy
+    exact (dist_triangle _ (toNativeSite y) _).trans (by push_cast at ht hDelay;linarith)
+
+theorem actualMandatoryLikelihoodHardBroadJan02
+    (o:originalFullSeedComponent851 sites r)(k:ActualOldReverseLikelihoodKey432 M.val)
+    (hk:k∈originalFullMandatoryQueries851 sites r
+      (fun _=>OriginalShortMandatoryKind851.likelihood) actualOldReverseLikelihoodAnchors432 o)
+    (e:Link N.val)(he:e∈rawLikelihoodCompleteReads432 G k)(ha:active e=true):
+    actualIntrinsicBroadProfileKeyJan02 (F:=F)(B:=B) e∈
+      originalFullMandatoryQueries851 sites r actualOldOwnerProfileKind432 anchors o:=by
+  classical
+  obtain ⟨s,hseed,x,hx,y,hy,hnear⟩:=
+    (originalFullMandatoryQueryMem851 sites r
+      (fun _=>OriginalShortMandatoryKind851.likelihood) actualOldReverseLikelihoodAnchors432 o k).mp hk
+  have hrad:=actualMandatoryLikelihoodRawAnchorRadiusJan02 cutF V order hs
+    axialDecode member decode δF δQ Cn r hDelay k x hx e he
+  have h1:dist x y≤r:=by simpa [OriginalShortMandatoryKind851.radius] using hnear
+  exact actualIntrinsicMandatoryBroadNearJan02 X step.L r covered active sites o e ha s hseed y hy
+    ((dist_triangle (nativeCenteredParent (m:=M.val) step.L e.1) x y).trans (by
+      rw [dist_comm (nativeCenteredParent (m:=M.val) step.L e.1) x]
+      linarith))
+
 end
 end Step17Source.Occupied.Marked
