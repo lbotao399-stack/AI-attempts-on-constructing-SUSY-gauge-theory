@@ -1,3 +1,4 @@
+import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
 import ActualOriginalFixedRHSReadJan02
 import ActualCorrectedSymScalarLabelJan02
@@ -50,6 +51,7 @@ open Step17Source.Occupied.OriginalMeasuredSymmetricGraphJan02
 open Step17Source.Occupied.OriginalMeasuredSymmetricReadJan02
 open Step17Source.Occupied.OriginalCorrectedSymScalarLabelJan02
 open Step17Source.Occupied.OriginalFixedRHSReadJan02
+open Step17Source.Occupied.OriginalCorrectedRegionalClosedScalarJan02
 open Step17Source.Occupied.OriginalCorrectedSymmetricRegionJan02
 open Step17Source.Occupied.OriginalCorrectedFixedSymmetricRegionJan02
 open Step17Source.Occupied.OriginalMaskedVariableWickJan02
@@ -227,10 +229,10 @@ local notation "Scl0"=>actualOldOutputSclSelectedPath432 S meshes V v SclX3 SclX
   SclKeep SclWeight SclWeightNonneg
 local notation "Iin" z=>correctedIncomingParentBank C.gaugeStep.L (A.rawNative z) (Vs z) Us
   assigned F0 d0 χ C.cutF C.cutC C.gaugeHs m.σin m.incIn m.Rin C.a keepRi keepJi
-local notation "SLbank" z=>correctedPositiveScalarBank C.gaugeStep.L Us C.cutC
+local notation "SLbase" z=>correctedPositiveScalarBank C.gaugeStep.L Us C.cutC
   (C.gaugeHs++[C.gaugeStep]) C.row.σout m.incOut m.Rout C.a m.lo m.hi
   keepRo keepJo (B z).contour (flatCL z) (pairCL z) (keepLog z) (Iin z) Scl0
-local notation "SLreads" z=>correctedPositiveScalarReads C.gaugeStep.L Us C.cutC
+local notation "SLbaseReads" z=>correctedPositiveScalarReads C.gaugeStep.L Us C.cutC
   (C.gaugeHs++[C.gaugeStep]) C.row.σout m.incOut m.Rout C.a m.lo m.hi
   keepRo keepJo (B z).contour (flatCL z) (pairCL z) (keepLog z) (Iin z) Scl0
   (coarseReadOfOriginal M C.cutC coarse)
@@ -240,12 +242,12 @@ local notation "SLreads" z=>correctedPositiveScalarReads C.gaugeStep.L Us C.cutC
 
 local notation "LShape" z i j => selectedLogShape (fun t=>(B t).contour) (fun t=>flatCL t) (0:Used→ℝ)
   agree (fun t=>hCL t) (fun t=>pairCL t) keepLogBase C.gaugeStep.L C.cutC m.lo m.hi z i j
-local notation "sShape" z i j => (Equiv.sumCongr (Equiv.sumCongr
+local notation "sBaseShape" z i j => (Equiv.sumCongr (Equiv.sumCongr
   (Equiv.sumCongr (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _)) (LShape z i j))
-    (Equiv.refl _)) (Equiv.refl _):(SLbank 0).Path i j≃(SLbank z).Path i j)
+    (Equiv.refl _)) (Equiv.refl _):(SLbase 0).Path i j≃(SLbase z).Path i j)
 def actualCorrectedScalarWeight (z:Used→ℝ)(i j:PS)
-    (p:(SLbank 0).Path i j):
-    (SLbank z).weight i j (sShape z i j p)=(SLbank 0).weight i j p := by
+    (p:(SLbase 0).Path i j):
+    (SLbase z).weight i j (sBaseShape z i j p)=(SLbase 0).weight i j p := by
   rcases p with (((p|p)|p)|p)|p
   · rfl
   · rfl
@@ -255,8 +257,8 @@ def actualCorrectedScalarWeight (z:Used→ℝ)(i j:PS)
   · rfl
 
 def actualCorrectedScalarReadsEq (z:Used→ℝ)(i j:PS)
-    (p:(SLbank 0).Path i j):
-    SLreads z i j (sShape z i j p)=SLreads 0 i j p := by
+    (p:(SLbase 0).Path i j):
+    SLbaseReads z i j (sBaseShape z i j p)=SLbaseReads 0 i j p := by
   rcases p with (((p|p)|p)|p)|p
   · rfl
   · rfl
@@ -265,6 +267,48 @@ def actualCorrectedScalarReadsEq (z:Used→ℝ)(i j:PS)
       keepLogBase C.gaugeStep.L C.cutC m.lo m.hi z i j p
   · rfl
   · rfl
+
+
+/-- Donor §119.22 multiplies each true region comparison by
+exp(Iold−Inew). Its scalar exponents commute with every raw
+comparison word. Register each actual prior-root difference as
+its own closed scalar key before the original owner graph,
+preserving the region ordinal and exact physical reads. -/
+variable (q:ℕ)(regionOf:ActualMidStoredLink432 N→Option (Fin q))
+variable (query:(Paper.Lattice N×Fin 4)→List Read)
+local notation "Fc" => fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (maskFrozenFine C.gaugeStep.L Us (A.rawNative z) (Vs z) assigned F0 d0 χ)
+local notation "Vsc" => fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (Vs z)
+local notation "rFc" => fineReadOfOriginal N C.gaugeStep.L C.cutF
+  (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)
+local notation "rVsc" => fineReadOfOriginal N C.gaugeStep.L C.cutF repaired
+local notation "SLregion" z=>actualRegionalClosedScalarBank C.spinStep C.cutF C.cutC
+  (Fc z) (Vsc z) regionOf C.gaugeHs m.σin m.incIn m.Rin C.a keepRi keepJi
+local notation "SLregionReads" z=>actualRegionalClosedScalarReads C.spinStep C.cutF C.cutC
+  (Fc z) (Vsc z) regionOf C.gaugeHs m.σin m.incIn m.Rin C.a keepRi keepJi rFc rVsc query
+local notation "SLbank" z=>addPath (SLbase z) (SLregion z)
+local notation "SLreads" z=>fun i j p=>match p with
+  | .inl k=>SLbaseReads z i j k
+  | .inr k=>SLregionReads z i j k
+local notation "sShape" z i j=>(Equiv.sumCongr (sBaseShape z i j) (Equiv.refl _):
+  (SLbank 0).Path i j≃(SLbank z).Path i j)
+
+/-- Complete closed scalar label transport: prior base roles use their
+same actual root anchor; regional ordinal/prior physical path and
+both endpoint read lists are fixed on this chart. -/
+def actualCorrectedCompleteScalarWeight (z:Used→ℝ)(i j:PS)
+    (p:(SLbank 0).Path i j):
+    (SLbank z).weight i j (sShape z i j p)=(SLbank 0).weight i j p := by
+  cases p with
+  | inl p=>apply actualCorrectedScalarWeight
+  | inr p=>rfl
+
+def actualCorrectedCompleteScalarReadsEq (z:Used→ℝ)(i j:PS)
+    (p:(SLbank 0).Path i j):
+    SLreads z i j (sShape z i j p)=SLreads 0 i j p := by
+  cases p with
+  | inl p=>apply actualCorrectedScalarReadsEq
+  | inr p=>rfl
 
 
 local notation "SL" => ({shape:=SLbank 0,coeff:=fun z i j p=>(SLbank z).coef i j (sShape z i j p)}:
@@ -307,7 +351,7 @@ not a repaired-coarse numerical read. -/
 local notation "SclHeld" k=>
   match actualOldSelectedPostRoleOfKey432 Dn SLn mult Bset Kset O k with
   | some (.inr p)=>match p.2 with
-    | .inl (.inr q)=>actualOldOutputSclRawPhysicalRead432 S meshes v SclX3 SclX4 q.val.val
+    | .inl (.inl (.inr q))=>actualOldOutputSclRawPhysicalRead432 S meshes v SclX3 SclX4 q.val.val
     | _=>∅
   | _=>∅
 /-- The original global pregraph registration now includes
@@ -317,13 +361,37 @@ component test, not an output-only final flag halo. -/
 local notation "SclSupport" k=>
   (SclHeld k).biUnion fun e=>
     {toNativeSite e.1,toNativeSite (advance e.1 e.2)}
+/-- Actual regional scalar key reads on the exact native closed
+scalar path reindex. Each chosen root's two endpoint lists are
+registered before owner-component formation, not after CAR. -/
+local notation "regionReads" k=>match actualOldSelectedPostRoleOfKey432 Dn SLn mult Bset Kset O k with
+  | some (.inr p)=>match p.2 with
+    | .inr _=>actualOldNativeCoarseHeldReads432 M C.cutC SL (SLreads 0) p.1 p.1 p.2
+    | _=>[]
+  | _=>[]
+variable (xiF:Link N.val→Finset (NativeSite N.val))
+variable (xiC:Link M.val→Finset (NativeSite M.val))
 variable (readBase:Key→ActualOrdinaryDecoratedRead N.val M.val)
 -- This is the literal extra corrected complete projected support,
 -- from the actual registered compatible/assignment and repaired
 -- read roster, including the physical original Used inputs.
 variable (correctedSupport:Key→Finset (NativeSite M.val))
+local notation "regionFine" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (regionReads k) ∅
+local notation "regionCoarse" k=>actualOldRHSCompleteCoarseRawRead432 RC C.gaugeStep.L (regionReads k) ∅
+local notation "regionWin" k=>((actualOldComponentCoordinates432 A.w (regionFine k) ∅).biUnion A.w.patch).image
+  (fun a=>a.1.1)
 local notation "read0" => fun k:Key=>
-  {readBase k with outputSupport:=(readBase k).outputSupport∪SclSupport k∪correctedSupport k}
+  let d:ActualOrdinaryDecoratedRead N.val M.val:={readBase k with
+    outputSupport:=(readBase k).outputSupport∪SclSupport k∪correctedSupport k}
+  -- This is the exact original per-key raw/held/ξ/repair/window
+  -- attachment on the new typed regional scalar occurrence only.
+  match actualOldSelectedPostRoleOfKey432 Dn SLn mult Bset Kset O k with
+  | some (.inr p)=>match p.2 with
+    | .inr _=>actualOldRHSDecorateOwnerRead432 RF RC C.forest C.gaugeStep.L (regionReads k) ∅ ∅ xiF xiC
+        {d with windowReads:=d.windowReads∪regionWin k}
+    | _=>d
+  | _=>d
+
 local notation "read" => actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF read0
 variable (c:ActualPhysicalComponent N M C.gaugeStep.L C.cutF Bank read)
 variable (globalOrder:List Key)(hOrder:globalOrder.Nodup)(hAll:∀k:Key,k∈globalOrder)
@@ -339,15 +407,7 @@ local notation "Vg" => actualOldNativeCoarseSelectedPostValue432 M C.cutC D SL m
 local notation "Div" => actualOldNativeCoarseSelectedFirstDivisor432 M C.cutC D SL mult C.gaugeStep.L
   C.cutF Bset Kset O read c
 variable {Region:Type}[DecidableEq Region]
-variable (q:ℕ)(regionOf:ActualMidStoredLink432 N→Option (Fin q))
 variable (regionNames:Fin q→Region)
-variable (query:(Paper.Lattice N×Fin 4)→List Read)
-local notation "Fc" => fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
-  (maskFrozenFine C.gaugeStep.L Us (A.rawNative z) (Vs z) assigned F0 d0 χ)
-local notation "Vsc" => fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (Vs z)
-local notation "rFc" => fineReadOfOriginal N C.gaugeStep.L C.cutF
-  (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)
-local notation "rVsc" => fineReadOfOriginal N C.gaugeStep.L C.cutF repaired
 variable (regionSelections:∀j:Fin q,ActualFixedSymRegionSelectionsJan02
   m Fc Vsc (0:Used→ℝ) regionOf rFc rVsc query j)
 variable (hRegionComplete:∀z e,regionOf e=none→Fc z e=Vsc z e)
@@ -576,8 +636,7 @@ variable (hComparisonRead:∀z:Used→ℝ,∀j:Fin Lw.count,∀r:Region,
   actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r 0)
 local notation "comparisonRead"=>fun (j:Fin Lw.count)(r:Region)=>
   actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r 0
-variable (xiF:Link N.val→Finset (NativeSite N.val))
-variable (xiC:Link M.val→Finset (NativeSite M.val))
+
 /-- Actual original unaggregated whole-site tensor/leg and
 physical admissibility receipt. bs captures numbered old
 basis owner, not by itself all original site-tensor geometry.

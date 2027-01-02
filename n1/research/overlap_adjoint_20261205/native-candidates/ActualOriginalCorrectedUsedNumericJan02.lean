@@ -236,7 +236,10 @@ variable (keepJo:Finset (ActualFirstStationaryUnitRootKey M))
 local notation "KLog" z=>selectedRootKeep (fun t=>(B0 t).contour) (0:Used→ℝ)
     agree (fun t=>hCL t) keepLog0 z
 
-/-- Actual finite scalar label family at the same Used chart.
+/-- Base scalar ledger at the same Used chart. This is NOT the complete
+regional exponent: the direct consumer appends the separate actual
+regional closed scalar bank before owner formation.
+Actual finite scalar label family at the same Used chart.
 Raw coarse Scl is the genuine fixed V word on this chart;
 its physical coarse support is retained by corrected selected
 pregraph registration separately, not confused with repaired Us. -/
