@@ -327,6 +327,14 @@ cutoff forces a strictly positive shift. Comparing the two nonlinear
 flows and controlling local insertions uniformly remain open. See
 [Matched.md](Matched.md) for the exact normalizations and hypotheses.
 
+## Subsequences and translations of mixed fields
+
+[WindowLimits](WindowLimits.md) gives common cutoff and period
+subsequences from bounds on each fixed joint test. It separates these
+iterated limits from the extra estimate used to select a single diagonal.
+The translation argument uses the signed lattice shift at the original
+seam and controls the remaining real displacement on ordered tests.
+
 ## Replay
 
 For just the trace extension and the finite Wilson law, use the following
@@ -346,7 +354,10 @@ export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
 )
 ~~~
 
-Start in the repository root with a fresh work directory outside this tree.
+Use `--windows` in place of `--gram-only` to include the compactness,
+diagonal selection and translation proofs with the same build prerequisites.
+
+For the full comparison replay, start in the repository root with a fresh work directory outside this tree.
 
 ~~~sh
 work="$(mktemp -d)"

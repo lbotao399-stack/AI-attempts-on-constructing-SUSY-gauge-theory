@@ -1,4 +1,4 @@
-name: SU(2) cutoff and finite Wilson integral
+name: SU(2) cutoff, mixed test limits and continuous translations
 on:
   push:
     branches: [work/susy-retuned-rate-20270102]
@@ -6,6 +6,11 @@ on:
       - .github/workflows/gram-trace.yml
       - paper/notes/connected-cutoff/Gram*.lean
       - paper/notes/connected-cutoff/check.py
+      - paper/notes/connected-cutoff/Window*.lean
+      - paper/notes/connected-cutoff/Translation*.lean
+      - paper/notes/connected-cutoff/ShiftReadings.lean
+      - paper/notes/connected-cutoff/OrderedMotion.lean
+      - paper/notes/connected-cutoff/FieldShift.lean
 permissions:
   contents: read
 jobs:
@@ -36,7 +41,7 @@ jobs:
           if diff:
               raise SystemExit(f"Project source mismatch {diff[:5]}")
           PY
-      - name: Compile with original imports and audit the complete cutoff chain
+      - name: Compile with original imports and audit both proof chains
         shell: bash
         run: |
           set -euo pipefail
@@ -46,6 +51,6 @@ jobs:
           (
             cd "$work/project"
             lake build YM.CF.Lattice.Overlap YM.CF.Lattice.Local YM.CF.Index.Mod4 YM.CF.Matter.Rep
-            lake env python3 -I -B "$note/check.py" "$PWD" --gram-only --normal-imports
+            lake env python3 -I -B "$note/check.py" "$PWD" --windows --normal-imports
           )
           git diff --exit-code -- formal paper/claims.json paper/score.py paper/STATUS.md paper/status_table.tex

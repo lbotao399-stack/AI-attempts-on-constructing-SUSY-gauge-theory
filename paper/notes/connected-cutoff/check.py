@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-ROOTS = ["GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
+ROOTS = ["WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
          "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "PriceJoined", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
@@ -21,7 +21,14 @@ EXTRA = {
     "Target": "Topology.Algebra.Group.Matrix",
 }
 AUDIT = {
-    "Paper.Occupied": """on_words integral_unique gaussian_inverse gaussian_top gaussian_unique gaussian_iff
+    "Paper.Occupied": """windowReading_regular windowRegular_limit window_finite_order window_dense_tests
+       window_countable_probes window_joint_subsequence window_bound_of_eventual
+       window_eventual_subsequence window_open_subsequence lattice_window_regular
+       lattice_limit_regular lattice_window_finite_order lattice_window_subsequence
+       lattice_timeOrdered_subsequence lattice_separated_subsequence window_limit_order
+       lattice_period_subsequence window_diagonal lattice_window_diagonal
+       lattice_timeOrdered_diagonal lattice_translation_subsequence
+       on_words integral_unique gaussian_inverse gaussian_top gaussian_unique gaussian_iff
        right_contraction source_from_car mixed_linear raw_apply raw_anti raw_sq raw_vector
        raw_mixed square_neg boundary_split boundary_mixed erasers_eq boundary_ket
        boundary_bra slope_vector kernel_skew boundary_change sea_gaussian body_eq stage_eq
@@ -354,7 +361,16 @@ AUDIT = {
        projector_pairing norm_filled_of_pairing occP_filled_norm changeM_eq_filled
        cut_pairing changeM_vacuum""",
     "Paper.Reflection.GrassParity": """one zero scale mul sum berezin_zero cross_zero""",
-    "Paper.Reflection": """sign_heat_bound heat_weight_bound marked_lipschitz
+    "Paper.Reflection": """shiftLinks_integral shiftLinks_plaquette shiftLinks_weight shiftLinks_coarse hopSign_sq
+       hopSign_real hopSign_square shiftMatrix_star shiftMatrix_apply shiftUnit_apply
+       shiftUnit_spin shiftUnit_hopping shiftUnit_hermitian shiftUnit_overlap
+       shiftMatrix_det shiftMatrix_kernel shiftMatrix_gluino shiftMatrix_field
+       latticeIntegral_shift expectation_shift centered_succ opposite_val position_shift
+       position_cut latticeCorrelation_step latticeCorrelation_steps orderedMotion_window
+       orderedMotion_translate orderedMotion_limit latticeCorrelation_axis_nonneg
+       latticeCorrelation_axis latticeCorrelation_translation latticeLimit_translation
+       schwinger_translation
+       sign_heat_bound heat_weight_bound marked_lipschitz
        heat_kernel_bound heat_marked_bound fine_kernel_bound fine_marked_bound
        fine_weight_bound fine_word_bound column_continuous fine_field_bound
        trace_locality local_trace_error absolute_entry_stability local_log_weight_error
@@ -546,7 +562,14 @@ GRAM_MODULES = (
 )
 
 
-def check(project, temp, normal, gram_only=False):
+WINDOW_MODULES = (
+    "ApproxLimit", "FieldShift", "WindowJets", "WindowSelection", "WindowLattice",
+    "WindowPeriods", "WindowDiagonal", "Translation", "ShiftReadings",
+    "OrderedMotion", "TranslationLimit", "WindowTranslation",
+)
+
+
+def check(project, temp, normal, gram_only=False, windows=False):
     verify_flow_sources(project)
     paths = [str(Path(p).resolve()) for p in os.environ["LEAN_PATH"].split(os.pathsep)]
     env = dict(os.environ, LEAN_PATH=os.pathsep.join([str(temp), *paths]))
@@ -569,18 +592,30 @@ def check(project, temp, normal, gram_only=False):
                        cwd=temp, env=env, check=True)
         visited.add(module)
 
-    roots = ["GramAdmissible"] if gram_only else ROOTS
+    roots = ["GramAdmissible"] if gram_only or windows else ROOTS
+    if windows:
+        roots.append("WindowTranslation")
     for root in roots:
         build(root)
     names = [ns + "." + n for ns, members in AUDIT.items() for n in members.split()]
     public = []
-    if gram_only:
-        paths_to_check = [HERE / (m + ".lean") for m in GRAM_MODULES]
-        if set(GRAM_MODULES) != {m for m in visited if (HERE / (m.replace(".", "/") + ".lean")).is_file()}:
-            raise SystemExit("Gram dependency list changed")
+    if gram_only or windows:
+        modules = GRAM_MODULES + (WINDOW_MODULES if windows else ())
+        paths_to_check = [HERE / (m + ".lean") for m in modules]
+        if set(modules) != {m for m in visited if (HERE / (m.replace(".", "/") + ".lean")).is_file()}:
+            raise SystemExit("Dependency list changed")
         selected = AUDIT["Paper.ConnectedCutoff"].split()
         names = ["Paper.ConnectedCutoff." + n for n in
                  selected[selected.index("haarGram_translate"):selected.index("haarGram_admissible") + 1]]
+        if windows:
+            for ns, first, last in (
+                ("Paper.Occupied", "windowReading_regular", "lattice_translation_subsequence"),
+                ("Paper.Reflection", "shiftLinks_integral", "schwinger_translation"),
+                ("Paper.Occupied", "approx_cauchySeq", "approx_limit_error"),
+                ("Paper.Reflection", "shiftDifference_smooth", "shiftEvaluation_tsupport"),
+            ):
+                selected = AUDIT[ns].split()
+                names.extend(ns + "." + n for n in selected[selected.index(first):selected.index(last) + 1])
     else:
         paths_to_check = HERE.rglob("*.lean")
     for path in paths_to_check:
@@ -610,8 +645,11 @@ if __name__ == "__main__":
     parser.add_argument("project", type=Path, help="assembled Lean project under formal/setup.sh")
     parser.add_argument("--normal-imports", action="store_true",
                         help="keep the umbrella Mathlib imports of all parent modules")
-    parser.add_argument("--gram-only", action="store_true",
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--gram-only", action="store_true",
                         help="check the trace extension, Wilson factor and finite functional")
+    group.add_argument("--windows", action="store_true",
+                       help="include joint compactness and continuous translations with the Gram audit")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
-        check(args.project.resolve(strict=True), Path(tmp), args.normal_imports, args.gram_only)
+        check(args.project.resolve(strict=True), Path(tmp), args.normal_imports, args.gram_only, args.windows)
