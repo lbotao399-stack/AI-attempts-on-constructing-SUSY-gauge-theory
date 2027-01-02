@@ -1,0 +1,70 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-03T01:42:02+08:00
+Physical source at 3298e1c2a750fc568b9b22d03b33623a548ce262, no internal upstream Lean files
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+89 upstream sources and verified object files, all direct dependency lists checked
+45 new modules, 1 import and query file, two separate output directories
+141 theorems, 44 definitions, four abbreviations, one structure and one inductive type
+191 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 7fb776e774d6694a4d06c6359ff7c9c5f60986a7c2b4e1160068f469495e33b3
+5848345c2af98095d59a479db648acc2432917b20edb49a15e8f76bc6addaf41 MODULES.sha256
+6246ea7eb380d3e940f1b3ad2c79983eac7f697c09f5dd4aac8a1a9593b8356d declarations.tsv
+69dd71e792497af3f7fb76e50daae067a9b0aa87d46f39aca9af164bc5bcd3f2 upstream.tsv
+5b5f3221d70741685ea8e6fa2f8ef792010af7dfc47622b0c57345e802e72408 outputs.sha256
+d7a2dc6cbd806d18a21eb636b89b08679c06d80b0d51f412f6f3fc10c972065b upstream-objects.sha256
+ae76af1b1721d1b0dd02e8b611f4b351809fc470ef4ddde16e67183b46770946 axioms.json
+644bd20f1437a0ce9de4e97081dc68ad76d8302876e0ed224a369bbfad2c1a8e verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetLocalWard/Arcs 2027-01-03T01:42:07+08:00
+ok TargetLocalWard/Pull 2027-01-03T01:42:11+08:00
+ok TargetLocalWard/Field 2027-01-03T01:42:14+08:00
+ok TargetLocalWard/HessPull 2027-01-03T01:42:18+08:00
+ok TargetLocalWard/Orders 2027-01-03T01:42:21+08:00
+ok TargetLocalWard/Quarter 2027-01-03T01:42:25+08:00
+ok TargetLocalWard/Volume 2027-01-03T01:42:28+08:00
+ok TargetLocalWard/Axis 2027-01-03T01:42:31+08:00
+ok TargetLocalWard/Cosine 2027-01-03T01:42:34+08:00
+ok TargetLocalWard/Descent 2027-01-03T01:42:38+08:00
+ok TargetLocalWard/Exponential 2027-01-03T01:42:41+08:00
+ok TargetLocalWard/Eigen 2027-01-03T01:42:44+08:00
+ok TargetLocalWard/ExponentialTurn 2027-01-03T01:42:47+08:00
+ok TargetLocalWard/ExactAxis 2027-01-03T01:42:50+08:00
+ok TargetLocalWard/Coordinates 2027-01-03T01:42:53+08:00
+ok TargetLocalWard/Patch 2027-01-03T01:42:56+08:00
+ok TargetLocalWard/Based 2027-01-03T01:42:59+08:00
+ok TargetLocalWard/Conjugation 2027-01-03T01:43:02+08:00
+ok TargetLocalWard/Trace 2027-01-03T01:43:05+08:00
+ok TargetLocalWard/Isotropy 2027-01-03T01:43:09+08:00
+ok TargetLocalWard/Loop 2027-01-03T01:43:12+08:00
+ok TargetLocalWard/Slide 2027-01-03T01:43:16+08:00
+ok TargetLocalWard/Smooth 2027-01-03T01:43:19+08:00
+ok TargetLocalWard/Independence 2027-01-03T01:43:22+08:00
+ok TargetLocalWard/Route 2027-01-03T01:43:26+08:00
+ok TargetLocalWard/Ward 2027-01-03T01:43:29+08:00
+ok TargetLocalWard/Winding 2027-01-03T01:43:33+08:00
+ok TargetLocalWard/Lift 2027-01-03T01:43:36+08:00
+ok TargetLocalWard/Period 2027-01-03T01:43:39+08:00
+ok TargetLocalWard/Reduce 2027-01-03T01:43:43+08:00
+ok TargetLocalWard/Sections 2027-01-03T01:43:46+08:00
+ok TargetLocalWard/Chords 2027-01-03T01:43:49+08:00
+ok TargetLocalWard/Shape 2027-01-03T01:43:52+08:00
+ok TargetLocalWard/Cut 2027-01-03T01:43:55+08:00
+ok TargetLocalWard/PatchNorm 2027-01-03T01:43:58+08:00
+ok TargetLocalWard/Plaquette 2027-01-03T01:44:01+08:00
+ok TargetLocalWard/Quadratic 2027-01-03T01:44:05+08:00
+ok TargetLocalWard/Detector 2027-01-03T01:44:09+08:00
+ok TargetLocalWard/Kernel 2027-01-03T01:44:12+08:00
+ok TargetLocalWard/Response 2027-01-03T01:44:15+08:00
+ok TargetLocalWard/Equivalence 2027-01-03T01:44:18+08:00
+ok TargetLocalWard/Estimate 2027-01-03T01:44:22+08:00
+ok TargetLocalWard/Domination 2027-01-03T01:44:25+08:00
+ok TargetLocalWard/LiftCriterion 2027-01-03T01:44:28+08:00
+ok TargetLocalWard/Pullback 2027-01-03T01:44:33+08:00
+ok CheckLocalWard 2027-01-03T01:44:35+08:00
+byte-exact
+Cold verification finished 2027-01-03T01:44:35+08:00
+Independent process, leanchecker -v --fresh CheckLocalWard
+replaying CheckLocalWard with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:17.85
+Maximum resident set size (kbytes): 8379684
+Exit status: 0
+Replay and integrity verification finished 2027-01-03T02:02:03+08:00

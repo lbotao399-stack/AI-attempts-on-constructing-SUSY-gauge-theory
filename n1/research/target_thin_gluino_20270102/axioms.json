@@ -1,0 +1,1189 @@
+{
+  "TargetThinGluino.kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.parts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.raw_slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.row_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.row_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.row_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.row_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.aux_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.slope_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.raw_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.X": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.contact_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.center_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.Rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.erase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.product_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.parity_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.parity_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.erase_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.erase_snoc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.deriv_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.deriv_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.deriv_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.gen_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.X_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.push": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.push_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.deriv_prefix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.scale_X": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.field_equation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.second_gen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.second_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.second_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.hit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.corrected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.hit_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.stencil": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.split_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.auxMass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.foldAux": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.fold_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.reduce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.with_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.Links": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.Joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.dirac": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.project": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.physical_aux_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.project_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.physical_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.support_skew": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.clip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.clip_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.clip_eventually": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.clipped": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.lattice_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.internal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.external": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.internal_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.external_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.prefix_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.sign_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.dirac_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.clipped_measurable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.sign_measurable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.dirac_measurable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.cutRow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.right_contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.mate": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.partner": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.charge_unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.charge_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.contact_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.separate_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.bareHit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.original_integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.contact_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.penalty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.penalty_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.penalty_anti": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.contact_decay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.drop_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.periodic_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.physical_distance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent.smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.drop_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.coord_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.dist_chain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.norm_pos_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.Stencil": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.atField": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.tame_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.tame_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.tame_stencil": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.avoids": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.liveIn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.live_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.live_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.live_finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.live_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.parity_gen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.parity_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.parity_twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.parity_gaussian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.off_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.off_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.tame_dirac_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.tame_contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.tame_corrected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.tame_insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.bySlot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.correction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.survivor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.integral_survivor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.slot_tame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.correction_tame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.far_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.shift_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.finite_reach": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.near_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.near_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.span_reach": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.rotate_gen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.rotate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.middle_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.notSeen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent_of_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.absent_wrapped": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.target_wrapped": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.framed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.framed.const": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.framed.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.framed.smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.framed.post": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.framed.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.framed.reach": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.same_density": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.distant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.slot_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.point_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.winding": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.lifted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.match_lifts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.equationSpace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.slot_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.in_equation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.seam_equation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.tame_weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.weighted_vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.weighted_vacuum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.boxed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.physical_vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.splitSupport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.splitSupport.symm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.clearance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.far_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.smear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.no_debit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.target_deletion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.variation_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.le_variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.sumCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.contact_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.localSpan": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.constant_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.orbit_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.complete_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.finite_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.jets_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.family_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.family_reach": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.rate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.rate_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.penalty_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.joint_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.reaches": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.label_reach": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.word_reach": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.word_exclusion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.separation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.row_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.all_cutoffs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.side_separation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.exclude": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.both_absent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.SiteRead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.smearOne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.inContext": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.splice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.smear_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.smear_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.smear_annihilate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.sameClass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.integral_replace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.original_replace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.zero_class": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.row_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.slot_deleted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.shrinks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.fixed_shrinks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.clear_eventually": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.replace_eventually": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.priced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.residual_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.null_iff_residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.equation_null": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGluino.null_reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

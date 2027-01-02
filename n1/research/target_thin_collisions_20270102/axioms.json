@@ -1,0 +1,382 @@
+{
+  "TargetThinCollisions.fixed_filter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.unique_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.permutations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.separate_perms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.enumerated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.enum_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.multiplicity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.enumeration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.sum_assignments": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.atom_symmetry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.weight_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.total_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.Colour": [],
+  "TargetThinCollisions.at_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.attach": [],
+  "TargetThinCollisions.at_tuple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.spatial_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.shape": [],
+  "TargetThinCollisions.cover": [],
+  "TargetThinCollisions.sum_spatial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.repeated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.rearrange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.relocate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.localWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.exterior_spatial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.local_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.squeeze": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.hit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.pairCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.relabel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.all_pairs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.neutral_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.spatial_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.scaled_exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.Edge": [],
+  "TargetThinCollisions.edges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.count_edges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.pair_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.edge_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.exterior_slow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.positive_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.closePrice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.necessary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.sufficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.union_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.segment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.cutoff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.on_array": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.specified": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.marginal_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.front": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.first_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.reduce_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.reduce_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.inject_tile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.packed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.packing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.packed_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.rowNorm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.row_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.term_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.finite_norms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.prefix_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.prefix_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.packing_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.crowded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.crowded_total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.uniform_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.uniform_exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.compare_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.prefix_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.price_criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinCollisions.comparison": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

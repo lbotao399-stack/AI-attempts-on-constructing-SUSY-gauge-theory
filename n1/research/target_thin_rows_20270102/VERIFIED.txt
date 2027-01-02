@@ -1,0 +1,70 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T17:15:27+08:00
+Input commit 336e54e8d2ab1a3cbd659f77bd76f02dc455e49c
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1623 upstream sources and verified object files, all direct dependency lists checked
+45 new modules, 1 import and query file, two separate output directories
+108 theorems, 43 definitions, 8 structures and 2 abbreviations
+161 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 f1943058e93153fbd69b0faff2e24f7010b108b5c6da1424b5d9d25091b099c1
+3b368adb8f6ca129918c4036fbbfb6116d153edbbf29a58737716fafce35778a MODULES.sha256
+efeaea5c5730508f21670558bf9be7f150c857bb4d278db41cb4fce9e8f516bc declarations.tsv
+86a828ae35ca29f60da8f9d14e34f35a9e6ed508d7ef47daad1f3c4160000af3 upstream.tsv
+e6948da5367389dc74749d61ffa7ea7986124cf3bc72d9ccfce6cb60d63c9ffd outputs.sha256
+bf54288c6d8559f7960a2390902ecf1315d17bb077299523ce2050bd88b6deef upstream-objects.sha256
+98e0376f20deef9ed8c00e1dbac2f15f555abf376c51131a2cd64cd4485df89e axioms.json
+f64b088b9ae705fd950f453cd842fe4173f85d3fc7d0b989182cdec27dc99955 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinRows/Extension 2027-01-02T17:15:32+08:00
+ok TargetThinRows/Integration 2027-01-02T17:15:35+08:00
+ok TargetThinRows/Splitting 2027-01-02T17:15:38+08:00
+ok TargetThinRows/Coordinates 2027-01-02T17:15:41+08:00
+ok TargetThinRows/Effective 2027-01-02T17:15:45+08:00
+ok TargetThinRows/Local 2027-01-02T17:15:48+08:00
+ok TargetThinRows/Anchor 2027-01-02T17:15:51+08:00
+ok TargetThinRows/Front 2027-01-02T17:15:55+08:00
+ok TargetThinRows/Estimate 2027-01-02T17:15:58+08:00
+ok TargetThinRows/Tests 2027-01-02T17:16:01+08:00
+ok TargetThinRows/MeasuredLower 2027-01-02T17:16:04+08:00
+ok TargetThinRows/Propagate 2027-01-02T17:16:08+08:00
+ok TargetThinRows/Joint 2027-01-02T17:16:11+08:00
+ok TargetThinRows/Scale 2027-01-02T17:16:14+08:00
+ok TargetThinRows/Power 2027-01-02T17:16:17+08:00
+ok TargetThinRows/Schedule 2027-01-02T17:16:20+08:00
+ok TargetThinRows/Damping 2027-01-02T17:16:23+08:00
+ok TargetThinRows/Decay 2027-01-02T17:16:27+08:00
+ok TargetThinRows/Profile 2027-01-02T17:16:30+08:00
+ok TargetThinRows/Raw 2027-01-02T17:16:33+08:00
+ok TargetThinRows/Separated 2027-01-02T17:16:36+08:00
+ok TargetThinRows/Amplification 2027-01-02T17:16:39+08:00
+ok TargetThinRows/Trace 2027-01-02T17:16:42+08:00
+ok TargetThinRows/Combination 2027-01-02T17:16:45+08:00
+ok TargetThinRows/Original 2027-01-02T17:16:49+08:00
+ok TargetThinRows/Insertion 2027-01-02T17:16:52+08:00
+ok TargetThinRows/Reading 2027-01-02T17:16:56+08:00
+ok TargetThinRows/Resolution 2027-01-02T17:16:59+08:00
+ok TargetThinRows/Domination 2027-01-02T17:17:02+08:00
+ok TargetThinRows/Vacuum 2027-01-02T17:17:05+08:00
+ok TargetThinRows/Scaling 2027-01-02T17:17:09+08:00
+ok TargetThinRows/Tower 2027-01-02T17:17:12+08:00
+ok TargetThinRows/OneLetter 2027-01-02T17:17:16+08:00
+ok TargetThinRows/Reference 2027-01-02T17:17:19+08:00
+ok TargetThinRows/Stencils 2027-01-02T17:17:22+08:00
+ok TargetThinRows/Correction 2027-01-02T17:17:26+08:00
+ok TargetThinRows/Density 2027-01-02T17:17:29+08:00
+ok TargetThinRows/Pair 2027-01-02T17:17:32+08:00
+ok TargetThinRows/Pass 2027-01-02T17:17:35+08:00
+ok TargetThinRows/Experiments 2027-01-02T17:17:38+08:00
+ok TargetThinRows/Native 2027-01-02T17:17:42+08:00
+ok TargetThinRows/Combined 2027-01-02T17:17:45+08:00
+ok TargetThinRows/Bundles 2027-01-02T17:17:48+08:00
+ok TargetThinRows/Interface 2027-01-02T17:17:53+08:00
+ok TargetThinRows/Root 2027-01-02T17:17:58+08:00
+ok CheckThinRows 2027-01-02T17:18:00+08:00
+byte-exact
+Cold verification finished 2027-01-02T17:18:02+08:00
+Independent process, leanchecker -v --fresh CheckThinRows
+replaying CheckThinRows with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:16.07
+Maximum resident set size (kbytes): 8946204
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T17:37:36+08:00
