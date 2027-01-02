@@ -1,0 +1,20 @@
+# Extracted original native source provenance
+SHA-256 of local extracted #1639 original source files (not GitHub blob IDs).
+```
+1afad78897b39e88124e16cca352410fd8caf14aa06036fc16115c955cba98dd YM/CF/Vp929/Rails/Aster.lean
+0c38fe715a3e849f106848c7c19770c02b0e6befb89693247b330205a5d57d74 YM/CF/Vp929/Rails/Merit.lean
+ebe078eb9bfa1f4180c3c259fbb6a5d01f8b4b930dc0a3b80de86c1488d7ec70 YM/CF/Vp929/Loan/Engine.lean
+8d3d2048c863e5185b68a7411f095c773d0ad915c289a12b03a1ecc949ef30be YM/CF/Vp929/Loan/Harvest.lean
+b8ea576759ae4afc4edb637d751fbcfcca38776859cb26c07c91b15f142d24f7 YM/CF/Vp929/Pre/Currency.lean
+a801392b3bb1200b8c9b4525749f044541deab8cf37e7171361f69bac41aa5b8 YM/CF/Vp929/Pre/Conveyor.lean
+8729c07f4c3a799f1250704acee0548b777c9b676a27fb4c683b0a8c93426eb5 YM/CF/Yaw/Lotus.lean
+6fab3320d7a71104dbae03fe43da78b3ad3ad9f9cd1e62a686f611ff40402f65 YM/CF/Palot/Pent.lean
+33376c1624675b8c86211ffde01a68767c06620671a012ca039e902cde07f2bc YM/CF/Palot/Sparkle.lean
+0a2f60368c5021b30f8513200868da8a9b525f80cdcf85c77912529ba70b5555 YM/Push/ABSOLUTE_SUMS/Distinct.lean
+321c5829667d8e890ab005df9aada504ea83eac896665f1287ea2a9cc1d67179 YM/Push/ABSOLUTE_SUMS/Forest.lean
+eef1a820cb2b46cf70053b71233e7123593da257dd0dd624e9cc720f5ff573c8 YM/CF/Vp929/Loan/Nuptial.lean
+dfa5e0371230980cb9d2dffb0fcc78a85ece54f52c0f22e32476abae0eb4a02f YM/CF/Vp929/Loan/Floor.lean
+1ebba429deaf2c3555b54ad509703f37e6e66e248ea5df822112863cad266992 YM/CF/Vp929/Loan/Candle.lean
+```
+Diagnostic verify.js passed 5555 exact finite lifted rail identities/inequalities.
+Proof is source-level; no new native replay.
