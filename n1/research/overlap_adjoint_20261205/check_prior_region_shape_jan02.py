@@ -6,7 +6,7 @@ a=(p/'ActualExplicitPriorEmissionShapeJan02.lean').read_text()
 r=(p/'ActualExplicitRegionalShapeSquareJan02.lean').read_text()
 assert 'variable (hPriorRead' not in s
 assert 'priorShape.keys.filter' in s
-assert 'variable (hComparisonRead' in s and 'variable (hPopulation' in s
+assert ('variable (hComparisonRead' in s or 'actualExplicitComparisonReadJan02' in s) and 'variable (hPopulation' in s
 assert 'actualExplicitPriorEmissionReadsJan02' in a and ':=rfl' in a
 for k in ['actualExplicitUnsymRegionalSquareJan02','actualExplicitSignedRegionalSquareJan02','actualExplicitAxisRegionalSquareJan02','actualExplicitProjectionRegionalSquareJan02','actualExplicitCumulativeSignRegionalSquareJan02','actualExplicitGraphRegionalSquareJan02','actualExplicitRegionalSignReadShapeJan02','actualExplicitIncomingReadShapeJan02','actualExplicitRegionalGraphReadIsoJan02']:
     assert k in r

@@ -8,6 +8,7 @@ import ActualExplicitGaugeSixNestedReadsJan02
 import ActualExplicitMeasuredSymmetricReadJan02
 import ActualExplicitSelectedScalarBankJan02
 import ActualExplicitFixedSymmetricRegionJan02
+import ActualExplicitRegionalFiniteReadsJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
@@ -706,9 +707,38 @@ local notation "priorRead"=>fun (role:ActualOldComponentInheritedRole432 Dn.shap
 including zero-letter terms. The same complete read shape must
 be retained on the actual fixed held chart, not an arbitrary
 numeric equality or a moving keep. -/
-variable (hComparisonRead:∀z:Used→ℝ,∀j:Fin Lw.count,∀r:Region,
+/-- The literal complete fine decoder always contains its own
+raw stored link, even when repair/assignment adds other reads.
+The repaired decoder is the actual incoming singleton. -/
+theorem actualExplicitRegionalFineReadNonemptyJan02 (e:Paper.Lattice N×Fin 4):
+    rFc e≠[]:=by
+  let l:=((siteEquiv N C.cutF).symm (actualCenteredFineRead N C.gaugeStep.L C.cutF e).1,
+    (actualCenteredFineRead N C.gaugeStep.L C.cutF e).2)
+  have hm:(.raw l:Read)∈rFc e:=by
+    change (.raw l:Read)∈correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse l
+    unfold correctedFineRead
+    apply List.mem_append_left
+    apply List.mem_flatMap.mpr
+    exact ⟨l,by simp [completeFineRead],by simp⟩
+  exact fun h=>by simpa [h] using hm
+
+theorem actualExplicitRegionalRepairReadNonemptyJan02 (e:Paper.Lattice N×Fin 4):
+    rVsc e≠[]:=by
+  simp [fineReadOfOriginal,nativeRead]
+
+/-- Same dependent finite numbered word and source reads, on
+the original fixed assigned region profile and fixed base keep. -/
+theorem actualExplicitComparisonReadJan02 (z:Used→ℝ)(j:Fin Lw.count)(r:Region):
   actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r z=
-  actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r 0)
+  actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r 0:=by
+  apply actualFixedComparisonReadFromWordsJan02
+  intro R hR t hT w
+  obtain ⟨i,hi⟩:=List.mem_ofFn.mp hR
+  subst R
+  exact actualFixedSelectedRegionWordReadsJan02 m prior Fc Vsc 0 regionOf rFc rVsc query i
+    actualExplicitRegionalFineReadNonemptyJan02 actualExplicitRegionalRepairReadNonemptyJan02
+    (regionSelections i) t hT w
+local notation "hComparisonRead"=>actualExplicitComparisonReadJan02
 local notation "comparisonRead"=>fun (j:Fin Lw.count)(r:Region)=>
   actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r 0
 
@@ -1031,7 +1061,7 @@ theorem actualOptPacketFromPopulationJan02 (q:Optional)(hq:q∈OptΓ):
   · rw [hPopulation.2]
     exact actualOptionalZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w q hq
 
-include hDefaultArgs hRareSelected hRareArgs hPriorMetric hForest hRegion hRegionComplete hDefaultZero hCompanion hCompanionZero hComparisonRead
+include hDefaultArgs hRareSelected hRareArgs hPriorMetric hForest hRegion hRegionComplete hDefaultZero hCompanion hCompanionZero
   hPopulation in
 def actualExplicitTwoPhaseChronologicalOneUsedRawGroupJan02
     (out:Finset (SignedSlot NS)):ℂ:=
