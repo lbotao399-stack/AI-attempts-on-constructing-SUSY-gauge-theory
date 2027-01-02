@@ -16855,17 +16855,18 @@ theorem actualExplicitMasterResolvedJointWeightedOutputMassSharpCurrentPriceJan0
     (hRootExact:ratioRoot=linRatio+2*Real.sqrt ‖β*((Real.sqrt y)⁻¹:ℂ)^2/2‖*qRatio*pRatio/(1-pRatio))
     (hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
     (k:ℕ)(hSc:0≤Sc)
-    (groupCap:E⊕K→Finset Mark→Bs→ℝ)
+    (oldCap:E⊕K→Finset Mark→Bs→ℝ)(hOld0:∀e I B,0≤oldCap e I B)
+    (hOld:∀U e I B,actualHistoricalPriorDomainJan02
+      (fun U=>actualCurrentPriorBadSetJan02 U v.t)
+      actualExplicitMasterHistoricalPriorSupportJan02 KPacking.flags e U→
+      actualHistoricalPointGroupedPriceJan02 P U e I B≤oldCap e I B)
+    (hQzero:∀U k I B d,d∈KPacking.flags k→d∉actualCurrentPriorBadSetJan02 U v.t→
+      ∀q∈(P U).keys,(P U).emission q=.inr k→(P U).raw q I B=0)
     (hScExact:Sc=(actualExplicitMasterLocalWeightedStaticScoreCapsJan02 anchor σ ls ρ
-      (actualExplicitMasterStaticPriorRolePriceJan02 groupCap) (actualExplicitMasterStaticNineCapJan02 anchor σ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
+      (actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02) (actualExplicitMasterStaticNineCapJan02 anchor σ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
       (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
       (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod)
     (hkExact:k=0)
-    (hPriorCap:∀role I B,0≤actualExplicitMasterStaticPriorRolePriceJan02 groupCap role I B∧
-      ∀z,ScoreLive anchor σ ls z→
-      0≤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χHard z role I B∧
-      actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χHard z role I B≤
-        actualExplicitMasterStaticPriorRolePriceJan02 groupCap role I B)
     (hDBdd:∀p,∃b:ℝ,∀z,postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p≤b)
     (hSLBdd:∀p,∃b:ℝ,∀z,postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z p≤b)
     (hDNonneg:∀z p,0≤postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p)
@@ -16897,6 +16898,9 @@ theorem actualExplicitMasterResolvedJointWeightedOutputMassSharpCurrentPriceJan0
       (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
+  let groupCap:=actualExplicitMasterHistoricalGroupedCapJan02
+  have hPriorCap:=actualExplicitMasterHistoricalPriorStaticBoundJan02 anchor σ ls
+    χHard (ScoreLive anchor σ ls) oldCap hOld0 hOld hQzero
   let transport:=actualExplicitMasterStaticNineTransportFromPrimitiveJan02 anchor σ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK)
     (actualExplicitMasterStaticPrimitiveTransportFromSourceJan02 anchor σ
       (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))

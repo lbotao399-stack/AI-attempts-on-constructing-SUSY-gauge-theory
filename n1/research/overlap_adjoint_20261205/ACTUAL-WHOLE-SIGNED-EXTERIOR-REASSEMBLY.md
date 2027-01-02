@@ -216,3 +216,15 @@ structural legality requires these actual anchor sites in
 each present support independent of whether its current
 regular multiplicity is zero. This is a fresh stage source
 instantiation, not a numerical choice of K anchor at a hit.
+
+The actual weighted sharp-current R0 receiver now directly uses
+the literal historical grouped minimal cap instead of its
+former free current groupCap/hPriorCap input. It constructs
+the guarded static price from the genuine original preceding
+measured-domain cap and actual missing-flag q zero. The exact
+local static score product still contains the actual original
+selected Wick, comparison, D/SL and prior numbers once. The
+Wick static label suprema are actual selected block suprema;
+compact witnesses only prove finite existence, not the small
+weighted analytic bound. No substitution of compact exp(Cy)
+for the sharp current rooted price is made.
