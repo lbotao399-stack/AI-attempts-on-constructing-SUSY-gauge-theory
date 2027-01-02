@@ -242,6 +242,75 @@ strict positivity of the partition function. [HiddenColumn.lean](HiddenColumn.le
 proves the unnormalized inequality for the integral of the absolute
 value of any ordered column, including columns with zero integral.
 
+## Integrating the selected links before comparing fields
+
+[HiddenEliminate.lean](HiddenEliminate.lean) proves exact equality with
+`latticeCorrelation` after integrating out all $N^4$ selected links.
+The result holds for every ordered word, every mixing matrix and every
+smearing. It applies to the paper's fixed smooth cutoff and to a
+sharp cutoff with any smooth real trace action. The proof also works
+when the full insertion is integrable but its separate factors have
+no integrability estimate.
+
+For one selected link $x$, let $P_p(g)$ be the holonomy of its face
+$p$ after left multiplication of that link by $g$. With the original
+one-face weight $W$, the replacement for the six factors is
+
+$$
+\int_{SU(2)} \prod_{p\in\mathrm{hiddenFaces}(x)} W(P_p(g))\,dg.
+$$
+
+The replacement depends only on the surrounding links. Each of the
+six $P_p$ separately sends normalized Haar to normalized Haar.
+[HiddenPenalty.lean](HiddenPenalty.lean) proves, for any two of the
+faces $p,q$ and every surrounding configuration,
+
+$$
+\int \prod_{r} W(P_r(g))\,dg
++\frac{1}{6}\int \big(W(P_p(g))^3-W(P_q(g))^3\big)^2\,dg
+\le \int W(g)^6\,dg.
+$$
+
+Indeed, in the arithmetic mean of six sixth powers replace the two
+selected terms by two copies of the product of the corresponding
+cubes. The product of the six terms is unchanged and the sum drops
+by the displayed square. Apply AM–GM and integrate. The coefficient
+$1/6$ is sharp for the pointwise inequality, by taking only one of
+the six entries positive.
+
+[HiddenFactored.lean](HiddenFactored.lean) extracts the strictly
+positive factor $\left(\int W^6\right)^{N^4}$ in both the numerator
+and the vacuum, where it cancels exactly. The remaining factor for
+each selected link is in $[0,1]$.
+[HiddenStaple.lean](HiddenStaple.lean) proves it equals one for
+six flat faces. Each face has a unique link multiplier bringing its
+holonomy to the identity. If the support lies in the ball of radius
+$t$ and two such multipliers have chordal distance greater than $2t$,
+the remaining factor vanishes.
+
+[HiddenCompare.lean](HiddenCompare.lean) compares the resulting
+interaction for the paper's smooth and sharp weights at any common
+exterior configuration. Write $W$ and $V$ for the full single-face
+weights, including the exponentials. Uniformly in the side and in all
+surrounding links, the absolute difference of the two star ratios is
+at most
+
+$$
+6\left\|\frac{W}{\|W\|_{L^6(\mathrm{Haar})}}-
+          \frac{V}{\|V\|_{L^6(\mathrm{Haar})}}\right\|_{L^6(\mathrm{Haar})}.
+$$
+
+[HiddenStability.lean](HiddenStability.lean) replaces the factors one
+at a time. Divide the changed factor by any number strictly above its
+sixth-power norm. The integral of the absolute value of each resulting
+product is at most one by the six-term AM–GM inequality.
+The bound concerns one link. Multiplying it by the number of removed
+links does not establish convergence of connected correlations.
+
+These formulas put both regulators on the same set of remaining
+links. Control of the difference of their induced local interactions
+along the flow is still needed.
+
 ## Replay
 
 Start in the repository root with a fresh work directory outside this tree.
@@ -270,6 +339,7 @@ lake build Mathlib.Algebra.Ring.Parity Mathlib.Topology.CompactOpen Mathlib.Topo
 lake build Mathlib.MeasureTheory.Integral.Bochner.Set Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 lake build Mathlib.MeasureTheory.Measure.SeparableMeasure Mathlib.Analysis.Normed.Module.WeakDual Mathlib.Topology.MetricSpace.Cauchy
 lake build Mathlib.MeasureTheory.Function.ContinuousMapDense Mathlib.MeasureTheory.Measure.Prokhorov Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
+lake build Mathlib.Analysis.MeanInequalities Mathlib.MeasureTheory.Integral.Prod Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 lake build YM.CF.Continuum.Block YM.CF.Vale.Sail YM.CF.Vale.Archer YM.SectorNext.LARGE_FIELD_REMAINDERS.Delay
 lake build YM.CF.Vale.Basil YM.CF.Girt.Bridge YM.CF.Girt.Quay YM.CF.Skye.Bent YM.Push.SECTOR_MEASURE.Decompose YM.CF.Vale.Spur
 lake env python3 -I -B "$note/check.py" "$PWD"
