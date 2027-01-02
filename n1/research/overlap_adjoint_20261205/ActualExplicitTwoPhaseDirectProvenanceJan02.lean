@@ -42,6 +42,7 @@ import ActualIntrinsicFamilyAbsoluteAssignmentJan02
 import ActualIntrinsicFamilyPrimarySectorJan02
 import ActualIntrinsicFamilyOwnerReassemblyJan02
 import ActualIntrinsicNativeGlobalOrderJan02
+import ActualIntrinsicFamilyFixedRankOrderJan02
 import ActualIntrinsicFamilyStageKeyExactJan02
 import ActualIntrinsicFamilyKCompatibilityJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
@@ -6923,6 +6924,68 @@ theorem actualExplicitMasterPotentialReferenceFamilyNativeKeysExactJan02
     | none=>rfl
     | some p=>exact hO p
   · exact hExp e i
+
+/-- The concrete full original native selected bank order, on the
+single reference rank, equals the union of literal original local
+first row keys. Therefore every key's local first record is
+recovered in the exact full provenance ordering, not in an
+independently chosen global ordinal. -/
+theorem actualExplicitMasterPotentialReferenceFamilyNativeOrderExactJan02
+    (family:Finset LeafRef)
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ))
+    (hKeys:(Finset.univ:Finset Key).image
+      (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val)=
+        family.biUnion (fun l=>actualExplicitMasterPotentialPhysicalKeysJan02 l.val))
+    (hSep:∀l∈family,∀l'∈family,l≠l'→
+      Disjoint (actualExplicitMasterPotentialPhysicalKeysJan02 l.val)
+        (actualExplicitMasterPotentialPhysicalKeysJan02 l'.val)):
+    (actualExplicitMasterFixedPhysicalGlobalOrderJan02.map
+      (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val))=
+      (actualExplicitMasterPotentialReferenceFamilyFirstRowsJan02 family).map Prod.fst:=by
+  classical
+  let code:=actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val
+  have hR:∀k:Key,code k∈globalPhysicalKeyRoster:=by
+    intro k
+    have hk:code k∈(Finset.univ:Finset Key).image code:=
+      Finset.mem_image.mpr ⟨k,Finset.mem_univ _,rfl⟩
+    rw [hKeys] at hk
+    obtain ⟨l,hl,hk⟩:=Finset.mem_biUnion.mp hk
+    exact actualExplicitMasterPotentialPhysicalKeysSubsetJan02 l.val hk
+  have hOrder:=actualExplicitMasterFixedPhysicalGlobalOrderValidJan02 hNames hr hR
+  have hFn:=actualExplicitMasterPotentialReferenceFamilyFirstKeysNodupJan02 family hSep
+  let l:List ActualCrossPrimaryMasterKeyJan02:=actualExplicitMasterFixedPhysicalGlobalOrderJan02.map code
+  let l':List ActualCrossPrimaryMasterKeyJan02:=
+    (actualExplicitMasterPotentialReferenceFamilyFirstRowsJan02 family).map Prod.fst
+  have hFin:l.toFinset=(Finset.univ:Finset Key).image code:=by
+    ext k
+    simp only [l,List.mem_toFinset,List.mem_map,Finset.mem_image,Finset.mem_univ,true_and]
+    constructor
+    · rintro ⟨a,_,rfl⟩
+      exact ⟨a,rfl⟩
+    · rintro ⟨a,rfl⟩
+      exact ⟨a,hOrder.2.1 a,rfl⟩
+  have hFin':l'.toFinset=family.biUnion (fun l=>actualExplicitMasterPotentialPhysicalKeysJan02 l.val):=
+    actualExplicitMasterPotentialReferenceFamilyFirstKeysJan02 family
+  have hN:l.Nodup:=hOrder.1.map
+    (actualCrossPrimaryMasterSelectedKeyInjJan02 seedIso regionNameIso globalTicket.val hNames hr)
+  have hS:l.Pairwise (fun a b=>globalPhysicalKeyRank a≤globalPhysicalKeyRank b):=
+    (hOrder.2.2.map code (fun _ _ h=>h)).imp (fun h=>le_of_lt h)
+  have hS':l'.Pairwise (fun a b=>globalPhysicalKeyRank a≤globalPhysicalKeyRank b):=
+    Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyFirstRankSortedJan02
+      globalPhysicalKeyRoster family actualExplicitMasterPotentialReferenceFirstRowsJan02
+  apply Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFixedRankListUniqueJan02
+    globalPhysicalKeyRoster l l' hN hFn _ _ hS hS'
+  · intro k hk
+    have h:=List.mem_toFinset.mpr hk
+    rw [hFin,hKeys] at h
+    obtain ⟨a,ha,h⟩:=Finset.mem_biUnion.mp h
+    exact actualExplicitMasterPotentialPhysicalKeysSubsetJan02 a.val h
+  · intro k hk
+    have h:=List.mem_toFinset.mpr hk
+    rw [hFin'] at h
+    obtain ⟨a,ha,h⟩:=Finset.mem_biUnion.mp h
+    exact actualExplicitMasterPotentialPhysicalKeysSubsetJan02 a.val h
+  · exact hFin.trans (hKeys.trans hFin'.symm)
 
 /-- Literal complete original reference coefficient, retaining
 the actual same fixed held V; the physical moving-U likelihood
