@@ -1,0 +1,1 @@
+Actual same physical SU2 Majorana basis plus selected AP seam on literal doubled U, exact cut-cross zeros and true common pair congruence + H conjugation. No fitted source or independent phase; literal Model/Single receiver separate.

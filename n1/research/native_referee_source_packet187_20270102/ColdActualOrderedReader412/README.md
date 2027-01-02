@@ -1,0 +1,1 @@
+Actual literal tank full Cipher minus hollow scalar, marked original Guard firstM setD read using original unit filled ket and mateK. Exact full residual factor and conditional norm, no bound on V itself.

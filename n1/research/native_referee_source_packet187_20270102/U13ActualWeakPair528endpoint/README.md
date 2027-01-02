@@ -1,0 +1,1 @@
+Exact nonzero grouped raw or flat same-lift endpoints, original A*series E^pow endpoint, and true contracted core/varying residual endpoint conditional on actual compatible source supports. Strict native and B7 peer.

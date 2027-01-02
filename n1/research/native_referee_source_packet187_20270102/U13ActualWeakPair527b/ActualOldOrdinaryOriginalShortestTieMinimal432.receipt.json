@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalShortestTieMinimal432",
+  "sourceSHA256": "ca2dd33e5826654fd1bee7b557274c083f7fd2dc52c5a02228e784b7da65f046",
+  "logSHA256": "be09d7e6b9d937309503dae90ce2a96486e8e839d2d1da6f2c1940336a3e50f8",
+  "objectSHA256": "807b32dfaea42263abe1b70c6397edda1572d2e25c04690af5aef42d6e3e12c3",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual global shortest coordinate minimality for same residue and true positive adjacent winding 0 or N; explicit reconstructed tie gauge."
+}

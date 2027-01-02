@@ -1,0 +1,2 @@
+B1 peer ACCEPT exact strict native Lean 4.32 trust0 all named standard3.
+Actual original raw pair tables and chosen rooted minimum/center across heterogeneous expanding periods, same literal canonical fine lifted site, actual descriptor read roster and all member/decoder equality from genuine registration. Finite full pair/straight descriptor roster bounded before periods. No full predictor or fitted comparison.
