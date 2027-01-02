@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshLimit", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -119,7 +119,14 @@ AUDIT = {
        meshPull_self meshPull_step meshPull_measurable meshPull_le meshPull_gauge
        meshStep_scalar_retained meshPull_retained retainedRatio_congr bareGaugeTest_read
        bareGaugeTest_measurable bareGaugeTest_le bareGaugeTest_expectation
-       sharpGaugeReading_bound sharpGaugeReading_limit signedPair_eq signedPair_sum
+       sharpGaugeReading_bound sharpGaugeReading_limit integral_readLinks_real
+       scalarPull_gauge_le scalarPull_gauge_lower retained_scalar_lower forest_gauge_pull
+       forest_gauge_le forest_gauge_lower gaugeReading_sub gaugeReading_measurable_limit
+       gauge_price_bound penaltyWeight_compare penaltyWeight_bounds penaltyZ_bounds
+       normalizedPenalty_bounds noise_bounds density_bounds_chosen density_bounds
+       density_bounds_of_kernel su_density_bounds mesh_density_bounds mesh_path_pull
+       mesh_path_read mesh_haar_upper mesh_haar_lower mesh_measurable_limit mesh_limit_haar
+       meshReading_eq mesh_limit_event mesh_common_limit signedPair_eq signedPair_sum
        signedPair_pow sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites
        sigmaMoment_site_growth massCoeff_of_sites mass_ratio_site_growth
        sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites

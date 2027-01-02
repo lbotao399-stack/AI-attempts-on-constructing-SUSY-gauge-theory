@@ -377,3 +377,48 @@ when $z_i=0$. These lemmas do not provide either approximation for
 renormalized local gluino and curvature products. Their convergence
 and the change from the sharp action to the target smooth law remain
 open. No Step 14 credit follows from the gauge limit alone.
+
+## 13. Every bounded measurable gauge test on the same subsequence
+
+[KernelDensity.lean](KernelDensity.lean) uses the exact Wilson price
+range $[0,2]$. Suppose $|\beta\,\mathrm{penalty}|\le b$. Compare the
+two exponential weights on two arbitrary links **before** integrating
+the second link in the normalizer. The resulting normalized single-link
+factor lies between $\exp(-2b)$ and $\exp(2b)$. The likelihoods are
+nonnegative with sum one, so the full transition density on a coarse
+lattice with $E$ gauge edges obeys
+
+$$
+\exp(-2bE)\le T(u,s)\le\exp(2bE).
+$$
+
+[OrbitDominated.lean](OrbitDominated.lean) and
+[MeshHaar.lean](MeshHaar.lean) integrate these inequalities against the
+positive normalized fine projection. One transition suffices. There
+is no product over the earlier block steps.
+
+At each fixed period and retained level suppose that the above bound
+on the coupling times the penalty holds eventually, with a constant
+that may depend on the period and level. For a bounded measurable $f$
+approximate $f$ by a continuous $g$ in $L^1(d\mu+d\lambda)$, where
+$\mu$ is the weak limit of Section 11 and $\lambda$ is the gauge Haar
+probability. The two approximation errors are bounded by
+$\exp(2bE)\int |f-g|d\lambda$ and $\int |f-g|d\mu$.
+[OrbitMeasurable.lean](OrbitMeasurable.lean) and
+[MeshMeasure.lean](MeshMeasure.lean) prove convergence on the original
+subsequence for every bounded measurable test.
+
+[MeshEvents.lean](MeshEvents.lean) identifies the readings with bare
+sharp expectations whenever the depth exceeds the observing level.
+[MeshCommon.lean](MeshCommon.lean) proves the common limit theorem
+including, for **every** measurable set $A$ at the observing scale,
+
+$$
+e^{-2bE}\lambda(A)\le\mu(A)\le e^{2bE}\lambda(A),\qquad
+\mu(A)=0\ \Longleftrightarrow\ \lambda(A)=0.
+$$
+
+The indicator may have a boundary of positive Haar measure. This is
+setwise convergence of the retained marginal, with a fixed test as the
+cutoff varies. The argument gives no uniformity in the period, in the
+observing level or over a changing family of tests.
