@@ -67,6 +67,25 @@ abbrev groupTideEven (X:Pilot)(hv:fends p p' o β X)(Lx:BE β F):
     Eire.EvenSource.EvenDress w.G S' d z' (20*τ) (Rc β) (Ys β F)
       Δ (vast (k:=D.Z.N1*τ) A') :=
   GroupEven (H:=Up β) (Rc β) A₀ T₁ (H₁:=Xs β) Lx hv o.bags o.vista
+
+lemma evenGroupBlocksZero (X:Pilot)(hv:fends p p' o β X)(Lx:BE β F)
+    (L0:Bs β (0:Corr (mid n B)))(Aq:Stores S'):
+    (groupTideEven Mk A₀ T₁ X hv Lx).blocks Aq=
+       (groupTide Mk A₀ T₁ X hv L0).blocks Aq:=by
+  apply Subtype.ext
+  rfl
+
+lemma evenGroupRareZero (X:Pilot)(hv:fends p p' o β X)(Lx:BE β F)
+    (L0:Bs β (0:Corr (mid n B)))(Aq:Stores S')(O:Hos S' z'):
+    (groupTideEven Mk A₀ T₁ X hv Lx).rare Aq O=
+      (groupTide Mk A₀ T₁ X hv L0).rare Aq O:=by
+  rfl
+lemma evenGroupCoinZero (X:Pilot)(hv:fends p p' o β X)(Lx:BE β F)
+    (L0:Bs β (0:Corr (mid n B)))(Aq:Stores S')(C:Words S'):
+    (groupTideEven Mk A₀ T₁ X hv Lx).coin Aq C=
+      (groupTide Mk A₀ T₁ X hv L0).coin Aq C:=by
+  rfl
+
 abbrev eyeEven (hF:Location.grossEven (h:=h) p' f F) :=
   groupTideEven Mk A₀ T₁ D.pilot (H.crew y H.living).1 (choiceEven H g H.living hF)
 
