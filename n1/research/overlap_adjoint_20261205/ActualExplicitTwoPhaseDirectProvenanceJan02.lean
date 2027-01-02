@@ -1,3 +1,4 @@
+import ActualExplicitRHSPhysicalRepairCapJan02
 import ActualNativeDirectGeneratedOwnerNumericsFromEnergyJan02
 import ActualNativeAnnularAffineExtensionJan02
 import ActualCorrectedPostBadOwnerJoinJan02
@@ -260,6 +261,36 @@ local notation "Vs" => fun z:Used→ℝ=>actualOldRHSRepairRecordValue432
 local notation "Us" => actualOldRHSRepairRecordValue432
   V (actualOldRHSCoarseFrame432 N.val M.val auxFrames) capC radiusC RC
 variable (d0:ℝ)(χ:ℝ→ℝ)
+-- These are the genuine fixed geometric boundary constants,
+-- chosen before C0, coupling and physical fit (not sampled
+-- functions of raw U). The cap record only concerns the
+-- original actual physical cells/first passing ordered list.
+variable (KrepairF KrepairC:ℕ→ℕ)(ηrepairF ηrepairC:ℝ)
+local notation "RepairStageReceipt" => ActualExplicitRepairPairStageReceiptJan02
+  HF HC C0F C0C referenceNetF referenceNetC radiusF radiusC RF RC
+  KrepairF KrepairC ηrepairF ηrepairC d0 C.η χ
+
+/-- Actual raw coarse physical field's repaired auxiliary
+reference is uniformly capped for its original sampled ξ/gf,
+including the rough branch. The physical raw law is unchanged. -/
+theorem actualExplicitMasterCoarseRepairCapJan02
+    (h:RepairStageReceipt)
+    (x:Site M.val)(j i:Fin 4)(hne:j≠i):
+    chord (plaquetteGroup Us x j i)≤ηrepairC:=
+  actualExplicitRHSPhysicalRepairCapJan02 V
+    (actualOldRHSCoarseFrame432 N.val M.val auxFrames) capC radiusC RC ηrepairC h.coarse x j i hne
+
+/-- Same actual fixed repair record works for any raw field,
+in particular every local class's literal Aσ.rawNative z.
+It is not a bound conditioned on the output good sector. -/
+theorem actualExplicitMasterFineRepairCapJan02
+    (h:RepairStageReceipt)
+    (U:Config N.val)(x:Site N.val)(j i:Fin 4)(hne:j≠i):
+    chord (plaquetteGroup (actualOldRHSRepairRecordValue432 U
+      (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF RF) x j i)≤ηrepairF:=
+  actualExplicitRHSPhysicalRepairCapJan02 U
+    (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF RF ηrepairF h.fine x j i hne
+
 variable (readVs:(Paper.Lattice N×Fin 4)→List Read)
 variable (ω:ℂ)
 
@@ -277,6 +308,53 @@ local notation "incoming" => repaired
 local notation "colRead" => (fun e:Link N.val=>([.column e]:List Read)++
   rawColumnRead N M C.gaugeStep.L F0 raw coarse e)
 variable (assigned:Finset (Link N.val))(assignment:Link N.val→List Read)
+/-- Literal original two auxiliary fine banks X and Fσ obey
+the same actual cap on every raw field, not on a changed
+physical integration law. Keep the actual mask and clip. -/
+theorem actualExplicitMasterAuxFineCapsJan02
+    (h:RepairStageReceipt)
+    (U:Config N.val)(x:Site N.val)(j i:Fin 4)(hne:j≠i):
+    let Vstar:=actualOldRHSRepairRecordValue432 U
+      (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF RF
+    chord (plaquetteGroup (rawColumn C.gaugeStep.L Us U F0 d0 χ) x j i)≤C.η∧
+    chord (plaquetteGroup (maskFrozenFine C.gaugeStep.L Us U Vstar assigned F0 d0 χ) x j i)≤C.η∧
+    chord (plaquetteGroup Vstar x j i)≤C.η:=by
+  dsimp only
+  have hW:=fun y a b hab=>actualExplicitMasterCoarseRepairCapJan02 h y a b hab
+  refine ⟨?_,?_,(actualExplicitMasterFineRepairCapJan02 h U x j i hne).trans h.fineSmall⟩
+  · rw [←maskFrozen_seedFree C.gaugeStep.L Us U U F0 d0 χ]
+    exact (maskFrozen_plaquette_cap C.gaugeStep.L C.hNM Us U U ∅ F0 ηrepairC d0
+      h.etaC_nonneg h.d0nonneg χ h.clip hW x j i hne).trans h.coarseClipSmall
+  · exact (maskFrozen_plaquette_cap C.gaugeStep.L C.hNM Us U _ assigned F0 ηrepairC d0
+      h.etaC_nonneg h.d0nonneg χ h.clip hW x j i hne).trans h.coarseClipSmall
+
+/-- The original same rooted-tree compatible pair has the
+literal 4d0 link discrepancy and 2 L d0 straight discrepancy
+on the same actual repaired coarse W. The actual root receipt
+comes from the installed original forest. -/
+theorem actualExplicitMasterAuxFineStraightCapsJan02
+    (h:RepairStageReceipt)
+    (hRoots:∀y:Site M.val,F0.root (fineCenter C.gaugeStep.L C.gaugeStep.hL C.hNM y)=
+      fineCenter C.gaugeStep.L C.gaugeStep.hL C.hNM y)
+    (U:Config N.val)(e:Link N.val)(y:Site M.val)(j:Fin 4):
+    let Vstar:=actualOldRHSRepairRecordValue432 U
+      (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF RF
+    chord (maskFrozenFine C.gaugeStep.L Us U Vstar assigned F0 d0 χ e*
+      (rawColumn C.gaugeStep.L Us U F0 d0 χ e)⁻¹)≤4*d0∧
+    chord (signedTransport (rawColumn C.gaugeStep.L Us U F0 d0 χ)
+      (fineCenter C.gaugeStep.L C.gaugeStep.hL C.hNM y)
+      (List.replicate C.gaugeStep.L (.inl j))*(Us (y,j))⁻¹)≤2*(C.gaugeStep.L:ℝ)*d0∧
+    chord (signedTransport (maskFrozenFine C.gaugeStep.L Us U Vstar assigned F0 d0 χ)
+      (fineCenter C.gaugeStep.L C.gaugeStep.hL C.hNM y)
+      (List.replicate C.gaugeStep.L (.inl j))*(Us (y,j))⁻¹)≤2*(C.gaugeStep.L:ℝ)*d0:=by
+  dsimp only
+  refine ⟨maskFrozen_common_link_cap C.gaugeStep.L Us U _ assigned F0 d0 h.d0nonneg χ h.clip e,
+    ?_,maskFrozen_straight_cap C.gaugeStep.L C.gaugeStep.hL C.hNM Us U _ assigned F0 d0
+      h.d0nonneg χ h.clip hRoots y j⟩
+  rw [←maskFrozen_seedFree C.gaugeStep.L Us U U F0 d0 χ]
+  exact maskFrozen_straight_cap C.gaugeStep.L C.gaugeStep.hL C.hNM Us U U ∅ F0 d0
+    h.d0nonneg χ h.clip hRoots y j
+
 local notation "m" => S.template
 variable (prior : ExplicitGraphState N)
 variable (priorScalar : ExplicitMeasuredScalarState N)
@@ -759,6 +837,38 @@ local notation "read0" => fun k:Key=>
 
 local notation "read" => actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF read0
 variable (c:ActualPhysicalComponent N M C.gaugeStep.L C.cutF Bank read)
+/-- Actual original physical member key, without any outside
+selected-subtype or outside multiplicity proof. The independent
+exponent copy ordinal remains its ORIGINAL local natural index. -/
+abbrev ActualIntrinsicMasterKeyJan02:Type:=
+  Owner⊕(K⊕(Optional⊕(ActualStageExponentKey DMn.shape SLMn.shape E×ℕ)))
+local notation "IntrinsicKey"=>ActualIntrinsicMasterKeyJan02
+def actualIntrinsicMasterKeyJan02(k:Key):IntrinsicKey:=
+  match k.val with
+  | .inl b=>.inl b
+  | .inr (.inl q)=>.inr (.inl q)
+  | .inr (.inr (.inl q))=>.inr (.inr (.inl q))
+  | .inr (.inr (.inr ⟨e,i⟩))=>.inr (.inr (.inr (e,i.val)))
+
+theorem actualIntrinsicMasterKeyInjJan02:Function.Injective actualIntrinsicMasterKeyJan02:=by
+  intro a b h
+  apply Subtype.ext
+  rcases a with ⟨a,ha⟩
+  rcases b with ⟨b,hb⟩
+  rcases a with a|a|a|⟨ea,ia⟩ <;>
+    rcases b with b|b|b|⟨eb,ib⟩ <;>
+    simp [actualIntrinsicMasterKeyJan02] at h ⊢
+  all_goals
+    try exact h
+  obtain ⟨he,hi⟩:=h
+  subst eb
+  congr
+  exact Fin.ext hi
+
+-- One common fixed order on these true intrinsic labels is
+-- chosen before the fresh fit. It is not a new physical
+-- ordering for a previously installed selected coefficient.
+variable [LinearOrder IntrinsicKey]
 variable (globalOrder:List Key)(hOrder:globalOrder.Nodup)(hAll:∀k:Key,k∈globalOrder)
 local notation "selected"=>({keys:=globalOrder.filter (fun k=>decide (k∈c.val)),
   nodup:=hOrder.filter _,exact:=fun k=>by simp [hAll k]}:
@@ -2702,6 +2812,8 @@ local notation "actualPostDelayLegal"=>
 
 local notation "actualStageLegality"=>
   actualGaugeScheduleLegal ∧ 0<κmin ∧ actualPostDelayLegal ∧
+  RepairStageReceipt ∧
+  globalOrder.Pairwise (fun a b=>actualIntrinsicMasterKeyJan02 a<actualIntrinsicMasterKeyJan02 b) ∧
   (∃hI:I=ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J,
     actualExplicitMasterLiteralTagsJan02 hI ∧
     Qcopy=actualExplicitMasterFreshQcopyJan02 hI) ∧
@@ -4046,6 +4158,121 @@ theorem actualExplicitMasterGuardUsedOfMemberJan02(anchor:Key)(σ:Signature)
 
 local notation "MasterProjection" p σ=>actualExplicitLocalSourceProjectionJan02 DMn SLMn
   mult sites r Kset O globalOrder (GlobalTable p) (actualExplicitGlobalOwnerTraceJan02 p) σ
+
+/-- Decode the original absolute global role number to the
+actual physical numbered member key. Preserve malformed
+indices as none (never silently filter them out). Actual
+admitted first traces contain only real original roles. -/
+def actualIntrinsicMasterPriorAtJan02(t:ℕ×Bs×Finset Mark):
+    Option (IntrinsicKey×Bs×Finset Mark):=
+  if h:t.1<GlobalRoles.length then
+    some (actualIntrinsicMasterKeyJan02
+      (actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O
+        globalOrder ⟨t.1,h⟩),t.2)
+  else none
+
+def actualIntrinsicMasterRegionAtJan02(t:ℕ×ℕ):Option (Region×ℕ):=
+  if h:t.1<regionsM.reverse.length then
+    some ((regionsM.reverse.get ⟨t.1,h⟩).1,t.2)
+  else none
+
+/-- Intrinsic local numerical source label on one actual
+primary sector, independent of outside mult/Kset/O. All
+genuine raw/coarse/Z and ordered assignment/guard/region
+source fields are retained. No equality of different primary
+physical fields or of coefficients is asserted. -/
+structure ActualOutsideFreeMasterTraceJan02 where
+  key:IntrinsicKey
+  prior:List (Option (IntrinsicKey×Bs×Finset Mark))
+  regions:List (Option (Region×ℕ))
+  assignment:List (ActualExplicitAbsoluteSlotLabelJan02
+    (actualOldResolvedOpen432 N M WMaster).bank
+    (actualOldResolvedPair432 N M WMaster).bank)
+  Evariant:Option (Bool×Option ℕ)
+  defaultRepresentative:Option ℕ
+  guard:ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val)
+  read:List Read
+  raw:Finset (Link N.val)
+  coarse:Finset (Link M.val)
+  z:Finset Act
+  decorated:ActualOrdinaryDecoratedRead N.val M.val
+  selectedIncidence:List Read
+  rawComparisonIncidence:List Read
+
+def actualOutsideFreeMasterEntryJan02(k:ActualExplicitLocalSourceKeyJan02
+    (I:=Act)(Source:=Trace) DMn SLMn mult sites r Kset O):
+    ActualOutsideFreeMasterTraceJan02 where
+  key:=actualIntrinsicMasterKeyJan02 k.key
+  prior:=k.source.prior.map actualIntrinsicMasterPriorAtJan02
+  regions:=k.source.regions.map actualIntrinsicMasterRegionAtJan02
+  assignment:=k.source.assignment
+  Evariant:=k.source.Evariant
+  defaultRepresentative:=k.source.defaultRepresentative
+  guard:=k.source.guard
+  read:=k.read
+  raw:=k.raw
+  coarse:=k.coarse
+  z:=k.z
+  decorated:=k.decorated
+  selectedIncidence:=k.selectedIncidence
+  rawComparisonIncidence:=k.rawComparisonIncidence
+
+def actualOutsideFreeMasterTraceJan02(p:GB)(σ:Signature):
+    List ActualOutsideFreeMasterTraceJan02:=
+  (MasterProjection p σ).map actualOutsideFreeMasterEntryJan02
+
+/-- Every global ordinal retained in a genuine numbered first
+trace is in range. Thus the Option decoder above retains
+all original local numbered occurrences (not a filter). -/
+theorem actualExplicitMasterPriorFirstOrdinalValidJan02
+    (cs:List (Finset Mark×Finset Mark))(bs:List (Bs×Bs))(k:Key)
+    (v:ℕ×Bs×Finset Mark)(hv:v∈actualExplicitMasterPriorFirstRecordsJan02 cs bs k):
+    v.1<GlobalRoles.length:=by
+  classical
+  unfold actualExplicitMasterPriorFirstRecordsJan02 at hv
+  split at hv
+  next hc=>
+    split at hv
+    next hb=>
+      obtain ⟨i,_,hi⟩:=List.mem_filterMap.mp hv
+      split at hi
+      next h=>
+        have hh: i.val=v.1:=congrArg (fun t:Option (ℕ×Bs×Finset Mark)=>
+          t.map (fun t=>t.1)) hi |> Option.some.inj
+        exact hh ▸ i.isLt
+      next h=>simp at hi
+    next hb=>simp at hv
+  next hc=>simp at hv
+
+/-- Same for the true reversed region-expansion ordinal.
+Original selected word index is never dropped. -/
+theorem actualExplicitMasterRegionOrdinalValidJan02(p:GB)(k:Key)(v:ℕ×ℕ)
+    (hv:v∈(actualExplicitGlobalOwnerTraceJan02 p k).regions):
+    v.1<regionsM.reverse.length:=by
+  classical
+  unfold actualExplicitGlobalOwnerTraceJan02 at hv
+  dsimp only at hv
+  obtain ⟨i,_,hi⟩:=List.mem_filterMap.mp hv
+  split at hi
+  next h=>
+    cases ho:((actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1)[i.val]? with
+    | none=>simp [ho] at hi
+    | some n=>
+      simp [ho] at hi
+      have hh:i.val=v.1:=congrArg Prod.fst hi
+      exact hh ▸ i.isLt
+  next h=>simp at hi
+
+/-- The local canonical key roster remembers the full
+physical projected support. Outside global completion
+indices are not part of it, and neither are chosen numeric
+nonzero tests. Across stages same intrinsic labels are
+counted once only after actual numerical replay equality. -/
+def actualOutsideFreeMasterClassRosterJan02(anchor:Key)(σ:Signature):
+    Finset (List ActualOutsideFreeMasterTraceJan02):=by
+  classical
+  exact (Group anchor σ).image (fun p=>actualOutsideFreeMasterTraceJan02 p σ)
+
 
 /-- Extract the literal original E guard field equality from
 equality of complete local source projection of two outside
