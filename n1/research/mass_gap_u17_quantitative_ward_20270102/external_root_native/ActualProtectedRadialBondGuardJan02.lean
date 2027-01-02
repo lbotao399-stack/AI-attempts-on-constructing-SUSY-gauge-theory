@@ -49,23 +49,29 @@ theorem actualNativeRawBondPassFromCompleteLocalReadJan02(hδQ:δQ≤1)
       rawBondOK432 G U a e ∧
       chord (g (fineCenter step.L step.hL hNM e.1)*rawPredictor432 G U a b hδQ e*
         (g (fineCenter step.L step.hL hNM (advance e.1 e.2)))⁻¹)≤50*(K:ℝ)*D:=by
+  classical
   have hPLen:∀i j o,(actualOrderedLiftRoute o (T.lift j-T.lift i)).length≤K:=by
     intro i j o
     rw [actualProtectedOrderedRouteLengthJan02]
-    refine (Finset.sum_le_sum (fun c _=>?_)).trans ?_
-    · change (T.lift j c-T.lift i c).natAbs≤2*H
-      have hsub:(T.lift j c-T.lift i c).natAbs≤
-          (T.lift j c).natAbs+(T.lift i c).natAbs:=by
-        simpa [sub_eq_add_neg,Int.natAbs_neg] using
-          Int.natAbs_add_le (T.lift j c) (-(T.lift i c))
-      exact hsub.trans (by simpa [two_mul] using Nat.add_le_add (hLift j c) (hLift i c))
-    · simpa [Finset.sum_const] using hKH
+    calc
+      _≤∑c:Fin 4,2*H:=by
+        apply Finset.sum_le_sum
+        intro c _
+        change (T.lift j c-T.lift i c).natAbs≤2*H
+        have hsub:(T.lift j c-T.lift i c).natAbs≤
+            (T.lift j c).natAbs+(T.lift i c).natAbs:=by
+          simpa [sub_eq_add_neg,Int.natAbs_neg] using
+            Int.natAbs_add_le (T.lift j c) (-(T.lift i c))
+        exact hsub.trans (by simpa [two_mul] using Nat.add_le_add (hLift j c) (hLift i c))
+      _=8*H:=by simp;ring
+      _≤K:=hKH
   have hRLen:∀i o,(actualOrderedLiftRoute o (T.lift i)).length≤K:=by
     intro i o
     rw [actualProtectedOrderedRouteLengthJan02]
-    refine (Finset.sum_le_sum (fun j _=>hLift i j)).trans ?_
-    have hh:4*H≤K:=by omega
-    simpa [Finset.sum_const] using hh
+    calc
+      _≤∑j:Fin 4,H:=Finset.sum_le_sum fun j _=>hLift i j
+      _=4*H:=by simp
+      _≤K:=by omega
   have hPRead:∀y∈({e.1,advance e.1 e.2}:Finset (Site M.val)),∀i j o,∀f∈actualRouteReads
       ((G).site y i) ((G).pairPath y i j o),chord (Ug f)≤D:=by
     intro y hy i j o f hf
