@@ -1,0 +1,9 @@
+# Native packet 228: complete actual first read shape and weighted short/long receiver
+
+Base main 54eb7ecf6afa67cabd2dc43b2fcf86aba504311d. Strict Lean 4.32 native trust0 source/log/object pins; no binaries or assessment change.
+
+* Exact first original corrected physical product, canonical raw/flat grouped residual, complete A*Neumann(E) resolvent and KT read/shape certificates: actual S/P0/H and corrector with distinct column, aligned and coarse channels retain every original path occurrence and true read list; actual raw/flat shape equality is obtained from the literal common original zero-wave product, not a supplied independent hFlat. Fresh standalone native product ca7c45d4 and residual/resolvent/KT root 981e24d0; source independently proved by B1 before split replay. This supplies locality and coefficients' matching data for the physical residual, not its quantitative quarter smallness.
+* Corrected v4 actual repaired field, finite schedule and aligned measurable field chain independently recompiled and peer reviewed, with canonical chord-continuity import and exact LocalNet v4 already published in packet 227. Same physical common frame, no independently fitted repaired field. Full joint held pair Borel receiver still separate.
+* Exact common same-label short/long budget da02ec1b: short label coefficient bound ε e1, long label bound e0 paid with the identical occurrence bank under stronger weight w exp(νℓ), yielding complete weighted row/column bound ε B+exp(−νD) C. No deletion of countable labels or fitted row supremum. Independent B1 review accepted source/log/object, pointwise bound and full row/column sums. Actual physical reach and the stronger common value price must still be connected for the original residual.
+
+Original physical interacting normalized all-depth sources and numerical owner reserves are still open; the frozen U03/U04 assessment is unchanged.

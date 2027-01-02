@@ -1,0 +1,15 @@
+{
+  "module": "ActualFirstNativeGraphRepairFieldBorel432",
+  "sourceSHA256": "969a13005ae620ab16af7b63e9c9f422943b4c871e9b6a9d7dcf124fd706c79d",
+  "logSHA256": "6c46bfcc18a87cc00ddd8087d0b56e0d90bf53fabad5d07bd7a370c3be54529f",
+  "objectSHA256": "6d5d94b38916985e0412461b6ce977fed2fcf35047fb3fe3ac07f23f5d4eb905",
+  "exit": 0,
+  "wallSeconds": 67.99314829800278,
+  "directImports": {
+    "ActualOldNativeGraphAlignedFineReadCore432": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d",
+    "OriginalActualRepairCompactAngle851": "6d97400abab9f3e6f019f197f7a4e2a85bcb75c00bf897b7c60d6adc2112c4b0",
+    "Mathlib.MeasureTheory.Group.Arithmetic": "20deb4a52afb232a4a82c743f31ef63d3fc4f9e770141845adc1a879f5f1f892",
+    "Mathlib.Topology.Maps.Proper.Basic": "31ac3972d6dcc038105638e5da3041fb19764475cd1c8984756bb49a2b684956",
+    "Mathlib.Tactic.FunProp": "dd3692d7aea419664daffa5116d37a6ab7e81adfd766a96876361b3e4d597da3"
+  }
+}
