@@ -140,3 +140,36 @@ expansions with site-block diagonal Gaussian contraction to
 check the distinct-site multiplicative identity through
 multiple bilinears and odd fields, and a coincident collision
 counterexample. This is not a native strict compile.
+
+## 5. Stronger exact integer-charge support, not merely mod-four
+
+Paper.Block.fiber_rotation is stated for EVERY real alpha, not
+only pi/2. The actual siteRotation is exp(i alpha onSpin gammaFive).
+Paper.Invariance.five_diagonal proves the latter matrix is the
+diagonal of integer chirality. Thus any of the same separated
+products A above has substitution scalar exp(i alpha Q) for
+every alpha, by diagonal matrix exponential and algebra
+multiplicativity. On the literal physical nonzero support,
+latticeIndex=nu=4k is real integer. The exact identity is
+
+   (exp(i alpha Q)-exp(i alpha nu)) fiber(A)=0  for all alpha.
+
+If Q!=nu choose alpha=pi/(Q-nu); the two exponential phases
+differ by -1 and are both nonzero. Hence fiber(A)=0. By the
+same undivided Gaussian averaging (2), the raw separated
+physical source B_U(F_1...F_r) vanishes unless nu=Q.
+For the empty word A=1 this says the physical vacuum vanishes
+whenever nu!=0; no positivity or inverse is required for that
+vanishing. Thus the actual probability in the separate vacuum
+packet lives entirely on index zero. A charge-four separated
+source is allowed only on index four, a sector with identically
+zero vacuum density (and similarly for any nonzero multiple
+of four). This is a support selection rule, not existence of
+a nonzero source or existence of such sectors at every period.
+It shows why a proof of normalized marked control cannot assume
+pointwise absolute domination by the physical vacuum density
+for all charged marks. Even neutral Q=0 leaves the true problem
+of accidental index-zero zero modes and local inverse/minor
+bounds. The argument does not assert the integer-charge property
+for an unresolved coincident contact product or individually
+nonhomogeneous native CAR components.
