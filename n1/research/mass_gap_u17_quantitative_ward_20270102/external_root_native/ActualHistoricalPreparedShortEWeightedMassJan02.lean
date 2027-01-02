@@ -60,7 +60,7 @@ old pair of a genuinely short label. Such a pair must have its
 two literal physical sites in that old complete support. The
 original shortest signed centered lift then obeys both bounds;
 ties retain their actual separate labels. -/
-theorem actualHistoricalPreparedShortEWeightedAtBoundJan02(e:E)(he:e∈labels)
+theorem actualHistoricalPreparedShortEWeightedAtBoundJan02(e:E)
     (hrho:0≤rho)(hb:0≤b)(hh:0≤h)
     (hRate:rho≤1/(8*(2*b+1)))
     (hfar:∀A,0≤far (anchor e) A)
@@ -86,8 +86,10 @@ theorem actualHistoricalPreparedShortEWeightedAtBoundJan02(e:E)(he:e∈labels)
     · next hs=>
       by_cases hz:c e p=0
       · rw [hz]
-        simp [actualHistoricalShortPairLiftMassJan02,mul_nonneg,Real.exp_nonneg,hv]
-        positivity
+        have hm:actualHistoricalShortPairLiftMassJan02 rho p.1.1 p.2.1 0=0:=by
+          simp [actualHistoricalShortPairLiftMassJan02]
+        rw [hm,mul_zero]
+        exact mul_nonneg (by positivity) (hv _)
       · have hW:∀t:ActualOldShortTieChoice432 p.1.1 p.2.1,
            actualHistoricalLiftWeightJan02 rho
              (actualOldShortCenteredLift432 p.1.1 p.2.1 t)≤
@@ -123,6 +125,50 @@ theorem actualHistoricalPreparedShortEWeightedAtBoundJan02(e:E)(he:e∈labels)
     _=_:=by
       unfold v actualHistoricalEWeightedPriorAtJan02
       ring
+
+/-- The absolute expansion of the actual prepared signed
+flat kernel's one-site average, summing each old physical
+opposite-charge pair and each genuine tie exactly once.
+It is an upper bound for the weighted entry sum of the
+actual unprojected kernel by its literal finite triangle;
+projection and two canceled moments are the next step. -/
+def actualHistoricalPreparedShortAverageMassJan02:ℝ:=
+  (Fintype.card (Site N.val):ℝ)⁻¹*
+    ∑e∈labels,∑p:Pair,h^2*actualHistoricalPreparedShortPairMassJan02 P cover rho L e p
+
+theorem actualHistoricalPreparedShortAverageMassBoundJan02(eta:ℝ)
+    (hrho:0≤rho)(hb:0≤b)(hh:0≤h)
+    (hRate:rho≤1/(8*(2*b+1)))
+    (hfar:∀e A,0≤far (anchor e) A)
+    (hc:∀e A,0≤cap (.inl e) ∅ A)
+    (hCap:∀e A,actualHistoricalPointGroupedPriceJan02 P flat (.inl e) ∅ A≤cap (.inl e) ∅ A)
+    (hGeom:∀e (p:Pair),(cover e)^3<L→c e p≠0→
+      ∀t:ActualOldShortTieChoice432 p.1.1 p.2.1,
+       actualHistoricalLiftL1Jan02 (actualOldShortCenteredLift432 p.1.1 p.2.1 t)
+          ≤8*far (anchor e) (opp p)∧
+       actualHistoricalLiftL1Jan02 (actualOldShortCenteredLift432 p.1.1 p.2.1 t)
+          ≤4*(cover e:ℝ)*(2*b+1))
+    (hEta:∀r:Site N.val,
+      actualHistoricalEAnchorNormJan02 cap anchor labels r (fun e=>(cover e:ℝ)) far h ∅≤eta):
+    actualHistoricalPreparedShortAverageMassJan02 P cover rho h L≤64*eta:=by
+  classical
+  let w:=actualHistoricalEWeightedPriorAtJan02 cap anchor (fun e=>(cover e:ℝ)) far h ∅
+  have hTotal:(∑e∈labels,w e)≤(Fintype.card (Site N.val):ℝ)*eta:=
+    actualHistoricalEAnchorTotalBoundJan02 cap anchor labels (fun e=>(cover e:ℝ)) far h ∅ eta hEta
+  have hN:(Fintype.card (Site N.val):ℝ)≠0:=by
+    exact_mod_cast (Fintype.card_pos (α:=Site N.val)).ne'
+  unfold actualHistoricalPreparedShortAverageMassJan02
+  calc
+    _≤(Fintype.card (Site N.val):ℝ)⁻¹*∑e∈labels,64*w e:=by
+      apply mul_le_mul_of_nonneg_left _ (by positivity)
+      apply Finset.sum_le_sum
+      intro e _
+      exact actualHistoricalPreparedShortEWeightedAtBoundJan02 P cover anchor far cap rho b h L e
+        hrho hb hh hRate (hfar e) (hc e) (hCap e) (hGeom e)
+    _=(Fintype.card (Site N.val):ℝ)⁻¹*64*(∑e∈labels,w e):=by rw [←Finset.mul_sum];ring
+    _≤(Fintype.card (Site N.val):ℝ)⁻¹*64*((Fintype.card (Site N.val):ℝ)*eta):=
+      mul_le_mul_of_nonneg_left hTotal (by positivity)
+    _=_:=by field_simp
 
 end
 end Step17Source.Occupied.Marked
