@@ -154,3 +154,25 @@ common gauge, then unrotated on the correct two endpoints (true:
 right conjugate; false: left conjugate). This gives the native
 entry Allows bound, with actual selected chart and same raw W;
 it does not assume arbitrary commuting same-type K itself.
+
+The actual short support entry is registered by
+`ActualSameTagChant.lean`: original zero-toll branch is retained
+(the actual fyL wing is identically zero); otherwise invoke actual
+Oath.hitG twice with **the same tag**, retain both original resulting
+separation bounds in Vv, the true physical local Vmove/lineP path and
+Feu fee. The actual same-type Risk from coilH and original path Allows
+enter photonSame, followed by Rue.bare_p. The same-tag levy lacks the
+old harmless pole factor because transpose and conjugation are both
+exact isometries; it is no larger than the original mixed numerical
+bound (pole≥1). This remains a source candidate pending native replay.
+
+`ActualSameTagOwe.lean` implements the actual original Wolf.oweZ
+owner assembly for the short subtraction. The same J⊂gamma_l,
+original insideS and mark_l owner inequalities reach chantSame,
+and begetsSame charges the actual same-tag difference with one
+half-factor; exact finite distributivity reopens ancientSame minus
+the transported flat bornSame sum. No new scalar Wick term. The
+ordinary short and long paid receivers are therefore explicitly
+constructed at the actual selected geometry; remaining full celtX
+degree projection/complete even source and native replay are not
+yet claimed.
