@@ -1,3 +1,8 @@
+import ActualEvenLoam
+import ActualEvenLull
+import ActualEvenSaltStorm
+import ActualEvenBase
+import ActualEvenGroup
 import ActualEvenKnow
 import YM.CF.Muse.Know
 import YM.CF.Muse.Pops
@@ -62,17 +67,17 @@ variable {q'' q0 : ℝ}(w':Hive.Vista U Y.J.M Y.J.P P_ (k+2) M.q ((Fintype.card 
 open Jet Plume Eire.Dress
 
 variable (Fκ:FerryP H F K R D) (φ: Xs.p.power=k')
-variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.BaseL U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
+variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.EvenSource.BaseEven U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
 local notation "Φ"=> F.hat R x
 local notation "tV"=> (temp x)
 variable (Cp: Plume.Cord S)(K_:Fairy S (F.hat R x) Cp)(Tp:Ids (mid N B))(U':Pane (mid N B))(i:Roc (mid P B))(O:Ride S)(y:pingS (temp x) (Stilo.bay O) U')
 local notation "N_"=> mid N B
 local notation "vT"=> (Vmove x U')
 local notation "WΗ"=> (Stilo.bay O)
-local notation "sX"=> ArchL D_ uF.head.scaleP H
+local notation "sX"=> Stake.EvenSource.ArchEven D_ uF.head.scaleP H
 local notation "I_"=> lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x)
 local notation "pp"=> subtK (r:=r) S i
-local notation "G'"=> (fun U:Pane (mid N B)=> Stake.Grit D_ uF P_ w' (U,Tp) Cp)
+local notation "G'"=> (fun U:Pane (mid N B)=> Stake.EvenSource.GritEven D_ uF P_ w' (U,Tp) Cp)
 local notation "Yx"=> (fun U' : Pane (mid N B)=> (G' U').heatT pp)
 local notation "Ω"=> (fun i:Directions SU.group (Domain N B)=> (G' (vT (I_ i))).coats pp) -- notation `i` captures!? hygiene danger. test
 local notation "MK" U:max=> (Plume.cort (S:=S) U Cp)
@@ -166,10 +171,10 @@ local instance bobX_W4 :Finite ↥(Sil S r):=Set.Finite.to_subtype Jade.sill_p
 local notation "WQ"=> ((H.loft+H.post+200)*radiusB x)
 local notation "Hc"=> (J_) -- collision
 local notation "Z₂"=> (luceL R J_ x)
-local notation "ΨK"=> (Jade.loam V F Z M P_ w' uF D_ (subtK (r:=r) S i) OΦ)
+local notation "ΨK"=> (Jade.EvenSource.loamEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) OΦ)
 variable (KΩ:EvenShrine (mid N B) (Stilo.bay (Stilo.beamH oκ.val)) (fun v=>vanEven (M:=M) V D U W H i Jp W_X u0 v (Stilo.beamH oκ.val)))
 local notation "WT"=> wrapEven (fun z=> (W_ z OΦ)) (Stilo.bay OΦ) KΩ
-variable (I':Orbit (mid N B)→Cipher (mid N B))(vtB: LullT V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH oκ.val) I')
+variable (I':Orbit (mid N B)→Cipher (mid N B))(vtB: Jade.EvenSource.LullEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH oκ.val) I')
 local notation "Hi"=> (pulseZ) -- dummy
 variable (Y'Φ:(hostX (l:=((H.post+90)*radiusB x)) S i).val ⊆ oκ.val) -- tune required
 variable (Ky:Stake.PondP V F x s u j l (k+2))(hT:0 < s)(pT:0<u)
@@ -212,7 +217,7 @@ variable (hR:∀ i:Roc (mid P B), (∀ U,BedP Y.p U (actionZ Y i) i.1 (R_ i))∧
 variable (hU2:∀ x:Site (Domain P B),(∑ i:Roc (mid P B) with i.1.val.1=x, Y.p.mass i.1.val.2 (κ' i))≤ δ)(hZX:∀ i:Roc (mid P B), (Jade.tour (S:=S) (F.hat R x)).real (text_r S (hostX (l:=((H.post+90)*radiusB x)) S i).val ζμ (F.hat R x)) ≤ oμ*(coverNumber (radiusB x) (hostX (l:=((H.post+90)*radiusB x)) S i).val:ℝ))
 variable (hu0:‖u0‖=1)
 variable (U2:∀ (Yq:Monk SU.group S),∀ i:Roc (mid P B),∀ O:Ride S,(hostX (l:=(H.post+90)*radiusB x) S i).val⊆Stilo.bay O→ tight_p Yq i ζμ ((H.post+90)*radiusB x)→pingS (temp x) (Stilo.bay O) Yq.V→ PlanS k Xs.p Y.p i O Yq (school Yq r H) T R M₀ a0 C C' v w r l x)
-variable (ZV:Roc (mid P B)→Palot.leaf (Site (Domain N B))→ Copy (mid N B))(Z0V:∀ (i:Roc (mid P B))(j:Palot.leaf (Site (Domain N B))), LullT V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH j.val) (ZV i j))
+variable (ZV:Roc (mid P B)→Palot.leaf (Site (Domain N B))→ Copy (mid N B))(Z0V:∀ (i:Roc (mid P B))(j:Palot.leaf (Site (Domain N B))), Jade.EvenSource.LullEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH j.val) (ZV i j))
 include A_ A₁ hT pT L0 Ky oθ Ag Q0r hRs uF ss tK η' pρ heV Tp Z0V hx hu hu' hv vt hkQ h₃ hhq ht0 hbQ pZ' pδ hB_ hp0 he₁ h₁ hQ0 sP Bf tW kR v0 hR Φw hU2 hZX U2
 include hρ heV' Xp₀ vh' Wol hlimP vP hpre_b po pe' vt hx' hr₀ hh hb vY hp Fκ D_ Jp hM ha hU hpZ φ
 local notation "Y₀"=> PGK -- dummy

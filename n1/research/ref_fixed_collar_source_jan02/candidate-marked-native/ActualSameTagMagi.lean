@@ -1,3 +1,5 @@
+import ActualEvenBase
+import ActualEvenGroup
 import ActualSameTagBeam
 import YM.CF.Hype.Magi
 import YM.CF.Hype.Font
@@ -47,7 +49,7 @@ open Oath Feu Feu.Corset Haro Nor Siete PhysicalNext.JointLoad PhysicalNext.Join
 open Footprint Jade Py
 -- earnings profiles quant issued b through \ell. Accept permit Rent
 variable (F:Pilot)(Z:Pluck R)(I:Stake.Isle){σ v₀ v' hκ:ℝ}(Q:Pig.Tun I Z F σ){H:Muster G S x d T}{W:GivenX V U}{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}{q q':Chi}
-variable (b:StatV V G T U W X Y a γ w x p i)(M:Sheep V U W G Y.J X.J (i+2) p A) (τ:Fend V H M Z F q Y.p X.p γ a j l (r*radiusB x))(s:Sheet.isle M=I)(H0: StageP V H Y X U)(K':Girt.BaseL U G Y G₀ G₁ q' kL)
+variable (b:StatV V G T U W X Y a γ w x p i)(M:Sheep V U W G Y.J X.J (i+2) p A) (τ:Fend V H M Z F q Y.p X.p γ a j l (r*radiusB x))(s:Sheet.isle M=I)(H0: StageP V H Y X U)(K':Girt.EvenSource.BaseEven U G Y G₀ G₁ q' kL)
 variable (N0 N1:ℕ)(A₀:Roof _ vS dS N0 G₀)(A₁:Roof _ vS dS N1 G₁)(he:N0+N1≤radiusB x)(hx:Stake.PondP V F x vS kL j l (i+2))(hu:kL<firstRadius SU.group)(w0:0< vS)(wv:vS ≤ dS)(wq:dS<d)
 variable (htA:0 < A)
 variable {b0:ℝ}(P_:∀ D:Support (Domain P B), Lend P B d D) (T':ℝ)(ht:Vista U Y.J.M Y.J.P P_ (i+2) M.q ((Fintype.card Play:ℝ)*T') M.lot M.tone)(zP: Oise.BoldB (T:=T) (k:=i) (H:=H) b0)
@@ -77,7 +79,7 @@ local notation "Kz"=> (mid N B)
 local notation "rQv"=> r*radiusB x
 local notation "Θr"=> Y.p
 variable {Yφ:Troupe S (r*radiusB x) (Words S) → Palot.leaf (Site (Domain N B)) → Raid (LeanV (Single (mid N B)))} {Uφ:Troupe S (r*radiusB x) (Words S) → Palot.leaf (Site (Domain N B)) → Orbit (mid N B) → Cipher (mid N B)}
-variable (Mν:Jade.GroV V F Z M P_ ht τ K' Yφ Uφ h zv 1)(Wν:Angost V F Z M τ K' P_ T' ht)
+variable (Mν:Jade.EvenSource.GroVEven V F Z M P_ ht τ K' Yφ Uφ h zv 1)
 open Prism Haro Oath
 variable (iκ:Roc (mid P B))(O:Ride S) -- trim
 local notation "Ωv"=> ((H.post+90)*radiusB x)

@@ -1,4 +1,8 @@
+import ActualEvenBase
+import ActualEvenGroup
 import ActualSameTagFlatRead
+import ActualEvenPithSnow
+import ActualEvenKnow
 import ActualEvenPost
 import YM.CF.Pith.Crown
 import YM.CF.Hype.Face
@@ -47,7 +51,7 @@ open Oath Feu Feu.Corset Haro Nor Siete PhysicalNext.JointLoad PhysicalNext.Join
 open Footprint Jade Py
 -- earnings profiles quant issued b through \ell. Accept permit Rent
 variable (F:Pilot)(Z:Pluck R)(I:Stake.Isle){σ v₀ v' hκ:ℝ}(Q:Pig.Tun I Z F σ){H:Muster G S x d T}{W:GivenX V U}{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}{q q':Chi}
-variable (b:StatV V G T U W X Y a γ w x p i)(M:Sheep V U W G Y.J X.J (i+2) p A) (τ:Fend V H M Z F q Y.p X.p γ a j l (r*radiusB x))(s:Sheet.isle M=I)(H0: StageP V H Y X U)(K':Girt.BaseL U G Y G₀ G₁ q' kL)
+variable (b:StatV V G T U W X Y a γ w x p i)(M:Sheep V U W G Y.J X.J (i+2) p A) (τ:Fend V H M Z F q Y.p X.p γ a j l (r*radiusB x))(s:Sheet.isle M=I)(H0: StageP V H Y X U)(K':Girt.EvenSource.BaseEven U G Y G₀ G₁ q' kL)
 variable (N0 N1:ℕ)(A₀:Roof _ vS dS N0 G₀)(A₁:Roof _ vS dS N1 G₁)(he:N0+N1≤radiusB x)(hx:Stake.PondP V F x vS kL j l (i+2))(hu:kL<firstRadius SU.group)(w0:0< vS)(wv:vS ≤ dS)(wq:dS<d)
 variable (htA:0 < A)
 variable {b0:ℝ}(P_:∀ D:Support (Domain P B), Lend P B d D) (T':ℝ)(ht:Vista U Y.J.M Y.J.P P_ (i+2) M.q ((Fintype.card Play:ℝ)*T') M.lot M.tone)(zP: Oise.BoldB (T:=T) (k:=i) (H:=H) b0)
@@ -77,7 +81,7 @@ local notation "Kz"=> (mid N B)
 local notation "rQv"=> r*radiusB x
 local notation "Θr"=> Y.p
 variable {Yφ:Troupe S (r*radiusB x) (Words S) → Palot.leaf (Site (Domain N B)) → Raid (LeanV (Single (mid N B)))} {Uφ:Troupe S (r*radiusB x) (Words S) → Palot.leaf (Site (Domain N B)) → Orbit (mid N B) → Cipher (mid N B)}
-variable (Mν:Jade.GroV V F Z M P_ ht τ K' Yφ Uφ h zv 1)(Wν:Angost V F Z M τ K' P_ T' ht)
+variable (Mν:Jade.EvenSource.GroVEven V F Z M P_ ht τ K' Yφ Uφ h zv 1)
 open Prism Haro Oath
 variable (iκ:Roc (mid P B))(O:Ride S) -- trim
 local notation "Ωv"=> ((H.post+90)*radiusB x)
@@ -137,4 +141,71 @@ lemma basinSame (p q:qT)(h:Bc p q≠0):Zone_A x S Ωv o YO O p q:=by
   exact cropSame Q_ M.X M.oddP Jp.ink Ωv (fun _=>Hc) iκ.1 p q tag
     Qx hk.tax b.hunt.scaleP Y.p q0 hy YO Pm rfl he hf O
     (fun t=>h ((if_pos q0).trans t))
+
+-- Actual full action, not a charge-only projection.
+lemma gaspEven (w:Pane Kz):
+    vanEven (M:=M) V D_ U W H iκ Jp Q_ u0 w O=
+    (∑ p:qT,∑ q:qT,cars_P p q w
+      (beam_C (H:=H) V M D_ Q_ C' Xp₀ Jp iκ O p q))+
+    ∑ b:Bool,∑ p:qT,∑ q:qT,carsSame u0 b p q w
+      (beamSame (H:=H) V M D_ Q_ C' Xp₀ Jp iκ O b p q):=by
+  unfold vanEven beam_C beamSame
+  by_cases h:Short S Y.p iκ.1.val.2
+  · simp_rw [if_pos h]
+    have hh:=thaw_q (S:=S) (x:=x) Q_ M.X Jp.ink Ωv (fun _=>Hc) iκ.1 YO O w
+    have hm:gateQ (M:=M) V D_ U W H iκ Jp Q_ w O=∑ p:qT,∑ q:qT,
+        cars_P p q w (wavy (S:=S) (x:=x) Q_ M.X Jp.ink Ωv
+          (fun _=>Hc) iκ.1 YO O p q):=by
+      unfold gateQ
+      rw [Finset.sum_apply,←hh]
+      exact Finset.sum_congr rfl fun _ _=>Finset.sum_apply _ _ _
+    rw [hm]
+    congr 1
+    rw [Finset.sum_apply]
+    apply sum_congr rfl
+    intro b _
+    exact thawSame Q_ M.X Jp.ink Ωv Hc iκ.1.val.2 YO O u0 b
+      (γl x (Domain P B)) w
+  · simp_rw [if_neg h]
+    simp [cars_P,carsSame,lineY,lineSame,taxiSame,turnTrue,turnFalse,
+      unturnTrue,unturnFalse,Haro.taxi]
+
+lemma flatFull (i j:qT)(a d:SU.Slot):
+    ‖beamSame (H:=H) V M D_ Q_ C' Xp₀ Jp iκ O tag i j a d‖≤
+      ‖vanEven (M:=M) V D_ U W H iκ Jp Q_ u0 1 O‖:=by
+  rw [gaspEven V M D_ Q_ C' Xp₀ Jp iκ O tag u0 1]
+  change _≤‖allFlat u0
+    (fun b=>beamSame (H:=H) V M D_ Q_ C' Xp₀ Jp iκ O b)
+    (beam_C (H:=H) V M D_ Q_ C' Xp₀ Jp iκ O)‖
+  exact allFlat_norm u0 hu0 tag _ _ (fun b i j=>beamSkew V M D_ Q_ C' Xp₀ Jp iκ O b i j) i j a d
+
+omit hk τ b
+variable {BB1 BB2:Aura (mid N B)→ℝ}{ad:ℝ}(Tp:Ids (mid N B))
+variable (Vh:ReconEven (Xs:=X) H Tp iκ h (fun B=>Uφ (subtK S iκ) B)
+    BB1 BB2 (vanEven (M:=M) V D_ U W H iκ Jp Q_ u0) ad)
+include Mν Vh b H0 τ hx he wv wq hp A₀ A₁ w0 hu0
+lemma worthSame(p q:qT)(i j:SU.Slot)(Z':Aura (mid N B))(z:Pm⊆Z'.val):
+    ‖beamSame (H:=H) V M D_ Q_ C' Xp₀ Jp iκ (Stilo.beamH Z'.val) tag p q i j‖ ≤
+      Wp' Z' (Zp iκ)+chi_f X.p.order*(BB1 Z'+BB2 Z'):=by
+  let s:=Jade.EvenSource.cabEven V F Z M P_ ht h τ K' H0 N0 N1 dS A₀ A₁ he wv wq
+    (zero_le_one.trans hp) _ _ Mν (half_lt_self w0) (half_pos K'.legal.1)
+    (half_lt_self K'.legal.1) (fun i a q=>(hx τ i a q).1)
+    (show 3≤X.p.B from b.fee ▸ (Nat.le_trans (by decide) τ.fireK.blade))
+    Z' _ (show (penn S (subtK (r:=r*radiusB x) S iκ)).flags=∅ from
+      by rw [penn_p,kflags])
+  let Y0:=Wp' Z' (Zp iκ)
+  let Yh:=chi_f X.p.order*(BB1 Z'+BB2 Z')
+  let K0:=Stilo.beamH Z'.val
+  obtain ⟨t,rA,gU⟩:=Vh.sustain Z'
+  let K:=wrapEven _ _ t 1
+  let Xκ:=Zp iκ
+  let Q:=Uφ Xκ Z'
+  have hz:‖Q (1,Tp)‖≤Y0:=s.capF hp _ (by rw [sdiff_empty]; exact ping_f X.p _)
+  have hk:‖Q (1,Tp)-K‖≤Yh:=
+    (Vow.EvenSource.rimREven (rA z) (zero_le_one.trans hp)).capF hp (1,Tp)
+      (by rw [sdiff_empty]; exact ping_f X.p _)
+  apply (flatFull V M D_ Q_ C' Xp₀ Jp iκ K0 tag u0 hu0 p q i j).trans
+  change ‖K‖≤_
+  exact (show K=Q (1,Tp)-(Q (1,Tp)-K) by abel) ▸
+    ((norm_sub_le (Q (1,Tp)) (Q (1,Tp)-K)).trans (add_le_add hz hk))
 end YM.CF.Py.SameTag

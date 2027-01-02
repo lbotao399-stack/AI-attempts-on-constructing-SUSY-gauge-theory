@@ -694,3 +694,44 @@ full reconstructed bank, to be connected to the new remaining
 forced and flat reanchor/neutral canonical extraction.
 The actual generated upstream fitted driver and strict
 native elaboration are still not supplied. No score.
+
+### Rebind earlier candidate primitive source to the actual full law
+
+The earlier candidate ordinary/forced primitive chain initially
+retained old BaseL and old LullT in several definitions. These
+are now explicitly changed to BaseEven and LullEven, including
+the full actual vessel and residual raw loamEven. Same physical
+GramM, actual local owner/guard, original input/measure and
+same literal normalizations remain. The earlier charge-neutral
+mixed receiver still only projects the requested coefficient
+for derivative proof, never the full GramM or full loamEven.
+Old ordinary/forced scalar transport and mask prices continue
+to require exact actual receipts. The new candidate imports
+are explicitly named, including the nested Feu.Corset source
+names, to avoid resolving the old neutral vessel by accident.
+This is wiring, not a successful Lean compiler receipt.
+
+### Flat coefficient bound on the full actual reconstructed field
+
+ActualSameTagFlatRead now supplies allFlat_read and allFlat_norm.
+The complete original mixed field and both charged returns
+are retained in the same polynomial. Its same-tag portB
+read has exactly one selected full skew row and zero
+contribution from the mixed/opposite-tag words (literal
+ordered exterior pair formula). Hence no projection of
+the physical polynomial is needed to bound that row
+by its complete norm. ActualSameTagBeam.gaspEven and
+flatFull bind the same root owner vanEven at U=1 to this
+full-polynomial read, using the genuine original mixed
+gasp and two exact charged sameGate returns, once each.
+
+Given the new actual cabEven and true ReconEven on this
+same mass-bearing source, the original worth_c argument
+is now available for either same tag: the full polynomial
+K has norm at most norm(Q) + norm(Q−K), from cabEven
+and actual reconstructed EvenPressB with all charge
+coefficients, not a mixed shadow. Thus the same old
+Y0+chi_f*(BB1+BB2) price bounds every charged row.
+Still need the exact typed final worthSame receiver and
+its new reanchor/flat return in the physical canonical
+ledger, not inferred from an assumed new scalar measure.

@@ -1,3 +1,8 @@
+import ActualEvenLoam
+import ActualEvenLull
+import ActualEvenSaltStorm
+import ActualEvenBase
+import ActualEvenGroup
 import ActualEvenJet
 import YM.CF.Feu.Stuck
 import YM.CF.Feu.Ash
@@ -64,17 +69,17 @@ variable {q'' q0 : ℝ}(w':Hive.Vista U Y.J.M Y.J.P P_ (k+2) M.q ((Fintype.card 
 open Jet Plume Eire.Dress
 namespace Corset
 variable (Fκ:FerryP H F K R D) (φ: Xs.p.power=k')
-variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.BaseL U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
+variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.EvenSource.BaseEven U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
 local notation "Φ"=> F.hat R x
 local notation "tV"=> (temp x)
 variable (Cp: Plume.Cord S)(K_:Fairy S (F.hat R x) Cp)(Tp:Ids (mid N B))(U':Pane (mid N B))(i:Roc (mid P B))(O:Ride S)(y:pingS (temp x) (Stilo.bay O) U')
 local notation "N_"=> mid N B
 local notation "vT"=> (Vmove x U')
 local notation "W'"=> (Stilo.bay O)
-local notation "sX"=> ArchL D_ uF.head.scaleP H
+local notation "sX"=> Stake.EvenSource.ArchEven D_ uF.head.scaleP H
 local notation "I_"=> lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x)
 local notation "pp"=> subtK (r:=r) S i
-local notation "G'"=> (fun U:Pane (mid N B)=> Stake.Grit D_ uF P_ w' (U,Tp) Cp)
+local notation "G'"=> (fun U:Pane (mid N B)=> Stake.EvenSource.GritEven D_ uF P_ w' (U,Tp) Cp)
 local notation "Yx"=> (fun U' : Pane (mid N B)=> (G' U').heatT pp)
 local notation "Ω"=> (fun i:Directions SU.group (Domain N B)=> (G' (vT (I_ i))).coats pp) -- notation `i` captures!? hygiene danger. test
 local notation "MK" U:max=> (Plume.cort (S:=S) U Cp)
@@ -106,7 +111,7 @@ variable (Qx:TailB→Support (Domain P B)→Toll (Iota G))(Qv: Grave→Support (
 local notation "θ"=> (Wheat (camp i.1.val.2))
 local notation "K_X"=> (Finset (Dwell (mid P B)))
 local notation "αL"=> (actionZ Y i ∘ Hv)
-local notation "Ξo"=> Jade.loam V F Z M P_ w' uF D_ Ξ O
+local notation "Ξo"=> Jade.EvenSource.loamEven V F Z M P_ w' uF D_ Ξ O
 local notation "Yo"=> (hostX (l:=LQ) S i).val
 local notation "£"=> (vT ∘ I_)
 local notation "pR"=> (Xf)
@@ -169,10 +174,10 @@ local notation "PXi"=> (Real.exp (-ε*coverNumber Y.p.B x0))
 local notation "Xo4"=> (PXi*(PE1*(b'^4+Real.exp (PE1*δ)*(PE1*δ)+sparkK C Xc R)) *Y.p.mass i.1.val.2 C1)
 local notation "Xo0"=> (PXi*(PE1*(1+ Real.exp (PE1*δ)*(PE1*δ)))*Y.p.mass i.1.val.2 C1)
 -- Quant existential receipt. From high and short.Core.Integral after Palm.Axis.Output Packs header momentum CLL! input Kn width Distances. Ranger.
-abbrev vessel(Tp:Ids (mid N B))(Cp:Cord S)(U':Pane (mid N B))(O:Ride S)(i:Roc (mid P B))(p:n₀):= (Jade.loam V F Z M P_ w' uF D_ (subtK (r:=r) S i) O ((Vmove x U' (lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x) p)),Tp) Cp).val
+abbrev vessel(Tp:Ids (mid N B))(Cp:Cord S)(U':Pane (mid N B))(O:Ride S)(i:Roc (mid P B))(p:n₀):= (Jade.EvenSource.loamEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) O ((Vmove x U' (lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x) p)),Tp) Cp).val
 -- coordinate p: ∆ actual minus unresolved PH. threshold call retains $
 abbrev residual (A_:Ids (mid N B))(C_: Cord S)(U':Pane (mid N B))(O:Ride S)(i:Roc (mid P B))(p:n₀): FC (LeanV (Single (mid N B))):=
- let U0:= Vmove x U' (lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x) p); (Jade.loam V F Z M P_ w' uF D_ (subtK (r:=r) S i) O (U0,A_) C_).val-lump (perm_p (Wheat (camp i.1.val.2))) (fun i' => crumb (actionZ Y i (school (cort U' C_) r H U0)).val i') ((Stake.Grit D_ uF P_ w' (U0,A_) C_).heatT (subtK (r:=r) S i)) O (hostX (l:=((H.post+90)*radiusB x)) S i).val
+ let U0:= Vmove x U' (lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x) p); (Jade.EvenSource.loamEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) O (U0,A_) C_).val-lump (perm_p (Wheat (camp i.1.val.2))) (fun i' => crumb (actionZ Y i (school (cort U' C_) r H U0)).val i') ((Stake.EvenSource.GritEven D_ uF P_ w' (U0,A_) C_).heatT (subtK (r:=r) S i)) O (hostX (l:=((H.post+90)*radiusB x)) S i).val
 lemma rocketEven(Kt:ℝ) : (∃ S0 S1: Track (Ride S) (Raid (Dwell (mid N B))),0 ≤ S0∧0 ≤ S1 ∧ Strung (hostX (l:=LQ) S i).val (rateT (Scree.tariff Xs.p o tQ) S0) (radiusB x) sQ Xo0 ∧ Strung (hostX (l:=LQ) S i).val (rateT (Scree.tariff Xs.p o tQ) S1) (radiusB x) sQ Xo4 ∧∀ (Cp:Cord S), Fairy S (F.hat R x) Cp→∀ (Tp:Ids (mid N B))(U':Pane (mid N B))(O:Ride S),pingS (temp x) (Stilo.bay O) U' → Palot.fits (BranchX S (vast (k:=(Z.N1*radiusB x)) H) ((H.post+90)*radiusB x)) (subtK (r:=r) S i) O → PlanS k Xs.p Y.p i O (cort U' Cp) (school (cort U' Cp) r H) T R M₀ a0 C C' v w r l x → Woody k (vessel V F Z U W P_ H uF w' D_ Tp Cp U' O i) 0 (S0 O) ∧ (Short S Y.p i.1.val.2→ Woody k (residual V F Z U W P_ H uF w' D_ Tp Cp U' O i) 0 (S1 O))) := by
  have vh:0 ≤ C1:=(sum_nonneg (fun j _=>mul_nonneg ((verge_l _ h g' Y.p).fee j) (fP _))).trans γ1
  obtain ⟨S',h0,p0,r0⟩:= tallyZ V F Z U W P_ H uF w' i M₀ a0 C h C1 F' fP γ1 oθ Xc hM ha Qx Qv v0 sQ tQ pT pa p g' b' hh hb vY hp -- tune
@@ -182,6 +187,6 @@ lemma rocketEven(Kt:ℝ) : (∃ S0 S1: Track (Ride S) (Raid (Dwell (mid N B))),0
  refine ⟨Gp_+S3',S1'+S3'+S',add_nonneg h2 h3,add_nonneg (add_nonneg h1 h3) h0,?_ ,?_,fun Cp K_ Tp U' O y Qp R0=>?_⟩
  · rw [tFit]; have hh:= p2.plus_l p3; refine ⟨hh.hand,hh.spear,hh.pay.trans ?_⟩; rw [←mul_add]; simp only [pow_zero,one_mul]; have h:=tribune V F Z U W H uF i M₀ a0 C C1 oθ Xc hM ha sQ ε hs vh δ hP 1 zero_le_one; simpa only [one_mul] using h
  · simp_rw [tFit]; have hz:=(p1.plus_l p3).plus_l p0; exact ⟨hz.hand,hz.spear,hz.pay.trans (royal_p V F Z U W H uF i M₀ a0 C C1 oθ Xc hM ha sQ ε hs vh δ hP b' hh)⟩
- exact ⟨Feu.EvenJet.jetQtyEven V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w R0 h C1 F' Xf fF fP oθ Xc hM ha Qx Qv v0 g' Gp_ S3' r2 r3, fun vX=>Feu.EvenJet.jetPayEven V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w R0 h C1 F' Xf fF fP oθ Xc hM ha Qx Qv v0 g' S' S1' S3' r1 r3 r0 AAp vX⟩
+ exact ⟨Feu.EvenJet.Corset.jetQtyEven V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w R0 h C1 F' Xf fF fP oθ Xc hM ha Qx Qv v0 g' Gp_ S3' r2 r3, fun vX=>Feu.EvenJet.Corset.jetPayEven V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w R0 h C1 F' Xf fF fP oθ Xc hM ha Qx Qv v0 g' S' S1' S3' r1 r3 r0 AAp vX⟩
 end Corset
 end YM.CF.Feu.EvenSpell

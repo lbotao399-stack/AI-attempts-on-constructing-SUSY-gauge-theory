@@ -76,3 +76,54 @@ lemma flatSame_read (hs:∀ i j,(F i j)ᵀ= -(F j i))
   rw [hsum]
   exact Prism.SameTag.halfOrdered_read _ he _ hK (i,a) (j,d)
 end YM.CF.Oath.SameTag
+
+namespace YM.CF.Prism.SameTag
+open Finset Fock Pastry Scree
+variable {κ:Type*}[Fintype κ][LinearOrder κ]
+lemma port_add_exact (F H:FC κ)(i j:κ):
+    portB (F+H) i j=portB F i j+portB H i j:=by
+  by_cases h:i=j
+  · simp [port_eq,h]
+  · simp [port_eq,h,crumb_add,mul_add]
+end YM.CF.Prism.SameTag
+
+namespace YM.CF.Oath.SameTag
+open Finset Fock Pastry Scree Haro Prism SU
+open scoped BigOperators Classical Matrix
+variable {N B:Side}
+variable (u0:Ket SU.Aux)(hu0:‖u0‖=1)(tag:Bool)
+variable (F:Bool→Rock (mid N B)→Rock (mid N B)→Op SU.Slot)
+variable (H:Rock (mid N B)→Rock (mid N B)→Op SU.Slot)
+def allFlat : FC (Dwell (mid N B)):=
+  (∑ p:Rock (mid N B),∑ q:Rock (mid N B),cars_P p q 1 (H p q))+
+  ∑ b:Bool,∑ p:Rock (mid N B),∑ q:Rock (mid N B),carsSame u0 b p q 1 (F b p q)
+/-- Same physical unprojected flat polynomial, both complementary charges
+and all mixed coefficients. -/
+lemma allFlat_read (hs:∀ b i j,(F b i j)ᵀ= -(F b j i))
+    (i j:Rock (mid N B))(a d:SU.Slot):
+    portB (allFlat u0 F H) (tag,(i,a)) (tag,(j,d))=F tag i j a d:=by
+  classical
+  unfold allFlat
+  rw [Prism.SameTag.port_add_exact]
+  have hm:portB (∑ p:Rock (mid N B),∑ q:Rock (mid N B),cars_P p q 1 (H p q))
+      (tag,(i,a)) (tag,(j,d))=0:=by
+    simp_rw [roll_P,lineY,gateY,Prism.SameTag.port_finsum,Prism.SameTag.port_linear,
+      Prism.SameTag.port_put_pair]
+    cases tag <;> simp
+  rw [hm,zero_add,Prism.SameTag.port_finsum]
+  rw [sum_eq_single tag]
+  · exact flatSame_read u0 hu0 tag (F tag) (hs tag) i j a d
+  · intro b _ hb
+    simp_rw [carsSame,taxiSame_one u0 hu0,lineSame,
+      Prism.SameTag.port_finsum,Prism.SameTag.port_linear,Prism.SameTag.port_put_pair]
+    cases tag <;> cases b <;> simp_all
+  · simp
+lemma allFlat_norm (hs:∀ b i j,(F b i j)ᵀ= -(F b j i))
+    (i j:Rock (mid N B))(a d:SU.Slot):
+    ‖F tag i j a d‖≤‖allFlat u0 F H‖:=by
+  rw [←allFlat_read u0 hu0 tag F H hs i j a d,port_eq]
+  split
+  · simp
+  · rw [norm_mul,show ‖parity (tag,(i,a)) {(tag,(j,d))}‖=1 by simp [parity],one_mul]
+    exact norm_entry ..
+end YM.CF.Oath.SameTag

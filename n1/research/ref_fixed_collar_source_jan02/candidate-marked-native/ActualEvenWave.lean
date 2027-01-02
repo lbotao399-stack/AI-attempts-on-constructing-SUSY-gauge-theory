@@ -1,3 +1,8 @@
+import ActualEvenLoam
+import ActualEvenLull
+import ActualEvenSaltStorm
+import ActualEvenBase
+import ActualEvenGroup
 import ActualEvenVoice
 import YM.CF.Muse.Lotus
 import YM.CF.Salt.Storm
@@ -64,17 +69,17 @@ variable {q'' q0 : ℝ}(w':Hive.Vista U Y.J.M Y.J.P P_ (k+2) M.q ((Fintype.card 
 open Jet Plume Eire.Dress
 
 variable (Fκ:FerryP H F K R D) (φ: Xs.p.power=k')
-variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.BaseL U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
+variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.EvenSource.BaseEven U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
 local notation "Φ"=> F.hat R x
 local notation "tV"=> (temp x)
 variable (Cp: Plume.Cord S)(K_:Fairy S (F.hat R x) Cp)(Tp:Ids (mid N B))(U':Pane (mid N B))(i:Roc (mid P B))(O:Ride S)(y:pingS (temp x) (Stilo.bay O) U')
 local notation "N_"=> mid N B
 local notation "vT"=> (Vmove x U')
 local notation "WΗ"=> (Stilo.bay O)
-local notation "sX"=> ArchL D_ uF.head.scaleP H
+local notation "sX"=> Stake.EvenSource.ArchEven D_ uF.head.scaleP H
 local notation "I_"=> lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x)
 local notation "pp"=> subtK (r:=r) S i
-local notation "G'"=> (fun U:Pane (mid N B)=> Stake.Grit D_ uF P_ w' (U,Tp) Cp)
+local notation "G'"=> (fun U:Pane (mid N B)=> Stake.EvenSource.GritEven D_ uF P_ w' (U,Tp) Cp)
 local notation "Yx"=> (fun U' : Pane (mid N B)=> (G' U').heatT pp)
 local notation "Ω"=> (fun i:Directions SU.group (Domain N B)=> (G' (vT (I_ i))).coats pp) -- notation `i` captures!? hygiene danger. test
 local notation "MK" U:max=> (Plume.cort (S:=S) U Cp)
@@ -170,10 +175,10 @@ local notation "Hc"=> (J_) -- collision
 local notation "Z₂"=> (luceL R J_ x)
 def wrapEven (P:YΦ→ FC (Dwell (mid N B))) (W:Support (Domain N B))(p:EvenShrine (mid N B) W P) (V:YΦ): ZΦ:=⟨P V,(p.tax V).lift (Finset.subset_univ _)⟩
 lemma padEven(P:YΦ→FC (Dwell (mid N B)))(W:Support (Domain N B))(p:EvenShrine (mid N B) W P): Continuous (wrapEven P W p):=p.glow.subtype_mk _
-local notation "ΨK"=> (Jade.loam V F Z M P_ w' uF D_ (subtK (r:=r) S i) OΦ)
+local notation "ΨK"=> (Jade.EvenSource.loamEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) OΦ)
 variable (KΩ:EvenShrine (mid N B) (Stilo.bay (Stilo.beamH oκ.val)) (fun v=>vanEven (M:=M) V D U W H i Jp W_X u0 v (Stilo.beamH oκ.val)))
 local notation "WT"=> wrapEven (fun z=> (W_ z OΦ)) (Stilo.bay OΦ) KΩ
-variable (I':Orbit (mid N B)→Cipher (mid N B))(vtB: LullT V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH oκ.val) I')
+variable (I':Orbit (mid N B)→Cipher (mid N B))(vtB: Jade.EvenSource.LullEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH oκ.val) I')
 local notation "Hi"=> (pulseZ) -- dummy
 variable (Y'Φ:(hostX (l:=((H.post+90)*radiusB x)) S i).val ⊆ oκ.val) -- tune required
 variable (Ky:Stake.PondP V F x s u j l (k+2))(hT:0 < s)(pT:0<u)
@@ -208,7 +213,7 @@ lemma duoEven: (∀ Wdϕ:Pane (mid N B), Wdϕ∈ Hug →∀ (j:HG)(s:pQ),s∉ Q�
  have h1(Wmint: YΦ)(p:Wmint ∈ Hug)(j:Finset (Dwell (mid N B)))(s:pQ)(u:s∉ QΞ) :Signs Xs.p oG (fun v=>crumb ((Vxe s (increment Wmint v)-T (increment Wmint v)).val) j) ((Yβ) j):=by
     let X(U:YΦ):= crumb (Vxe s U-T U).val j
     apply Feu.socks Xs.p _ (Stilo.bay OΦ) _ ha X oθ.large Wmint p
-    · intro vj Wj hv hu t; unfold X; have he:Vxe s vj= Vxe s Wj:= songT V F Z M P_ w' uF D_ L0 k₀ k₁ _ A_ A₁ heV ss tK hT pT Ky (subtK (r:=r) S i) _ s.val s.property Tp Tp vj Wj (hT'.symm ▸ hv) (hT'.symm ▸ hu) t (fun i _=>rfl) (hT'.symm ▸ empty_subset _) -- tune
+    · intro vj Wj hv hu t; unfold X; have he:Vxe s vj= Vxe s Wj:= Jade.EvenSource.songEven V F Z M P_ w' uF D_ L0 k₀ k₁ _ A_ A₁ heV ss tK hT pT Ky (subtK (r:=r) S i) _ s.val s.property Tp Tp vj Wj (hT'.symm ▸ hv) (hT'.symm ▸ hu) t (fun i _=>rfl) (hT'.symm ▸ empty_subset _) -- tune
       rw [he, show T vj=T Wj from Subtype.ext (KΩ.warm vj Wj t)]
     exact oθ.order ▸ (Q0.duet _ s.property Tp Wmint OΦ (of_not_not u) (hi Wmint p) hQ_).haveP j -- tune
  have h0(W:YΦ)(p:W∈ Hug)(j:Finset (Dwell (mid N B))): Signs Xs.p oG (fun v=>crumb (T (increment W v)).val j) ((Zβ) j):= Feu.socks Xs.p _ _ _ ha (fun v=> crumb (T v).val j) oθ.large W p (fun x y _ _ t=> congrArg (fun z:FC _=> crumb z j) (KΩ.warm x y t)) (oθ.order ▸ (Q0.memo _ X0.property Tp W OΦ (of_not_not vy) (hi W p) hQ_).haveP j) -- tune
