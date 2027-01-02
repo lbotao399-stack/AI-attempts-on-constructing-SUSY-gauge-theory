@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalBudgetThreshold432",
+  "sourceSHA256": "d8779db355c5883269cac4f45c77eb84cdc85ce9f043bd12b8f07e11f6123fae",
+  "logSHA256": "12e362f5e1b77e1eeb043fd826aac7a977e7c5d4ce80877d0c2bae364dabfb4f",
+  "objectSHA256": "8b41e2449bbe04d5c72ffba94fbb475a0eb7384ae3852570f71d077343259d1d",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact original finite compression budget and positive scalar half threshold; leaf finiteness explicit."
+}

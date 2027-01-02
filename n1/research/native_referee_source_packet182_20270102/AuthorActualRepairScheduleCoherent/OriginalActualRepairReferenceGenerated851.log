@@ -1,0 +1,12 @@
+'XuGap.ActualRepairReferenceGenerated851.actualCellFitPlaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairReferenceGenerated851.generatedReferenceCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairReferenceGenerated851.generatedReferencePassingRaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairReferenceGenerated851.generatedCompatiblePlaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

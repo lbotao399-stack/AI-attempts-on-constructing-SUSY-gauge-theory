@@ -1,0 +1,23 @@
+{
+  "module": "ActualOldRetainedMassInsertionSum432",
+  "sourceSHA256": "4bd9ac29130462df4252ee0266103c4b17c820463d880371f1caa19e8af46496",
+  "logSHA256": "5a7b756f855b7ef6c584a84f4a9a14b951e502162815d0a290c8e41982564aa9",
+  "objectSHA256": "1271f4b4ca7cdd971ff7a353fbdbf23eae087dea78c4268c2b36c05bcfe879a2",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedFourWordMassInsertion432.olean",
+      "sha256": "06dd7f43e31b68bbae02cbdff8a39fe6e00628a5f0ee0acf4a0022617f1f4815"
+    },
+    {
+      "name": "ActualOldRetainedMassInsertionSum432.lean",
+      "sha256": "4bd9ac29130462df4252ee0266103c4b17c820463d880371f1caa19e8af46496"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact finite mass matrix weighted four-source insertion sum, original orientation and factor half. No integrated bound."
+}

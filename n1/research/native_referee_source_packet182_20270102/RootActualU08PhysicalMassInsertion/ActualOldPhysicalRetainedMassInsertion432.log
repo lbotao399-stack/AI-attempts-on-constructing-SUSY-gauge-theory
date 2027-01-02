@@ -1,0 +1,6 @@
+'B7ActualOldOriginalObsGauge.actual_ordered_two_mass_fourInsertion_even432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRawPhysicalMassInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

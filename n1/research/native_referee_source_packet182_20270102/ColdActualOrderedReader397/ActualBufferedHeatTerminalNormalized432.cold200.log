@@ -1,0 +1,9 @@
+ActualBufferedHeatTerminalNormalized432.lean:42:10: warning: This simp argument is unused:
+  act_one
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵a̵c̵t̵_̵o̵n̵e̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualBufferedHeatTerminalEmptyMark432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualBufferedHeatTerminalNormalized432' depends on axioms: [propext, Classical.choice, Quot.sound]

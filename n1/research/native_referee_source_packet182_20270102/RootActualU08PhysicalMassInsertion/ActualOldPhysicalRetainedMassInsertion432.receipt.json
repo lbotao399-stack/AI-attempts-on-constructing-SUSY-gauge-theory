@@ -1,0 +1,27 @@
+{
+  "module": "ActualOldPhysicalRetainedMassInsertion432",
+  "sourceSHA256": "b2936036941709eed575de51a80de916b66568697e8fffc3947be57384dd3b48",
+  "logSHA256": "ef5401176bdf1c2f28d2abedda8eff72e452dc7a3182b40e219472ea862b5d6a",
+  "objectSHA256": "8a3385b8fa87bcb5dcbe613737c9944b5871c1b4ce03b174742f70720880caee",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedMassInsertionSum432.olean",
+      "sha256": "1271f4b4ca7cdd971ff7a353fbdbf23eae087dea78c4268c2b36c05bcfe879a2"
+    },
+    {
+      "name": "ActualOldRetainedPairMassJet432.olean",
+      "sha256": "6b464b26e916a4655fc144e86cbd3a330e3664538622ce47f28cb03aba2df48c"
+    },
+    {
+      "name": "ActualOldPhysicalRetainedMassInsertion432.lean",
+      "sha256": "b2936036941709eed575de51a80de916b66568697e8fffc3947be57384dd3b48"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual old overlap, original physical slot count and actual C(1-D) microscopic four-word source. No integrated bound."
+}

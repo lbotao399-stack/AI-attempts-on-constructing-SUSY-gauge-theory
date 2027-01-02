@@ -1,0 +1,17 @@
+ActualOldOrdinaryOriginalRateEnvelope432.lean:37:72: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalRateEnvelope432.lean:38:75: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalRatePair432.Envelope.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalRatePair432.Envelope.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalRatePair432.Envelope.adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalRatePair432.Envelope.scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalRatePair432.Envelope.one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

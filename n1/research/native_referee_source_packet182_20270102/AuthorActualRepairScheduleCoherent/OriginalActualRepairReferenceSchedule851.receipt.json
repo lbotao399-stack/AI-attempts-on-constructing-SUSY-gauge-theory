@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualRepairReferenceCell851": "5aee374b54b66c7a451c1db214fb073f21d2b882f30c7aa78d95ae2136ea343e"
+  },
+  "exit": 0,
+  "logSHA256": "1cfda15056d6619b199e7a9f1e5bf47ed172afbbf8dc693027177c697bf89003",
+  "module": "OriginalActualRepairReferenceSchedule851",
+  "objectSHA256": "83b4a2e95b59df3be49bf3c0e418c874515eb5c2b3ed62e542b9e59636b8b70a",
+  "planSHA256": "20072f0184d391be6eaebc3587a72552ec05362f67dfccdba9b4294e39c3e6f2",
+  "sourceSHA256": "8cf10afbd005ebda05e6013192675737c0db6e94838de11a903d0b7c8b2e23a5",
+  "wallSeconds": 73.18857508800284
+}
