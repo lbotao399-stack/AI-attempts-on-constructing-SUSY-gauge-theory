@@ -4778,6 +4778,20 @@ def actualExplicitMasterTraceRareValueJan02(anchor:Key)(σ:Signature)
         (globalDefaultArgs ⟨q,h⟩) i z else 0
     | _,_=>1
 
+/-- Same actual rare prefix at the full pre-default physical
+draw, with the original chosen companion/default ordinal. -/
+def actualExplicitMasterFullTraceRareValueJan02(k:Key)(t:Trace)
+    (χrare:Link N.val→ℝ→ℝ)(z:Aintact.used→ℝ):ℝ:=
+  match t.guard,t.Evariant with
+  | .E _ _ _ _ _ _ _ _ args,some (true,some i)=>
+      actualExplicitRareValueOrdinalJan02 Aintact χrare args i z
+  | _,_=>match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k,
+      t.defaultRepresentative with
+    | some (.inr (.inl q)),some i=>
+      if h:q∈GlobalRareDefault then actualExplicitRareValueOrdinalJan02 Aintact χrare
+        (globalDefaultArgs ⟨q,h⟩) i z else 0
+    | _,_=>1
+
 /-- True selected rare representative, with its actual stored
 original ordinal (malformed is no witness). Multiple occurrences
 may select the same physical link: the DISTINCT set enters the
@@ -4929,6 +4943,11 @@ def actualExplicitMasterLocalRareMassJan02(anchor:Key)(σ:Signature)
     (p:GB)(χrare:Link N.val→ℝ→ℝ)
     (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):ℝ:=
   ((MasterProjection p σ).map (fun t=>actualExplicitMasterTraceRareValueJan02 anchor σ
+    t.key t.source χrare z)).prod
+
+def actualExplicitMasterFullTraceRareMassJan02(σ:Signature)
+    (p:GB)(χrare:Link N.val→ℝ→ℝ)(z:Aintact.used→ℝ):ℝ:=
+  ((MasterProjection p σ).map (fun t=>actualExplicitMasterFullTraceRareValueJan02
     t.key t.source χrare z)).prod
 
 /-- Each actual prefix factor is bounded by one on its true
@@ -16199,6 +16218,30 @@ theorem actualExplicitMasterTraceRatioLocalJan02(anchor:Key)(σ:Signature)
     rw [he i hi]
   rw [hmap]
 
+/-- Full original ratio evaluator on the exact globally
+selected physical label, preserving all interior Gram indices.
+No principal-class inverse substitutes for the original
+physical Gram/source in the ratio coefficient. -/
+def actualExplicitMasterFullRatioMayerJan02:=
+  actualOldOneUsedRatioMayer432 Aintact C.gaugeStep.L r globalLab
+    (fun g i _=>actualExplicitFullIntactUsedJan02 i) β
+
+theorem actualExplicitMasterTraceRatioFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (g:actualExplicitGlobalMasterLocalRatiosJan02 σ)(z:Aintact.used→ℝ):
+    actualExplicitMasterLocalRatioMayerJan02 anchor σ ls g
+      (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterFullRatioMayerJan02 g.val z:=by
+  unfold actualExplicitMasterLocalRatioMayerJan02 actualExplicitMasterFullRatioMayerJan02
+    actualOldOneUsedRatioMayer432 selectedRatioMayer ratioExponent
+  -- Both restrictions keep precisely the same full ordered
+  -- interior chain, physical coefficient and endpoint values.
+  cases h:globalLab g.val <;>
+    simp [actualOldOneUsedRatioLabels432,actualOldRatioRestrictLabel432,
+      actualExplicitGlobalMasterLocalRatioLabJan02,h,ratioEndpoints,
+      actualExplicitFullIntactRestrictJan02,actualExplicitFullIntactUsedJan02,
+      actualOldRatioUsedLoc432,ratioCoefficient]
+
 /-- Every physical link in the actual saturated trace has
 the same standardized whole-color radius under two agreeing
 class fills. Thus both the hard/int/rare scalar profiles
@@ -18433,6 +18476,98 @@ theorem actualExplicitMasterFullNoiseRadiusEqJan02(anchor:Key)(σ:Signature)
     exact ⟨j,Finset.mem_filter.mpr ⟨Finset.mem_univ _,(Finset.mem_filter.mp hi).2⟩,Subtype.ext rfl⟩
   · intro i hi
     rfl
+
+/-- Every genuine ordered prefix argument has the same
+physical full standardized radius by structural color
+saturation of its original raw or explicit-Z registration. -/
+theorem actualExplicitMasterTraceRareOrdinalFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(args:List (Link N.val))(a:ℕ)
+    (hargs:∀e∈args,e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃i∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc i).1=e):
+    actualExplicitRareValueOrdinalJan02 (Aσ anchor σ) χRare args a
+      (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualExplicitRareValueOrdinalJan02 Aintact χRare args a z:=by
+  by_cases ha:a<args.length
+  · rw [actualExplicitRareValueOrdinalExactJan02 _ _ args ⟨a,ha⟩,
+      actualExplicitRareValueOrdinalExactJan02 _ _ args ⟨a,ha⟩]
+    have hr:∀l∈args,actualExplicitPhysicalRareProfileJan02 (Aσ anchor σ) χRare
+        (actualExplicitFullIntactRestrictJan02 anchor σ z) l=
+        actualExplicitPhysicalRareProfileJan02 Aintact χRare z l:=by
+      intro l hl
+      unfold actualExplicitPhysicalRareProfileJan02
+      rw [actualExplicitMasterFullNoiseRadiusEqJan02 anchor σ z l]
+      intro i hi
+      exact actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls
+        ((actualOldUsedColorSaturationMem432 _ _ _ i).mpr (by simpa [hi] using hargs l hl))
+    unfold actualExplicitRareValueJan02
+    rw [hr _ (List.get_mem _ _)]
+    have hm:(args.take a).map (actualExplicitPhysicalRareProfileJan02 (Aσ anchor σ) χRare
+        (actualExplicitFullIntactRestrictJan02 anchor σ z))=
+        (args.take a).map (actualExplicitPhysicalRareProfileJan02 Aintact χRare z):=by
+      apply List.map_congr_left
+      intro l hl
+      exact hr l (List.mem_of_mem_take hl)
+    rw [hm]
+  · simp [actualExplicitRareValueOrdinalJan02,ha]
+
+theorem actualExplicitMasterTraceRareKeyFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (k:Key)(hk:k∈σ.members):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    actualExplicitMasterTraceRareValueJan02 anchor σ k (actualExplicitGlobalOwnerTraceJan02 p k) χRare (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterFullTraceRareValueJan02 k (actualExplicitGlobalOwnerTraceJan02 p k) χRare z:=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  dsimp only
+  unfold actualExplicitMasterTraceRareValueJan02 actualExplicitMasterFullTraceRareValueJan02
+  split
+  · next args a hguard hvariant=>
+    have hr:∃e:Copy,
+        actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e)∧
+        args=globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e:=by
+      unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitGlobalGuardTraceJan02 at hguard
+      split at hguard <;> simp_all
+    obtain ⟨e,hrole,ha⟩:=hr
+    have he:e∈actualExplicitMasterSelectedEJan02 σ:=by
+      apply Finset.mem_filter.mpr
+      refine ⟨?_,k,hk,hrole⟩
+      apply List.mem_toFinset.mpr
+      apply List.mem_filterMap.mpr
+      exact ⟨.inl e,List.mem_filterMap.mpr ⟨k,hAll k,hrole⟩,rfl⟩
+    apply actualExplicitMasterTraceRareOrdinalFullJan02 anchor σ ls z
+    intro l hl
+    exact Or.inl (actualExplicitMasterTraceCompanionArgsLocalJan02 anchor σ ls e he l (ha ▸ hl))
+  · split
+    · next q a hrole hrep=>
+      split
+      · next hq=>
+        have hkey:actualOldCurrentOptionalGasKey432 sites r mult Kset O
+            ⟨q,(Finset.mem_filter.mp hq).1⟩=k:=by
+          apply Subtype.ext
+          simp [actualOldCurrentOptionalGasKey432,actualOldComponentInheritedRole432,hrole]
+        apply actualExplicitMasterTraceRareOrdinalFullJan02 anchor σ ls z
+        intro l hl
+        exact Or.inr (actualExplicitMasterTraceDefaultArgsJan02 anchor σ ls ⟨q,hq⟩
+          (hkey.symm ▸ hk) l hl)
+      · rfl
+    · rfl
+
+theorem actualExplicitMasterTraceRareProductFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    actualExplicitMasterLocalRareMassJan02 anchor σ p χRare (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterFullTraceRareMassJan02 σ p χRare z:=by
+  dsimp only
+  unfold actualExplicitMasterLocalRareMassJan02 actualExplicitMasterFullTraceRareMassJan02 actualExplicitLocalSourceProjectionJan02
+  rw [List.map_map,List.map_map]
+  congr 1
+  apply List.map_congr_left
+  intro k hk
+  exact actualExplicitMasterTraceRareKeyFullJan02 anchor σ ls z k
+    (by simpa using (List.mem_filter.mp hk).2)
 
 /-- The identical original selected E/K recipe on the full
 pre-default physical chart. Only the proof-bearing Used
