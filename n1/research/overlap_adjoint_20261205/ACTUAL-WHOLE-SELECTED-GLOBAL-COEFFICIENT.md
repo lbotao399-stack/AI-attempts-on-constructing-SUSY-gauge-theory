@@ -50,3 +50,15 @@ canonical raw input order, even numbered D/SL products, actual
 disjoint output basis allocation and external mark shuffle.
 These are not implied by the central product theorem. No native
 whole master replay, all-depth cap or score is claimed.
+
+The first divisor regrouping has a direct source candidate. The original
+exponent-key selector has exactly the numbered copy-key fiber Fin(mult e),
+and globalOrder is duplicate-free and exhaustive. Its local filtered
+ordered count equals the card of actual selected copies of e. All copies
+of a nonempty exponent have the same genuine physical anchor and belong
+to one actual component by the already proved same-exponent copy join.
+Their factorial is exactly mult(e)! there; all other local counts
+are zero, including zero external-leg cases. The original whole first
+divisor, a product over original exponents, hence equals the product
+of the genuine local divisors. There is no extra multinomial factor,
+no summed embedding count and no second factorial.

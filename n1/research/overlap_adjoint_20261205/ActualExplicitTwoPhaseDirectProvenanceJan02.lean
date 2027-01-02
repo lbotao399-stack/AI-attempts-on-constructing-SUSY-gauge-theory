@@ -20288,6 +20288,114 @@ theorem actualExplicitMasterBranchFirstRecordEqJan02(p:GB)
   subst j
   exact he.symm
 
+/-- The literal numbered exponent copy labels are exactly
+the original selected key constructor's fiber over e. -/
+theorem actualExplicitMasterExponentKeyIffJan02(e:Ex)(k:Key):
+    actualExplicitProjectedExponentOfKeyJan02 actualExplicitMasterFullPostGraphJan02
+      actualExplicitMasterFullPostScalarJan02 mult Bset Kset O k=some e↔
+      ∃i:Fin(mult e),copyKey e i=k:=by
+  classical
+  constructor
+  · rcases k with ⟨k,hk⟩
+    rcases k with k|⟨k|⟨k|k⟩⟩
+    · simp [actualExplicitProjectedExponentOfKeyJan02]
+    · simp [actualExplicitProjectedExponentOfKeyJan02]
+    · simp [actualExplicitProjectedExponentOfKeyJan02]
+    · rcases k with ⟨e0,i⟩
+      intro he
+      change some e0=some e at he
+      have h:e0=e:=Option.some.inj he
+      subst e0
+      exact ⟨i,Subtype.ext rfl⟩
+  · rintro ⟨i,rfl⟩
+    rfl
+
+def actualExplicitMasterExponentCopyEmbeddingJan02(e:Ex):Fin(mult e)↪Key:=
+  ⟨fun i=>copyKey e i,fun i j h=>by
+    have he:=congrArg Subtype.val h
+    simp [actualIncomingCopyKey] at he
+    exact eq_of_heq he⟩
+
+/-- Exact count in the genuine selected numbered key list.
+No factorial from embedding a local ordinal into an outside
+global completion can appear. -/
+theorem actualExplicitMasterExponentCountJan02(S:Finset Key)(e:Ex):
+    ((globalOrder.filter (fun k=>k∈S)).filter
+      (fun k=>actualExplicitProjectedExponentOfKeyJan02 actualExplicitMasterFullPostGraphJan02
+        actualExplicitMasterFullPostScalarJan02 mult Bset Kset O k=some e)).length=
+    (Finset.univ.filter (fun i:Fin(mult e)=>copyKey e i∈S)).card:=by
+  classical
+  let l:=(globalOrder.filter (fun k=>k∈S)).filter
+      (fun k=>actualExplicitProjectedExponentOfKeyJan02 actualExplicitMasterFullPostGraphJan02
+        actualExplicitMasterFullPostScalarJan02 mult Bset Kset O k=some e)
+  have hl:l.Nodup:=(hOrder.filter _).filter _
+  have he:l.toFinset=(Finset.univ.filter (fun i:Fin(mult e)=>copyKey e i∈S)).map
+      (actualExplicitMasterExponentCopyEmbeddingJan02 e):=by
+    ext k
+    simp only [l,List.mem_toFinset,List.mem_filter,Finset.mem_map,Finset.mem_filter,
+      Finset.mem_univ,true_and,decide_eq_true_eq,actualExplicitMasterExponentKeyIffJan02]
+    constructor
+    · rintro ⟨⟨_,hk⟩,i,rfl⟩
+      exact ⟨i,hk,rfl⟩
+    · rintro ⟨i,hi,rfl⟩
+      exact ⟨⟨hAll _,hi⟩,i,rfl⟩
+  rw [←List.toFinset_card_of_nodup hl,he,Finset.card_map]
+
+/-- All repeats of one original exponent share their true
+physical elementary anchor. On the genuine selected component
+partition the one nonempty factorial is exactly mult(e)!,
+including zero-leg exponent roles and empty components. -/
+theorem actualExplicitMasterBranchExponentFactorialJan02(p:GB)
+    (ha:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)(e:Ex):
+    (∏a:actualExplicitMasterAnchorRosterJan02 p,
+      ((Finset.univ.filter (fun i:Fin(mult e)=>copyKey e i∈
+        (actualExplicitMasterAnchorSignatureJan02 p a.val).members)).card.factorial:ℂ)⁻¹)=
+      ((mult e).factorial:ℂ)⁻¹:=by
+  classical
+  by_cases hm:0<mult e
+  · let i0:Fin(mult e):=⟨0,hm⟩
+    obtain ⟨a,ha',h0⟩:=actualExplicitMasterCanonicalKeyAnchorJan02 p (copyKey e i0)
+    let a0:actualExplicitMasterAnchorRosterJan02 p:=⟨a,ha'⟩
+    have ha0:∀i:Fin(mult e),copyKey e i∈(actualExplicitMasterAnchorSignatureJan02 p a).members:=
+      fun i=>(actualExplicitMasterExponentAllOrZeroJan02 p ha hNames a e i0 i).mp h0
+    have hrest:∀b:actualExplicitMasterAnchorRosterJan02 p,b≠a0→
+      (Finset.univ.filter (fun i:Fin(mult e)=>copyKey e i∈
+        (actualExplicitMasterAnchorSignatureJan02 p b.val).members))=∅:=by
+      intro b hne
+      apply Finset.eq_empty_iff_forall_notMem.mpr
+      intro i hi
+      exact (Finset.disjoint_left.mp ((actualExplicitMasterBranchKeyPartitionJan02 p).2
+        (Finset.mem_univ a0) (Finset.mem_univ b) hne.symm) (ha0 i) (Finset.mem_filter.mp hi).2)
+    rw [Finset.prod_eq_single a0]
+    · simp [a0,ha0]
+    · intro b _ hb
+      rw [hrest b hb]
+      norm_num
+    · simp
+  · have hm0:mult e=0:=Nat.eq_zero_of_not_pos hm
+    simp [hm0]
+
+/-- The original WHOLE first divisor is exactly the product
+of local first divisors. This uses the actual same-exponent
+copy join and all-or-zero count, not a multinomial bound. -/
+theorem actualExplicitMasterBranchFirstDivisorJan02(p:GB)
+    (ha:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames):
+    (actualExplicitProjectedFirstDivisorJan02 actualExplicitMasterFullPostGraphJan02
+      actualExplicitMasterFullPostScalarJan02 mult Bset Kset O globalOrder
+      (actualExplicitMasterWholeSignatureJan02 p).members)=
+    ∏a:actualExplicitMasterAnchorRosterJan02 p,
+      LocalDiv a.val (actualExplicitMasterAnchorSignatureJan02 p a.val):=by
+  classical
+  unfold actualExplicitProjectedFirstDivisorJan02 actualExplicitMasterWholeSignatureJan02
+  simp_rw [actualExplicitMasterExponentCountJan02]
+  rw [Finset.prod_comm]
+  apply Finset.prod_congr rfl
+  intro e _
+  have hwhole:(Finset.univ.filter (fun i:Fin(mult e)=>copyKey e i∈globalOrder.toFinset))=
+      Finset.univ:=by ext i; simp [hAll]
+  rw [hwhole,Finset.card_univ,Fintype.card_fin]
+  exact (actualExplicitMasterBranchExponentFactorialJan02 p ha hNames e).symm
+
 /-- Original selected full prior coefficient on the same
 actual role first basis/mark, as its exact local evaluator.
 Both use the one full physical U and previous bank P(U).
