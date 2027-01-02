@@ -1,0 +1,33 @@
+ActualPortPackedOriginalCut432.lean:39:22: warning: This simp argument is unused:
+  Tset
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵o̵r̵t̵W̵,̵t̵i̵c̵k̵A̵,̵T̵s̵e̵t̵,̵c̵u̵t̵M̵]̵[̲p̲o̲r̲t̲W̲,̲ ̲t̲i̲c̲k̲A̲,̲ ̲c̲u̲t̲M̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortPackedOriginalCut432.lean:40:22: warning: This simp argument is unused:
+  Tset
+
+Hint: Omit it from the simp argument list.
+  simp [portW, ̲tickA,T̵s̵e̵t̵,̵ ̲cutM, ̲h, ̲(helix V).injective.ne h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortPackedOriginalCut432.lean:40:32: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [portW, ̲tickA, ̲Tset, ̲cutM,h̵,̵ ̲(helix V).injective.ne h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortPackedOriginalCut432.lean:58:77: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [portW, ̲tickA, ̲cutM, ̲Matrix.submatrix_apply, ̲Matrix.diagonal_apply,i̵f̵_̵p̵o̵s̵ r̵f̵l̵,̵Equiv.symm_symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPackedSingleCutMap432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedOriginalUpper432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedOriginalPair432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedSinglePair432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedSingleUpper432' depends on axioms: [propext, Classical.choice, Quot.sound]

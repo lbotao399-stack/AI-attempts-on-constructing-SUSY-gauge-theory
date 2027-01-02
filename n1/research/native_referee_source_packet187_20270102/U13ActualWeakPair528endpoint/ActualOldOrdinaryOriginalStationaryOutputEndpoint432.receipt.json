@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalStationaryOutputEndpoint432",
+  "sourceSHA256": "670e9e46fb6a06b0213da74b42d712b618b42b6856f5a7219fb3246e3ed0713d",
+  "logSHA256": "d4c29e297655ce8f7ba8957b456af3cbae54b37990b4708c0f0ce4387fd6d8d9",
+  "objectSHA256": "c09011581d6248df3bf24e870db2f1098c98189f674abbcf956b9280116a1c53",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact nonzero grouped raw or flat same-lift endpoints, original A*series E^pow endpoint, and true contracted core/varying residual endpoint conditional on actual compatible source supports."
+}
