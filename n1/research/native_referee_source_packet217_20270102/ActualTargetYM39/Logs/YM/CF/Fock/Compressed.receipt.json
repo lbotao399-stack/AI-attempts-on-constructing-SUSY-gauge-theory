@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Fock.Compressed",
+  "sourceSHA256": "883faf72338f334d739d11b35118860189c2a414be6fa737b5ff75a6e7b3e636",
+  "logSHA256": "1bbb8a450a103d7e7a38be280508af37b401217a2785540af67632ed09374143",
+  "objectSHA256": "81836ced4d93386499b820a95054a37ff77105e70f8d198bdfafb0ad2d8de767",
+  "exit": 0,
+  "wallSeconds": 156.26757627500047,
+  "directImports": {
+    "YM.CF.Fock.InjectC": "de1f758a3cc9ed43c785e8517f59d93dd7b4397420b0b60c04b65d5e8ef241fb"
+  }
+}

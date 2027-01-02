@@ -1,0 +1,12 @@
+{
+  "module": "YM.CF.Lattice.Joint",
+  "sourceSHA256": "b83a4bc0ff8f37997a9993d5a0b38682ad7c5fd5f1be62426121a8b69c79147f",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "73eb706e019fb4018889dc88b6253dc1485880d53696ec9f66969c14e4e58527",
+  "exit": 0,
+  "wallSeconds": 13.065204227001232,
+  "directImports": {
+    "YM.CF.Lattice.Slow": "bbfb5d33d1a9eb08afe06cf9a355abb195020c5df732c83a92932a0f5ca649a0",
+    "YM.CF.Fock.Compressed": "81836ced4d93386499b820a95054a37ff77105e70f8d198bdfafb0ad2d8de767"
+  }
+}

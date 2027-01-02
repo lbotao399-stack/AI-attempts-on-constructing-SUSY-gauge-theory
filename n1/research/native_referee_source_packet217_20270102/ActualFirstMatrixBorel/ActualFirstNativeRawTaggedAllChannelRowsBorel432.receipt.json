@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeRawTaggedAllChannelRowsBorel432",
+  "sourceSHA256": "22feb9d3083d2b856541e4612a110218818d12a2b184a96839c973afcd906e97",
+  "logSHA256": "85c8d041ff0624afc072ef9edc2e3be3f8f1c362430050c0637d00f2c7dd634a",
+  "objectSHA256": "2e721a4f237c7d1968630025b162c8cd4a6c419ced154c4ca2e67774f73b835d",
+  "exit": 0,
+  "wallSeconds": 23.43269506499928,
+  "directImports": {
+    "ActualFirstNativeRawTaggedAllChannelInput432": "9435bfbabe4a8db20171780853d1b60ced9fb3b1c160225ccaa328bec9f736ae",
+    "ActualFirstRegisteredPhysicalRowsMeasurable432": "44c5025ddac4ac9922c4556b3e1f8f1a83dfb1ff379d1b7b055fc580db5a1614"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "module": "ActualFullSelectedAssignmentIntegratedOwnerSubtype432",
+  "sourceSHA256": "1cfa783e8ef6aebccc4019e7f92f6eee8e8acac99f7b38c8b08dc696de604c81",
+  "logSHA256": "37263453b2c8c83f787b61f3e34825d96945502cf3ffa7a7b7a966506ddcba8f",
+  "objectSHA256": "88a8a5fc74594db06a4ba4f678a2e4f936eef6c40f346093045a52dfd00c304a",
+  "exit": 0,
+  "wallSeconds": 72.26077991100101,
+  "directImports": {
+    "ActualFullSelectedAssignmentPreSumIntegrated432": "157b0d206a78221593c2aa8163c680ff9ff96e8f9a82050bbbd25f779d657b15"
+  }
+}

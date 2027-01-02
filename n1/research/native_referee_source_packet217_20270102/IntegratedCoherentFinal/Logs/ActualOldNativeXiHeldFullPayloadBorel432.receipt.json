@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeXiHeldFullPayloadBorel432",
+  "sourceSHA256": "7839b16433b1b20ee86ed832d5cc0b36d754e82d9947db86c1f0537f21f4390f",
+  "logSHA256": "2b5f3fcdcf9f5dafddf73a64d27a38ce352bcb3874ce42e52dff697422b993c0",
+  "objectSHA256": "85c68a41e9261d2400fcc77f22e5fee924cc46bf5a3fe1731cf17da6e45c6d97",
+  "exit": 0,
+  "wallSeconds": 222.89306241799932,
+  "directImports": {
+    "ActualOldFullSelectedAssignmentPayloadMeasurable432": "49adb6ac3d6e2a95732769ad3da3d043a01bc5156a63ac5b981b1d410ef22436",
+    "ActualOldOriginalMandatoryFrozenBorel432": "143dc0a31675c919276b07cadd2c6f4c89bc7f330c68b30b2a4e1b51141e905b"
+  }
+}

@@ -1,0 +1,7 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Cubes/Refine.lean:35:64: warning: This simp argument is unused:
+  Bool.true_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵r̵a̵v̵e̵l̵,̵S̵t̵e̵p̵.̵r̵e̵a̵d̵,̵m̵u̵l̵_̵o̵n̵e̵,̵B̵o̵o̵l̵.̵t̵r̵u̵e̵_̵e̵q̵,̵i̵t̵e̵_̵t̵r̵u̵e̵]̵[̲t̲r̲a̲v̲e̲l̲,̲ ̲S̲t̲e̲p̲.̲r̲e̲a̲d̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲,̲ ̲i̲t̲e̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,9 @@
+'Step17Source.Occupied.HardTwo.actualFirstRawMIDFromNativeMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstSignedFineFromNativeMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstCoarseSignedFieldMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

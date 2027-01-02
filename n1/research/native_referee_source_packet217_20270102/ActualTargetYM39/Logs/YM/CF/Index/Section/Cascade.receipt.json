@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Index.Section.Cascade",
+  "sourceSHA256": "40aa27f2cf37964ad1d4e9a8973d215f0dbe88609cc7476e5bf82220d8b471ba",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "808b4d78e83f9e53d03a6e003b93ee115561a5bfcbc46529499e30f79869d7ab",
+  "exit": 0,
+  "wallSeconds": 42.874118575000466,
+  "directImports": {
+    "YM.CF.Index.Section.Segments": "2ba9d40adb817bccfa8674df6410df76712eeaef8c9999507aee7a7e2fb8da79"
+  }
+}

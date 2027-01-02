@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldNativeAdjointWordTraceJet432",
+  "sourceSHA256": "90b8a9dfd48d5d0d92bf8cc0e6f2bd7b4fbed114fba39d3a8a9aad1c3449e041",
+  "logSHA256": "f3637e6bf23c2b6636c5c78bb3a57ac03540a6c41635722f0b585b4208402ecc",
+  "objectSHA256": "eca07cfe2916c3b38d24aaf672a52ba6df156193d79b295df70b45d71fa10ca9",
+  "directImportObjects": {
+    "ActualOldNativeDirectWordLineJet432": "008065517ae1d4ac0186e8b85d789d5547973def761a4945aed61a51d9140147",
+    "Mathlib.Analysis.Calculus.FDeriv.Star": null,
+    "Mathlib.LinearAlgebra.Matrix.Trace": null,
+    "Mathlib.Analysis.Normed.Module.FiniteDimension": null,
+    "Mathlib.Analysis.Calculus.ContDiff.Deriv": null
+  },
+  "exit": 0,
+  "wallSeconds": 17.574858590996882
+}

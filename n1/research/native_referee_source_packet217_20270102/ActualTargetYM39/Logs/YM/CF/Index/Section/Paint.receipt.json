@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Index.Section.Paint",
+  "sourceSHA256": "182c1e5a3860e99135d8a15928ba7254deca52b0be66fad711b5baa159b32503",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "14e7f633a157052311905017c2f97f00f56cc799726f17efc14d1a194daf4e96",
+  "exit": 0,
+  "wallSeconds": 42.93033293999906,
+  "directImports": {
+    "YM.CF.Index.Section.Ferry": "44cd12642d52cf604479e8089c122ef8ab3757bc773c0ba586072d28be194460"
+  }
+}

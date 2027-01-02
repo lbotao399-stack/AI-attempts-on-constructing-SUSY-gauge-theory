@@ -1,0 +1,13 @@
+{
+  "module": "YM.CF.Matter.Rep",
+  "sourceSHA256": "4433138827fe428d13425c301da2ff00a125324fe80f96a44be34db337882cab",
+  "logSHA256": "38e587644bda6226bcae7f4c7c4f61c528e29ea5233564c1a886c2a3b96f1134",
+  "objectSHA256": "76f06ac1575931068c84596a1c9a0d8d4eaed63d727932caa361a24ba52055ff",
+  "exit": 0,
+  "wallSeconds": 109.37370435199773,
+  "directImports": {
+    "YM.CF.Matter.Det": "9b4cab0562029bb62f8277a13792b4bb2de2270474a165ea4b014f118f1234ae",
+    "YM.CF.Operator.Commute": "360a5f95e1bed2b6c25f68e1a131675cfdab58b307c7e1134b8d5a5d778060c4",
+    "YM.Gauge.MatrixGroup": "6108c6f1d473004f8c231aadd12c8c1ae9650c9db5b30862773df1137ef3dbc2"
+  }
+}

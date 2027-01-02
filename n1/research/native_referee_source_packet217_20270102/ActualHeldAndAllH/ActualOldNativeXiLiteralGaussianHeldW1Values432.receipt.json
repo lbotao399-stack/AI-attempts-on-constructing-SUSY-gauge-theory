@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeXiLiteralGaussianHeldW1Values432",
+  "sourceSHA256": "0bb720ea3e61c088fa5c64b1fd58649111358be4652ab8e379fa60e8905de459",
+  "logSHA256": "a934d486c9046a219a712b81de833ccee81ee3c91f8af9389f8c7e3ea988e2fa",
+  "objectSHA256": "f4a127c0fd0df94dede182d886b76913b6c275c719089a9684a593c29a3979da",
+  "exit": 0,
+  "wallSeconds": 12.389334620998852,
+  "directImports": {
+    "ActualOldNativeHeldRawFieldBorel432": "da242ff9366f2f7f3eed1bc2ce8c39e176a0c61713e7048ddaf128ed4f4a2b09"
+  }
+}

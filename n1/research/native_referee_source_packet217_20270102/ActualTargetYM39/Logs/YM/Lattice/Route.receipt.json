@@ -1,0 +1,11 @@
+{
+  "module": "YM.Lattice.Route",
+  "sourceSHA256": "ab6bc452784f22d24adf695bd1132e7cb11c87256796febc25f5ef636bc9cce7",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "f6ea5f877c784da23d807ced87a1a0881ee85b16572800ec8326c0213cea32d2",
+  "exit": 0,
+  "wallSeconds": 57.11601297599918,
+  "directImports": {
+    "YM.Lattice.Box": "492dd0a4254c84f77ceddc191132fb747330bb97485b5982a12bd319210f3bfc"
+  }
+}

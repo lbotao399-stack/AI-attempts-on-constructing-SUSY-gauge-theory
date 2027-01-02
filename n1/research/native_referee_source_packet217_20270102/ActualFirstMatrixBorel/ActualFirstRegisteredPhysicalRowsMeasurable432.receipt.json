@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstRegisteredPhysicalRowsMeasurable432",
+  "sourceSHA256": "7782e8d6ad306c7661a3069eaf5eb95552be26305d36c76d5c90292487fdb621",
+  "logSHA256": "a68d10f9662526aec2529e592635e9f23799456850eef7dc2cf10db93448239f",
+  "objectSHA256": "44c5025ddac4ac9922c4556b3e1f8f1a83dfb1ff379d1b7b055fc580db5a1614",
+  "exit": 0,
+  "wallSeconds": 18.03546460799771,
+  "directImports": {
+    "ActualFirstRegisteredMatrixBorel432": "12a2d6140858a8400942d9b2b7a65936dd5f1e513a4bf45995fb0c454092f370"
+  }
+}
