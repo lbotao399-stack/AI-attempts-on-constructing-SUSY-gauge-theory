@@ -25649,3 +25649,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [PathMaximum](n1/research/overlap_adjoint_20261205/SelectedSector/PathMaximum/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f00ff867247caf7cb50899f33072050ecc163d23) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9b66cfed3ed60b692d54fa07f84c52d8666a828b). Bounded the largest centered gain over every nonempty finite path constructed from literal transitions. The massless vacuum pays exp(−t) without a factor counting scales. The ordered source estimate still pays its absolute ratio. Next control this ratio on the original physical rows.
 
 Staged trust-zero replay covered 1,988 modules, 17,977 constants and 7,641 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Sharp all-rank bounds for ordered Majorana sources
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/OrderedBound/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[OrderedBound](n1/research/overlap_adjoint_20261205/SelectedSector/OrderedBound/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a63f55510447ff1680ea080a623ef380a7b5206f) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1e478dd6836160016d36cced27733391ec4ee901). Bounded every rank of the original ordered word by the product of Euclidean row norms for contractive matrices. Coordinate equality proves sharpness. The integrated massless bound still includes the gauge integral over the partition. Next compare the word with the physical Pfaffian on the same gauge field.
+
+Staged trust-zero replay covered 1,996 modules, 18,110 constants and 7,713 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
