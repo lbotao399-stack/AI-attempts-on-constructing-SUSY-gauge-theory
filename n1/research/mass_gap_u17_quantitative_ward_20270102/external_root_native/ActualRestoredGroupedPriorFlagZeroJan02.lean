@@ -88,6 +88,41 @@ theorem actualFullRestoredPackingMissingFlagZeroJan02 {H:ℕ}
 
 end Restore
 
+section GuardCap
+variable {Site:Type*}[DecidableEq Site]
+/-- On the original outside-good guard, all assigned flags
+actually present is exactly the historical assigned branch.
+The numerical current hard profile does not prove this; the
+historical zero for a missing flag handles the other case. -/
+theorem actualAssignedFlagBranchEqJan02(Bad X D:Finset Site)
+    (hDX:D⊆X)(hout:∀d∈X\D,d∉Bad)(hinside:D⊆Bad):
+    Bad∩X=D:=by
+  ext d
+  constructor
+  · intro hd
+    obtain ⟨hb,hx⟩:=Finset.mem_inter.mp hd
+    by_contra hn
+    exact hout d (Finset.mem_sdiff.mpr ⟨hx,hn⟩) hb
+  · intro hd
+    exact Finset.mem_inter.mpr ⟨hinside hd,hDX hd⟩
+
+theorem actualGroupedFlaggedPriceOnOutsideGoodJan02
+    (Bad X D:Finset Site)(c:ℂ)(C:ℝ)
+    (hC:0≤C)(hDX:D⊆X)(hout:∀d∈X\D,d∉Bad)
+    (hvalid:Bad∩X=D→‖c‖≤C)
+    (hzero:∀d∈D,d∉Bad→c=0):
+    ‖c‖≤C:=by
+  by_cases hmiss:∃d∈D,d∉Bad
+  · obtain ⟨d,hd,hbad⟩:=hmiss
+    rw [hzero d hd hbad,norm_zero]
+    exact hC
+  · have hi:D⊆Bad:=by
+      intro d hd
+      by_contra hn
+      exact hmiss ⟨d,hd,hn⟩
+    exact hvalid (actualAssignedFlagBranchEqJan02 Bad X D hDX hout hi)
+end GuardCap
+
 section Group
 open XuGap.ActualFiniteSU2OverlapU01
 open OriginalActualThreeListArgumentMatrices948
