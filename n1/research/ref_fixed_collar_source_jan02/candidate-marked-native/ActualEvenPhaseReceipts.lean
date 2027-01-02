@@ -259,6 +259,72 @@ lemma exact_price_split (A : ribbon m) (K : Finset (LeanV m)) :
     rw [(fineShape A).door hK,(fineShape (phasePlus A)).door hK,
       (fineShape (phaseMinus A)).door hK]
     simp
+lemma plus_coeff_selector (A : ribbon m) (K : Finset (LeanV m)) :
+    crumb (phasePlus A).val K =
+      if phaseWeight quarterRot K = 1 then crumb A.val K else 0 := by
+  by_cases h : Even K.card
+  · rcases even_weight_sign K h with hq | hq
+    · rw [phasePlus_kept A K hq,if_pos hq]
+    · rw [phasePlus_removed A K hq,hq,if_neg (by norm_num)]
+  · have hK : K ∉ Wheat (univ : Finset (LeanV m)) := by simp [Wheat,h]
+    rw [(fineShape (phasePlus A)).door hK,(fineShape A).door hK]
+    split <;> rfl
+
+lemma phaseWeight_back (c : Rot) (K : Finset (LeanV m)) :
+    phaseWeight (Urn.back c) K = star (phaseWeight c K) := by
+  classical
+  unfold phaseWeight
+  induction K using Finset.induction_on with
+  | empty => simp
+  | insert i K hi ih =>
+      rw [Finset.prod_insert hi,Finset.prod_insert hi,Urn.turn_back,ih,star_mul, mul_comm]
+
+lemma quarter_back_same (A : ribbon m) :
+    paintR false false (Scree.phaseU m (Urn.back quarterRot)) A =
+      paintR false false (Scree.phaseU m quarterRot) A := by
+  apply ribbon_ext_crumb
+  intro K
+  rw [phase_crumb,phase_crumb,phaseWeight_back]
+  by_cases h : Even K.card
+  · rcases even_weight_sign K h with hq | hq <;> rw [hq] <;> simp
+  · have hK : K ∉ Wheat (univ : Finset (LeanV m)) := by simp [Wheat,h]
+    rw [(fineShape A).door hK,mul_zero,mul_zero]
+
+lemma quarter_whiten_back :
+    Levier.whiten true (Scree.phaseU m (Urn.back quarterRot)) =
+      Scree.phaseU m quarterRot := by
+  apply Subtype.ext
+  change cc ((star (quarterRot.val : ℂ)) • (1 : Op m)) =
+    (quarterRot.val : ℂ) • (1 : Op m)
+  rw [cc_smul,star_star]
+  congr 1
+  ext i j
+  by_cases h:i=j
+  · simp [cc,h,Matrix.one_apply]
+  · simp [cc,h,Ne.symm h]
+
+lemma quarter_commutes_paint (b r : Bool) (U : UNI m) (A : ribbon m) :
+    paintR false false (Scree.phaseU m quarterRot) (paintR b r U A) =
+      paintR b r U (paintR false false (Scree.phaseU m quarterRot) A) := by
+  cases b
+  · rw [Ione.hiB,Ione.hiB]
+    simp [Levier.whiten, Scree.phaseU_comm]
+  · calc
+      _ = paintR true r U (paintR false false (Scree.phaseU m (Urn.back quarterRot)) A) := by
+        rw [Ione.hiB,Ione.hiB,quarter_whiten_back]
+        simp [Levier.whiten,Scree.phaseU_comm]
+      _ = _ := by rw [quarter_back_same]
+
+lemma phasePlus_paint (b r : Bool) (U : UNI m) (A : ribbon m) :
+    phasePlus (paintR b r U A) = paintR b r U (phasePlus A) := by
+  unfold phasePlus
+  rw [quarter_commutes_paint,map_smul,map_add]
+
+lemma phasePlus_continuous : Continuous (phasePlus (m:=m)) := by
+  unfold phasePlus
+  exact continuous_const.smul (continuous_id.add
+    (paintR false false (Scree.phaseU m quarterRot)).toLinearMap.continuous_of_finiteDimensional)
+
 end Phase
 
 section Receipt
@@ -345,6 +411,97 @@ lemma EvenDark.ofNeutral {Q : Sweep n → Prop} {F : ForceBudget n}
   obtain ⟨v,w,pv⟩ := u.weight
   exact ⟨⟨v,fun x => EvenForceB.ofNeutral (w x),pv⟩,u.face⟩
 
+/-- The Neutral component is a genuine old PressB on the same support
+and with the same or smaller root price. The discarded charged part is
+still available as phaseMinus and is not identified with zero. -/
+lemma EvenPressB.projectNeutral {p : RG.BudgetPoint} {X : Hub n} {F : InkD n}
+    {h v : ℝ} (u : EvenPressB p X F h v) (hh : 0≤h) :
+    PressB p X (fun V=>phasePlus (F V)) h v := by
+  refine ⟨fun U V h=>congrArg phasePlus (u.term U V h),
+    fun V=>phasePlus_local_support (F V) (u.fitted V),
+    phasePlus_continuous.measurable.comp u.measureV,?_ ,
+    fun V=>phasePlus_neutral (F V),?_⟩
+  · intro V g
+    rw [u.gaugeV,phasePlus_paint]
+  obtain ⟨b, hb, hw, hsum⟩ := u.worth
+  let bp (K : Finset (Dwell n)) : ℝ :=
+    if phaseWeight quarterRot K = 1 then b K else 0
+  refine ⟨bp,fun K=>by unfold bp; split <;> simp [hb K],?_ ,?_⟩
+  · intro U hp K
+    by_cases q:phaseWeight quarterRot K=1
+    · simpa only [bp,if_pos q,plus_coeff_selector] using hw U hp K
+    · have hz : (fun x : tangD n=>crumb (phasePlus (F (RG.increment U x))).val K) =
+            fun _=>0 := by
+          funext x
+          rw [plus_coeff_selector,if_neg q]
+      rw [hz,show bp K=0 from if_neg q]
+      exact ⟨le_rfl,contDiffAt_const,fun j hj k hk=>by simp⟩
+  apply le_trans _ hsum
+  apply Finset.sum_le_sum
+  intro K _
+  apply mul_le_mul_of_nonneg_left _ (by unfold tariff; positivity)
+  unfold bp
+  split
+  · rfl
+  exact hb K
+
+lemma EvenForceB.projectNeutral {p : RG.BudgetPoint} {X : Force n} {F : Copy n}
+    {h v : ℝ} (u : EvenForceB p X F h v) (hh : 0≤h) :
+    ForceB p X (fun V=>phasePlus (F V)) h v := by
+  refine ⟨fun V W τ ν a b=>congrArg phasePlus (u.values V W τ ν a b),
+    fun V=>phasePlus_local_support (F V) (u.fitted V),?_ ,
+    phasePlus_continuous.measurable.comp u.measureV,?_ ,?_ ,
+    fun V=>phasePlus_neutral (F V),?_⟩
+  · intro q
+    rw [u.flagsV q]
+    funext V
+    simp [phasePlus]
+  · intro V hv
+    apply u.protect V
+    intro hz
+    apply hv
+    simp [hz,phasePlus]
+  · intro V τ g
+    rw [u.gaugeV,phasePlus_paint]
+  obtain ⟨b,hb,hw,hsum⟩ := u.costP
+  let bp (K : Finset (Dwell n)) : ℝ :=
+    if phaseWeight quarterRot K = 1 then b K else 0
+  refine ⟨bp,fun K=>by unfold bp; split <;> simp [hb K],?_ ,?_⟩
+  · intro U hp K
+    by_cases q:phaseWeight quarterRot K=1
+    · simpa only [bp,if_pos q,plus_coeff_selector] using hw U hp K
+    · have hz : (fun x : tangD n=>crumb (phasePlus
+          (F (RG.increment U.1 (openG p X.val.2 x),U.2))).val K) =
+            fun _=>0 := by
+          funext x
+          rw [plus_coeff_selector,if_neg q]
+      rw [hz,show bp K=0 from if_neg q]
+      exact ⟨le_rfl,contDiffAt_const,fun j hj k hk=>by simp⟩
+  apply le_trans _ hsum
+  apply Finset.sum_le_sum
+  intro K _
+  apply mul_le_mul_of_nonneg_left _ (by unfold tariff; positivity)
+  unfold bp
+  split
+  · rfl
+  exact hb K
+
+lemma EvenIncX.projectNeutral {Q : Sweep n → Prop} {E : RegBudget n}
+    {p : RG.BudgetPoint} {h d : ℝ} (u : EvenIncX Q E p h d) (hh : 0≤h) :
+    IncX Q (fun i V=>phasePlus (E i V)) p h d := by
+  obtain ⟨v,w,pv⟩ := u.weight
+  refine ⟨⟨v,fun i=>EvenPressB.projectNeutral (w i) hh,pv⟩,?_⟩
+  intro s qs U hU i V
+  rw [u.face s qs U hU i V,phasePlus_paint]
+
+lemma EvenDark.projectNeutral {Q : Sweep n → Prop} {F : ForceBudget n}
+    {p : RG.BudgetPoint} {h d : ℝ} (u : EvenDark Q F p h d) (hh : 0≤h) :
+    Dark Q (fun i V=>phasePlus (F i V)) p h d := by
+  obtain ⟨v,w,pv⟩ := u.weight
+  refine ⟨⟨v,fun i=>EvenForceB.projectNeutral (w i) hh,pv⟩,?_⟩
+  intro s qs U hU i V τ hτ
+  rw [u.face s qs U hU i V τ hτ,phasePlus_paint]
+
 end Receipt
 section Receiver
 open Ione Beau Haro Cascade Hake Py Palot Oath
@@ -429,6 +586,126 @@ lemma EvenTact.ofNeutral {G : Ratio (mid N B) (mid P B)}
     EvenTact G S Y v w Z :=
   ⟨u.lightsP,fun i=>EvenPressB.ofNeutral (u.power i),u.beacon,u.dose,u.pay⟩
 
+/-- Actual full translation-covariant even bank, same regular and force
+price as Bloom/Apse.Laurel, same mixed wave test, zero slip. -/
+structure EvenLaurel (Y : GramM (mid P B)) (K : ℕ)
+    (w v f : ℝ) (L : ℕ) : Prop where
+  buoy : EvenIncX Ione.Utrue Y.F Y.p w v
+  tone : Y.slip=0
+  nite : EvenDark Ione.Utrue Y.K Y.p w f
+  dawn : Ionic Y.p L Y.F
+  warp : Sour.BondL.mintv (treeΘ Y.p L) K Y.J.M Y.F
+
+section LaurelProducer
+open AnalyticBridge.VerifiedReset
+variable {S : StepData (Domain N B) (Domain P B)}
+variable {G : Ratio (mid N B) (mid P B)}
+variable {Y : GramM (mid P B)} {j L : ℕ} {w v f : ℝ}
+variable (u : EvenLaurel Y j w v f L)
+
+lemma EvenLaurel.pant : Pant_W (N:=P) Y := by
+  intro s
+  refine ⟨fun U V=>?_,fun U V=>?_,fun U W V p=>?_⟩
+  · exact u.buoy.face s trivial _ (spinZ ..) U V
+  · rw [u.tone]
+    change (0:Cipher _) = suit_Y s 0
+    exact (map_zero _).symm
+  · exact u.nite.face s trivial _ (spinZ ..) U V W p
+
+lemma EvenIncX.cred {n : Side} {F : RegBudget n} {p : BudgetPoint}
+    {w v : ℝ} (u : EvenIncX Ione.Utrue F p w v)
+    (Z : Finset (Hub n)) : Haro.Cred F Z := by
+  intro k U g x hx
+  have ht := u.face k trivial _ g x 1
+  rwa [Facet.glacial] at ht
+
+/-- The old BeaconP sees only the mixed two-leg StackL in its warp;
+    it is genuinely supplied by the even bank with the same signed sweep. -/
+lemma EvenLaurel.beacon (hQ : S.patch.L.val=L) :
+    BeaconP (K:=j) Y S := by
+  have ht : dawn_D S Y.p = treeΘ Y.p L := by
+    rw [←hQ]
+    ext i
+    simp [dawn_D,treeΘ,Short,Pave]
+  have hw : clan_X true Y=Y.F := by funext; unfold clan_X actionZ; rfl
+  have hx : clan_X false Y=0 := by funext; unfold clan_X actionZ; rw [u.tone]; rfl
+  refine ⟨ht.symm ▸ plea _ _ _,fun i=>?_,fun i=>?_⟩
+  · cases i
+    · rw [hx]
+      intro k U v i j
+      exact (map_zero _).symm
+    rw [hw]
+    exact EvenIncX.cred u.buoy _
+  · cases i
+    · rw [hx]
+      have hz : StackL (0:RegBudget (mid P B)) (dawn_D S Y.p)=0 := by
+        apply Finset.sum_eq_zero
+        intro i p
+        ext a b
+        unfold orbitPH
+        rw [Matrix.of_apply,Prism.port_eq]
+        split
+        · rfl
+        simp [Pastry.crumb]
+      rw [hz]
+      have hzero : Haro.heroP (0:Op (Single (mid P B)))=0 := by
+        unfold heroP Haro.loft Haro.tapH matPH
+        funext p
+        apply sum_eq_zero
+        intro i _
+        simp [Scroll.tap]
+      rw [hzero]
+      have ht0 : Tap.potion j Y.J.M 0=0 := by ext; simp [Tap.potion]
+      rw [ht0]
+      exact ⟨rfl,fun i=>hasDerivAt_const ..⟩
+    rw [hw,ht]
+    exact u.warp
+
+/-- Exact fieldwise Tact producer, copying the original actual ordinary
+root price and scalar Acceptance path. No charged scalar or mixed test
+has been substituted; actual Short/nonwrapping guard stays. -/
+lemma EvenLaurel.drift_t (hQ : S.patch.L.val=L)
+    (hw : 0≤w) (D : ℝ) (hv : v≤D) {x : ℝ}
+    (ht : Y.p.B≤2*radiusB x)
+    (hp : 100*(1+radiusB x)≤(Domain N B).val) :
+    ∃ Z : Roc (mid P B) → ℝ, EvenTact G S Y w D Z := by
+  obtain ⟨A,uA,tA⟩ := u.buoy.weight
+  let I := Roc (mid P B)
+  let Z (i : I) := if i.2 then A i.1 else 0
+  have h (i : I) : EvenPressB Y.p i.1 (actionZ Y i) w (Z i) := by
+    unfold actionZ Z
+    split
+    · exact uA _
+    · rw [u.tone]
+      exact EvenPressB.ofNeutral (Vale.rinse _ _ _)
+  choose T P' t s using fun i => (h i).worth
+  have he (i : I) : 0 ≤ Z i :=
+    ((h i).scalarSigns hw 1 (ping_f Y.p _)).grade
+  have hi (i : Skye.Seat (mid P B)) :
+      (∑ x : I with x.1.val.1=i,Y.p.mass x.1.val.2 (Z x)) ≤ v := by
+    apply le_of_eq_of_le _ (tA i)
+    rw [sum_filter,Fintype.sum_prod_type]
+    apply sum_congr rfl
+    intro b _
+    rw [Fintype.sum_bool]
+    unfold Z
+    by_cases m : i=b.val.1 <;> simp [BudgetPoint.mass,m,Eq.comm (b:=i)]
+  have hy : 0≤v := by
+    refine le_trans ?_ (hi 0)
+    exact sum_nonneg fun i _=>mul_nonneg (Real.exp_pos _).le (he i)
+  refine ⟨Z,he,h,⟨T,fun i=>⟨t i,P' i,s i⟩,?_⟩,hy.trans hv,
+    fun i=>(hi i).trans hv⟩
+  intro i p
+  have hpV : Nonwrapping i.1.val.2 i.1.val.1 :=
+    short_nonwrap p ht hp i.1.property
+  apply EvenPressB.rootAcceptance (h i) (fun U=>t i U)
+  unfold actionZ
+  split
+  · exact u.dawn _ hpV (hQ ▸ p)
+  rw [u.tone]
+  exact Beau.none_q _
+
+end LaurelProducer
 end Tact
 end Receiver
 end YM.CF.Scree.EvenSource

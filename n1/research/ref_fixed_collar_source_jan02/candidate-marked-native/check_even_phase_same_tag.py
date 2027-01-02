@@ -56,3 +56,37 @@ for N in range(1,8):
         S,_=ordered_pair(p,q)
         assert sum(ordered_pair(i,j)[0]==S for i,j in product(range(N),repeat=2))==2
 print("PASS: 4096 phase masks; %d exact same-tag matrix-unit row tests; collision/ordering incidence verified" % count)
+# Actual native openTrue/openFalse Gaussian-integer matrices.
+from random import Random
+rng=Random(20270102)
+Z=(0,0)
+def plus(a,b):return (a[0]+b[0],a[1]+b[1])
+def neg(a):return (-a[0],-a[1])
+def mul(a,b):return (a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0])
+def conj(a):return (a[0],-a[1])
+def sm(A,B):
+    return [[sumGI(mul(A[i][k],B[k][j]) for k in range(len(B)))
+             for j in range(len(B[0]))] for i in range(len(A))]
+def sumGI(xs):
+    s=Z
+    for x in xs:s=plus(s,x)
+    return s
+def trans(A):return [list(row) for row in zip(*A)]
+def bar(A):return [[conj(x) for x in row] for row in A]
+def randomGI():return (rng.randrange(-3,4),rng.randrange(-3,4))
+for _ in range(100):
+    nf=rng.randrange(2,7);nc=rng.randrange(2,5)
+    U=[[randomGI() for j in range(nc)] for i in range(nf)]
+    V=[[randomGI() for j in range(nc)] for i in range(nf)]
+    K=[[Z for _ in range(nf)] for _ in range(nf)]
+    for i,j in combinations(range(nf),2):
+        K[i][j]=randomGI()
+        K[j][i]=neg(K[i][j])
+    A=sm(sm(trans(bar(U)),K),bar(U))
+    B=sm(sm(trans(V),K),V)
+    for X,R in ((A,bar(U)),(B,V)):
+        for i,j in product(range(nc),repeat=2):
+            assert X[i][j]==sumGI(mul(mul(R[p][i],K[p][q]),R[q][j])
+                                  for p,q in product(range(nf),repeat=2))
+            assert X[j][i]==neg(X[i][j])
+print("PASS: 100 exact Gaussian-integer complete-wing substitution and skew recovery diagnostics")

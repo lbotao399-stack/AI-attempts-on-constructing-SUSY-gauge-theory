@@ -1,6 +1,7 @@
 import YM.CF.Prism.Gale
 import YM.CF.Urn.Haven
 import YM.CF.Haro.Cargo
+import YM.CF.Haro.Wind
 
 /-! Candidate first same-tag primitive for the full even source.
     Literal original portB, put, Flour, gauge and soar are used;
@@ -89,6 +90,78 @@ lemma pair_reverse (F : FC κ) (i j : κ) :
   rcases lt_or_gt_of_ne h with hp|hp
   · simp [parity,hp,not_lt.mpr hp.le]
   · simp [parity,hp,not_lt.mpr hp.le]
+
+abbrev DistinctPair (κ : Type*) := {p:κ×κ // p.1≠p.2}
+abbrev IncreasingPair (κ : Type*) [LT κ] := {p:κ×κ // p.1<p.2}
+
+def orderPair : DistinctPair κ ≃ IncreasingPair κ × Bool where
+  toFun p := if h:p.val.1<p.val.2 then (⟨p.val,h⟩,true)
+    else (⟨(p.val.2,p.val.1),(lt_or_gt_of_ne p.property).resolve_left h⟩,false)
+  invFun p := if p.2 then ⟨p.1.val,ne_of_lt p.1.property⟩
+    else ⟨(p.1.val.2,p.1.val.1),(ne_of_lt p.1.property).symm⟩
+  left_inv := by
+    intro p
+    dsimp only
+    split <;> simp
+  right_inv := by
+    rintro ⟨p,b⟩
+    cases b
+    · dsimp only
+      rw [dif_neg (not_lt_of_ge p.property.le)]
+      rfl
+    · dsimp only
+      rw [dif_pos p.property]
+
+def labelPair (b : Bool) (p : IncreasingPair κ) : Finset (Bool × κ) :=
+  {(b,p.val.1),(b,p.val.2)}
+
+lemma labelPair_injective (b : Bool) : Injective (labelPair (κ:=κ) b) := by
+  intro p q h
+  have h₁ : p.val.1=q.val.1 ∨ p.val.1=q.val.2 := by
+    have hi : (b,p.val.1)∈labelPair b q :=
+      h ▸ (show (b,p.val.1)∈labelPair b p from by simp [labelPair])
+    simpa [labelPair] using hi
+  have h₂ : p.val.2=q.val.1 ∨ p.val.2=q.val.2 := by
+    have hi : (b,p.val.2)∈labelPair b q :=
+      h ▸ (show (b,p.val.2)∈labelPair b p from by simp [labelPair])
+    simpa [labelPair] using hi
+  rcases h₁ with ha|ha <;> rcases h₂ with hb|hb
+  · exact False.elim ((ne_of_lt p.property) (ha.trans hb.symm))
+  · exact Subtype.ext (Prod.ext ha hb)
+  · exact False.elim ((not_lt_of_ge q.property.le) (ha ▸ hb ▸ p.property))
+  · exact False.elim ((ne_of_lt p.property) (ha.trans hb.symm))
+
+/-- Exact factor of two for the actual ordered, distinct equal-tag labels.
+    The half coefficient removes precisely this multiplicity. -/
+lemma ordered_price (b : Bool) (f : Finset (Bool × κ) → ℝ) :
+    (∑ p : DistinctPair κ, f {(b,p.val.1),(b,p.val.2)}) =
+      2 * ∑ p : IncreasingPair κ, f (labelPair b p) := by
+  classical
+  calc
+    _ = ∑ p : IncreasingPair κ × Bool, f (labelPair b p.1) := by
+      apply Fintype.sum_equiv orderPair _ _
+      intro p
+      unfold orderPair
+      split
+      · rfl
+      · apply congrArg f
+        ext x
+        simp [labelPair,or_comm]
+    _ = 2 * ∑ p : IncreasingPair κ, f (labelPair b p) := by
+      rw [Fintype.sum_prod_type]
+      simp_rw [Finset.sum_bool, ← two_mul, ← Finset.mul_sum]
+
+lemma half_ordered_price_le (b : Bool) (f : Finset (Bool × κ) → ℝ)
+    (hf : ∀ K, 0≤f K) :
+    (1/2:ℝ) * (∑ p : DistinctPair κ, f {(b,p.val.1),(b,p.val.2)}) ≤
+      ∑ K : Finset (Bool × κ), f K := by
+  classical
+  rw [ordered_price]
+  have hz : (1/2:ℝ) * (2 * ∑ p : IncreasingPair κ, f (labelPair b p)) =
+      ∑ p : IncreasingPair κ, f (labelPair b p) := by ring
+  rw [hz,← Finset.sum_image (labelPair_injective b).injOn]
+  exact Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _)
+    (fun K _ _=>hf K)
 
 end Ordered
 
@@ -203,4 +276,75 @@ lemma sameTag_cov (F : Cipher n) (g : Seat n → SU.group.El)
   iceB g F x y b b
 
 end SameTag
+section ActualWings
+open Function Filter Metric Fir Lattice Laurent Next.Free Bloch Lat Stationary Rush Scroll Drapes Peaks Dial Paige Brace Vault Font Spire Nacre Ember Pec
+open Tap Yaw Levier Rill Branch Laic Haro
+variable {c f : Side}
+
+def openTrue (U : Matrix (Single f) (Single c) ℂ)
+    (K : Op (Single f)) : Op (Single c) := Uᴴ * K * U.map star
+def openFalse (V : Matrix (Single f) (Single c) ℂ)
+    (K : Op (Single f)) : Op (Single c) := Vᵀ * K * V
+
+lemma adjoint_bar (V : Matrix (Single f) (Single c) ℂ) :
+    (V.map star)ᴴ = Vᵀ := by
+  ext i j
+  simp
+
+/-- Both charged root tariffs are the original arbitrary-wing leaven bound,
+with the exact conjugation of the right particle or left hole wing. -/
+lemma openTrue_price (m : ℕ) (G : Ratio c f) (K : Op (Single f))
+    (U : Matrix (Single f) (Single c) ℂ) (δ R a : ℝ)
+    (hK : ∀ x : Single f, paidX (perk m x) (fun y=>K x y) ≤ δ)
+    (hU : ∀ x : Single c, ∑ y : Single f,Tap.streak G m y x * ‖U y x‖≤a)
+    (hV : ∀ x : Single f, ∑ y : Single c,Tap.streak G m x y * ‖U x y‖≤R)
+    (x : Single c) (hR:0≤R) (hδ:0≤δ) :
+    paidX (perk m x) (fun y=>openTrue U K x y) ≤ a*((2:ℝ)^m*(δ*R)) := by
+  unfold openTrue
+  apply Haro.leaven m G K hK U (U.map star) hU _ x hR hδ
+  intro i
+  simpa only [Matrix.map_apply,norm_star] using hV i
+
+lemma openFalse_price (m : ℕ) (G : Ratio c f) (K : Op (Single f))
+    (V : Matrix (Single f) (Single c) ℂ) (δ R a : ℝ)
+    (hK : ∀ x : Single f, paidX (perk m x) (fun y=>K x y) ≤ δ)
+    (hV : ∀ x : Single c, ∑ y : Single f,Tap.streak G m y x * ‖V y x‖≤a)
+    (hW : ∀ x : Single f, ∑ y : Single c,Tap.streak G m x y * ‖V x y‖≤R)
+    (x : Single c) (hR:0≤R) (hδ:0≤δ) :
+    paidX (perk m x) (fun y=>openFalse V K x y) ≤ a*((2:ℝ)^m*(δ*R)) := by
+  unfold openFalse
+  rw [←adjoint_bar V]
+  apply Haro.leaven m G K hK (V.map star) V _ hW x hR hδ
+  intro i
+  simpa only [Matrix.map_apply,norm_star] using hV i
+
+variable {t : ℝ} (G : Ratio c f) (Y : cro G t) (W : Meter TailB G t)
+
+/-- Complete native Bloom/Haro support wings, including the original
+signed AP periodization already contained in openQ. -/
+def actualWing (J : Finset (Support (More f))) (b : Bool) :
+    Matrix (Single f) (Single c) ℂ := ∑ X∈J,Haro.openQ G Y W X b
+
+def actualTrue (J : Finset (Support (More f))) (K : Op (Single f)) :
+    Cipher c := quadraticCipher true (openTrue (actualWing G Y W J true) K)
+def actualFalse (J : Finset (Support (More f))) (K : Op (Single f)) :
+    Cipher c := quadraticCipher false (openFalse (actualWing G Y W J false) K)
+
+/-- The actual, completely assembled quadratic is exactly its skew read,
+also when individual labeled path matrices are not skew. -/
+lemma actualTrue_read (J : Finset (Support (More f))) (K : Op (Single f))
+    (i j : Single c) :
+    portB (actualTrue G Y W J K).val (true,i) (true,j) =
+      (1/2:ℂ)*(openTrue (actualWing G Y W J true) K i j -
+                openTrue (actualWing G Y W J true) K j i) :=
+  quadratic_port _ _ _ _
+
+lemma actualFalse_read (J : Finset (Support (More f))) (K : Op (Single f))
+    (i j : Single c) :
+    portB (actualFalse G Y W J K).val (false,i) (false,j) =
+      (1/2:ℂ)*(openFalse (actualWing G Y W J false) K i j -
+                openFalse (actualWing G Y W J false) K j i) :=
+  quadratic_port _ _ _ _
+
+end ActualWings
 end YM.CF.Prism.SameTag
