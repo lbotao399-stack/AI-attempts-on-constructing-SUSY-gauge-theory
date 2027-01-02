@@ -161,7 +161,7 @@ theorem actualCrossHalfSignCommonReadJan02(V:Paper.GaugeField N)
   have h2:=actualHistoryHalfSignReadMetadataJan02 hs V cut η K a r' R stride i j pV
   have hsquare:=actualExplicitCumulativeSignRegionalSquareJan02 hs U U V V cut η K a
     r R r' R stride i j p
-  rw [hsquare] at h1
+  rw [←hsquare] at h1
   exact h0.trans (h1.trans h2.symm)
 
 open Step17Source.Occupied.ExplicitStationaryMeasuredChronologyJan02
@@ -224,7 +224,7 @@ theorem actualCrossGraphCommonReadJan02(V:Paper.GaugeField N)
   rw [actualExplicitRegionalGraphReadIsoJan02] at h1
   have h2:=actualStationaryGraphReadMetadataJan02 hs V cut η K a r' R stride prior step i j pV
   have hsquare:=actualExplicitGraphRegionalSquareJan02 hs U U V V cut η K a r R r' R stride prior step i j p
-  rw [hsquare] at h1
+  rw [←hsquare] at h1
   exact h0.trans (h1.trans h2.symm)
 
 end
