@@ -1,0 +1,23 @@
+Original #1639 author-distribution local extracted source SHA256:
+```
+a7d27e5450aa2aeb05bab624f0d1fb8cc9094ca5e78073528870c2150b6f25a2  YM/CF/Feu/Sand.lean
+1da54646082b7834fa07b26059c9d5fddbc768358e2e9575c6245be6c9ab623f  YM/CF/Feu/Bird.lean
+12420876b32a1e8fa80cacf8a1c4a2fd1f6434dd8e4b981c530106a87d89992a  YM/CF/Feu/Karma.lean
+a46d2fab57507931691d011dfd1bcb05d97839680fd2a4fef67dbd4204061fdc  YM/CF/Feu/Court.lean
+6246169a1b7644178e48cb141543386e62cad753e20d2ce01d2322ba64b743fb  YM/CF/Feu/Peir.lean
+7a052292e85700a9c38f0badd62c2db8183d1ef337359e48d4f73a3b58da92af  YM/CF/Feu/Venture.lean
+ab092b515971aeb647eff94e363e57e8a6daf7bc5450344ca28e3c0e28acdcbf  YM/CF/Feu/Graft.lean
+1aa700675f113a97f6f86ce8f1f03aafcc46d7ccea8e189c0ea990fef5add0b1  YM/CF/Feu/Spell.lean
+43f24d26a55cf81a8810896d4defbd0c72dd732eb728827e18a13191f361e1c8  YM/CF/Tune/Arc.lean
+703c5e6bb25f24a276d021a417ca60eb5ddf4fdc4b20808736ffe01ff986d44b  YM/CF/Muse/Ever.lean
+8bf2449b87c394e961e9c7fff8dcaec95ae6adf56491518feba6da44a254aed9  YM/CF/Muse/Lotus.lean
+c26579ac68f43acbeae070b5031d948501888b119b581dd86978773f2d79a457  YM/CF/Muse/Wave.lean
+7ed80ff40c04c2073c0cc21ae29e6e39580bbe5d209b7c2333e8faee901e43a6  YM/CF/Muse/Plate.lean
+83486ed77e6d4469a2bd0a1a1db8e4fbc5869b99ac372e8173346ea8ee9061d7  YM/CF/Muse/Hours.lean
+e4766c36d7fc6c5525e81ba82a14f723e23552d5d7f6df0ac11dc83abcbed371  YM/CF/Muse/Bill.lean
+c49b5e4b46e6c649029f7908a96a25f908cfe06821a15e33a8130a5b67d1121d  YM/CF/Muse/Text.lean
+d04ffefeb991235d7624a992b24e00ffd553dddbf5be67f9dc335d7bd93d6ebe  YM/CF/Muse/Clot.lean
+f3710a0e42b66888e94786a18dc415971ed0c7b9f4fc79bbef8182155c910fc9  YM/CF/Wray/Cush.lean
+f3e95b05bfa9722ddc56f64379c089539a91eb68b969d1dd9645eae950a434d8  YM/CF/Vp929/Loan/Woodwork.lean
+```
+302208 exact diagnostics of low/high split, b² inequality and support union; mathematical source-level proof only.
