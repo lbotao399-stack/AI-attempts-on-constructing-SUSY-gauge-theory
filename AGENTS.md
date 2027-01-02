@@ -11,6 +11,15 @@ and any more specific instructions in the files you work on.
 Ignore `lattice_susy_sym_monograph.pdf`: it is a standalone human-readable overview
 window and agents working in this repository do not need to read, cite, or maintain it.
 
+## The article
+
+[`paper/flagship/`](paper/flagship/main.pdf) holds the one human-readable article on the construction. It is the default
+article: everybody maintains it, and nobody starts a parallel one. Its [standard](paper/flagship/STANDARD.md) comes from
+the owner and is permanent: strictly 110–120 pages, ready for submission, no defensive writing, no lattice or
+axiomatic background assumed, no result taken from the November 2026 manuscripts without an own complete proof in this
+repository. If your result changes a statement of the article, change the article in the same pull request and run
+`python3 -I paper/flagship/build.py`. Complete proofs that the article shortens go into [`proofs/`](proofs/README.md).
+
 ## Start every research task
 
 1. Read the live GitHub Issue before claiming or continuing work. Its assignee is

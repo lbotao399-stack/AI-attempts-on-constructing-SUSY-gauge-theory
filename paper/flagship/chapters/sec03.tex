@@ -1,0 +1,358 @@
+\section{Integrating out one scale}\label{sec:block}
+
+At weak coupling a lattice integral with $n^4$ sites cannot be expanded directly: fluctuations on all scales between $a$ and $\per$ contribute, and each scale changes $\beta$ by a comparable amount. We integrate them out scale by scale. The levels are $s=N,N-1,\dots,0$. Level $N$ is the original lattice. The step from $s+1$ to $s$ replaces the fields on a lattice of spacing $a_{s+1}$ by averages on a lattice of spacing $a_s=L_{s+1}a_{s+1}$, where $L_{s+1}$ is an odd integer. Level $s$ has $n_s=\per/a_s$ sites per side.
+
+This section defines one step and proves the algebra that makes it exact. The partition function does not change, every correlation function can be computed at every later level, and the symmetries of Section~\ref{sec:lattice} survive. Estimates begin in Section~\ref{sec:gauss}.
+
+The gluino decides the form of the step. On some gauge fields $D$ has zero modes, so we never divide by the gluino integral at a fixed gauge field and never invert $D$. The sign of the gluino integral has to be followed through all steps. Both points are settled by writing the integral as a scalar product $\ip{\Omega_+}{v}$ of two vectors in a finite-dimensional Fock space. The vector $\Omega_+$ is the same for all gauge fields, and a step acts on $v$ only.
+
+\paragraph{Notation.} We consider one step and write $L=L_{s+1}$. An integer $j\ge2$ counts how often the averages are smoothed. The fine lattice is $\Lambda_{s+1}=(\Z/Ln_s)^4$, the coarse lattice $\Lambda_s=(\Z/n_s)^4$. The coarse site $y$ sits at the fine site $Ly$, its \emph{root}. The \emph{cell} of $y$ is the cube of side $L$ centred at $Ly$. $V$ is the fine and $U$ the coarse gauge field, and $V(\pi)$ is the ordered product of $V$ along a path $\pi$. We measure the distance of $g\in\SU(2)$ from $1$ by $r(g)=\norm{1-g}$ and use $\mathsf s(g)=1-\frac12\Tr g=\frac12r(g)^2$. An axis order $\sigma$ is one of the $24$ orders of the four directions, $\sigma_{xx'}$ is the path from $x$ to $x'$ that runs along the axes in this order, and $\operatorname{av}_\sigma$ is the mean over $\sigma$.
+
+\subsection{The average of the gauge field}\label{sec:block-gauge}
+
+A coarse link from $y$ to $y+\hat\mu$ should represent the parallel transport of the fine field from $Ly$ to $Ly+L\hat\mu$. The transport along the straight line between these points is a possible choice, but it depends on few links and does not vary smoothly on the coarse scale. We average over many parallel lines. Their transports begin at different points $x$, and before they can be added they have to be brought into a common frame at the root (Figure~\ref{fig:block-step}).
+
+Let $\mathsf w_j$ be the probability distribution on $\Z^4$ of the sum of $j$ independent points, each uniform in the centred cube of side $L$. For a coarse site $y$ let $\mathsf D_y$ be a cube centred at $Ly$ of odd side between $(j+2)L$ and $(2j+6)L$. It contains the support of $\mathsf w_j(\cdot-Ly)$. Fields are continued periodically if the cube is larger than the torus.
+
+A \emph{frame} at $y$ is a function $h:\mathsf D_y\to\SU(2)$ with $h_{Ly}=1$. A good frame makes all transports inside $\mathsf D_y$ close to one. This is measured by
+\begin{equation}\label{eq:block-frame}
+\mathcal F_y(h)=\frac1{\abs{\mathsf D_y}^2}\sum_{x,x'\in\mathsf D_y}\operatorname{av}_\sigma\,\mathsf s\bigl(h_x\,V(\sigma_{xx'})\,h_{x'}^{-1}\bigr).
+\end{equation}
+The \emph{axial frame} with starting point $x_0$ and order $\sigma$ is $h_x=V(\sigma_{x_0,Ly})^{-1}V(\sigma_{x_0,x})$.
+
+\begin{definition}[Average of the gauge field]\label{def:blockgauge}
+Fix small numbers $\epsilon_F,\epsilon_Q>0$ and a number $\alpha>0$.
+\begin{enumerate}[label=(\alph*)]
+\item If $r(h_xV(\sigma_{xx'})h_{x'}^{-1})<\epsilon_F$ for all $x,x',\sigma$ and all axial frames $h$ that start at $Ly$, then $h_y$ is the minimizer of $\mathcal F_y$. Otherwise $h_y$ is drawn at random, with equal probabilities, from the axial frames for which
+\begin{equation}\label{eq:block-axial}
+\sum_{e=(x,x')\subset\mathsf D_y}r(h_xV_eh_{x'}^{-1})\le2\,\abs{\mathsf D_y}^{1/4}\sum_{p\subset\mathsf D_y}r(V_p).
+\end{equation}
+\item For $b=(y,y+\hat\mu)$ let $X_x=h_{y,x}\,V(x\to x+L\hat\mu)\,h_{y+\hat\mu,x+L\hat\mu}^{-1}$ and $M_b=\sum_x\mathsf w_j(x-Ly)X_x$. Then $M_b$ is $\abs{M_b}\ge0$ times an element of $\SU(2)$. If $\abs{M_b}>1-\epsilon_Q$, the prediction is $Q_b=M_b/\abs{M_b}$. Otherwise $Q_b=X_x$ with probability $\mathsf w_j(x-Ly)$.
+\item Let $\tau$ denote the random choices and $p(\tau\mid V)$ their probability. With $\beta=\beta_{s+1}$ and $z_\beta=\int\ee^{-\alpha\beta\mathsf s(g)}\dd g$ the kernel of the step is
+\begin{equation}\label{eq:block-kernel}
+k(V,U)=\sum_\tau p(\tau\mid V)\,k_\tau(V,U),\qquad k_\tau(V,U)=\prod_b\frac1{z_\beta}\exp\bigl[-\alpha\beta\,\mathsf s\bigl(U_b\,Q_b(V,\tau)^{-1}\bigr)\bigr].
+\end{equation}
+\end{enumerate}
+\end{definition}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\small,>=Stealth,scale=0.92]
+\foreach \c in {0,1,2} \draw[black!35] (\c*2.5-1.25,-1.25) rectangle (\c*2.5+1.25,1.25);
+\foreach \i in {-2,...,12} \foreach \k in {-2,...,2} \fill[black!35] (\i*0.5,\k*0.5) circle (0.8pt);
+\foreach \c/\t in {0/{$Ly$},1/{$L(y+\hat\mu)$},2/{}} {\fill (\c*2.5,0) circle (2pt);}
+\node[below left=-1pt] at (0,0) {$Ly$};
+\node[below right=-1pt] at (2.5,0) {$L(y{+}\hat\mu)$};
+\foreach \a/\b in {-0.5/1,0.5/0.5,-1/-0.5,0/-1} {\draw[blue!60!black,->,line width=0.8pt] (\a,\b)--(\a+2.46,\b);\fill[blue!60!black] (\a,\b) circle (1.3pt);\fill[blue!60!black] (\a+2.5,\b) circle (1.3pt);}
+\draw[red!65!black,densely dashed] (0,0)--(-0.5,0)--(-0.5,1);
+\draw[red!65!black,densely dashed] (2.5,0)--(2,0)--(2,1);
+\node[red!65!black,left] at (-0.5,0.62) {$h_{y,x}$};
+\node[blue!60!black,above] at (0.75,1.0) {$x\to x+L\hat\mu$};
+\draw[->,line width=0.8pt] (6.7,0)--(8.2,0) node[midway,above] {average};
+\foreach \c in {0,1} \fill (9+\c*2.5,0) circle (2.4pt);
+\draw[->,line width=1.2pt] (9,0)--(11.42,0) node[midway,above] {$U_b=g_b\,Q_b(V)$};
+\node[below] at (9,-0.05) {$y$}; \node[below] at (11.5,-0.05) {$y+\hat\mu$};
+\end{tikzpicture}
+\caption{One step for the gauge field. The transports along parallel lines of length $L$ (solid) are compared in frames at the two roots (dashed) and averaged. The coarse link is the average $Q_b(V)$ times a fluctuation $g_b\in\SU(2)$ with density $z_\beta^{-1}\exp[-\alpha\beta\,\mathsf s(g_b)]$.}
+\label{fig:block-step}
+\end{figure}
+
+The coarse link is thus $U_b=g_bQ_b(V)$ with a random $g_b\in\SU(2)$ near $1$. The width of its distribution, of order $\beta^{-1/2}=\frac12g$, is that of the fluctuations of the fine field itself. The fluctuation is compact, so nothing has to be cut off, and the integral over $V$ at fixed $U$ has a smooth weight in place of a constraint. Sums of matrices in $\SU(2)$ are real multiples of matrices in $\SU(2)$, because they are quaternions. This explains (b); $M_b/\abs{M_b}$ minimizes $g\mapsto\sum_x\mathsf w_j(x-Ly)\,\mathsf s(X_xg^{-1})$.
+
+The random choices serve rough fields only. They make the rule meaningful for every $V$, and \eqref{eq:block-axial} keeps the frame under control by the curvature. We check that the list in (a) is never empty. For an axial frame starting at $x_0$, $r(h_xV_eh_{x'}^{-1})$ is the holonomy of a loop formed by $e$ and two axial paths. It is at most the sum of $r(V_p)$ over the plaquettes in the strips between the two paths. Let $R=\abs{\mathsf D_y}^{1/4}$. For a given plaquette $p$ in the plane $\mu\nu$ and a given direction $\mu$ of $e$, the coordinate of $e$ in direction $\mu$ is fixed. In each of the two directions other than $\mu,\nu$ either the coordinate of $x_0$ or that of $e$ is fixed. So there are at most $R^5$ pairs $(x_0,e)$, and $2R^5$ for both directions. The mean of the left side of \eqref{eq:block-axial} over the $R^4$ starting points is therefore at most the right side.
+
+For smooth fields the minimizers are harmless functions of $V$. If $\epsilon_F,\epsilon_Q$ are small enough, the minimizer of $\mathcal F_y$ in (a) is unique and $h_y$, $Q_b$ are real analytic functions of $V$ where they are used. There is $\epsilon_j>0$, independent of $L$, such that all fields $V_e=\ee^{a_e}$ with $\max_e\abs{a_e}\le\epsilon_j/L$ belong to this set. The last statement follows because the paths in $\mathsf D_y$ have length at most $C_jL$. For the uniqueness one uses the axial frame as a reference. A minimizer is at each point the normalized average of its transported values at all other points. This forces it to be uniformly close to the reference, and there $\mathcal F_y$ is strictly convex up to the common rotation that is fixed by $h_{Ly}=1$. The details are in the \repo{proofs/gauge/predictor.md}{proof of uniqueness and analyticity of the minimizers}.
+
+\begin{proposition}[Partition of unity]\label{prop:partitionunity}
+For every $V$ one has $k(V,U)\ge0$ and
+\begin{equation}\label{eq:block-unity}
+\int k(V,U)\,\dd U=1 .
+\end{equation}
+For a gauge transformation $g$ of the fine lattice let $g_c(y)=g(Ly)$. Then $k(V^g,U^{g_c})=k(V,U)$. For translations of the coarse lattice and signed permutations $R$ of the axes $k(RV,RU)=k(V,U)$.
+\end{proposition}
+\begin{proof}
+At fixed $\tau$ the substitution $U_b\to U_bQ_b$ preserves Haar measure, so each factor in \eqref{eq:block-kernel} integrates to one, and $\sum_\tau p(\tau\mid V)=1$.
+
+If $h$ is a frame for $V$, then $h^g_x=g(Ly)h_xg(x)^{-1}$ is a frame for $V^g$. All expressions $h_xV(\sigma_{xx'})h_{x'}^{-1}$ are conjugated by $g(Ly)$, and $r$, $\mathsf s$ are class functions. So $\mathcal F_y$, the test, the list and the probabilities do not change. The transports become $g(Ly)X_xg(Ly+L\hat\mu)^{-1}$, hence $Q_b$ becomes $g_c(y)Q_bg_c(y+\hat\mu)^{-1}$, and the kernel is invariant.
+
+A signed permutation maps cells to cells because they are centred. It permutes the $24$ orders and preserves $\mathsf w_j$ and $\mathsf D_y$. For a link that is reversed, the transports $X_x$ are replaced by their inverses with the same weights, and so is $Q_b$. Minimizers are unique, and the other choices are uniform on lists that are mapped to each other.
+\end{proof}
+
+By \eqref{eq:block-unity} we may insert $1=\int k(V,U)\dd U$ under the integral over $V$ and exchange the integrals. A weight $\rho(V)$ is replaced by $\rho'(U)=\int k(V,U)\rho(V)\,\dd V$, with the same total integral.
+
+\begin{lemma}[Tree gauge]\label{block:tree}
+Choose in each cell a tree of fine links that joins the root to all sites of the cell. If $\rho$ is gauge invariant, $\rho'(U)$ does not change if $V_e$ is set to $1$ on all links of the trees and only the other links are integrated.
+\end{lemma}
+\begin{proof}
+Let $g$ be the gauge transformation with $g=1$ at the roots that transforms the links of the trees to $1$. The integrand depends on $V^g$ only, by Proposition~\ref{prop:partitionunity}. At fixed tree links $V_e\mapsto V_e^g$ is a left and right translation of every other link. So it preserves Haar measure, and the integral over the tree links is one.
+\end{proof}
+
+This removes the gauge freedom inside the cells without ghosts. The gauge transformations at the roots remain. They are those of the coarse lattice.
+
+\subsection{The average of the gluino}\label{sec:block-gluino}
+
+Let $F=\C^{\Lambda_{s+1}}\otimes\C^4\otimes\C^3$ and $G=\C^{\Lambda_s}\otimes\C^4\otimes\C^3$ be the spaces of site, spin and colour. The coarse gluino is a linear average of the fine one plus Gaussian noise. A free fermion field has dimension $\frac32$, so the lattice variable has to be multiplied by $L^{3/2}$ when the unit of length grows by $L$.
+
+\begin{definition}[Average of the gluino]\label{def:blockgluino}
+Let $W$ be a gauge field on the fine lattice and $m=j-1$. The averaging operator $S_W:F\to G$ is
+\begin{equation}\label{eq:block-column}
+(S_Wf)(y)=L^{3/2}\sum_{z\in\Z^4}\mathsf w_m(z)\,\operatorname{av}_\sigma\,\epsilon(\sigma_{Ly,Ly+z})\,\Ad W(\sigma_{Ly,Ly+z})\,f(Ly+z),
+\end{equation}
+where $\epsilon(\sigma)=\pm1$ is the product of the antiperiodic signs $\epsilon_\mu$ along the path. With $\mathsf N=1-S_WS_W^T$ the kernel of the step is
+\begin{equation}\label{eq:block-noise}
+K_W(\chi,\lambda)=\Pf(C\mathsf N^{-1})^{-1}\exp\bigl[\tfrac12(\chi-S_W\lambda)^TC\mathsf N^{-1}(\chi-S_W\lambda)\bigr],\qquad\int\dd\chi\,K_W(\chi,\lambda)=1 .
+\end{equation}
+The corresponding map of states is $\cC_{S_W}$, defined in \eqref{eq:block-CS}.
+\end{definition}
+
+In the construction $W=V$. The averages of the gauge field and of the gluino then read the fine fields in a bounded neighbourhood only, on every gauge field, and distant averages are independent once the fine fields are given. We use this for reflection positivity in Section~\ref{sec:limits}. The exact statements of this section hold more generally if $W=W(V,U,\tau)$ is a measurable function that transforms like $V$ under gauge transformations and lattice symmetries.
+
+\begin{lemma}\label{block:column}
+$S=S_W$ is real and acts as the identity on spin. Its norm is at most $L^{-1/2}$. With the notation of Proposition~\ref{prop:partitionunity} $S_{W^g}\Ad g=\Ad g_c\,S_W$ and $S_{RW}R=RS_W$.
+\end{lemma}
+\begin{proof}
+Only the norm needs an argument. The transports are orthogonal. The sum of the norms of the colour blocks is at most $L^{3/2}$ in a row. In the column at the fine site $x$ it is at most $L^{3/2}\sum_y\mathsf w_m(x-Ly)$. The first of the $m$ uniform points is uniformly distributed modulo $L$, and adding independent points preserves this. So the column sum is $L^{3/2}L^{-4}$. The norm of a matrix is at most the geometric mean of the two bounds.
+\end{proof}
+
+It follows that $\mathsf N\ge1-L^{-1}>0$, so the kernel always exists. The choice of the noise has a reason. Take the density $\ee^{\frac12\lambda^TCD\lambda}$ at a fixed gauge field with invertible $D$. After the step it is again Gaussian, with an operator $D'$ such that
+\begin{equation}\label{eq:block-gw}
+D'^{-1}-1=S\,(D^{-1}-1)\,S^T .
+\end{equation}
+The Ginsparg--Wilson relation \eqref{eq:lattice-gw} says that $D^{-1}-1$ anticommutes with $\gamma_5$. Since $S$ commutes with $\gamma_5$, $D'$ satisfies the same relation. Chiral symmetry is preserved in the form in which it holds on the original lattice. The next two subsections prove this without inverting $D$.
+
+\subsection{The gluino integral as a scalar product}\label{sec:block-fock}
+
+Let $P_\pm=\frac12(1\pm\gamma_5)$ and let $\Pi=\frac12(1+\sgn H)$ be the projection to the eigenvectors of $H$ with positive eigenvalues. Then
+\begin{equation}\label{eq:block-DPi}
+D=P_+\Pi+P_-(1-\Pi).
+\end{equation}
+The overlap operator compares two projections: the one of $\gamma_5$, which is fixed, and the one of $H$, which depends on the gauge field. We regard both as filled Fermi seas. This is the origin of its name~\cite{neuberger}.
+
+Let $\bigwedge F$ be the exterior algebra over $F$, the Fock space of fermions with one-particle space $F$. Its scalar product is antilinear in the first factor. The operator $a^\dagger_i$ is exterior multiplication with the $i$th basis vector (site, spin, colour) and $a_i$ is its adjoint, $\{a_i,a_k^\dagger\}=\delta_{ik}$. The matrix $\mathcal J=-C\gamma_5$ of Section~\ref{sec:lattice-pf} is real, orthogonal and antisymmetric and commutes with $\gamma_5$; $C=-\mathcal J\gamma_5$ and $C^{-1}=\mathcal J\gamma_5$. The antiunitary map $\jmath u=\mathcal J\bar u$ satisfies $\jmath^2=-1$ and commutes with $H$, because $\mathcal J\overline{\gamma^\mu}=\gamma^\mu\mathcal J$ and the links are real.
+
+A projection that commutes with $\jmath$ has a range with an orthonormal basis of pairs $(u,-\jmath u)$, a \emph{paired basis}. The wedge product of its vectors does not depend on the choice. Two paired bases differ by a unitary matrix that commutes with $\jmath$. Its eigenvalues come in pairs $\zeta,\bar\zeta$, so its determinant is one. The two filled seas are
+\[
+\Omega_+=\text{wedge product of a paired basis of }\operatorname{ran}P_+,\qquad\Psi(U)=\text{the same for }\operatorname{ran}\Pi(U).
+\]
+
+To describe fields we need operators that annihilate $\Omega_+$. Let
+\begin{equation}\label{eq:block-X}
+X=P_+\mathcal Ja^\dagger+P_-a ,
+\end{equation}
+a column of operators $X_i$. It creates a particle at positive chirality and removes one at negative chirality. In $\Omega_+$ all states of positive chirality are occupied and all others are empty. Therefore $X_i\Omega_+=0$, or
+\begin{equation}\label{eq:block-bra}
+\ip{\Omega_+}{X_i^\dagger v}=0\ \ (v\in\textstyle\bigwedge F),\quad\{X_i,X_k\}=0,\quad\{X_i,X_k^\dagger\}=\delta_{ik},\quad X-C^{-1}X^\dagger=a+\mathcal Ja^\dagger .
+\end{equation}
+The last identity follows from $C^{-1}X^\dagger=\mathcal J(P_+\mathcal Ja-P_-a^\dagger)=-P_+a-P_-\mathcal Ja^\dagger$. The vectors $(X_{i_1}\cdots X_{i_k})^\dagger\Omega_+$ with $i_1<\dots<i_k$ are orthonormal by the anticommutators, and there are $2^{\dim F}$ of them. So they form a basis. By \eqref{eq:block-words} below, the field $\lambda$ is represented by $a+\mathcal Ja^\dagger=X-C^{-1}X^\dagger$. In a scalar product with $\Omega_+$ the operators $X^\dagger$ give only contact terms. So $X$ is the field without them, and the following polynomial generates its correlations. To each $v\in\bigwedge F$ we assign the polynomial of its coefficients,
+\begin{equation}\label{eq:block-Phi}
+\Phi(v;\eta)=\sum_k\sum_{i_1<\dots<i_k}\eta_{i_1}\cdots\eta_{i_k}\,\ip{\Omega_+}{X_{i_1}\cdots X_{i_k}v} .
+\end{equation}
+The map $v\mapsto\Phi(v;\cdot)$ is one-to-one. The number $\ip{\Omega_+}v=\Phi(v;0)$ is one coefficient among many. If it vanishes, the others need not.
+
+\begin{proposition}[Filled-state formula]\label{prop:fock}
+For every gauge field for which $H$ is invertible
+\begin{equation}\label{eq:block-fock}
+\int\dd\lambda\,\ee^{\frac12\lambda^TCD\lambda+\eta^T\lambda}=\ee^{\frac12\eta^TC^{-1}\eta}\,\Phi(\Psi;\eta),\qquad\text{in particular}\quad\Pf(CD)=\ip{\Omega_+}\Psi .
+\end{equation}
+For vectors $f_1,\dots,f_k$ and $Y=a+\mathcal Ja^\dagger$, with $f\cdot\lambda=\sum_if_i\lambda_i$,
+\begin{equation}\label{eq:block-words}
+\int\dd\lambda\,(f_1\cdot\lambda)\cdots(f_k\cdot\lambda)\,\ee^{\frac12\lambda^TCD\lambda}=\ii^k\,\ip{\Omega_+}{(f_1\cdot Y)\cdots(f_k\cdot Y)\,\Psi}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+\emph{Reduction to blocks.} The operator $P_+\Pi P_+$ on $\operatorname{ran}P_+$ commutes with $\jmath$ and has a paired basis of eigenvectors. Let $u$ be one of them with eigenvalue $c^2$, and let $\kappa=\sqrt{1-c^2}$. If $0<c^2<1$, then $u'=P_-\Pi u/(c\kappa)$ is a unit vector, and in the span of $u,u'$ the range of $\Pi$ is the line of $cu+\kappa u'$. If $c^2\in\{0,1\}$, then $\Pi u=c^2u$. The part of $\operatorname{ran}P_-$ orthogonal to all $u'$ splits into eigenvectors of $\Pi$. So $F$ is an orthogonal sum of \emph{mixed} blocks with basis $u,-\jmath u,u',-\jmath u'$ and \emph{pure} blocks with basis $u,-\jmath u$. In such a basis $\mathcal J$ consists of blocks $\mathsf j=\bigl(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\bigr)$. The change of basis commutes with $\gamma_5$ and $\jmath$, so $\lambda$ and $X$ transform alike, $C$ keeps its form, and the normalization \eqref{eq:lattice-orient} is preserved. Both sides of \eqref{eq:block-fock} are products over the blocks.
+
+\emph{Mixed block.} Here $C=-\mathsf j\oplus\mathsf j$, and by \eqref{eq:block-DPi}
+\[
+D=\begin{pmatrix}c^2&c\kappa\\-c\kappa&c^2\end{pmatrix}\otimes1_2,\qquad(D^{-1}-1)\,C^{-1}=\frac\kappa c\begin{pmatrix}0&\mathsf j\\\mathsf j&0\end{pmatrix}.
+\]
+The Gaussian integral is $\Pf(CD)\,\ee^{\frac12\eta^T(CD)^{-1}\eta}$ with $\Pf(CD)=c^2$; the sign follows by continuity from $c=1$. Divided by $\ee^{\frac12\eta^TC^{-1}\eta}$ it is
+\[
+c^2\exp\bigl[\tfrac\kappa c(\eta_1\eta_4-\eta_2\eta_3)\bigr]=c^2+c\kappa(\eta_1\eta_4-\eta_2\eta_3)-\kappa^2\eta_1\eta_2\eta_3\eta_4 .
+\]
+On the other side $\Psi=(ce_1+\kappa e_3)\wedge(ce_2+\kappa e_4)=c^2e_{12}+c\kappa(e_{14}-e_{23})+\kappa^2e_{34}$, $\Omega_+=e_{12}$ and $X=(a_2^\dagger,-a_1^\dagger,a_3,a_4)$. One finds $X_1X_4e_{14}=X_2X_3e_{23}=e_{12}$ and $X_1X_2X_3X_4e_{34}=-e_{12}$, and all other matrix elements vanish. The polynomials agree.
+
+\emph{Pure blocks.} If $\gamma_5u=u$ and $u$ is occupied, or $\gamma_5u=-u$ and $u$ is empty, then $D=1$, the integral is $\ee^{\frac12\eta^TC^{-1}\eta}$ and $\Phi=1$. In the two other cases $D=0$. With the normalization \eqref{eq:lattice-orient} $\int\dd\lambda\,\ee^{\eta^T\lambda}=\pm\eta_1\eta_2$ for chirality $\pm$. For empty positive chirality the coefficient of $\Phi$ is $\ip{e_{12}}{a_2^\dagger(-a_1^\dagger)1}=1$, for occupied negative chirality it is $\ip1{a_1a_2e_{12}}=-1$. This proves \eqref{eq:block-fock}.
+
+\emph{Products of fields.} Both sides of \eqref{eq:block-words} vanish for odd $k$, since $P_+$ and $\Pi$ have even rank. Write $\eta^TY=\mathsf A+\mathsf B$ with $\mathsf A=-\eta^TC^{-1}X^\dagger$ and $\mathsf B=\eta^TX$. By \eqref{eq:block-bra} $[\mathsf A,\mathsf B]=\eta^TC^{-1}\eta$ commutes with everything, and $\langle\Omega_+|\ee^{\mathsf A}=\langle\Omega_+|$. Hence for every $v$
+\begin{equation}\label{eq:block-wick}
+\ip{\Omega_+}{\ee^{\eta^TY}v}=\ee^{-\frac12\eta^TC^{-1}\eta}\,\ip{\Omega_+}{\ee^{\eta^TX}v}.
+\end{equation}
+Reordering gives $(\eta_1Y_1)\cdots(\eta_kY_k)=\ii^k\eta_1\cdots\eta_kY_1\cdots Y_k$ for even $k$, and the same for $X$ and $\lambda$. Replace $\eta$ by $\ii\eta$ in \eqref{eq:block-wick}. For even $v$ the right side becomes $\ee^{\frac12\eta^TC^{-1}\eta}\Phi(v;\eta)$, and its coefficients are the matrix elements of $Y_{i_1}\cdots Y_{i_k}$. For $v=\Psi$ they are $\ii^k$ times the integrals in \eqref{eq:block-words}, by \eqref{eq:block-fock}.
+\end{proof}
+
+The formula holds without change if $D$ has zero modes. A state of positive chirality that is empty in $\Psi$ is a zero mode of $D$, and so is an occupied state of negative chirality. Then $\ip{\Omega_+}\Psi=0$, and the first nonzero coefficient of $\Phi$ contains the sources that fill or empty these states. Since $X_i$ changes the particle number by $\pm1$ for chirality $\pm$, a monomial of $\Phi(\Psi;\eta)$ can be different from zero only if
+\begin{equation}\label{eq:block-charge}
+\#\eta_+-\#\eta_-=\rank P_+-\rank\Pi=\nu ,
+\end{equation}
+which is a multiple of four for admissible gauge fields. The index counts the difference in the filling of the two seas (Figure~\ref{fig:block-gluino}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\begin{scope}[scale=0.86]
+\draw[black!30,fill=black!3] (-1.75,-1.55) rectangle (1.85,1.6);
+\foreach \x in {-1.5,-1.0,...,1.5} \foreach \y in {-1.5,-1.0,...,1.5}
+  \fill[black!35] (\x,\y) circle (0.9pt);
+\fill (0,0) circle (2.2pt) node[above left=1pt] {$Ly$};
+\fill[blue!65!black] (1.5,1.0) circle (2.1pt) node[above right=1pt] {$Ly{+}z$};
+\draw[blue!65!black,line width=1pt,->] (0,0)--(1.5,0)--(1.5,0.92);
+\draw[red!65!black,line width=1pt,->,densely dashed] (0,0)--(0,1.0)--(1.42,1.0);
+\node[blue!65!black,below] at (0.85,-0.06) {$\sigma_1:\mu\text{ then }\nu$};
+\node[red!65!black,above] at (0.58,1.03) {$\sigma_2:\nu\text{ then }\mu$};
+\node[align=center,font=\scriptsize] at (0.05,-2.05)
+  {$\operatorname{av}_\sigma\,\Ad W(\sigma_{Ly,Ly+z})\,f(Ly{+}z)$\\transports fine gluinos to $Ly$};
+\end{scope}
+\begin{scope}[xshift=4.85cm,yshift=-0.1cm,scale=0.88]
+\draw[black!55] (0,-1.25) rectangle (2.3,1.35);
+\fill[blue!10] (0.02,0.02) rectangle (2.28,1.33);
+\draw[black!45] (0,0)--(2.3,0);
+\node[above=2pt] at (1.15,1.35) {reference sea $\Omega_+$};
+\node[blue!60!black,font=\scriptsize] at (1.15,0.88) {$\operatorname{ran}P_+$ filled};
+\foreach \x in {0.45,1.15,1.85}{
+  \fill[blue!65!black] (\x-0.12,0.38) circle (1.7pt);
+  \fill[blue!65!black] (\x+0.12,0.38) circle (1.7pt);
+  \draw[blue!60!black] (\x-0.12,0.38)--(\x+0.12,0.38);
+}
+\node[black!60,font=\scriptsize] at (1.15,-0.62) {$\operatorname{ran}P_-$ empty};
+\draw[<->,thick] (2.55,0.1)--(3.55,0.1) node[midway,above,font=\scriptsize] {$\ip{\Omega_+}{\Psi}$};
+\node[below,font=\scriptsize] at (3.05,0.05) {$=\Pf(CD)$};
+\begin{scope}[xshift=3.85cm]
+\draw[black!55] (0,-1.25) rectangle (2.45,1.35);
+\fill[red!10] (0.02,-0.25) rectangle (2.43,1.33);
+\draw[red!60!black,densely dashed] (0,-0.25)--(2.45,-0.25);
+\node[above=2pt] at (1.22,1.35) {dynamical sea $\Psi(U)$};
+\node[red!65!black,font=\scriptsize] at (1.22,0.88) {$\operatorname{ran}\Pi(U)$ filled};
+\foreach \x in {0.42,0.96,1.5,2.04}{
+  \fill[red!65!black] (\x-0.1,0.25) circle (1.7pt);
+  \fill[red!65!black] (\x+0.1,0.25) circle (1.7pt);
+  \draw[red!60!black] (\x-0.1,0.25)--(\x+0.1,0.25);
+}
+\node[black!60,font=\scriptsize] at (1.22,-0.78) {pairs $(u,-\jmath u)$};
+\end{scope}
+\node[font=\scriptsize] at (3.2,-1.82)
+  {index $\rank P_+-\rank\Pi(U)=\nu\in4\Z$ (saturated by $X_i$ slots)};
+\end{scope}
+\end{tikzpicture}
+\caption{Gluino blocking and Fock-space representation. Left: in \eqref{eq:block-column} the fine gluino at $Ly+z$ is parallel-transported back to the coarse root $Ly$ along the $24$ axis-ordered paths $\sigma_{Ly,Ly+z}$ and averaged with weight $\mathsf w_m(z)$. Right: Proposition~\ref{prop:fock} writes the Berezin integral as the overlap $\ip{\Omega_+}{\Psi(U)}$ of two Kramers-paired Fermi seas $(u,-\jmath u)$, avoiding division by $\Pf(CD)$ at zero modes.}
+\label{fig:block-gluino}
+\end{figure}
+
+\subsection{The step on Fock space}\label{sec:block-map}
+
+Let $S:F\to G$ be real and act as the identity on spin. We use the same letters $\Omega_+$, $X$, $\Phi$ on both lattices and define a linear map $\cC_S:\bigwedge F\to\bigwedge G$ on all vectors by
+\begin{equation}\label{eq:block-CS}
+\Phi(\cC_Sv;\eta)=\Phi(v;S^T\eta).
+\end{equation}
+
+\begin{proposition}[The step as a map of states]\label{block:map}
+\begin{enumerate}[label=(\roman*)]
+\item $\ip{\Omega_+}{\cC_Sv}=\ip{\Omega_+}v$ for all $v$, and $\cC_{S'}\cC_S=\cC_{S'S}$.
+\item $X_i\,\cC_S=\cC_S\,(SX)_i$ and $\cC_S\,X^\dagger_k=(S^TX^\dagger)_k\,\cC_S$.
+\item On vectors whose polynomial has degree $k$, $\norm{\cC_Sv}\le\norm S^k\norm v$. For $S=S_W$ the factor is $L^{-k/2}$.
+\item If $\ee^{\frac12\eta^TC^{-1}\eta}\Phi(v;\eta)=\int\dd\lambda\,\ee^{\eta^T\lambda}\rho(\lambda)$, then with the kernel \eqref{eq:block-noise}
+\begin{equation}\label{eq:block-gauss}
+\ee^{\frac12\eta^TC^{-1}\eta}\,\Phi(\cC_{S_W}v;\eta)=\int\dd\chi\,\ee^{\eta^T\chi}\int\dd\lambda\,K_W(\chi,\lambda)\,\rho(\lambda).
+\end{equation}
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) Put $\eta=0$, and apply \eqref{eq:block-CS} twice. (iii) $\Phi$ is unitary onto the coefficients, and in degree $k$ the substitution is the $k$th exterior power of $S$.
+
+(ii) By \eqref{eq:block-CS} $\ip{\Omega_+}{X_{i_1}\cdots X_{i_k}\cC_Sv}=\ip{\Omega_+}{(SX)_{i_1}\cdots(SX)_{i_k}v}$. Use this with one more factor to see that $X_i\cC_Sv$ and $\cC_S(SX)_iv$ have the same coefficients. For the second rule move $X_k^\dagger$ to the left until it meets $\langle\Omega_+|$. This gives $\Phi(X_k^\dagger v;\eta)=\Phi(v;\eta)\,\eta_k$, and the substitution $\eta\to S^T\eta$ turns $\eta_k$ into $(S^T\eta)_k$.
+
+(iv) Completing the square, $\int\dd\chi\,\ee^{\eta^T\chi}K_W(\chi,\lambda)=\ee^{\eta^TS\lambda+\frac12\eta^T\mathsf NC^{-1}\eta}$. Integration against $\rho$ gives $\ee^{\frac12\eta^T\mathsf NC^{-1}\eta}\,\ee^{\frac12\eta^TSC^{-1}S^T\eta}\,\Phi(v;S^T\eta)$. Since $S$ commutes with $C$, the exponents add up to $\frac12\eta^T(\mathsf N+SS^T)C^{-1}\eta=\frac12\eta^TC^{-1}\eta$.
+\end{proof}
+
+Part (iii) contains the power counting of the gluino. Each source slot gains a factor $L^{-1/2}$ in one step. Compared with the sum over the $L^4$ sites of a cell, terms with many slots are suppressed. Those with few slots are treated separately in Sections~\ref{sec:step} and~\ref{sec:flow}.
+
+\paragraph{Filled states.} On vectors that are themselves filled seas the map is one determinant. Let $P$, $P'$ be projections on $F$, $G$ that commute with $\jmath$, with filled states $\Psi_P$, $\Psi_{P'}$, and let $\mathsf G=(1-P)\mathsf GP$ be a matrix, called a \emph{graph}. With $B=1+\mathsf G$ the vector $(\bigwedge B)\Psi_P$ is the filled state, not normalized, of the displaced subspace $B\operatorname{ran}P$. Let $F_\pm,G_\pm$ be the subspaces of chirality $\pm$, and define
+\begin{equation}\label{eq:block-A}
+\begin{gathered}
+A_Fu=(u_+,Su_-),\qquad A_Gz=(S^Tz_+,z_-)\qquad\text{with values in }F_+\oplus G_-,\\
+A:\operatorname{ran}P\oplus\ker P'\to F_+\oplus G_-,\qquad A(u,z)=A_FBu+A_Gz .
+\end{gathered}
+\end{equation}
+
+\begin{proposition}[Transfer determinant]\label{block:det}
+If $\rank P-\dim F_+=\rank P'-\dim G_+$, then, with determinants in paired bases,
+\begin{equation}\label{eq:block-lambda}
+\varLambda:=\ip{\Psi_{P'}}{\cC_S(\textstyle\bigwedge B)\Psi_P}=\det A ;
+\end{equation}
+otherwise $\varLambda=0$. If $\mathsf G$ commutes with $\jmath$, then $\varLambda\ge0$. If $A$ is invertible, write $A^{-1}=(\mathsf K,\mathsf T)$ with values in $\operatorname{ran}P$ and $\ker P'$. Then
+\begin{equation}\label{eq:block-graph}
+\cC_S(\textstyle\bigwedge B)\Psi_P=\varLambda\,\bigwedge(1+\mathsf G')\Psi_{P'},\qquad\mathsf G'=-\mathsf TA_GP',
+\end{equation}
+and under $B\mapsto(1+zE)B$ one has, at $z=0$ and with $\mathsf M=B\mathsf KA_F$,
+\begin{equation}\label{eq:block-variation}
+\partial_z\log\varLambda=\Tr(\mathsf ME),\qquad\partial_z\mathsf G'=\mathsf TA_F\,E\,B\mathsf KA_GP' .
+\end{equation}
+\end{proposition}
+\begin{proof}
+For $w$ in the exterior algebra of a space with a paired basis let $[w]$ be its coefficient on the wedge product of the whole basis. The statement rests on the identity
+\[
+[\cC_Sv\wedge w]=\bigl[(\textstyle\bigwedge A_F)v\wedge(\bigwedge A_G)w\bigr]\qquad(v\in\bigwedge F,\ w\in\bigwedge G).
+\]
+Its right side defines a map $v\mapsto\cC v$. One checks that $\cC$ preserves $\ip{\Omega_+}{\cdot}$ and satisfies $X_i\cC=\cC(SX)_i$, because $A_Gz=A_FS^Tz$ for $z\in G_+$ and dually for $G_-$. These rules fix all coefficients in \eqref{eq:block-Phi}, so $\cC=\cC_S$. Now take $w=\Psi_{1-P'}$. The left side is $\varLambda$ and the right side is the determinant of the images of the basis vectors, that is $\det A$. If $\mathsf G$ commutes with $\jmath$, the singular values of $A$ come in equal pairs and $\det A$ is a product of squares. Elimination of the first block of columns gives \eqref{eq:block-graph}, and differentiating $\det A$ and $A^{-1}$ gives \eqref{eq:block-variation}. The signs and the case of additional creation and annihilation operators are worked out in the \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_determinant_dec24.md}{proof of the transfer determinant}.
+\end{proof}
+
+Creation and annihilation operators in front of $(\bigwedge B)\Psi_P$ are transported by Wick's rule. A pair $a^\dagger(x),a(y)$ in this order contributes $y^\dagger\mathsf Mx$, the reversed order $y^\dagger(1-\mathsf M)x$. Operators without partner become operators on the coarse lattice, $a^\dagger(x)\to a^\dagger(\mathsf E_{\mathrm p}^\dagger x)$ and $a(y)\to a(\mathsf E_{\mathrm h}^\dagger y)$, with
+\begin{equation}\label{eq:block-ends}
+\mathsf E_{\mathrm h}=B\mathsf KA_GP',\qquad\mathsf E_{\mathrm p}^\dagger=\mathsf TA_F .
+\end{equation}
+The size of these \emph{open ends} decides how much a gluino operator contracts in one step.
+
+\subsection{Exact composition}\label{sec:block-theorem}
+
+We combine gauge field and gluino. The bare density with an observable $O(U,\lambda)$ is $\rho_N^O=\prod_pW_\beta(U_p)\,\ee^{\frac12\lambda^TCD\lambda}\,O(U,\lambda)$, and one step is
+\begin{equation}\label{eq:block-rho}
+\rho_s^O(U,\chi)=\int\dd V\sum_\tau p(\tau\mid V)\,k_\tau(V,U)\int\dd\lambda\,K_W(\chi,\lambda)\,\rho_{s+1}^O(V,\lambda),\qquad W=W(V,U,\tau).
+\end{equation}
+On Fock space the density is a function of the gauge field with values in $\bigwedge F$. We start with
+\begin{equation}\label{eq:block-bare}
+v_N^O(U)=\prod_pW_\beta(U_p)\,\widehat O(U)\,\Psi(U),
+\end{equation}
+where $\widehat O$ is obtained from $O$ by replacing each monomial $\lambda_{i_1}\cdots\lambda_{i_k}$ by $\ii^kY_{i_1}\cdots Y_{i_k}$. This is zero where the weight vanishes. One step is
+\begin{equation}\label{eq:block-step}
+v_s^O(U)=(\cB_sv_{s+1}^O)(U)=\int\dd V\sum_\tau p(\tau\mid V)\,k_\tau(V,U)\;\cC_{S_W}\,v_{s+1}^O(V).
+\end{equation}
+
+\begin{theorem}[Exact composition]\label{thm:block}\step{06}
+Let $O$ be bounded and even in $\lambda$, and $s=N,\dots,0$.
+\begin{enumerate}[label=(\roman*)]
+\item $\displaystyle\int\ip{\Omega_+}{v_s^O(U)}\,\dd U=\int\dd U\,\dd\chi\,\rho_s^O(U,\chi)=\cZ_{\per,N}\,\om_{\per,N}(O)$ at every level.
+\item For all sources $\eta$ and all $U$, also where $\ip{\Omega_+}{v_s^O(U)}=0$,
+\begin{equation}\label{eq:block-sources}
+\int\dd\chi\,\ee^{\eta^T\chi}\rho_s^O(U,\chi)=\ee^{\frac12\eta^TC^{-1}\eta}\,\Phi(v_s^O(U);\eta).
+\end{equation}
+\item Let $v_s=v_s^1$. For gauge transformations $v_s(U^g)=\bigwedge(\Ad g)\,v_s(U)$. The density $\rho_s^1$ is invariant under translations of level $s$ and under the signed permutations of the axes, with the action on spin of Proposition~\ref{prop:exact}.
+\item Every nonzero monomial of $\Phi(v_s(U);\eta)$ satisfies $\#\eta_+-\#\eta_-\in4\Z$, and $\ip{\Omega_+}{v_s(U)}$ is real.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+All integrands are bounded functions on compact groups with values in finite-dimensional spaces, since $\norm{\cC_{S_W}}\le1$. The order of integration can be exchanged.
+
+(ii) At level $N$ this is \eqref{eq:block-fock} and \eqref{eq:block-words}, with \eqref{eq:block-wick} for $v=\widehat O\Psi$. A step preserves it by Proposition~\ref{block:map}(iv), applied under the integral over $V$.
+
+(i) The first equality is (ii) at $\eta=0$. By Proposition~\ref{block:map}(i) $\ip{\Omega_+}{\cC_{S_W}v}=\ip{\Omega_+}v$ for every $W$, although $W$ depends on $V,U,\tau$. Hence
+\[
+\int\dd U\,\ip{\Omega_+}{(\cB_sv)(U)}=\int\dd V\,\ip{\Omega_+}{v(V)}\int\dd U\sum_\tau p(\tau\mid V)\,k_\tau(V,U)=\int\dd V\,\ip{\Omega_+}{v(V)}
+\]
+by \eqref{eq:block-unity}. At $s=N$ the value is the numerator of \eqref{eq:lattice-expectation}.
+
+(iii) At level $N$, $H(U^g)=\Ad g\,H(U)\Ad g^{-1}$. The real matrix $\Ad g$ maps paired bases to paired bases, so $\Psi(U^g)=\bigwedge(\Ad g)\Psi(U)$. For a real orthogonal matrix $T$ that commutes with spin matrices, $\Phi((\bigwedge T)v;\eta)=\Phi(v;T^T\eta)$. With Lemma~\ref{block:column} and \eqref{eq:block-CS} this gives $\cC_{S_{W^g}}\bigwedge(\Ad g)=\bigwedge(\Ad g_c)\,\cC_{S_W}$. Haar measure and $k$ are invariant, and every coarse $g_c$ is the restriction of a fine $g$. For the lattice symmetries use \eqref{eq:block-rho}. The bare density is invariant by Proposition~\ref{prop:exact}. The matrix $\Sigma=\ii(\gamma\cdot\mathsf n)\gamma_5$ commutes with $S_W$ and satisfies $\Sigma^TC\Sigma=C$. So $K_W$ is invariant, and $k$ is invariant by Proposition~\ref{prop:partitionunity}.
+
+(iv) At level $N$ the first statement is \eqref{eq:block-charge} with Theorem~\ref{thm:index}. $S_W^T$ does not mix chiralities, so \eqref{eq:block-CS} preserves both numbers. For the second let $\jmath_\wedge(u_1\wedge\dots\wedge u_k)=\jmath u_1\wedge\dots\wedge\jmath u_k$. Since $\jmath u\wedge\jmath(-\jmath u)=u\wedge(-\jmath u)$, the map $\jmath_\wedge$ fixes $\Omega_+$ and $\Psi$. One checks $\jmath_\wedge(f\cdot X)\jmath_\wedge^{-1}=(\jmath f)\cdot X$. As $S_W$ is real and commutes with $\mathcal J$, $\jmath_\wedge$ commutes with $\cC_{S_W}$. So $\jmath_\wedge v_s=v_s$, and $\ip{\Omega_+}{v_s}$ equals its complex conjugate.
+\end{proof}
+
+The theorem allows two uses of sources. An observable of the original lattice, for example a smeared field, is put into $v_N^O$ and is carried along. Its expectation value does not depend on the averaging, on $j$ or on the random choices, because they drop out of (i). An observable of the averaged fields at level $s$ can be evaluated there, or it can be moved back to level $s+1$ by Proposition~\ref{block:map}(ii): each operator $X$ becomes the average $S_WX$.
+
+For cells of side three and averages without noise, the exact composition of steps for the values of all observables is the Lean theorem \lean{Paper/Step06.lean}{Paper.step06}.
+
+One could try to divide in each step by the gluino integral at fixed gauge field, as one does for a probability distribution. The divisor vanishes on all gauge fields with $\nu\ne0$, and their contribution to products of four or more gluino fields would be lost. In \eqref{eq:block-step} nothing is divided out. The scalar $\varLambda$ of \eqref{eq:block-lambda} stays in the density. It is the contribution of the gluino to the running of the coupling.
+
+After $N-s$ steps the theory is given exactly by the function $v_s$ on a lattice with $n_s^4$ sites. The question for the next sections is what this function looks like. The answer will be
+\begin{equation}\label{eq:block-expected}
+v_s(U)\approx\ee^{\frac{\beta_s}2\sum_p\Tr U_p+\cdots}\;\textstyle\bigwedge(1+\mathsf G_s(U))\,\Psi_{P_s(U)},
+\end{equation}
+a Wilson weight with a new coupling times a filled state, with corrections that are small except near rare places where the gauge field is rough. Section~\ref{sec:gauss} constructs the projections $P_s$ and the graphs $\mathsf G_s$, and Section~\ref{sec:step} controls the corrections.

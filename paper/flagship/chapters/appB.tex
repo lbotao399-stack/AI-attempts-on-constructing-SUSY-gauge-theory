@@ -1,0 +1,58 @@
+\section{Where the proofs are}\label{app:proofs}
+
+The theorem of the introduction rests on the thirty statements in Table~\ref{tab:proofs-steps}. The last part of the table contains further theorems that are used on the way. The text contains the argument for each statement. Where it leaves out estimates, the third column leads to the complete written proofs in the repository~\cite{repo}. An \repo{proofs/README.md}{index} there lists the proofs for every statement of the article, also for those that are not in the table. Some of the older notes treat the fields of dimension at most $\frac92$ with a constant smoothing index. The \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_common_dec26.md}{comparison of the two histories} and the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md}{identification of their fields} connect them with the growing index used here.
+
+\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{62mm}>{\raggedright\arraybackslash}p{40mm}l@{}}
+\caption{The main statements, their complete proofs and their Lean theorems. A dash means that the proof in the text is complete.}\label{tab:proofs-steps}\\
+\toprule Statement & Content & Written proof & Lean\\ \midrule\endfirsthead
+\toprule Statement & Content & Written proof & Lean\\ \midrule\endhead
+\bottomrule\endfoot
+\multicolumn{4}{@{}l}{\emph{The lattice theory and its renormalization group}}\\
+\ref{step01} & Gauge group and matter field & -- & \lean{Paper/Step01.lean}{Paper.step01}\\
+\ref{step02} & Overlap operator: gap, chiral relation, exponential decay & -- & \lean{Paper/Step02.lean}{Paper.step02}\\
+\ref{step03} & Pfaffian and finite sources & -- & \lean{Paper/Step03.lean}{Paper.step03}\\
+\ref{step04} & Gauge invariance, axial identity, index in $4\Z$ & \repo{n1/research/overlap_adjoint_20261205/nonabelian_center_index.md}{index} & \lean{Paper/Step04.lean}{Paper.step04}\\
+\ref{step06} & Block transformation and its composition & -- & \lean{Paper/Step06.lean}{Paper.step06}\\
+\ref{step07} & Fluctuations: gap, decay, determinant & \repo{proofs/gauge/fluctuation.md}{gauge field}, \repo{proofs/matter/filled-states.md}{gluino} & \lean{Paper/Step07.lean}{Paper.step07}\\
+\ref{step08} & Contraction of the inherited terms & \repo{proofs/gauge/predictor.md}{minimizer}, \repo{proofs/gauge/expansion.md}{expansion}, \repo{proofs/matter/filled-states.md}{slots} & \lean{Paper/Step08.lean}{Paper.step08}\\
+\ref{step09} & Large fields & \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md}{filled state}, \repo{proofs/gauge/fluctuation.md}{energy bound} & \lean{Paper/Step09.lean}{Paper.step09}\\
+\ref{step10} & One complete step & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_step_dec26.md}{step} & \lean{Paper/Step10.lean}{Paper.step10}\\
+\ref{step11} & No gluino mass at any scale & -- & \lean{Paper/Step11.lean}{Paper.step11}\\
+\ref{step12} & Running of the coupling & \repo{proofs/gauge/loop.md}{gauge field}, \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_screening_dec24.md}{gluino} & \lean{Paper/Step12.lean}{Paper.step12}\\
+\ref{step13} & All scales at a prescribed coupling & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_stationary_dec26.md}{stationary data} & \lean{Paper/Step13.lean}{Paper.step13}\\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{The continuum limit}}\\
+\ref{step05} & Reflection positivity at finite cutoff, up to a small error & \repo{proofs/matter/limits.md}{two flows}, \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_reflection_dec26.md}{proof} & \\
+\ref{step14} & Limit of vanishing lattice spacing & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_limits_dec26.md}{proof}, \repo{proofs/matter/limits.md}{local fields} & \\
+\ref{step15} & Limit of infinite volume & \repo{proofs/matter/limits.md}{filled torus}, \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_limits_dec26.md}{proof} & \\
+\ref{step16} & Extension to coinciding points & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_products_dec26.md}{products} & \\
+\ref{step18} & Reflection positivity of the limit & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_reflection_dec26.md}{proof}, \repo{proofs/matter/limits.md}{heat evolution} & \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{Supersymmetry}}\\
+\ref{step24} & Supersymmetry identity on the lattice & -- & \lean{Paper/Step24.lean}{Paper.step24}\\
+\ref{step25} & The breaking disappears & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_breaking_dec26.md}{proof} & \\
+\ref{step26} & Conserved supercurrent & \repo{n1/research/overlap_adjoint_20261205/overlap_physical_charges_dec25.md}{normalization} & \\
+\ref{step23} & Stress tensor & \repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{existence}, \repo{n1/research/overlap_adjoint_20261205/overlap_joint_stress_freedom_dec27.md}{uniqueness} & \\
+\ref{step27} & Contact terms & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_field_equations_dec26.md}{field equations}, \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_products_dec26.md}{products} & \\
+\ref{step17} & Invariance under rotations & \repo{n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md}{cone}, \repo{n1/research/overlap_adjoint_20261205/overlap_rotations_dec26.md}{rotations} & \\
+\ref{step19} & Hilbert space and Poincar\'e group & \repo{n1/research/overlap_adjoint_20261205/overlap_rotations_dec26.md}{covariance} & \\
+\ref{step20} & Local field operators & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md}{operators}, \repo{n1/research/overlap_adjoint_20261205/overlap_locality_dec26.md}{locality} & \\
+\ref{step21} & Sectors with a unique vacuum & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_sectors_dec26.md}{proof} & \\
+\ref{step28} & Supercharges as operators & \repo{n1/research/overlap_adjoint_20261205/overlap_charge_limits_dec26.md}{limits}, \repo{n1/research/overlap_adjoint_20261205/overlap_norm_charges_dec26.md}{norm limits} & \\
+\ref{step29} & Action on the local fields & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md}{operators} & \\
+\ref{step30} & Supersymmetry algebra and vacuum & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_sectors_dec26.md}{proof} & \\
+\ref{step22} & Interaction & \repo{n1/research/overlap_adjoint_20261205/overlap_running_witness_dec25.md}{logarithm}, \repo{n1/research/overlap_adjoint_20261205/overlap_sector_wick_dec26.md}{sectors} & \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{Further theorems}}\\
+\ref{thm:stationary} & Stationary data of the gluino & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_stationary_dec26.md}{proof} & \\
+\ref{thm:lower} & Lower bound of the partition function & \repo{proofs/matter/limits.md}{proof}, \S3 & \\
+\ref{thm:products} & Products of local fields & \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_products_dec26.md}{proof} & \\
+\ref{thm:energyzero} & The vacuum energy is zero & \repo{proofs/matter/energy.md}{growing index}, \repo{n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md}{one torus} & \\
+\ref{thm:anomaly} & Anomalies of the two currents & \repo{n1/research/overlap_adjoint_20261205/overlap_trace_action_dec26.md}{trace identity}, \repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{multiplet} & \\
+\addlinespace
+\end{longtable}
+
+\subsubsection*{The theorems in Lean}
+Lean is a programming language in which proofs are written so that a small program, the kernel, can verify every step. All theorems in the last column use only the three standard axioms of Lean, and the files compile without gaps. The \repo{formal/README.md}{instructions} for repeating the check are in the repository. The repository also contains the \repo{formal/overlay/Paper/Target.lean}{formal statement of the main theorem}. Its proof in Lean is not complete: the statements without an entry in the last column are proved in writing only.
+
+The formal statements describe the same construction with some choices that are convenient for a proof assistant. In Statements \ref{step01} to \ref{step07}, \ref{step11} and \ref{step24} of the table the lattice theory is that of Section~\ref{sec:lattice}, with some differences: the cutoff $c$ is any smooth function with sufficiently small support, the gluino lives on every second site, so that its links are products of two gauge links, and it is averaged over cells of side three with a Gaussian noise at each site. In Statements \ref{step08}, \ref{step09}, \ref{step10}, \ref{step12} and \ref{step13} the integral over the gluino is written from the beginning as the scalar product with a filled state (Proposition~\ref{prop:fock}), the smoothing index is constant, and the weight of a plaquette vanishes outside a neighbourhood of the identity whose size is that of the small fields and decreases with the lattice spacing. The theorems of this second group are thus about a modified model. Its coupling constants run in the same way, with the coefficients $\frac{22}3$ and $-\frac43$. The files for this second group adapt parts of the published Lean code of~\cite{nov} to the group $\SU(2)$ and the adjoint representation. Lean verifies them from the axioms like all others.

@@ -1,0 +1,251 @@
+\section{The energy of the vacuum}\label{sec:energy}
+
+The conserved current $J_{\mu a}$ of Section~\ref{sec:current} acts on local fields through its flux. The Ward identities determine this action up to one number, the energy density $\evac$ of the vacuum. In a supersymmetric theory $\evac$ decides whether supersymmetry is spontaneously broken: the algebra gives $\hH\ge0$ with equality only for states that are annihilated by all charges, so a vacuum with $\evac>0$ breaks supersymmetry, and one with $\evac=0$ does not. In this section we prove $\evac\geq0$ from reflection positivity, and then $\evac=0$ by comparing two partition functions.
+
+\subsection{The flux of the current}\label{sec:energy-flux}
+
+A \emph{word} is a product $E=O_1\cdots O_n$ of renormalized local fields, smeared with functions of disjoint supports or taken at different points, each with its expectation value subtracted. We use the fluxes $\q_aE$ and $\qb_{\dot a}E$ of \eqref{eq:current-flux} through a shell around $E$. They do not change if the shell is moved without crossing another field. The shell around a product can be deformed into shells around the factors, so the flux is a graded derivation,
+\begin{equation}\label{eq:energy-leibniz}
+ \q_a(O_1\cdots O_n)=\sum_i(-1)^{|O_1|+\dots+|O_{i-1}|}\,O_1\cdots(\q_aO_i)\cdots O_n ,
+\end{equation}
+where $|O|$ is $0$ for bosonic and $1$ for fermionic fields. This is a graded commutator with the charge in Euclidean form.
+
+We fix the conjugate current by reflection. Let $\theta(x_0,\mathbf x)=(-x_0,\mathbf x)$, and let $\vartheta$ be the antilinear map of Theorem~\ref{thm:rp} that reflects a product of fields at $x_0=0$ and reverses its order. Then $\bar J$ is defined by
+\begin{equation}\label{eq:energy-conjugate}
+ \vartheta J_{0a}(f)=\bar J_{0\dot a}(\bar f\circ\theta),\qquad \vartheta J_{ka}(f)=-\bar J_{k\dot a}(\bar f\circ\theta)\quad(k=1,2,3).
+\end{equation}
+
+\begin{proposition}\label{prop:flux}
+For each dimension $w$ there are linear maps $\mathsf Q_a,\bar{\mathsf Q}_{\dot a}$ from the local fields of dimension at most $w$ to those of dimension at most $w+\frac12$, unique up to fields with vanishing correlations, such that for all fields $V$, test functions $g$ and words $W$ away from $\supp g$
+\begin{equation}\label{eq:energy-local}
+ \om\bigl(\q_aO(V;g)\,W\bigr)=\om\bigl(O(\mathsf Q_aV;g)\,W\bigr)+c_a(V;g)\,\om(W),\qquad c_a(V;g)=\om\bigl(\q_aO(V;g)\bigr),
+\end{equation}
+and similarly for $\qb_{\dot a}$. For a suitable normalization of $J$ they satisfy
+\begin{equation}\label{eq:energy-algebra}
+ \{\mathsf Q_a,\mathsf Q_b\}=0=\{\bar{\mathsf Q}_{\dot a},\bar{\mathsf Q}_{\dot b}\},\qquad \{\mathsf Q_a,\bar{\mathsf Q}_{\dot a}\}=-2\ii\sum_\nu\sigma^\nu_{a\dot a}\,\partial_\nu ,\qquad\sigma^\nu=(-\ii,\vec\sigma).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The maps exist by Proposition~\ref{current:prop-flux}. There the fluxes of local fields were denoted by $\q_a,\qb_{\dot a}$ too. Here we write $\mathsf Q_a,\bar{\mathsf Q}_{\dot a}$ for the maps, because the number $c_a$ will matter.
+
+For the algebra consider two nested shells around $V$ and exchange their order. The difference is the flux of one current around the other. The field $\qb_{\dot a}J_{\mu a}$ has dimension $4$ and is conserved in $\mu$. By Theorem~\ref{thm:stress} its flux acts as $\mathsf a\sum_\nu t^\nu_{a\dot a}\partial_\nu$ on all local fields. The basis of the dotted spinors is now fixed by \eqref{eq:energy-conjugate}. In this basis $\mathsf a\,t^\nu=-\ii c\,\sigma^\nu$ by covariance, and $c>0$ by comparison with the free fields at short distance (\repo{n1/research/overlap_adjoint_20261205/overlap_physical_charges_dec25.md}{proof}). We rescale $J$ such that $c=2$. For $\{\mathsf Q_a,\mathsf Q_b\}$ the only conserved fields of the right spin that annihilate the scalar bilinear of the other chirality are derivatives of scalar bilinears, which have no flux. The proofs for all dimensions are in the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md}{extension to all fields} and the \repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{construction of the algebra}.
+\end{proof}
+
+From now on $J$ has the normalization \eqref{eq:energy-algebra}. The stress tensor is normalized by its flux, $\Theta_{\mu\nu}(\partial_\mu f)E=\partial_\nu E$. In a Hamiltonian language $-\Theta_{00}$ is then the energy density and $\Theta_{kk}$ the pressure, both with the vacuum value subtracted. The proof shows that for fields with vanishing mean
+\begin{equation}\label{eq:energy-contact}
+ \qb_{\dot a}J_{\mu a}=-2\ii\sum_\nu\sigma^\nu_{a\dot a}\bigl(\Theta_{\mu\nu}-\evac\,\delta_{\mu\nu}\bigr)+(\cdots),\qquad
+ \om\bigl(\qb_{\dot a}J_{\mu a}(g)\bigr)=2\ii\,\evac\,\sigma^\mu_{a\dot a}\int g ,
+\end{equation}
+where $(\cdots)$ are total derivatives without flux. The mean is proportional to $\sigma^\mu$ by the lattice symmetries. This is the only new number, and it does not depend on the choice of $J$, because the normalization is fixed. For $\mu=0$ the right-hand side of the first equation is $2(-\Theta_{00}+\evac)$, so supersymmetry counts the energy density from $\evac$. All constants $c_a(V;g)$ for the fields of the \emph{current multiplet} are multiples of $\evac$. By this we mean the finite set $\mathfrak M$ of the scalar bilinears $\varphi,\bar\varphi$ of $\lambda$ of the two chiralities, the axial current $R_\mu$, the currents $J,\bar J$, the stress tensor, and the fluxes of these fields.
+
+\subsection{The energy density is not negative}\label{sec:energy-sign}
+
+If rotations were available, $\evac\ge0$ would follow from the spectral representation of the two-point function of $J$. We only know the symmetries of the lattice. We therefore use reflection positivity for one axis and estimate the flux that leaves through the sides. This needs some regularity.
+
+\begin{lemma}\label{lem:energy-smooth}
+Let $O_1,\dots,O_n\in\mathfrak M$ have dimensions $w_i$. At different points $\om(O_1(x_1)\cdots O_n(x_n))$ is a smooth function. For $r=\min(1,\min_{i\ne j}\abs{x_i-x_j})$ and every $\varepsilon>0$ its derivatives of order $\gamma$ are at most $C_{\gamma,\varepsilon}\,r^{-\sum w_i-\abs\gamma-\varepsilon}$, uniformly in the positions.
+\end{lemma}
+
+\begin{proof}
+The derivative $\partial_\nu O$ is the flux of $\Theta_{\mu\nu}$ through a sphere around $O$, whose radius can be a fixed fraction of $r$. So a derivative costs a factor $r^{-1}$ but no power of the size of the smearing. The difference of two smearings of sizes $a_p$ and $a_{p+1}$ is a derivative of high order times a high power of $a_p$, so the functions converge with all derivatives. The \repo{n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_sign_dec25.md}{complete proof} follows the smearings through the scales.
+\end{proof}
+
+Consider the function
+\begin{equation}\label{eq:energy-g}
+ g_\mu(x)=-\sum_{a}\om\bigl(\bar J_{\mu\dot a}(x)\,J_{0a}(0)\bigr)\big|_{\dot a=a} ,\qquad x\neq0 .
+\end{equation}
+It is conserved, $\partial_\mu g_\mu=0$, and odd under $x\to-x$. By \eqref{eq:energy-contact} and $\sum_a\sigma^0_{aa}=-2\ii$ we have $\int g_\mu\partial_\mu f=-4\evac$ if $f=1$ near $0$. So $g$ is the field of a point charge, with outward flux $4\evac$.
+
+\begin{proposition}\label{prop:sign}
+$\evac\ge0$. Moreover, let $\phi\in C_c^\infty(\R^3)$ be real with $\int\phi^2=1$, let $\chi(\mathbf z)=\int\phi(\mathbf y)\phi(\mathbf y+\mathbf z)\dd\mathbf y$ and $A_R(s)=\int\chi(\mathbf z/R)\,g_0(s,\mathbf z)\,\dd\mathbf z$. Then $0\le A_R(s)\le2\evac+C_\varepsilon R^{-\frac25+\varepsilon}$ for $s\ge1$, $R\ge1$ and every $\varepsilon>0$.
+\end{proposition}
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=0.78,>={Stealth},font=\small]
+\draw[->](-4.6,0)--(4.9,0)node[right]{$\mathbf z$};\draw[->](0,-2.1)--(0,2.6)node[above]{$x_0$};
+\fill[blue!7](-3.4,-1.5)rectangle(3.4,1.5);\draw[thick](-3.4,1.5)--(3.4,1.5)(-3.4,-1.5)--(3.4,-1.5);
+\draw[dashed](-3.4,-1.5)--(-3.4,1.5)(3.4,-1.5)--(3.4,1.5);
+\draw[->](-4.5,0)--(4.8,0);\draw[->](0,-2.1)--(0,2.5);
+\fill[white](-.55,-.55)rectangle(.55,.55);\draw(-.55,-.55)rectangle(.55,.55);\fill(0,0)circle(2pt);
+\foreach\x in{-2.4,-1.2,1.2,2.4}{\draw[->,thick,blue!60!black](\x,1.5)--(\x,2.1);\draw[->,thick,blue!60!black](\x,-1.5)--(\x,-2.1);}
+\draw[->,red!70!black,thick](3.4,.7)--(4.0,.7);\draw[->,red!70!black,thick](-3.4,.7)--(-4.0,.7);
+\node[right] at (3.45,1.5){$x_0=s$};\node[right] at (3.45,-1.5){$x_0=-s$};\node at (3.4,-.3)[right]{$R$};\node[right] at (.6,.45){$Z$};
+\node[blue!60!black] at (-3.2,2.0){$A_R(s)$};\node[red!70!black] at (4.75,.72){sides};
+\end{tikzpicture}
+\caption{The flux balance for $\chi_Rg$. The flux $4\evac$ of the point charge leaves through the two planes, where it is not negative by reflection positivity, and at the sides, where the cutoff $\chi_R$ decreases. The flux lost at the sides is not negative either, up to terms that vanish for $R\to\infty$.}\label{fig:energy-balance}
+\end{figure}
+
+\begin{proof}
+\emph{Positivity.} By \eqref{eq:energy-conjugate} the norm squared of the vector $J_{0a}(\frac s2,\phi)$, which is the current at the time $\frac s2$ smeared in space, is $\om(\bar J_{0\dot a}(-\frac s2,\phi)J_{0a}(\frac s2,\phi))$. Sum over $a$ and use that $g_0$ is odd. The result is $\int\phi(\mathbf y)\phi(\mathbf y')g_0(s,\mathbf y-\mathbf y')$. Hence $A_R(s)\ge0$ for $s>0$. If $s$ grows by $2t$, the vector $[E]$ of the smeared current is replaced by its translate $[T_tE]$ away from the plane. By the Cauchy--Schwarz inequality for the reflection positive form $\norm{[T_tE]}\le\norm{[E]}^{1-2^{-m}}\norm{[T_{2^mt}E]}^{2^{-m}}$ for every $m$. The last norm is bounded in $m$, so $\norm{[T_tE]}\le\norm{[E]}$, and $A_R$ does not increase.
+
+\emph{Balance.} Let $\chi_R(\mathbf z)=\chi(\mathbf z/R)$, with support in $\abs{\mathbf z}\le2R$. The field $\chi_Rg$ has the divergence $\sum_ig_i\partial_i\chi_R$ outside $0$. Integrate it over $\abs{x_0}<s$ without the set $Z=\{\abs{x_0}\le1,\abs{\mathbf z}\le1\}$ (Figure~\ref{fig:energy-balance}). Since $\chi$ is even and $\chi(0)=1$, $\chi_R=1+O(R^{-2})$ on $Z$. With $h(t)=\int\sum_ig_i(t,\mathbf z)\,\partial_i\chi_R(\mathbf z)\dd\mathbf z$, and $h^{\rm far}$ the part of this integral with $\abs{\mathbf z}>1$, both even in $t$,
+\begin{equation}\label{eq:energy-balance}
+ 2A_R(s)-4\evac=2\int_0^1h^{\rm far}(t)\,\dd t+2\int_1^sh(t)\,\dd t+O(R^{-2}) .
+\end{equation}
+
+\emph{The sides.} For $t>0$ conservation gives $A_R'(t)=-\int\chi_R\sum_i\partial_ig_i=h(t)$. So $h\le0$, and the second integral is not positive. For the first one we use two bounds. The part of $h$ with $\abs{\mathbf z}\le1$ is at most $CR^{-2}\int_{\abs{\mathbf z}\le1}\abs{\mathbf z}(t^2+\mathbf z^2)^{-(7+\varepsilon)/2}\dd\mathbf z\le CR^{-2}t^{-3-\varepsilon}$, since $\abs{\partial_i\chi_R}\le C\abs{\mathbf z}R^{-2}$ and $\abs g\le C\abs x^{-7-\varepsilon}$. As $h\le0$, we get $h^{\rm far}(t)\le CR^{-2}t^{-3-\varepsilon}$ for $0<t\le1$. And $h^{\rm far}$ is smooth and even, with second derivative at most $CR^3\cdot R^{-1}$ by Lemma~\ref{lem:energy-smooth}, so $\abs{h^{\rm far}(t)-h^{\rm far}(0)}\le CR^2t^2$. Use the second bound for $t\le t_1$ and the first one for $t\geq t_1$, where the first one at $t_1$ also bounds $h^{\rm far}(0)$. This gives
+\begin{equation*}
+ \int_0^1h^{\rm far}\,\dd t\le C\bigl(R^{-2}t_1^{-2-\varepsilon}+R^2t_1^3\bigr)=O(R^{-\frac25+\varepsilon})\qquad\text{for }t_1=R^{-4/5}.
+\end{equation*}
+So $0\le2A_R(s)\le4\evac+CR^{-\frac25+\varepsilon}$. For $R\to\infty$ we obtain $\evac\ge0$.
+\end{proof}
+
+If $\evac>0$, the current creates from the vacuum states of arbitrarily small energy with a norm proportional to the volume. This is the Goldstone fermion of broken supersymmetry, and positivity alone cannot exclude it.
+
+\subsection{Witten's comparison and the zero modes}\label{sec:energy-witten}
+
+Consider the theory on a torus of period $\per$, and let $\hH_\per$ be its Hamiltonian. A path integral with a fermion that is antiperiodic in time is the trace of $\ee^{-\per\hH_\per}$. With a periodic fermion it is the trace of $(-1)^F\ee^{-\per\hH_\per}$, where $(-1)^F$ is the fermion parity. If the boundary conditions in space respect supersymmetry, the charges pair bosonic and fermionic states of the same nonzero energy, and only states of zero energy contribute to the second trace. This is the index of Witten~\cite{witten}. It does not depend on $\per$. The first trace behaves like $\ee^{-\evac\per^4}$. Hence the quotient of the two partition functions behaves like $\ee^{+\evac\per^4}$. Since $\abs{\Tr(-1)^F\ee^{-\per\hH}}\le\Tr\ee^{-\per\hH}$, it is bounded by one, and $\evac\le0$.
+
+We call the ensemble used so far, with a gluino antiperiodic in all four directions, the ensemble~A. Now we need one with a periodic gluino. The simplest choice is unusable. At the classical vacuum $U=1$ the Dirac operator annihilates the constant gluino fields, which are $12$ zero modes for three colours and four spin components, and the Pfaffian vanishes. Worse, $U=1$ is not isolated. Constant links $U_{x,\mu}=h_\mu$ with commuting $h_\mu$ have vanishing curvature, and the components of $\lambda$ in the direction of the common axis of the $h_\mu$ are zero modes along this whole family. On a small torus these flat directions are not suppressed by the action, so there is no Gaussian integral to expand around, although the coupling is weak. Our recursion starts with small tori.
+
+Boundary conditions that remove both problems were found by 't~Hooft~\cite{thooft}. We compose the translation by one period in the directions $1$ and $2$ with constant gauge rotations
+\begin{equation}\label{eq:energy-seams}
+ \Omega_1=\ii\sigma_1,\qquad \Omega_2=\ii\sigma_2,\qquad \Omega_1\Omega_2=-\Omega_2\Omega_1 .
+\end{equation}
+Let $n$ be the number of sites per side and $\hat\mu$ the unit vector. On the covering lattice $\Z^4$ the \emph{ensemble P} has fields with
+\begin{equation}\label{eq:energy-P}
+ U_{x+n\hat\mu,\nu}=\Omega_\mu U_{x,\nu}\Omega_\mu^{-1},\qquad \lambda(x+n\hat\mu)=\Ad(\Omega_\mu)\lambda(x)\qquad(\mu=1,2),
+\end{equation}
+which are periodic in the directions $0$ and $3$. The two conditions are compatible, because conjugation by $\Omega_1\Omega_2$ and by $\Omega_2\Omega_1$ is the same, although the matrices differ by a sign. We call the hyperplanes where the rotations act \emph{colour seams}. The action, the measure and the bare coupling are those of~A.
+
+On the three colours $\Ad(\Omega_1)=\mathrm{diag}(1,-1,-1)$ and $\Ad(\Omega_2)=\mathrm{diag}(-1,1,-1)$. So at $U=1$ every colour is antiperiodic in at least one of the directions $1,2$ (Figure~\ref{fig:energy-seams}). All momenta of the gluino satisfy $\abs p\ge\pi/n$ and there is no zero mode. The same holds for the gauge field. A flat connection with these seams has holonomies $h_\mu$ with $h_1h_2=-h_2h_1$, and $h_0,h_3$ commute with both. Up to a gauge transformation the only solutions are $h_1=\Omega_1$, $h_2=\Omega_2$, $h_0,h_3=\pm1$. The flat connections are isolated, and small tori have a Gaussian approximation.
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=0.9,>={Stealth},font=\small]
+\begin{scope}
+\draw[thick](0,0)rectangle(2.6,2.6);\fill(0,0)circle(2pt)node[below left]{$x$};\fill(2.6,2.6)circle(2pt)node[above right]{$x+n\hat1+n\hat2$};
+\draw[->,very thick,blue!65!black](0,-.0)--(1.45,0)node[below]{$\Omega_1$};\draw[very thick,blue!65!black](1.4,0)--(2.6,0);
+\draw[->,very thick,blue!65!black](2.6,0)--(2.6,1.45)node[right]{$\Omega_2$};\draw[very thick,blue!65!black](2.6,1.4)--(2.6,2.6);
+\draw[->,very thick,red!65!black](0,0)--(0,1.45)node[left]{$\Omega_2$};\draw[very thick,red!65!black](0,1.4)--(0,2.6);
+\draw[->,very thick,red!65!black](0,2.6)--(1.45,2.6)node[above]{$\Omega_1$};\draw[very thick,red!65!black](1.4,2.6)--(2.6,2.6);
+\node[align=center] at (1.3,1.3){relative\\sign $-1$};
+\end{scope}
+\foreach\k/\sx/\sy in{1/0/.5,2/.5/0,3/.5/.5}{
+\begin{scope}[shift={(4.2+3.2*\k-1.6,1.3)},scale=.62]
+\draw[->,gray](-1.9,0)--(2.1,0)node[below,black]{$p_1$};\draw[->,gray](0,-1.9)--(0,2.1)node[left,black]{$p_2$};
+\foreach\i in{-2,-1,0,1}\foreach\j in{-2,-1,0,1}{\pgfmathsetmacro\X{\i+\sx}\pgfmathsetmacro\Y{\j+\sy}\fill[blue!65!black](\X,\Y)circle(2.6pt);}
+\draw[red!70!black,thick](0,0)circle(4pt);
+\node at (0,-2.75){colour $\k$};
+\end{scope}}
+\end{tikzpicture}
+\caption{Left: two ways to the opposite corner of the torus. On a field in the fundamental representation they differ by a sign, on the adjoint fields they agree. Right: the allowed momenta $(p_1,p_2)$, in units of $2\pi/n$, of the three colours at $U=1$. The point $p=0$ (circle) is never allowed.}\label{fig:energy-seams}
+\end{figure}
+
+The seams are real orthogonal matrices on $\lambda$. So the Pfaffian of~P is real, and it is nonnegative by the argument of Proposition~\ref{prop:pf}. The rotation by $\pi/2$, which forbids a gluino mass, needs an index that is a multiple of four. With seams the index of $D$ is $2(b_{12}b_{30}+b_{23}b_{10}+b_{31}b_{20})$ modulo $4$, where $b_{\mu\nu}\in\{0,1\}$ counts the sign between $\Omega_\mu$ and $\Omega_\nu$ (\repo{n1/research/overlap_adjoint_20261205/nonabelian_center_index.md}{proof of the index with seams}). In~P only $b_{12}=1$, so $\nu\in4\Z$. A second pair of anticommuting seams in the directions $3,0$ would give $\nu\equiv2$ and spoil the argument.
+
+\subsection{The renormalization group with seams}\label{sec:energy-seams}
+
+To compare the partition functions of A and~P we carry out the integration of Sections~\ref{sec:block}--\ref{sec:flow} for both, with the same couplings $\beta_s$, wave factors and extracted constants, namely those of~A. We do this for all schedules $\mathcal S^{(m)}$ of \eqref{eq:vacuum-family}, because we shall read one lattice in two ways. All constants are independent of $m$.
+
+At level $s$ the lattice has $n_s=\per/a_s$ sites per side and the terms of the interaction have range $b_s$. Let $\nu_s=n_s/b_s$. The interaction is a sum of terms, each a function of the fields on a connected set, its support. We say that a support \emph{winds} if it contains a closed path that goes around the torus.
+
+\begin{proposition}\label{prop:seams}
+Let $n_0\ge b_0^2$. For weak coupling, for all $\per$, all numbers $N$ of steps and all levels $s$ the following holds with $c_s=c\,(1+\log\log x_s)^{-1/10}$, where $c>0$ is a number.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The interaction terms of A and P on supports that do not wind differ in norm by at most $w_s\ee^{-c_s\nu_s}$, where $w_s$ is the size of the interaction in~A. The constants extracted at one site differ by at most $\ee^{-c_s\nu_s}$.
+\item The interaction of P on winding supports is at most $\frac1{1000}w_s$, and the whole interaction of P is at most $\frac1{300}w_s$.
+\item $\cZ_P\ge0$. With the constant $u_0$ extracted in~A, $\ee^{-u_0}\cZ_P$ is a holomorphic function of the coupling $\beta_0$ in a disk and at most $\ee^{C(1+\beta_0)n_0^4}$ there, as in~A.
+\end{enumerate}
+The coefficients of renormalized fields of A and P on supports that do not wind agree up to $(M_{0,s}\beta_s)^C\ee^{-c_s\nu_s}$.
+\end{proposition}
+
+\begin{proof}
+\emph{The principle.} Every operation in a step is a local rule on the covering lattice and commutes with gauge transformations. Constant conjugations are gauge transformations. So a rule maps fields with the conditions \eqref{eq:energy-P} to fields with the same conditions. On a support that does not wind the seams can be removed by a gauge transformation that is constant on each sheet of the cover, and the rule gives the same function in A and~P. This argument needs two things: the group generated by the conjugations, which is $\Z_2\times\Z_2$, must act on all variables, and a label must have one value on the torus. Because of the sign in \eqref{eq:energy-seams} this fails in three places.
+
+\emph{Site frames.} The treatment of large plaquettes uses auxiliary frames $g(x)\in\SU(2)$. In~P they would have to satisfy $g(x+n\hat\mu)=g(x)\Omega_\mu^{-1}$. The two ways to $x+n\hat1+n\hat2$ give opposite signs, so such frames do not exist. We make the rule independent of the signs of the frames. Choose a rooted tree on the links of the cell where the rule acts. Let $W_{xy}=g(x)U_{xy}g(y)^{-1}$ be the original links in the frames, and let $\zeta(x)=\pm1$ be the signs with $\zeta=1$ at the root for which $\zeta(x)W_{xy}\zeta(y)$ has nonnegative trace on the tree. Apply the old rule to $\zeta W\zeta$ and undo $\zeta$ afterwards. If the frames change by signs, $\zeta$ changes by the same signs up to one common sign, which does not act on links. So the frames live in $\SU(2)/\{\pm1\}$, on which $\Z_2\times\Z_2$ acts. The rule is undefined only if a trace vanishes, which has probability zero. It has the accuracy, range and symmetries of the old one, and we use it in both ensembles.
+
+\emph{Loops of one period.} The expansion of the determinant contains the curvature label of a closed loop around the torus. For a loop in direction $1$ with transport $T$ the covariant loop is $\Omega_1^{-1}T$. Move it by one period in direction $2$. Then $T$ becomes $\Omega_2T\Omega_2^{-1}$ and
+\begin{equation}\label{eq:energy-loop}
+ \Omega_1^{-1}\,\Omega_2T\Omega_2^{-1}=-\,\Omega_2\bigl(\Omega_1^{-1}T\bigr)\Omega_2^{-1} .
+\end{equation}
+An odd function of this label has no value on the torus. We leave these terms in the remainder of the expansion of~P instead of extracting them. The expansion is an identity for every choice of the extracted terms, and the omitted ones sum to at most $C\ee^{-cn_s}$ at each site.
+
+\emph{Winding supports.} A gauge-invariant function of the links on a winding support, such as the trace of a loop around the torus, has no counterpart in the other ensemble, again by \eqref{eq:energy-loop}. We never compare such terms. We only bound them in~P. All cancellations that the estimates of a step need take place in a cube whose radius is a fixed multiple of $b_s$ and less than $n_s/2$ and are therefore the same as in~A. The remaining estimates are sums of absolute values over paths, and signs on the colours do not change them. A winding term is produced in three ways. It is generated with at least three small factors, and then $o(w_s)$. Or its input covers many cells, and the step multiplies it by at most $C/L$. Or its input does not wind, and a kernel of length at least $cb_s$ closes the loop at the cost $\ee^{-cb_s}$. This gives (b) for $L$ large.
+
+\emph{Differences.} Let $\delta_s$ be the difference of A and P on supports that do not wind. An output that does not wind has only inputs that do not wind. Its difference comes from the difference of the inputs, multiplied by at most $CL^4$ for the $L^4$ sites in a block, $L=L_{s+1}$, and from sums over all paths between fixed points, in which the paths around the torus carry different signs. Hence
+\begin{equation}\label{eq:energy-recursion}
+ \norm{\delta_s}\le CL_{s+1}^4\norm{\delta_{s+1}}+w_s\ee^{-2c_s\nu_s},\qquad\delta_N=0 .
+\end{equation}
+The factors multiply to at most $M_{s,t}^5$ between the levels $t$ and $s$, while $c_t\nu_t\ge M_{s,t}^{9/10}c_s\nu_s$, and $c_0\nu_0\ge c_0b_0$ is large. So the exponential wins, and the sum is at most $w_s\ee^{-c_s\nu_s}$, which is (a). The bounds for A use only the sizes in (a) and (b), and this gives (c). For fields the same recursion holds with additional powers of $M_{0,s}$. The \repo{n1/research/overlap_adjoint_20261205/overlap_color_seams_dec30.md}{complete proof for one step} goes through all operations, and the \repo{proofs/matter/energy.md}{sum over the levels}, \S2, is done for growing index.
+\end{proof}
+
+\subsection{The quotient of the partition functions}\label{sec:energy-ratio}
+
+Let $\beta_0=x+\delta$ be the coupling at the length $a_0$, with $\delta$ in the interval $I=[0,\delta_1]$ that corresponds to $t\in[0,\frac18]$ in Proposition~\ref{prop:target}. So $\delta_1$ is large if $x$ is large. For each period $\per$ let $r_\per(\delta)=\lim_{N\to\infty}\cZ_P/\cZ_A$ along a subsequence of the cutoffs of Proposition~\ref{prop:target}. The numerator and the denominator, both multiplied by $\ee^{-u_0}$, converge to analytic functions of $\delta$, and the denominator has only finitely many zeros in $I$. We need the same quantities for the schedules $\mathcal S^{(m)}$ of \eqref{eq:vacuum-family}, with $m$ more steps at the coarse end, along the cutoffs $N+m$. They are denoted by $r^{(m)}_\per$, $\evac^{(m)}_\per$ and so on, and all bounds are uniform in $m$. We omit the index $m$ where a statement holds for each $m$.
+
+\begin{lemma}\label{lem:energy-ratio}
+$0\le r_\per(\delta)\le1$. For the finitely many small periods with which the recursion below starts, $r_\per$ is bounded below by a positive constant that does not depend on $m$.
+\end{lemma}
+
+\begin{proof}
+The inequality is $\abs{\Tr(TK)}\le\Tr K$ for a positive operator $K$ and a unitary $T$. We change the boundary conditions of A into those of P in one direction after the other. Take the direction as time and cut the torus by two planes. The comparison integral used for Theorem~\ref{thm:rp}, which is exactly reflection positive, is then $\sum_\nu\norm{K_\nu}^2$. Here $\nu$ runs over the fermions that cross one plane, and $K_\nu$ is the integral over one half as a function of the links in the planes. A periodic gluino and a seam at this plane replace the sum by $\sum_{\nu\nu'}(-1)^{\abs\nu}\ip{K_\nu}{T_{\nu\nu'}K_{\nu'}}$ with a unitary matrix $T$. By the Cauchy--Schwarz inequality it does not increase. After four changes the inequality holds for the comparison integral. For the original integral it follows in the limit $N\to\infty$. At a level $s\sim2\log_LN$ the two integrals differ by at most $2^{-N/2}$, and the remaining $O(\log N)$ steps multiply this by at most $(\log N)^{C\log N}$. For small $\per$ the Gaussian approximation at $U=1$ applies to~P, since all momenta satisfy $\abs p\ge\pi/n$. It gives a lower bound as in Theorem~\ref{thm:lower}. See the \repo{n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md}{proof of the energy theorem}, Lemmas 2 and 3.
+\end{proof}
+
+Let $\evac_\per$ be the number defined by \eqref{eq:energy-contact} in the ensemble A of period $\per$, after $N\to\infty$.
+
+\begin{proposition}\label{prop:trace}
+Where the denominator of $r_\per$ does not vanish,
+\begin{equation}\label{eq:energy-ode}
+ \frac{\dd r_\per}{\dd\delta}=-4\varkappa_\per\,\per^4\,\evac_\per\,r_\per ,\qquad \varkappa_\per=\frac{\pi^2}3\lim_{N\to\infty}\frac{\dd\beta_N}{\dd\delta}\in\Bigl[\tfrac{398}{399},\tfrac{400}{399}\Bigr]\frac{\pi^2}3 .
+\end{equation}
+\end{proposition}
+
+This is what one expects from $\cZ_A=\ee^{-\evac\per^4}$ and $\cZ_P=\text{const}$. By the running of the coupling a change of $\beta_0$ by $\delta$ at a fixed number of sites rescales all lengths by $\ee^{-\pi^2\delta/3}$, so $\per^4$ has the logarithmic derivative $-4\pi^2/3$.
+
+\begin{proof}
+Let $\om_A$ be the expectation in A. For an expression $F$ in the fields put $\mathfrak D(F)=\lim(\cZ_P\om_P(F)-\cZ_P\om_A(F))/\cZ_A$. This functional vanishes on numbers.
+
+\emph{The flux in the two ensembles.} Let $\sum_x\chi_x=1$ be a partition of unity on the torus with small supports, and let $f_x=1$ near $\supp\chi_x$, also with small support. Consider
+\begin{equation*}
+ \mathcal J=\sum_x\sum_\nu\bar J_{\nu\dot a}(\partial_\nu f_x)\,J_{\mu a}(\chi_x) .
+\end{equation*}
+In~A each term is the flux of $\bar J$ around $J$, and $\om_A(\mathcal J)=2\ii\evac_\per\sigma^\mu_{a\dot a}\per^4$ by \eqref{eq:energy-contact}. In~P the current $\bar J$ is a colour singlet and therefore periodic. So $1-f_x$ is a test function on the torus which vanishes near $\supp\chi_x$. We can close the shell on the other side of the torus, where there is no other field. By conservation $\bar J_\nu(\partial_\nu f_x)=-\bar J_\nu(\partial_\nu(1-f_x))$ gives zero. In~A this is not possible, because $\bar J$ changes sign around the torus. Therefore $\mathfrak D(\mathcal J)=-2\ii\,r_\per\evac_\per\,\sigma^\mu_{a\dot a}\,\per^4$.
+
+\emph{The stress tensor.} Now let the supports shrink. By \eqref{eq:energy-contact} $\mathcal J$ becomes $-2\ii\sum_\nu\sigma^\nu_{a\dot a}\Theta_{\mu\nu}(1)$ plus integrals of total derivatives, equations of motion and a number. The derivatives vanish on the torus. The equations of motion have mean zero in both ensembles, by integration by parts. The numbers that are split off in A and P come from sums over the sites of the constants of Proposition~\ref{prop:seams}. They differ by at most $C\sum_sn_s^4(M_{0,s}\beta_s)^C\ee^{-c_s\nu_s}k_s$, where $k_s$ is the size of the term at level $s$. For each $s$ it tends to zero when the supports shrink, and the sum is dominated by a convergent one. So this number cancels in $\mathfrak D$. The four matrices $\sigma^\nu$ are independent, hence
+\begin{equation}\label{eq:energy-D}
+ \mathfrak D\bigl(\Theta_{\mu\nu}(1)\bigr)=r_\per\,\evac_\per\,\per^4\,\delta_{\mu\nu} .
+\end{equation}
+
+\emph{The trace.} The bare coupling $\beta_N$ multiplies $\sum_p\frac12\Tr U_p$ in the exponent of the weight. Let $\mathsf P=\sum_p(1-\frac12\Tr U_p)$. Then $\dd r_\per/\dd\delta$ is the limit of $-(\dd\beta_N/\dd\delta)\,(\cZ_P/\cZ_A)(\om_P(\mathsf P)-\om_A(\mathsf P))$. By Theorem~\ref{thm:anomaly} the trace $\sum_\mu\Theta_{\mu\mu}$ is the limit of $\frac3{\pi^2}$ times the density of $\mathsf P$, up to a constant and equations of motion. This holds as an identity between local expressions, hence with the same constant in A and~P up to the error above. So $\dd r_\per/\dd\delta=-\varkappa_\per\sum_\mu\mathfrak D(\Theta_{\mu\mu}(1))$, and \eqref{eq:energy-D} gives \eqref{eq:energy-ode}. The bounds on $\varkappa_\per$ are those of the derivative of the trajectory (Theorem~\ref{thm:trajectory}). The \repo{n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md}{complete proof} contains the convergence of all terms.
+\end{proof}
+
+\subsection{The vacuum energy vanishes}\label{sec:energy-zero}
+
+Put $u_\per=-\per^{-4}\log r_\per$. Lemma~\ref{lem:energy-ratio} says $u_\per\ge0$, and \eqref{eq:energy-ode} says
+\begin{equation}\label{eq:energy-u}
+ \frac{\dd u_\per}{\dd\delta}=4\varkappa_\per\,\evac_\per .
+\end{equation}
+We show that $u_\per$ tends to zero for large $\per$. Then $\int\evac_\per\dd\delta$ tends to zero too, and Proposition~\ref{prop:sign} excludes cancellations.
+
+The reason is that one lattice can be read in two ways. Let $L=L(J_0)$. A lattice with the schedule $\mathcal S^{(m)}$, $N$ steps, period $\per$ and coupling $x+\delta$ at $a_0$ is also a lattice with the schedule $\mathcal S^{(m+K)}$, $N+K$ steps, the smaller period $\per/\rho$ with $\rho=L^K$, and a smaller coupling $x+f(\delta)$ at $a_0$. By \eqref{eq:intro-running} the shift $\delta-f(\delta)$ is $\frac3{\pi^2}\log\rho+O(1)$, where the $O(1)$ is bounded independently of $K$. We choose $K$ such that it lies between $1$ and a constant $C_1<\delta_1$. Read at the level $K$, the coupling of the second history is an increasing function of the one at its lowest level, with slope close to one. So $f(\delta)\in I$ exists for all $\delta\in[C_1,\delta_1]$, and $f$ has a limit for $N\to\infty$ (\repo{proofs/matter/energy.md}{proof}, \S1). As $\cZ_A$ and $\cZ_P$ depend only on the lattice and the bare coupling, $r^{(m)}_\per(\delta)=r^{(m+K)}_{\per/\rho}(f(\delta))$, and dividing the logarithm by $\per^4$ gives
+\begin{equation}\label{eq:energy-volume}
+ u^{(m)}_\per(\delta)=\rho^{-4}u^{(m+K)}_{\per/\rho}\bigl(f(\delta)\bigr)\le\rho^{-4}\Bigl(u^{(m+K)}_{\per/\rho}(\delta)+C\int_I\evac^{(m+K)-}_{\per/\rho}\,\dd\delta\Bigr)\qquad(C_1\le\delta\le\delta_1),
+\end{equation}
+where $\evac^-=\max(0,-\evac)$ and we have used \eqref{eq:energy-u} between $f(\delta)$ and $\delta$.
+
+\begin{theorem}\label{thm:energyzero}
+There are an interval of couplings $g(a_0)$ and a sequence of cutoffs such that for almost every coupling in the interval the periods $\per_j\to\infty$ can be chosen with the following property. The functional $\om$ obtained for $N\to\infty$ and then $\per_j\to\infty$ has $\evac=0$. In particular
+\begin{equation}\label{eq:energy-zero}
+ \om\bigl(\qb_{\dot a}J_{\mu a}(g)\bigr)=0,\qquad \om(\q_aO)=\om(\qb_{\dot a}O)=0\quad\text{for }O\in\mathfrak M .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+\emph{Boxes with a small partition function.} The energy $\evac_\per$ is a quotient of expectation values, and these are large where $\cZ_A$ is small. Let $V_0=(\per/a_0)^4$ and let $H_\per(\delta)=C-V_0^{-1}\log(\ee^{-u_0}\cZ_A)\ge0$, where $C$ is the constant of the upper bound. By \eqref{eq:vacuum-moment} there is $\eta_0>0$ with $\int_I\ee^{\eta_0H_\per}\dd\delta\le C$ for all $\per$ and $m$. By the bound $\ee^{u_0+CV_0}$ for the numerator, the expectation of a product of fields in all cells is at most $C_\eta^{(\per/\eta a_0)^4}\ee^{V_0H_\per}$. The expectation of finitely many fields in one cell of side $\eta a_0$ is bounded by the power $(\eta a_0/\per)^4$ of that of the filled torus (Proposition~\ref{prop:chess}). So it is at most $C_\eta\exp(\eta^4(H_\per+C))$. The number $\evac_\per$ is computed from such expectations, and the denominator is the normalization of $J$. To bound it below, one goes to a level $q$ at which the correlations of $J$ are close to those of free fields, with $M_{0,q}\le C_\eta\ee^{\eta H_\per}$ (\repo{proofs/matter/energy.md}{proof}, \S3). Between this level and the level $0$ the normalization changes by at most a power of $M_{0,q}$. Hence for each $\eta>0$
+\begin{equation}\label{eq:energy-moment}
+ \abs{\evac_\per}\le C_\eta\,\ee^{\eta H_\per},\qquad\text{and}\qquad\sup_{\per,m}\int_I\abs{\evac_\per}^p\dd\delta<\infty\quad\text{for all }p<\infty .
+\end{equation}
+
+\emph{The quotient does not vanish.} At a zero of the analytic function $r_\per$ its logarithmic derivative has a simple pole. By \eqref{eq:energy-ode} and \eqref{eq:energy-moment} it is integrable. So $r_\per$ has no zero in $I$ unless it vanishes identically. This is excluded by Lemma~\ref{lem:energy-ratio} for small $\per$ and by $r^{(m)}_\per(\delta)=r^{(m+K)}_{\per/\rho}(f(\delta))$ for the others.
+
+\emph{The negative part.} Fix $m$. Let $\per_j\to\infty$ and let $\delta_j\in I$ have $H_{\per_j}(\delta_j)\le H$. By the estimates of Theorem~\ref{thm:volume} a subsequence of the functionals converges to a functional on $\R^4$ to which Proposition~\ref{prop:sign} applies, and $\evac_{\per_j}(\delta_j)$ converges to its energy density. So $\evac^-_\per\to0$ uniformly on $\{H_\per\le H\}$. The complement has measure at most $C\ee^{-\eta_0H}$. With \eqref{eq:energy-moment} for $p=2$ we get $\int_I\evac^{(m)-}_\per\dd\delta\to0$ for each $m$, and the integral is bounded uniformly in $\per$ and $m$.
+
+\emph{Conclusion.} On $I'=[C_1,\delta_1]$ the function $u_\per$ is bounded for the finitely many small periods. Iterate \eqref{eq:energy-volume} from $\per=\rho^n\per'$ with $m=0$ down to a small period $\per'$:
+\[
+ \sup_{I'}u^{(0)}_{\per}\le\rho^{-4n}\sup_{I'}u^{(nK)}_{\per'}+C\sum_{l=1}^n\rho^{-4l}\int_I\evac^{(lK)-}_{\rho^{n-l}\per'}\,\dd\delta .
+\]
+For $n\to\infty$ each integral tends to zero at fixed $l$, and all are bounded by one constant. So the sum tends to zero by dominated convergence, and $\sup_{I'}u^{(0)}_\per\to0$. From now on $m=0$. Integrating \eqref{eq:energy-u} over $I'$ we find $\int_{I'}4\varkappa_\per\evac_\per\dd\delta\to0$, and with the result on the negative part $\int_{I'}\abs{\evac_\per}\dd\delta\to0$. A subsequence of $\evac_\per$ tends to zero for almost every $\delta\in I'$. By Fatou's lemma $\liminf H_\per<\infty$ along it, again for almost every $\delta$. For such $\delta$ choose periods with bounded $H_\per$. The limit $\om$ exists along a further subsequence, and $\evac=\lim\evac_{\per_j}(\delta)=0$. All later choices in Section~\ref{sec:limits} only \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md}{pass to subsequences}. The constants $c_a$ and $\bar c_{\dot a}$ of the fields of $\mathfrak M$ are multiples of $\evac$, and the last statement follows.
+\end{proof}
+
+From now on $\om$ is a functional as in Theorem~\ref{thm:energyzero}.

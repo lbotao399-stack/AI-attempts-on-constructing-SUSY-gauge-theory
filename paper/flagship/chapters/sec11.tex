@@ -1,0 +1,287 @@
+\section{Supercurrent, stress tensor and their anomalies}\label{sec:current}
+
+The breaking of supersymmetry has been absorbed in a change of the current. We now study the current that results. It is a mixture of the classical supercurrent and of its partner $\mathsf T_\mu$. In the bare theory the coefficient of the partner tends to zero, yet its effect in the continuum theory is finite. We will see that it is the anomaly. The supercurrent then gives the stress tensor: the flux of one current through a surface around the other is the density of energy and momentum. The scale anomaly of the stress tensor and the anomaly of the supercurrent turn out to be one number, and this number is not zero.
+
+Only translations and the signed permutations of the axes are used in this section. The full rotation group will be obtained later from the stress tensor.
+
+\subsection{The conserved current}\label{current:sec-current}
+
+Theorem~\ref{thm:breaking} gives for each cutoff the four-component Majorana combination $Z_N(u^1_N\mathsf S_{\mu\alpha}+u^2_N\mathsf T_{\mu\alpha})$, normalized to have a coefficient vector of length one at the reference scale. By compactness it converges on the sequences of cutoffs and periods of Theorems~\ref{thm:cutofflimit} and~\ref{thm:volume}. In the Weinberg--Srednicki basis $J_{\mu\alpha}=\ii(J_{\mu a},\bar J_\mu{}^{\dot a})_\alpha$ (Appendix~\ref{app:notation}), we denote its left-chiral ($\gamma_5=+1$) component by $J_{\mu a}$ ($a\in\{+,-\}$, a lower undotted Weyl index) and the reflected right-chiral ($\gamma_5=-1$) component, with lowered dotted Weyl index $\dot a\in\{\dot+,\dot-\}$ and opposite $\Z_4$ charge, by $\bar J_{\mu\dot a}=\varepsilon_{\dot a\dot b}\bar J_\mu{}^{\dot b}$. As before $J_{\mu a}(f)$ is the field smeared with a test function $f\in C_c^\infty(\R^4)$, and $\partial_\nu O$ is the field with $(\partial_\nu O)(g)=-O(\partial_\nu g)$.
+
+The charge of a conserved current is a flux through a closed surface. Let $O$ be a product of fields with supports in a compact set, and let $f$ be one near this set. Since $\partial_\mu f$ lives in a shell around the set, we can write the smeared flux without any product at coinciding points:
+\begin{equation}\label{eq:current-flux}
+  \q_aO=\sum_\mu J_{\mu a}(\partial_\mu f)\,O,\qquad \qb_{\dot a}O=\sum_\mu\bar J_{\mu\dot a}(\partial_\mu f)\,O .
+\end{equation}
+Conservation at separated points says that $\q_aO$ does not depend on $f$ beside distant fields, because the difference $f-f'$ of two choices vanishes near $O$. A flux acts on products by the graded Leibniz rule: take for $f$ a sum of functions with disjoint supports, one for each factor. These fluxes are the Euclidean form of the commutator with a charge (Figure~\ref{current:fig-shells}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.8,font=\small]
+ \begin{scope}
+  \fill[blue!12] (0,0) circle (1.15); \fill[white] (0,0) circle (0.8);
+  \fill (0,0) circle (1.6pt) node[below] {$O$}; \node[blue!60!black] at (0,1.42) {$J_{\mu a}\partial_\mu f$};
+  \node at (0,-1.75) {$\q_aO$};
+ \end{scope}
+ \begin{scope}[xshift=4.3cm]
+  \fill[red!12] (0,0) circle (1.6); \fill[white] (0,0) circle (1.35);
+  \fill[blue!12] (0,0) circle (1.1); \fill[white] (0,0) circle (0.85);
+  \fill (0,0) circle (1.6pt) node[below] {$O$}; \node at (0,-1.95) {$\qb_{\dot a}\q_aO$};
+ \end{scope}
+ \node at (6.6,0) {$+$};
+ \begin{scope}[xshift=8.6cm]
+  \fill[blue!12] (0,0) circle (1.1); \fill[white] (0,0) circle (0.85);
+  \fill[red!12] (0,0) circle (0.6); \fill[white] (0,0) circle (0.38);
+  \fill (0,0) circle (1.6pt); \node at (0.13,-0.18) {\scriptsize$O$}; \node at (0,-1.95) {$\q_a\qb_{\dot a}O$};
+ \end{scope}
+ \node at (10.4,0) {$=$};
+ \begin{scope}[xshift=12.5cm]
+  \fill[blue!12] (0,0) circle (1.1); \fill[white] (0,0) circle (0.85);
+  \fill (0,0) circle (1.6pt) node[below] {$O$};
+  \fill[red!25] (0.98,0) circle (0.42); \fill[white] (0.98,0) circle (0.26); \fill[blue!60!black] (0.98,0) circle (1.6pt);
+  \node at (0,-1.95) {flux of $\qb_{\dot a}J_{\mu a}$};
+ \end{scope}
+\end{tikzpicture}
+\caption{Left: the flux of the supercurrent through a shell around a field $O$. Right: for odd currents the sum of the two orders of the fluxes is the difference of a large and a small surface of $\bar J$ (red) around that of $J$ (blue). It can be contracted to the points of the blue surface. So the anticommutator of two charges is the charge of a new current, the flux of $\bar J$ around $J$.}
+\label{current:fig-shells}
+\end{figure}
+
+A flux is defined through a surface of finite size. To be useful it has to be a local field.
+
+\begin{proposition}[The flux around a field]\label{current:prop-flux}
+Let $\cQ_{\bar w}$ be the space of local fields of dimension at most $\bar w$ modulo null fields (Section~\ref{ward:sec-quantum}). There are unique linear maps $\q_a,\qb_{\dot a}:\cQ_{\bar w}\to\cQ_{\bar w+1/2}$ such that beside all distant fields the flux \eqref{eq:current-flux} around $O(g)$, with $f=1$ near $\supp g$, is the field $(\q_aO)(g)$ plus a number.
+\end{proposition}
+\begin{proof}
+Divide $g$ into pieces $\chi_xg$ of size $a_q$ and take for each piece a shell of radius of order $a_q$. This is allowed because the flux does not depend on the shell. Seen from a larger scale each term is a product of two fields at almost the same point. By Theorem~\ref{thm:products} the sum over the pieces is a local field of dimension at most $\bar w+\frac12$, whose coefficients do not depend on $g$ and on the distant fields, plus a remainder with the scaling of the next dimension. The remainder is at most a positive power of $a_q$. Now $q$ is arbitrary and the flux does not depend on it. Since $\cQ_{\bar w+1/2}$ has finite dimension and is separated by finitely many correlation functions, the local fields converge for $q\to\infty$, and the limit is the flux exactly. If pieces of lower dimension occur they are treated first, by induction. The estimates are in the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md}{proof that fluxes are local fields}, Theorem~1.
+\end{proof}
+
+We use the matrices $t^\nu_{a\dot a}=(\gamma_\nu C^{-1})_{a\dot a}$ to turn vectors into bispinors, $V_{b\dot b}=\sum_\mu t^\mu_{b\dot b}V_\mu$, and denote the two diagonal blocks of $C^{-1}$ by $\varepsilon_{ab}$ and $\varepsilon_{\dot a\dot b}$. Then $\sum_\mu t^\mu_{a\dot a}t^\mu_{b\dot b}=-2\varepsilon_{ab}\varepsilon_{\dot a\dot b}$.
+
+\begin{theorem}[Supercurrent]\label{thm:current}\step{26}
+(a) Let $W$ be a product of gauge-invariant local fields of any dimension, with coincidences among them, at positive distance from $\supp f$. Then
+\begin{equation}\label{eq:current-conserved}
+  \sum_\mu\om\big(J_{\mu a}(\partial_\mu f)\,W\big)=0,\qquad \sum_\mu\om\big(\bar J_{\mu\dot a}(\partial_\mu f)\,W\big)=0 .
+\end{equation}
+(b) $J\ne0$. Every conserved current in the space spanned by the renormalized $\mathsf S_\mu$ and $\mathsf T_\mu$ is a multiple of $J_\mu$.
+
+(c) The scalar gluino bilinears have a basis $\varphi,\bar\varphi$ with $\qb_{\dot a}\varphi=0$ and $\q_a\bar\varphi=0$. There is a number $\mathsf a>0$ such that beside all distant fields
+\begin{equation}\label{eq:current-a}
+   \{\q_a,\qb_{\dot a}\}\,B=\mathsf a\sum_\nu t^\nu_{a\dot a}\,\partial_\nu B\quad(B=\varphi,\bar\varphi),\qquad
+   \{\q_a,\q_b\}=\{\qb_{\dot a},\qb_{\dot b}\}=0 .
+\end{equation}
+The second relation holds around every product of local fields.
+\end{theorem}
+\begin{proof}
+(a) Take $O=W$ in \eqref{eq:ward-mod} and multiply by $Z_N$. The variation of $W$ is exponentially small by Proposition~\ref{prop:eom}, because it equals the expectation of $\mathcal E_1-q_N\mathcal E_2$ beside $W$. The breaking is at most a constant times $a_N^{1/20}$ by Theorem~\ref{thm:breaking}. Let $N\to\infty$ and then $\per\to\infty$. The second equation is the reflection of the first.
+
+(b) At short distance the theory is free (Proposition~\ref{ward:prop-free}). The coefficient vectors at different scales are related by invertible matrices, and in the free theory no nonzero combination of $\mathsf S$ and $\mathsf T$ vanishes. So $J\neq0$. Suppose that all combinations were conserved. Then the free current $\mathsf T_\mu$ would be conserved. But for the free fields $\sum_\mu\partial_\mu\mathsf T_\mu=\sum F_{\mu\nu}\cdot\gamma_\nu\partial_\mu\lambda$. For plane waves with null momenta $k$ of $F=k\wedge\epsilon$ and $l$ of $\lambda=s\,\ee^{\ii l\cdot x}$ this is a multiple of $(k\cdot l)\,\epsilon\cdot\gamma\,s-(\epsilon\cdot l)\,k\cdot\gamma\,s$, which is not zero in general. The free $\mathsf S_\mu$ is conserved by Proposition~\ref{prop:class}(b).
+
+(c) The flux $\qb_{\dot a}B$ of a scalar bilinear has dimension $\frac72$, one dotted Weyl index $\dot a$ and charge $-1$ modulo four. There is one such field, a contraction of $F\cdot\lambda_-$. So one combination of the two bilinears is annihilated by $\qb$, and we call it $\varphi$. In the same way one is annihilated by $\q$, and it is $\bar\varphi$. By charge conservation and the signed permutations the anticommutator on $B$ can only be $\sum_\nu t^\nu\partial_\nu$ of a scalar bilinear, and one finds $\mathsf a\,\partial_\nu B$ with the same number for both. At short distance $J$ becomes a multiple $\zeta\,\mathsf S_\mu$ of the free supercurrent, and $\bar J$ becomes $\bar\zeta$ times its reflection. The free fluxes are odd derivations with $\q\lambda\sim\gamma(F)$ and $\q F\sim\nabla\lambda$, whose anticommutator is $c_0\sum t^\nu\partial_\nu$ with $c_0>0$. So $\mathsf a$ is a positive multiple of $|\zeta|^2$. By Figure~\ref{current:fig-shells} $\{\q_a,\q_b\}$ is the flux of the conserved current $\q_bJ_{\mu a}$. Spin, charge and conservation leave a derivative without flux plus a current that is at short distance a bilinear of two spinors $\lambda_-$ with a nonzero flux on $\lambda_-$. Since $\q_a\bar\varphi=0$, it is absent. The free computation and the comparison are in the \repo{n1/research/overlap_adjoint_20261205/overlap_physical_charges_dec25.md}{normalization of the supercurrent}, Lemma~1 and Theorem~1, the extension to all distant fields is in the \repo{n1/research/overlap_adjoint_20261205/overlap_physical_current_normalization_dec26.md}{proof for the limit theory}, and the second relation in the \repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{construction of the current multiplet}, Lemma~2 and Theorem~1.
+\end{proof}
+
+Part (b) can be sharpened. Among all $96$ vectors with one of the fields $F_{\rho\sigma}\cdot\lambda_\alpha$ in each component, without assuming any symmetry, the conserved ones are exactly the four components of $J_\mu$ and $\bar J_\mu$ (\repo{n1/research/overlap_adjoint_20261205/overlap_physical_current_line_dec26.md}{proof}). The usual freedom to add $\partial_\nu\Sigma_{[\mu\nu]}$ to a current is absent, because $\Sigma$ would be an odd gauge-invariant field of dimension $\frac52$. The phase of $J$ is a convention, and $\mathsf a$ could be set to one.
+
+\subsection{The stress tensor}\label{current:sec-stress}
+
+Which current has the flux $\mathsf a\,t^\nu\partial_\nu$? By Figure~\ref{current:fig-shells} it is the flux of $\bar J$ around $J$. This gives the stress tensor of the continuum theory without a separate renormalization of the lattice tensor of Proposition~\ref{prop:displacement}. Let $R_\mu$ be the axial bilinear, a multiple of $\lambda^TC\gamma_\mu\gamma_5\lambda$ with its mean subtracted. Two tensors can be formed from it that are conserved without any equation of motion,
+\begin{equation}\label{eq:current-improve}
+  \cC^1_{\mu\nu}=\partial_\nu R_\mu-\delta_{\mu\nu}\sum_\rho\partial_\rho R_\rho,\qquad \cC^3_{\mu\nu}=\sum_{\rho,\sigma}\varepsilon_{\mu\nu\rho\sigma}\partial_\rho R_\sigma ,\qquad\varepsilon_{0123}=1.
+\end{equation}
+Both have the form $\partial_\rho B_{[\mu\rho]\nu}$, so their flux through every closed surface is zero.
+
+\begin{theorem}[Stress tensor]\label{thm:stress}\step{23}
+There is a unique field $\Theta_{\mu\nu}$ of dimension four with mean zero that is symmetric, transforms as a tensor under the signed permutations with determinant one, is conserved, $\sum_\mu\om(\Theta_{\mu\nu}(\partial_\mu h)W)=0$ for $\supp h$ away from $W$, and generates translations: for each local field $O$ of any dimension and $f=1$ near $\supp g$
+\begin{equation}\label{eq:current-translate}
+   \sum_\mu\om\big(\Theta_{\mu\nu}(\partial_\mu f)\,O(g)\,W\big)=-\om\big(O(\partial_\nu g)\,W\big).
+\end{equation}
+It has the following properties.
+
+(a) There is a number $\evac$ such that beside distant fields
+\begin{equation}\label{eq:current-contact}
+ \qb_{\dot a}J_{\mu a}=\mathsf a\sum_\nu t^\nu_{a\dot a}\big(\Theta-\evac\,\delta+\tfrac12\cC^1+\tfrac14\cC^3\big)_{\mu\nu},\qquad
+ \q_a\bar J_{\mu\dot a}=\mathsf a\sum_\nu t^\nu_{a\dot a}\big(\Theta-\evac\,\delta-\tfrac12\cC^1+\tfrac14\cC^3\big)_{\mu\nu}.
+\end{equation}
+(b) The covariant conserved tensors of dimension four that satisfy \eqref{eq:current-translate} are $\Theta+y_1\cC^1+y_3\cC^3$ with numbers $y_1,y_3$, up to a multiple of $\delta_{\mu\nu}$.
+
+(c) For $\rho\neq\sigma$ the flux $\sum_\mu[\Theta_{\mu\sigma}(x_\rho\partial_\mu f)-\Theta_{\mu\rho}(x_\sigma\partial_\mu f)]O$ is $(x_\rho\partial_\sigma-x_\sigma\partial_\rho)O+\Sigma_{\rho\sigma}O$, up to a number, with linear maps $\Sigma_{\rho\sigma}$ of $\cQ_{\bar w}$.
+
+(d) At short distance $\Theta$ tends to the sum of the stress tensors of the free gauge field and the free gluino.
+\end{theorem}
+\begin{proof}
+\emph{Existence.} Write $\qb_{\dot a}J_{\mu a}=\mathsf a\sum_\nu t^\nu_{a\dot a}T_{\mu\nu}$, which is possible since the four matrices $t^\nu$ are a basis. $T_{\mu\nu}$ is a local field of dimension four by Proposition~\ref{current:prop-flux} and conserved in $\mu$, because $J$ is. Its flux is $\mathsf a^{-1}$ times the anticommutator of the two charges. The antisymmetric part of $T_{\mu\nu}$ is a covariant map from two-forms to $\cQ_4$. An average of characters over the $192$ signed permutations shows that the space of such maps has dimension
+\[
+ \tfrac1{192}(540+240+24-420)=2 .
+\]
+The four numbers come from $\pm1$, from the $24$ rotations by $\pi/2$ in a coordinate plane and their negatives, from the $12$ elements with $g^2=-1$, and from the $42$ elements $g\ne\pm1$ with $g^2=1$. For all others the trace on two-forms is zero.
+The antisymmetric parts of $\cC^1$ and $\cC^3$ are $-\frac12\mathcal F$ and $*\mathcal F$ with $\mathcal F_{\mu\nu}=\partial_\mu R_\nu-\partial_\nu R_\mu$. On the self-dual and anti-self-dual parts of $\mathcal F$, both nonzero, these are $(-\frac12,1)$ and $(-\frac12,-1)$. So they span the space, and a unique combination can be subtracted from $T$ to make it symmetric. Its mean is a multiple of $\delta_{\mu\nu}$, which defines $\evac$. The rest is $\Theta$.
+
+\emph{Uniqueness and (d).} The difference of two such tensors is symmetric after subtraction of $\cC^1,\cC^3$, conserved and without flux. If it were not zero, normalize it at the scale $a_q$ and let $q\to\infty$. By Proposition~\ref{ward:prop-free} we get a nonzero symmetric, conserved and covariant tensor of the free theory. There are exactly two of these. For the gauge field the covariant products are $t_1=\sum_\rho F_{\mu\rho}\cdot F_{\mu\rho}$ and $t_2=\sum_{\rho<\sigma;\,\rho,\sigma\ne\mu}F_{\rho\sigma}\cdot F_{\rho\sigma}$ for $\mu=\nu$, $t_3=\sum_\rho F_{\mu\rho}\cdot F_{\nu\rho}$ for $\mu\ne\nu$, and $t_4=\delta_{\mu\nu}F\cdot *F$. With the free equations the divergence of $\sum c_it_i$ is
+$(2c_1-c_3)v_1+(2c_2+c_3)v_2+c_4\partial_\nu(F\cdot*F)$ with three independent fields. So $c_4=0$ and $(c_1,c_2,c_3)$ is a multiple of $(\frac12,-\frac12,1)$, the Maxwell tensor. The same count for the gluino gives the Majorana tensor. The limit is therefore $x$ times the first plus $y$ times the second. Its flux on $F_{\mu\nu}\cdot F_{\mu\nu}$ is $x$ times the derivative, and on $\lambda^TC\lambda$ it is $y$ times the derivative. Both must vanish, so $x=y=0$, a contradiction. For $\Theta$ itself the same argument gives $x=y=1$. This also shows (b).
+
+\emph{Constants in (a).} The flux \eqref{eq:current-translate} holds on the bilinears by \eqref{eq:current-a}. The two orders give the same $\Theta$ by uniqueness, and the same $\evac$, because both numbers are read from one distribution $\om(\bar J_\mu(x)J_\nu(y))$ by conservation in $\mu$ or in $\nu$. Write $T=\Theta-\evac\,\delta+y_1\cC^1+y_3\cC^3$ for the first order and $\widetilde T=\Theta-\evac\,\delta+\tilde y_1\cC^1+\tilde y_3\cC^3$ for the second. The flux $\q_aR_\mu$ is a multiple of $J_{\mu a}$, up to a field with the spin of one spinor. Here we decompose a field with a vector and a spinor index into $\psi_{\mu a}=\psi^\circ_{\mu a}+\sum_{\dot b}t^\mu_{a\dot b}\chi_{\dot b}$, where $\psi^\circ$ has vanishing $\gamma$-trace, and the second part has the spin of the spinor $\chi$. We normalize $R_\mu$ such that the multiple is one. Then $\qb_{\dot a}R_\mu=c'\bar J_{\mu\dot a}$ up to such a field. Apply the other flux to each and add. Up to scalars this gives $\partial_\nu R_\mu=T_{\mu\nu}+c'\,\widetilde T_{\mu\nu}$. At short distance $\Theta$ is independent of derivatives of $R$, so $c'=-1$, and the antisymmetric parts give $y_1-\tilde y_1=1$ and $y_3=\tilde y_3$. Next, the part of $\qb_{\dot a}J_\mu$ with the spin of one spinor in $J$ is a scalar, because $\{\qb_{\dot a},\qb_{\dot b}\}=0$. So one of the two dual parts of $\mathcal F$ is absent in $T$, and the opposite one in $\widetilde T$. This means $-\frac12y_1+y_3=0$ and $-\frac12\tilde y_1-\tilde y_3=0$. The solution is $y_1=-\tilde y_1=\frac12$, $y_3=\tilde y_3=\frac14$.
+
+\emph{All fields.} Let $E$ be a product of fields of dimension at most $\frac92$, for which \eqref{eq:current-translate} follows from the case of the bilinears and the currents. By translation invariance of $\om$ the right side can be written as $\om(E\,\partial_\nu W)$, without a derivative on $E$. The products of low fields in a small neighbourhood are dense: they approximate each local field in all correlations with distant fields. So the identity extends to all $O$. Part (c) follows with the argument of Proposition~\ref{current:prop-flux}, since after the orbital terms are removed the shells of size $a_q$ carry a weight $x_\rho\partial_\mu f$ of order one. Complete proofs are in the \repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{construction of the current multiplet}, Theorem~2, the \repo{n1/research/overlap_adjoint_20261205/overlap_joint_stress_freedom_dec27.md}{uniqueness proof}, and the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_symmetry_dec26.md}{extension to all fields}, Theorem~1.
+\end{proof}
+
+By \eqref{eq:current-translate} the integral of $\Theta_{00}$ over a time slice acts as $-\hH$, so $-\Theta_{00}$ is the energy density with the vacuum value subtracted. In \eqref{eq:current-contact} the combination $-\Theta_{00}+\evac$ appears, and $\evac$ is the energy density of the vacuum. In most quantum field theories it can be shifted at will. Here the supercurrent fixes the origin, and Section~\ref{sec:energy} shows that $\evac=0$.
+
+\subsection{Short distances and the logarithm}\label{current:sec-short}
+
+To find the anomaly we need a quantity that feels the running of the coupling. The simplest one is the gluino bilinear. The fields $\varphi$ and $\bar\varphi$ of Theorem~\ref{thm:current}(c) are the renormalized products $\frac14\lambda^TC(1\pm\gamma_5)\lambda$ of two upper and of two lower spinors. For a smooth function $\Phi(x,y)$ whose support is compact and does not meet $x=y$ put $\Phi_\rho(x,y)=\Phi(x/\rho,y/\rho)$, and write $\om(O\,O';\Phi)$ for the two-point function smeared with $\Phi$.
+
+\begin{proposition}[Short-distance behaviour]\label{prop:asymptotic}
+There are numbers $\mathfrak b,\mathfrak a>0$ such that for $\rho\to0$, with $z=x-y$,
+\begin{align}
+ \rho^{-2}\big(\log\tfrac1\rho\big)^2\,\om(\varphi\,\bar\varphi;\Phi_\rho)&\to\mathfrak b\int\!\!\int\Phi(x,y)\,\frac1{|z|^6}\,\dd x\,\dd y,\label{eq:current-log}\\
+ \rho^{-2}\,\om(R_\mu R_\nu;\Phi_\rho)&\to\mathfrak a\int\!\!\int\Phi(x,y)\,\frac{2z_\mu z_\nu-\delta_{\mu\nu}z^2}{|z|^8}\,\dd x\,\dd y .\label{eq:current-axial}
+\end{align}
+The left side of \eqref{eq:current-log} with $\varphi\varphi$ or $\bar\varphi\bar\varphi$ in place of $\varphi\bar\varphi$ tends to zero.
+\end{proposition}
+\begin{proof}
+Let $\rho$ be of order $a_q$. By Proposition~\ref{ward:prop-free} the two-point function of the fields normalized at the scale $a_q$ is the free one, up to $\varepsilon_q$. It remains to change the normalization from the fixed scale to $a_q$. In one step a gluino bilinear is multiplied by $L^{-3}$ and a factor $\lambda_s$, which differs from one by the order of the coupling. For the scalar bilinears the insertion is the derivative of the one-step integral in a gluino mass. The one-loop coefficient that determines the running of $\beta$ also determines this derivative, with the result
+\begin{equation}\label{eq:current-factor}
+   \prod_{s\le j<t}\lambda_j=\frac{\beta_t}{\beta_s}\,(1+o(1)),\qquad \beta_q=\frac3{\pi^2}\log\frac1{a_q}\,(1+o(1)).
+\end{equation}
+So $\varphi$ is $\beta_q^{-1}$ times the field normalized at $a_q$, and the square gives $(\log\frac1\rho)^{-2}$. For the axial bilinear the product of the factors converges, which gives \eqref{eq:current-axial}. The factors are computed in the \repo{n1/research/overlap_adjoint_20261205/overlap_running_witness_dec25.md}{proof of the logarithm}, Theorems~1 and~2. It uses a fixed block ratio, and its result is carried to the functional of this article by the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md}{comparison of the two sets of fields}, Theorem~2.
+\end{proof}
+
+This agrees with perturbation theory. With the normalization of $\Scl$ the product $\lambda\lambda$ does not run at one loop, and each of the two propagators carries the running coupling $g^2(\rho)\sim1/\log\frac1\rho$. A scale-invariant theory has no inverse powers of a logarithm. The absence of a logarithm in \eqref{eq:current-axial} has a reason that we will see now: $R_\mu$ is in one multiplet with conserved currents.
+
+\subsection{One anomaly for two currents}\label{current:sec-anomaly}
+
+Classically the supercurrent satisfies $\sum_\mu\gamma_\mu\mathsf S_\mu=0$ and the stress tensor is traceless. These two properties express superconformal invariance. We determine how they fail. The fluxes of the scalar bilinears are the fields
+\begin{equation}\label{eq:current-chiral}
+  \Lambda_a=\q_a\varphi,\qquad \bar\Lambda_{\dot a}=\qb_{\dot a}\bar\varphi,\qquad \q_a\Lambda_b=\tfrac12\varepsilon_{ab}\mathsf F,\quad \qb_{\dot a}\bar\Lambda_{\dot b}=\tfrac12\varepsilon_{\dot a\dot b}\bar{\mathsf F}.
+\end{equation}
+The last two equations define $\mathsf F$ and $\bar{\mathsf F}$, since $\q_a\q_b\varphi$ is antisymmetric in $a,b$. We subtract the mean values of $\mathsf F$ and $\bar{\mathsf F}$. Classically $\varphi=\lambda\lambda$, $\Lambda$ is the contraction of the self-dual part of $F$ with $\lambda_+$, and $\mathsf F$ is a multiple of the square of this part, up to equations of motion. Figure~\ref{current:fig-multiplet} shows all fields that are connected by fluxes.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,>=stealth,every node/.style={inner sep=2.5pt}]
+ \foreach \y/\d in {0/{$3$},-1.25/{$\frac72$},-2.5/{$4$}} \node[gray] at (-6.3,\y) {\d};
+ \node[gray] at (-6.3,0.6) {dimension};
+ \node (p) at (-4,0) {$\varphi$}; \node (L) at (-4,-1.25) {$\Lambda_a$}; \node (F) at (-4,-2.5) {$\mathsf F$};
+ \node (R) at (0,0) {$R_\mu$}; \node (Jb) at (-1.4,-1.25) {$\bar J_{\mu\dot a}$}; \node (J) at (1.4,-1.25) {$J_{\mu a}$}; \node (T) at (0,-2.5) {$\Theta_{\mu\nu}$};
+ \node (pb) at (4,0) {$\bar\varphi$}; \node (Lb) at (4,-1.25) {$\bar\Lambda_{\dot a}$}; \node (Fb) at (4,-2.5) {$\bar{\mathsf F}$};
+ \begin{scope}[blue!70!black,->]
+  \draw (p)--(L); \draw (L)--(F); \draw (R)--(J); \draw (Jb)--(T);
+ \end{scope}
+ \begin{scope}[red!75!black,->]
+  \draw (pb)--(Lb); \draw (Lb)--(Fb); \draw (R)--(Jb); \draw (J)--(T);
+ \end{scope}
+ \draw[dashed] (Jb)--node[above]{$\bar r$}(L); \draw[dashed] (J)--node[above]{$r$}(Lb);
+ \draw[dashed] (T)--node[above]{$\bar r$}(F); \draw[dashed] (T)--node[above]{$r$}(Fb);
+\end{tikzpicture}
+\caption{The multiplet of the supercurrent. Blue arrows are fluxes $\q_a$ of $J$, red arrows fluxes $\qb_{\dot a}$ of $\bar J$. Dashed lines are the anomaly: the $\gamma$-traces of $\bar J$ and $J$ are $\Lambda$ and $\bar\Lambda$, and the trace of $\Theta$ is a combination of $\mathsf F$ and $\bar{\mathsf F}$, all with the same two conjugate numbers $\bar r$ and $r$. In a superconformal theory the dashed lines would be absent.}
+\label{current:fig-multiplet}
+\end{figure}
+
+\begin{theorem}[Anomaly]\label{thm:anomaly}
+(a) There are numbers $r,\bar r$ such that the parts of the currents with the spin of one spinor are
+\begin{equation}\label{eq:current-r}
+  J_{[b|\dot b|a]}=r\,\varepsilon_{ab}\,\bar\Lambda_{\dot b},\qquad \bar J_{b[\dot b\,\dot a]}=\bar r\,\varepsilon_{\dot a\dot b}\,\Lambda_b .
+\end{equation}
+Moreover, if $R_\mu$ is normalized such that $\q R$ contains $J$ with the coefficient one,
+\begin{equation}\label{eq:current-R}
+  \q_aR_{b\dot b}=J_{b\dot b\,a}-\tfrac{4r}3\,\varepsilon_{ab}\bar\Lambda_{\dot b},\qquad
+  \qb_{\dot a}R_{b\dot b}=-\bar J_{b\dot b\,\dot a}+\tfrac{4\bar r}3\,\varepsilon_{\dot a\dot b}\Lambda_b,
+\end{equation}
+\begin{equation}\label{eq:current-trace}
+  \sum_\mu\Theta_{\mu\mu}=-\frac1{2\mathsf a}\big(\bar r\,\mathsf F+r\,\bar{\mathsf F}\big),\qquad
+  \sum_\mu\partial_\mu R_\mu=-\frac1{3\mathsf a}\big(\bar r\,\mathsf F-r\,\bar{\mathsf F}\big).
+\end{equation}
+(b) $r\ne0$ and $\bar r\neq0$. So $\sum_\mu\gamma_\mu J_\mu$, $\sum_\mu\Theta_{\mu\mu}$ and $\sum_\mu\partial_\mu R_\mu$ are not zero.
+
+(c) On the torus of fixed period $\per$ let $\mathsf P_N(g)=\sum_pg_p\,(1-\frac12\Tr U_p)$ be the bare action density, $g_p$ the mean of $g$ over the corners of $p$. For all but a discrete set of values of the coupling at the reference scale, along a sequence of cutoffs, for all products $W$ of renormalized fields of dimension at most $\frac92$ away from $\supp g$,
+\begin{equation}\label{eq:current-action}
+  \om_\per\Big(\sum_\mu\Theta_{\mu\mu}(g)\,W\Big)=\frac3{\pi^2}\,\lim_{N\to\infty}\Big[\om_{\per,N}\big(\mathsf P_N(g)W\big)-\om_{\per,N}\big(\mathsf P_N(g)\big)\,\om_{\per,N}(W)\Big]
+\end{equation}
+if $\Theta$ is normalized by \eqref{eq:current-translate} and has mean zero.
+\end{theorem}
+\begin{proof}
+(a) A vector times an upper spinor is $(1,\frac12)\oplus(0,\frac12)$. The second part of $J$ is antisymmetric in $a,b$ and is a multiple of the only field $\bar\Lambda$ of this type. The flux $\q_aR_{b\dot b}$ has the same two parts, which gives \eqref{eq:current-R} with a number $\kappa$ in place of $-\frac43r$. To find it, apply $\q_c$ to this equation. The left side is antisymmetric in $a,c$, and $\q_cJ_{\mu a}$ is symmetric in $a,c$. So, with \eqref{eq:current-a},
+\[
+  \q_cJ_{b\dot b\,a}=-\tfrac12\kappa\,\mathsf a\sum_\nu\big(\varepsilon_{ab}\,t^\nu_{c\dot b}+\varepsilon_{cb}\,t^\nu_{a\dot b}\big)\partial_\nu\bar\varphi .
+\]
+The part antisymmetric in $a,b$ is $-\frac34\kappa\,\mathsf a\,\varepsilon_{ab}\sum t^\nu_{c\dot b}\partial_\nu\bar\varphi$, and by \eqref{eq:current-r} it is $r\,\mathsf a$ times the same field. Hence $\kappa=-\frac43r$. For the traces apply $\qb_{\dot a}$ to \eqref{eq:current-r}. The left side is the scalar part of \eqref{eq:current-contact}, which is $-\frac{\mathsf a}2\sum_\mu T_{\mu\mu}$ times $\varepsilon_{ab}\varepsilon_{\dot a\dot b}$, with $T$ the tensor in the proof of Theorem~\ref{thm:stress}. The right side is $\frac r2\bar{\mathsf F}$ times the same tensor. Since $\sum_\mu\cC^1_{\mu\mu}=-3\,\partial\!\cdot\!R$ this gives
+\[
+  \sum_\mu\Theta_{\mu\mu}-\tfrac32\,\partial\!\cdot\!R=-\frac r{\mathsf a}\,\bar{\mathsf F},\qquad
+  \sum_\mu\Theta_{\mu\mu}+\tfrac32\,\partial\!\cdot\!R=-\frac{\bar r}{\mathsf a}\,\mathsf F ,
+\]
+where the second equation comes from the other order. Half the sum and a third of the difference are \eqref{eq:current-trace}. As a check, \eqref{eq:current-contact} and \eqref{eq:current-R} together give $\{\q_a,\qb_{\dot a}\}R_\mu=\mathsf a\sum_\nu t^\nu_{a\dot a}(\cC^1_{\mu\nu}+\delta_{\mu\nu}\,\partial\!\cdot\!R)=\mathsf a\sum_\nu t^\nu_{a\dot a}\partial_\nu R_\mu$, as it must be (\repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{details}, Theorem~2).
+
+(b) Reflection exchanges $r$ and $\bar r$, so both vanish or none does. Suppose $r=\bar r=0$. Then $\Theta$ is traceless, and $\sum_\nu x_\nu\Theta_{\mu\nu}$ is a conserved current, the current of dilatations. Its flux on the bilinears is $x\cdot\partial+3+n$ with a nilpotent matrix $n$ on the span of $\varphi,\bar\varphi$, $n^2=0$, because at short distance the dimension is three. Let $\widehat G$ be the vector of the values $\rho^{-2}\om(BB';\Phi_\rho)$ for $B,B'\in\{\varphi,\bar\varphi\}$, and $t=\log\frac1\rho$. The flux around the pair is a flux around a small cluster in the vacuum, which is small with a power of $\rho$. This gives
+\begin{equation}\label{eq:current-dilatation}
+   \partial_t\widehat G=\mathcal N\,\widehat G+O(\ee^{-27t/10}),\qquad \mathcal N^3=0 .
+\end{equation}
+Hence $\widehat G$ is a polynomial in $t$ plus an exponentially small term. By Proposition~\ref{prop:asymptotic} $\widehat G\to0$, so the polynomial is zero. But $t^2\,\widehat G(\varphi\bar\varphi)$ has a positive limit for $\Phi\ge0$, $\Phi\neq0$. This is a contradiction (\repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{details}, Lemma~3 and Theorem~3).
+
+(c) $\mathsf P_N$ is the derivative of the action in the bare coupling, $\partial_{\beta_N}\om_{\per,N}(W)=-[\om_{\per,N}(\mathsf P_N(1)W)-\om_{\per,N}(\mathsf P_N(1))\om_{\per,N}(W)]$. As a local field of dimension four that is invariant under the lattice rotations and parity it is, up to a number and a gluino equation of motion, a multiple of $\sum_\mu\Theta_{\mu\mu}$: this is the only such field in $\cQ_4$. The multiple is found from the two-point function of $\varphi$ and $\bar\varphi$, in two ways. By \eqref{eq:current-factor} $\widehat G(\varphi\bar\varphi)$ is proportional to $\beta_q^{-2}$ with $\beta_q\approx\frac3{\pi^2}t$. A change of the bare coupling by $\delta\beta$ changes $\beta_q$ by the same amount for all $q$, up to corrections that cancel, so it acts like a change of $t$ by $\frac{\pi^2}3\delta\beta$. On the other hand the trace of $\Theta$ is the response to a dilatation, that is to the same change of $t$. Hence $\mathsf P_N\to\frac{\pi^2}3\sum_\mu\Theta_{\mu\mu}$. The \repo{n1/research/overlap_adjoint_20261205/overlap_trace_action_dec26.md}{proof of the trace identity}, Theorem~1, controls the limits with analyticity in the coupling.
+\end{proof}
+
+The number $\frac3{\pi^2}$ is $\dd\beta/\dd\log\frac1a$, the running of the inverse coupling. Near $U=1$ the density of $\mathsf P_N$ is $\frac1{16}F^A_{\mu\nu}F^A_{\mu\nu}$. With $\beta(g)=-\frac{6}{16\pi^2}g^3$ the identity therefore reads
+\begin{equation}\label{eq:current-textbook}
+  \sum_\mu\Theta_{\mu\mu}=\frac3{16\pi^2}F^A_{\mu\nu}F^A_{\mu\nu}=-\frac{\beta(g)}{2g^3}\,F^A_{\mu\nu}F^A_{\mu\nu},
+\end{equation}
+the trace anomaly of the textbooks, where the opposite sign corresponds to the opposite sign of $\Theta$. Higher loops do not appear, because the operator on the right is the bare one and $g_N\to0$.
+
+\subsection{Why the partner cannot be dropped}\label{current:sec-partner}
+
+Split the current into its two irreducible parts,
+\begin{equation}\label{eq:current-split}
+  J=J^\sharp+J^\flat,\qquad J^\flat_\mu=\tfrac14\gamma_\mu\sum_\nu\gamma_\nu J_\nu,\qquad \sum_\mu\gamma_\mu J_\mu^\sharp=0 .
+\end{equation}
+By \eqref{eq:ward-clifford} the bare $\mathsf S_\mu$ is of the first type, and $\mathsf T_\mu=-\frac12\mathsf S_\mu+\mathsf T'_\mu$, where $\mathsf T'_\mu=\frac12\gamma_\mu\gamma(F)\cdot\lambda$ is of the second type. The two types belong to the representations $(1,\frac12)$ and $(0,\frac12)$. These are irreducible and inequivalent also for the double cover of the signed permutations. So the renormalization group never mixes them. By Theorem~\ref{thm:anomaly} the part $J^\flat$ is $r\bar\Lambda$, and it is not zero. It can only come from $u^2_N\mathsf T'_\mu$.
+
+\begin{proposition}[The naive current]\label{current:prop-partner}
+On the sequences of Theorem~\ref{thm:current}, beside distant fields and for large periods,
+\begin{equation}\label{eq:current-naive}
+   Z_N\mathsf S_\mu\to J^\sharp_\mu,\qquad Z_Nu^2_N\mathsf T'_\mu\to J^\flat_\mu,\qquad Z_N\,b(f)\to-\sum_\mu J^\flat_\mu(\partial_\mu f),
+\end{equation}
+where $b$ is the breaking of Proposition~\ref{prop:susyward} for the classical current and the classical variation. $J^\sharp$ and $J^\flat$ are both nonzero, and neither is conserved. In particular $u^2_N\ne0$ for large $N$, although $u^2_N\to0$.
+\end{proposition}
+\begin{proof}
+At short distance $J$ becomes $\mathsf S$, so $J^\sharp\ne0$, and $J^\flat\neq0$ since $r\neq0$. If one of them were conserved, both would be, against Theorem~\ref{thm:current}(b). Write $u^1_N\mathsf S+u^2_N\mathsf T=(u^1_N-\frac12u_N^2)\mathsf S+u_N^2\mathsf T'$. The two terms do not mix, so they converge separately to $J^\sharp$ and $J^\flat$, and $u^1_N-\frac12u^2_N\to1$. Beside distant fields $b=-\sum_\mu\partial^c_\mu\mathsf S_\mu$ up to exponentially small terms. So $Z_Nb(f)\to\sum_\mu J^\sharp_\mu(\partial_\mu f)=-\sum_\mu J^\flat_\mu(\partial_\mu f)$. The estimates are in the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_regulator_parts_dec27.md}{analysis of the parts of the breaking}, Theorem~3.
+\end{proof}
+
+So the lattice action with its naive current does not become supersymmetric by itself. The six parts of the breaking in Table~\ref{ward:tab-parts} add up to a finite field, the divergence of the $\gamma$-trace of the supercurrent. Perturbation theory explains why a vanishing coefficient has a finite effect. One expects $u^2_N$ of order $g_N^2$ from one loop, and $\mathsf T'$ to grow relative to $\mathsf S$ like $g_N^{-2}$, as $\bar\Lambda$ belongs to the multiplet of $\bar\varphi$ with the logarithm of \eqref{eq:current-log}. The product stays finite. This is the usual mechanism of an anomaly, a regulator effect of order $g^2$ times a divergence of order $g^{-2}$.
+
+\subsection{Comparison with the supermultiplet of anomalies}\label{current:sec-fz}
+
+In superspace the axial current of the gluino, the supercurrent and the stress tensor form the real multiplet of Ferrara and Zumino \cite{fz}, with $\bar D^{\dot a}\mathcal J_{a\dot a}=D_a\mathcal X$. Its anomaly is one chiral superfield $\mathcal X$, which for pure super Yang--Mills theory is proportional to $\frac{\beta(g)}g\,\tr\,W^aW_a$, with lowest component $\tr\,\lambda\lambda$. Here the fields $R_\mu$, $J_\mu$, $\bar J_\mu$, $\Theta_{\mu\nu}$ are this multiplet. The components of $\mathcal X$ are $\bar r$ times $\varphi$, $\Lambda$, $\mathsf F$, and those of its conjugate are $r$ times $\bar\varphi$, $\bar\Lambda$, $\bar{\mathsf F}$. Equations \eqref{eq:current-r} to \eqref{eq:current-trace} are the superfield equation written in components: the $\gamma$-trace of the supercurrent is the spinor component of $\mathcal X$, and the trace of the stress tensor and the divergence of the axial current are the two real parts of its top component. An anomaly superfield that begins with the gluino bilinear and ends with $F\cdot F$ is also known from the relation of Konishi \cite{konishi} for matter fields. The strength of the anomaly at the distance $\rho$ follows from \eqref{eq:current-log},
+\begin{equation}\label{eq:current-FF}
+  \big(\log\tfrac1\rho\big)^2\,\frac{r\bar r}{\mathsf a^2}\,\om(\mathsf F\,\bar{\mathsf F};\Phi_\rho)\to96\,r\bar r\,\mathfrak b\int\!\!\int\frac{\Phi(x,y)}{|z|^8}\,\dd x\,\dd y ,
+\end{equation}
+where $96=4\cdot24$ comes from the four fluxes, which act as $4\mathsf a^2\partial^2$ on the correlation of $\varphi$ and $\bar\varphi$, and from $\partial^2\abs z^{-6}=24\abs z^{-8}$. The two-point function of $\Theta$ tends to that of free fields without a logarithm. The ratio is of the order $g(\rho)^4$. This is the perturbative result, where the trace is $\beta(g)/2g\sim g^2$ times the square of the canonically normalized field strength.
+
+\subsection{Products at coinciding points}\label{current:sec-contacts}
+
+Up to now the currents were at a distance from the other fields, or integrated over a surface around them. A Ward identity as it is used in practice, for example in a Feynman diagram, contains the current at the same point as the other fields, and several currents at once. Then products have to be defined, and one must know that all identities can hold with one definition.
+
+\begin{theorem}[Contact terms]\label{thm:contacts}\step{27}
+(a) For all finite lists of local fields, with $J,\bar J,R,\Theta$ among them, the renormalized products $[O_1\cdots O_m](\Phi)$ of Theorem~\ref{thm:products} have limits in $\om$, for all smooth $\Phi(x_1,\dots,x_m)$ of compact support. They are multilinear, graded symmetric, agree with the ordinary product at separated points, and $[O_1\cdots O_m\,1]=[O_1\cdots O_m]$. Any other choice with these properties and this power counting differs by local fields of dimension $w'$ with $n$ derivatives on $\Phi$, at the common point of a subset $I$,
+\begin{equation}\label{eq:current-power}
+   w'+n\le4+\sum_{i\in I}(\Delta_i-4).
+\end{equation}
+(b) In these products the divergence of the supercurrent is the renormalized supersymmetry variation. For all local fields $O_i$, which may again be currents, and with the sums over $\mu$ and over nonempty $I\subset\{1,\dots,m\}$,
+\begin{multline}\label{eq:current-ward}
+ \om\big([J_{\mu a}O_1\cdots O_m](\partial_\mu f\otimes\Phi)W\big)\\
+ =\lim\Big\{-gZ_N\,\om_{\per,N}\big(\delta^{q_N}_f[O_1\cdots O_m]_N(\Phi)W\big)-\sum_I\pm\,\om_{\per,N}\big(c_N(O_I)[O_{I^c}]_N(f\otimes\Phi)W\big)\Big\}.
+\end{multline}
+The $c_N(O_I)$ are local fields of dimension $w'$ with $n$ derivatives on the test functions, $w'+n\le\frac92+\sum_{i\in I}(\Delta_i-4)$. The same holds for $\bar J$, and with $w'+n\le5+\sum_{i\in I}(\Delta_i-4)$ for $\Theta_{\mu\nu}$ and the lattice variation that belongs to its divergence.
+
+(c) If $f=1$ near the support of a single field $O$, the left side of \eqref{eq:current-ward} is the flux: $\q_aO$, $\qb_{\dot a}O$ and $\partial_\nu O$ for $J$, $\bar J$ and $\Theta$. On all fields of Figure~\ref{current:fig-multiplet}
+\begin{equation}\label{eq:current-algebra}
+  \{\q_a,\qb_{\dot a}\}=\mathsf a\sum_\nu t^\nu_{a\dot a}\,\partial_\nu .
+\end{equation}
+\end{theorem}
+\begin{proof}
+(a) is Theorem~\ref{thm:products} with the limits of Theorems~\ref{thm:cutofflimit} and~\ref{thm:volume}. The prescription is made for all lists at once: the subtraction for a set $I$ is fixed at one reference level and does not depend on the list in which $I$ occurs. This gives the compatibility between a product and its parts (\repo{n1/research/overlap_adjoint_20261205/overlap_schedule_products_dec26.md}{construction}, \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_limits_dec26.md}{limits}).
+
+(b) Put $O=[O_1\cdots O_m]_N(\Phi)W$ in the exact identity \eqref{eq:ward-mod} and multiply by $Z_N$. By Theorem~\ref{thm:breaking}(b) the insertion of the breaking is minus the sum of the local fields $c_N(O_I)$ up to a power of $a_N$. The subtractions in the product with the current are local fields with the same bound on the dimension, and we include them in $c_N(O_I)$. The left side converges by (a), and so does the sum on the right. For $\Theta$ the divergence is a null field by \eqref{eq:current-translate}, and Theorem~\ref{ward:thm-quantum}(b) applies. The number $n(V;f)$ is zero there, because $\Theta$ has mean zero.
+
+(c) If $f=1$ near the support of $O$, then $\partial_\mu f$ vanishes there, and the product is the one at separated points. So it is the flux of Proposition~\ref{current:prop-flux} or \eqref{eq:current-translate}. Relation \eqref{eq:current-algebra} holds on $\varphi,\bar\varphi$ by \eqref{eq:current-a} and on $R_\mu$ by the check above. Since $r\ne0$, \eqref{eq:current-R} and \eqref{eq:current-trace} determine $\qb_{\dot a}\mathsf F$, which gives it on $\Lambda$ and $\mathsf F$, and then it follows on $J$ and $\Theta$ (\repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{complete proof}, Theorem~4).
+\end{proof}
+
+The two terms in \eqref{eq:current-ward} do not in general converge separately. Their sum has a meaning in the continuum, and it is what one should call the supersymmetry variation of a product of composite fields.
+
+For two supercurrents the bound \eqref{eq:current-power} is $4-\frac12-\frac12=3$. The product $[\bar J_{\mu\dot a}J_{\nu a}]$ is therefore unique up to gluino bilinears multiplied by $\delta(x-y)$ and numbers multiplied by at most three derivatives of $\delta(x-y)$. The stress tensor has dimension four and does not appear in this freedom. The integrated contact \eqref{eq:current-contact} of the two currents is a flux at positive distance, so it does not depend on the choice at all. It is a prediction of the theory, with the constant $\evac$ included, and it is the local form of the supersymmetry algebra: the flux through two time slices turns it into the anticommutator of the charges, equal to a multiple of $\sigma^\mu_{a\dot a}\hP_\mu$ if $\evac=0$.

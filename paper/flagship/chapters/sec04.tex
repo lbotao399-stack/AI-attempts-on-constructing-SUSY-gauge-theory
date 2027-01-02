@@ -1,0 +1,351 @@
+\section{The Gaussian theory at every scale}\label{sec:gauss}
+
+The coupling $g_s^2=4/\beta_s$ is small at every level $s$ that we use. The integral over the fields of one scale is then almost Gaussian, and the interaction can be treated as a small correction in Section~\ref{sec:step}. In this section we study the Gaussian part alone. We ask three questions. What does a free gluino look like after many averagings? How large is a fine field if it is expressed by the coarse field? Does the quadratic form of the gauge fluctuation have a gap when the coarse field is held fixed? The answers must hold uniformly in the number $N-s$ of averagings, because the continuum limit is $N\to\infty$.
+
+A step goes from level $s+1$ to level $s$ and multiplies the lattice spacing by the odd ratio $L_{s+1}$, a power of $3$. We write $M_{s,t}=a_s/a_t$ for $s\le t$. The \emph{smoothing index} $J_{s+1}$ is the number of independent uniform averages in the block map of the gauge field; the block map of the gluino uses $J_{s+1}-1$ of them (Section~\ref{sec:block}). The index grows slowly towards the fine end,
+\begin{equation}\label{eq:gauss-schedule}
+ J_0\ge6,\qquad J_{s+1}-J_s\in\{0,1\},\qquad L_{s+1}=L(J_{s+1}),
+\end{equation}
+because a local field of dimension $w$ can only be controlled with kernels that have about $w$ derivatives (Section~\ref{sec:fields}). Constants called $C_j,c_j>0$ depend on the index $j=J_{s+1}$ of the step and on its neighbours. Constants called $C_j',c_j'>0$ may depend on the ratio $L(j)$ as well. None of them depends on $s$, $N$, the finer steps or the period. The distinction matters. In Section~\ref{sec:step} a factor $C_j/L$ has to be made small by the choice of $L$, and this is possible only if $C_j$ is known before $L$.
+
+\subsection{The propagator of an averaged gluino}\label{sec:gauss-free}
+
+We begin with the gauge field $U=1$. One step replaces the gluino $\lambda$ by the average
+\begin{equation}\label{eq:gauss-average}
+ (S\lambda)(y)=L^{3/2}\sum_{z}\mathsf w_m(z)\,\lambda(Ly+z),\qquad L=L_{s+1},\quad m=J_{s+1}-1,
+\end{equation}
+plus a Gaussian noise. Here $\mathsf w_m$ is the probability distribution of a sum of $m$ independent points, each uniform in the centred cube of side $L$. The factor $L^{3/2}$ is the change of unit of a field of dimension $\frac32$. The matrix $D^{-1}$ is the propagator of the overlap gluino. By \eqref{eq:gauss-vN} below it is the sum of a contact term $1$ and a part that anticommutes with $\gamma_5$. The noise has the covariance $1-SS^\dagger$, which restores the contact term, and the remaining part is averaged linearly:
+\begin{equation}\label{eq:gauss-SXS}
+ \mathsf X_s=S\,\mathsf X_{s+1}S^\dagger,\qquad \mathsf X_N=D^{-1}-1 .
+\end{equation}
+
+We compute $\mathsf X_N$. At momentum $q$ the overlap operator is $D=\frac12(1+V)$ with the unitary matrix $V=(k+\ii\gamma\cdot\sin q)/\omega$, where
+\[
+ k(q)=-1+\sum_\mu(1-\cos q_\mu),\qquad \omega(q)^2=k^2+\sum_\mu\sin^2q_\mu,\qquad \gamma\cdot v=\sum_\mu\gamma^\mu v_\mu .
+\]
+Therefore
+\begin{equation}\label{eq:gauss-vN}
+ D^{-1}-1=\frac{1-V}{1+V}=-\ii\,\gamma\cdot v_N(q),\qquad v_N(q)=\frac{\sin q}{\omega(q)+k(q)} .
+\end{equation}
+Near $q=0$ we have $\omega+k=\frac12q^2+O(q^4)$ and $v_N=2q/q^2+O(q)$. This is the pole of one massless particle.
+
+A coarse momentum $p$ is the image of $L^4$ fine momenta $q_l=(p+2\pi l)/L$, $l\in(\Z/L)^4$, which we call its \emph{aliases}. The Fourier transform of one uniform average is
+\begin{equation}\label{eq:gauss-h}
+ \mathsf h_L(q)=\prod_{\mu=0}^3\frac{\sin(Lq_\mu/2)}{L\sin(q_\mu/2)} ,
+\end{equation}
+and $S$ multiplies the alias $l$ by $t_l=L^{3/2}L^{-2}\,\mathsf h_L(q_l)^m$. The factor $L^{-2}$ normalizes the plane waves on the two lattices. So \eqref{eq:gauss-SXS} says $\mathsf X_s=-\ii\gamma\cdot v_s$ with
+\begin{equation}\label{eq:gauss-onestep}
+ v_s(p)=\frac1L\sum_l\mathsf h_L(q_l)^{2m}\,v_{s+1}(q_l) .
+\end{equation}
+Both effects of the averaging can be read off. The alias $l=0$ carries the pole, and $L^{-1}\cdot2(p/L)/(p/L)^2=2p/p^2$. The massless propagator reproduces itself with the same residue. This fixes the power $L^{3/2}$ in \eqref{eq:gauss-average}. The other aliases are lattice artefacts. For $\abs{p_\mu}\le\pi$ and centred $l_\mu\ne0$ the numerator in \eqref{eq:gauss-h} is at most one and the denominator is at least $2\abs{l_\mu}-1$. Hence
+\begin{equation}\label{eq:gauss-tl}
+ \abs{\mathsf h_L(q_l)}\le\prod_\mu\frac1{\max(1,\abs{l_\mu})},\qquad \mathsf h_L(q_0)\ge\Bigl(\frac2\pi\Bigr)^4 ,
+\end{equation}
+and an alias is suppressed by the power $2m=2(J-1)$. Figure~\ref{fig:gauss-filter} shows the effect. A larger index gives a smoother weight and removes the aliases faster. In position space $J-2$ derivatives of the averaged kernels exist with the natural power of $L$, see \eqref{eq:gauss-position}.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\footnotesize]
+\begin{scope}[x=0.95cm,y=2.7cm]
+ \draw[black!15] (-3,0.5)--(3,0.5) (-3,1)--(3,1);
+ \draw[black!60] (-3,0)--(3,0);
+ \foreach \x in {-2,-1,0,1,2} \draw[black!60] (\x,0)--(\x,-0.025) node[below,black]{$\x$};
+ \foreach \y/\t in {0/0,0.5/{0.5},1/1} \node[left] at (-3,\y){$\t$};
+ \draw[line width=0.9pt,blue!38] (-0.5,0)--(-0.5,1)--(0.5,1)--(0.5,0);
+ \draw[line width=0.9pt,blue!72] (-1,0)--(0,1)--(1,0);
+ \draw[line width=0.9pt,blue!45!black] plot[smooth] coordinates {(-2.5,0)(-2.1,0.001)(-1.9,0.005)(-1.7,0.017)(-1.5,0.042)(-1.3,0.086)(-1.1,0.155)(-0.9,0.246)(-0.7,0.352)(-0.5,0.458)(-0.3,0.545)(-0.1,0.593)(0.1,0.593)(0.3,0.545)(0.5,0.458)(0.7,0.352)(0.9,0.246)(1.1,0.155)(1.3,0.086)(1.5,0.042)(1.7,0.017)(1.9,0.005)(2.1,0.001)(2.5,0)};
+ \node[right] at (0.5,0.93){$m=1$};
+ \node[right] at (0.62,0.47){$m=2$};
+ \node[right] at (1.25,0.17){$m=5$};
+ \node at (0,-0.24){$z_\mu/L$};
+ \node[anchor=south] at (0,1.06){weight $L\,\mathsf w_m$ in one direction};
+\end{scope}
+\begin{scope}[xshift=5.6cm,yshift=2.7cm,x=1.0cm,y=0.193cm]
+ \foreach \y in {0,-4,-8,-12} \draw[black!15] (0,\y)--(5.2,\y);
+ \foreach \y/\t in {0/1,-4/{10^{-4}},-8/{10^{-8}},-12/{10^{-12}}} \node[left] at (-0.1,\y){$\t$};
+ \draw[black!60] (0,-14)--(5.2,-14);
+ \foreach \x in {0,1,2,3,4,5} \draw[black!60] (\x,-14)--(\x,-14.35) node[below,black]{$\x$};
+ \draw[line width=0.9pt,blue!38] (0,-0.09)--(1,-1.49)--(2,-2.00)--(3,-2.32)--(4,-2.55)--(5,-2.74);
+ \foreach \q in {{(0,-0.09)},{(1,-1.49)},{(2,-2.00)},{(3,-2.32)},{(4,-2.55)},{(5,-2.74)}} \fill[blue!38] \q circle (1.8pt);
+ \draw[line width=0.9pt,blue!72] (0,-0.18)--(1,-2.98)--(2,-4.00)--(3,-4.64)--(4,-5.10)--(5,-5.47);
+ \foreach \q in {{(0,-0.18)},{(1,-2.98)},{(2,-4.00)},{(3,-4.64)},{(4,-5.10)},{(5,-5.47)}} \fill[blue!72] \q circle (1.8pt);
+ \draw[line width=0.9pt,blue!45!black] (0,-0.46)--(1,-7.45)--(2,-10.00)--(3,-11.60)--(4,-12.76)--(5,-13.68);
+ \foreach \q in {{(0,-0.46)},{(1,-7.45)},{(2,-10.00)},{(3,-11.60)},{(4,-12.76)},{(5,-13.68)}} \fill[blue!45!black] \q circle (1.8pt);
+ \node[right] at (5.15,-2.6){$m=1$};
+ \node[right] at (5.15,-5.4){$m=2$};
+ \node[right] at (5.15,-13.3){$m=5$};
+ \node at (2.6,-17.3){alias number $l_\mu$};
+ \node[anchor=south] at (2.6,0.9){weight $\mathsf h_L(q_l)^{2m}$ of an alias};
+\end{scope}
+\end{tikzpicture}
+\caption{The average with $m=J-1$ uniform factors in one direction, for large $L$. Left: the weight in position space becomes smoother with $m$. Right: the weight in \eqref{eq:gauss-onestep} with which the alias $l_\mu$ enters the averaged propagator at $p_\mu=\pi/2$. The value $m=5$ belongs to the smallest index $J=6$ that we use.}
+\label{fig:gauss-filter}
+\end{figure}
+
+Iterating \eqref{eq:gauss-onestep} from level $N$ gives a closed formula. With $M=M_{s,N}$, $q_r=(p+2\pi r)/M$, $r\in(\Z/M)^4$, and $m_t=J_t-1$,
+\begin{equation}\label{eq:gauss-vs}
+ v_s(p)=\frac1M\sum_r\mathsf H_s(q_r)^2\,\frac{\sin q_r}{\omega(q_r)+k(q_r)},\qquad
+ \mathsf H_s(q)=\prod_{t=s+1}^N\mathsf h_{L_t}(M_{t,N}\,q)^{m_t} .
+\end{equation}
+
+\subsection{From the propagator to a projection}\label{sec:gauss-projection}
+
+The propagator has a pole at $p=0$, and in a gauge field with zero modes $D^{-1}$ does not exist. The filled state of Proposition~\ref{prop:fock} avoids both problems. Recall that the gluino weight is the state $\Psi_\Pi$ in which the positive spectral subspace of $H$ is filled, where $\Pi=\frac12(1+\sgn H)$. The range of $\Pi$ is the graph $\{u+\mathsf X_Nu:\gamma_5u=u\}$ of the propagator. For a real vector $v$ the orthogonal projection onto the graph of $-\ii\gamma\cdot v$ is
+\begin{equation}\label{eq:gauss-Pv}
+ P[v]=\frac12+\frac12\gamma_5\,\frac{1-v\cdot v+2\ii\gamma\cdot v}{1+v\cdot v} .
+\end{equation}
+It stays bounded when $v\to\infty$ and tends to $\frac12(1-\gamma_5)$. We define the \emph{free reference projection} of level $s$ by $P_s(p)=P[v_s(p)]$. For $s=N$ this is $\Pi$.
+
+\begin{proposition}[The free projection after many steps]\label{prop:filter}
+There are $\kappa_j,C_j>0$, depending on $j=J_{s+1}$ only, such that $P_s$ continues to an analytic $2\pi$-periodic function on $\abs{\im p_\mu}<\kappa_j$ with $\norm{P_s(p)}\le C_j$. At $p=0$
+\begin{equation}\label{eq:gauss-zero}
+ P_s(0)=\tfrac12(1-\gamma_5),\qquad \partial_\mu P_s(0)=\tfrac\ii2\gamma_5\gamma^\mu ,
+\end{equation}
+and $\abs{v_s(p)-2p/p^2}\le C_j\abs p$ for small real $p\ne0$. The position kernel obeys $\norm{P_s(x,y)}\le C_j\ee^{-\kappa_j\abs{x-y}/2}$, also on a torus with periodic or antiperiodic boundary conditions.
+\end{proposition}
+
+Every level thus has the same massless particle with the same velocity, and the lattice details stay bounded and local.
+
+\begin{proof}
+\emph{The filter.} The product in \eqref{eq:gauss-vs} has $N-s$ factors with growing exponents. We first show that this does no harm. From \eqref{eq:gauss-h}, $\mathsf h_{uv}(q)=\mathsf h_u(vq)\,\mathsf h_v(q)$. Counting how often each factor occurs we get
+\begin{equation}\label{eq:gauss-refactor}
+ \mathsf H_s(q)=\mathsf h_M(q)^{m_{s+1}}\prod_{t=s+2}^N\mathsf h_{M_{t-1,N}}(q)^{m_t-m_{t-1}},
+\end{equation}
+where the exponents in the product are $0$ or $1$. As a mean of plane waves over a cube, $\abs{\mathsf h_{M'}(q)}\le\exp(\frac12M'\sum_\mu\abs{\im q_\mu})$. At $q=q_r$ the imaginary part is $\im p/M$, and $M_{t-1,N}/M\le3^{-(t-1-s)}$. So the product is at most $\exp(\frac14\sum_\mu\abs{\im p_\mu})$ for any number of steps. We keep one factor $\mathsf h_M(q_r)$, estimate it as in \eqref{eq:gauss-tl}, and bound the other $m_{s+1}-1$ by a constant. On a strip of fixed width
+\begin{equation}\label{eq:gauss-Hbound}
+ \abs{\mathsf H_s(q_r)}\le C_j\prod_\mu(1+\abs{r_\mu})^{-1}.
+\end{equation}
+
+\emph{The denominator.} With $\hat q_\mu=2\sin(q_\mu/2)$ one finds
+\begin{equation}\label{eq:gauss-omega}
+ \omega^2=1+\tfrac12\sum_{\mu<\nu}\hat q_\mu^2\hat q_\nu^2\ge1,\qquad \omega+k\ge\tfrac12\hat q\cdot\hat q\ge\tfrac2{\pi^2}\abs q^2 .
+\end{equation}
+The gradient of $\omega+k$ vanishes at $0$. For complex $q$ with $\abs{\im q}\le c\abs{\re q}$ and small $c$ we therefore still have $\abs{\omega+k}\ge\pi^{-2}\abs{\re q}^2$. If $r\ne0$, then $M\abs{\re q_r}\ge\pi$, and the term $r$ of \eqref{eq:gauss-vs} without the filter is at most a constant. By \eqref{eq:gauss-Hbound} the sum $\mathsf u(p)$ of all terms with $r\neq0$ is analytic and bounded by $C_j\sum_r\prod_\mu(1+\abs{r_\mu})^{-2}\le C_j$, with a new constant $C_j$ that is again independent of $L$.
+
+\emph{The pole.} Let $q=p/M$, $\mathsf a=\mathsf H_s(q)^2$, $\mathsf d=M\sin q$ and $\Delta=M^2(\omega(q)+k(q))$, so that $v_s=\mathsf u+\mathsf a\mathsf d/\Delta$. Since $\sin q\cdot\sin q=\omega^2-k^2$, we have $\mathsf d\cdot\mathsf d=\Delta(\omega-k)$ and
+\[
+ \mathsf R:=\Delta(1+v_s\cdot v_s)=\Delta(1+\mathsf u\cdot\mathsf u)+2\mathsf a\,\mathsf d\cdot\mathsf u+\mathsf a^2(\omega-k) .
+\]
+Inserting this into \eqref{eq:gauss-Pv} gives
+\begin{equation}\label{eq:gauss-fraction}
+ P_s=\tfrac12(1-\gamma_5)+\gamma_5\frac{\Delta}{\mathsf R}+\ii\gamma_5\,\gamma\cdot\frac{\Delta\,\mathsf u+\mathsf a\,\mathsf d}{\mathsf R} .
+\end{equation}
+The functions $\mathsf a,\mathsf d,\mathsf u,\Delta$ are analytic with derivatives bounded uniformly in $M$. At $p=0$ we have $\Delta=0$, $\mathsf d=0$, $\mathsf a=1$, $\omega-k=2$, hence $\mathsf R=2$, and $\mathsf R\ge1$ in a ball of radius $\rho_j$. For the other real $p$ we have $\mathsf R\ge\Delta\ge\frac2{\pi^2}\rho_j^2$. So $\mathsf R$ has no zero on a strip of some width $\kappa_j$, and \eqref{eq:gauss-fraction} is analytic and bounded there. Periodicity is clear from \eqref{eq:gauss-vs}. Near $0$, $\Delta=O(p^2)$ and $\mathsf d=p+O(p^3)$. This gives \eqref{eq:gauss-zero}, and $\mathsf a\mathsf d/\Delta=2p/p^2+O(\abs p)$ gives the statement on $v_s$, because $\mathsf u$ is odd and hence $O(\abs p)$. The kernel decays because the contour of the Fourier integral can be shifted. On a torus one sums over the images of $y$ with their signs.
+\end{proof}
+
+\subsection{A fine gluino in terms of the coarse gluino}\label{sec:gauss-ends}
+
+In an interacting step the correction terms are polynomials in the fine field. After the integration they must be written in terms of the coarse field. A fine field is either contracted with another fine field, or it is replaced by a linear function of the coarse one. We need the size of this linear function.
+
+Let $\Psi_P$ be the state in the exterior algebra in which $\operatorname{ran}P$ is filled, and let $a^\dagger(x),a(x)$ create and annihilate the one-particle vector $x$. The block map $\cC_S$ of Definition~\ref{def:blockgluino} replaces the sources $\eta$ of the averaged field by $S^T\eta$. Since $S$ is real and acts trivially on spin, this means
+\begin{equation}\label{eq:gauss-rules}
+\begin{aligned}
+ a^\dagger(z)\,\cC_S&=\cC_S\,a^\dagger(S^\dagger z), & a(Sx)\,\cC_S&=\cC_S\,a(x) &&\text{for positive chirality},\\
+ a(z)\,\cC_S&=\cC_S\,a(S^\dagger z), & a^\dagger(Sx)\,\cC_S&=\cC_S\,a^\dagger(x) &&\text{for negative chirality}.
+\end{aligned}
+\end{equation}
+
+\begin{lemma}[One free step]\label{lem:gauss-ends}
+Let $P=P_{s+1}$, $P'=P_s$ and $\mathsf X=\mathsf X_{s+1}$. There is $\varLambda>0$ such that $\cC_S\Psi_P=\varLambda\Psi_{P'}$, and
+\[
+ \cC_S\,a^\dagger(x)\Psi_P=\varLambda\,a^\dagger(\mathsf E_+^\dagger x)\Psi_{P'},\qquad
+ \cC_S\,a(x)\Psi_P=\varLambda\,a(\mathsf E_-^\dagger x)\Psi_{P'} .
+\]
+In components $z=(z_+,z_-)$ of definite chirality the two \emph{open ends} are, at the alias $l$,
+\begin{equation}\label{eq:gauss-ends}
+\begin{aligned}
+ (\mathsf E_-z)_l&=t_l\,\bigl(z_+,\ \mathsf X(q_l)z_+\bigr) &&(z\in\operatorname{ran}P'),\\
+ (\mathsf E_+z)_l&=t_l\,\bigl(-\mathsf X(q_l)^\dagger z_-,\ z_-\bigr) &&(z\in\ker P').
+\end{aligned}
+\end{equation}
+For $0\le i\le j-2$ and any $i$ differences $\nabla^i$ in the fine site $x$ their kernels obey
+\begin{equation}\label{eq:gauss-position}
+ \sup_x\sum_y\ee^{\kappa_j\abs{x/L-y}}\norm{\nabla^i\mathsf E_\pm(x,y)}\le C_jL^{-\frac32-i},\qquad
+ \sup_y\sum_x\ee^{\kappa_j\abs{x/L-y}}\norm{\nabla^i\mathsf E_\pm(x,y)}\le C_jL^{\frac52-i}.
+\end{equation}
+\end{lemma}
+
+The first bound says that the fine field is $L^{-3/2}$ times the coarse field, and that each derivative gives another factor $L^{-1}$. The second bound contains the number $L^4$ of fine sites in a cell. The number of available derivatives is $J-2$. This is the price list for the power counting in Section~\ref{sec:step-inherited}.
+
+\begin{proof}
+The state $\Psi_P$ is annihilated by $a^\dagger(u,\mathsf Xu)$ and by $a(-\mathsf X^\dagger w,w)$, because these vectors lie in $\operatorname{ran}P$ and in $\ker P$. Let $z_+$ have positive chirality. By \eqref{eq:gauss-rules}
+\[
+ a^\dagger(z_+)\cC_S\Psi_P=\cC_Sa^\dagger(S^\dagger z_+)\Psi_P=-\cC_Sa^\dagger(\mathsf XS^\dagger z_+)\Psi_P=-a^\dagger(S\mathsf XS^\dagger z_+)\cC_S\Psi_P .
+\]
+So $\cC_S\Psi_P$ is annihilated by $a^\dagger(z_+,\mathsf X'z_+)$ with $\mathsf X'=S\mathsf XS^\dagger$. In the same way it is annihilated by $a(-\mathsf X'^\dagger z_-,z_-)$. Hence it is a multiple of $\Psi_{P'}$. The map $\cC_S$ preserves the scalar product with the state $\Omega_+$ in which all positive chiralities are filled, so
+\[
+ \varLambda=\frac{\ip{\Omega_+}{\Psi_P}}{\ip{\Omega_+}{\Psi_{P'}}}=\prod_p\Bigl[\frac{1+\abs{v_s(p)}^2}{\prod_l(1+\abs{v_{s+1}(q_l)}^2)}\Bigr]^{3}>0 .
+\]
+There are three colours and two spin states, each of which contributes a square root. Next, modulo $\operatorname{ran}P$ a vector $x$ equals $x_--\mathsf Xx_+$, which has negative chirality. Thus $\cC_Sa^\dagger(x)\Psi_P=a^\dagger(S(x_--\mathsf Xx_+))\varLambda\Psi_{P'}$, and only the part in $\ker P'$ acts. Its scalar product with $z\in\ker P'$ is $\ip{z_-}{S(x_--\mathsf Xx_+)}=\ip{\mathsf E_+z}x$. The other end is treated in the same way.
+
+For the bounds, $\norm{\mathsf X(q_l)}\le C_jL/\abs l$ if $l\ne0$, by Proposition~\ref{prop:filter}. For $l=0$ this factor has a pole. Here we use \eqref{eq:gauss-SXS} on $z\in\operatorname{ran}P'$ in the form
+\[
+ t_0^2\,\mathsf X(q_0)z_+=z_--\sum_{l\ne0}t_l^2\,\mathsf X(q_l)z_+ .
+\]
+The right side is bounded, and $t_0\ge c_jL^{-1/2}$. So $\norm{t_0\mathsf X(q_0)z_+}\le C_j\sqrt L\norm z$. Altogether, on a strip of width $\kappa_j$,
+\begin{equation}\label{eq:gauss-El}
+ \norm{(\mathsf E_\pm)_l(p)}\le\frac{C_j\sqrt L}{1+\abs l}\prod_\mu(1+\abs{l_\mu})^{-m},\qquad m=j-1 .
+\end{equation}
+The kernel at fixed $p$ is $L^{-2}\sum_l\ee^{\ii q_l\cdot x}(\mathsf E_\pm)_l(p)$. A difference gives a factor of modulus at most $C(1+\abs l)/L$. The sum over $l$ converges as long as $m-(i-1)\ge2$, that is $i\le j-2$, and gives $C_jL^{-2+\frac12-i}$. The shift of the contour in $p$ gives the exponential weight, and the second bound counts the fine sites in a cell.
+\end{proof}
+
+\subsection{A slowly varying gauge field}\label{sec:gauss-curved}
+
+Let now $U$ be a gauge field with small plaquettes. For a matrix function $F(p)$ with position coefficients $\hat F(z)$ let $\cV_U(F)$ be the operator with the kernel $\hat F(z)\otimes\Ad U(\sigma)$ from $x+z$ to $x$, averaged over the $24$ lattice paths $\sigma$ that run along the axes one after the other, with the antiperiodic signs. If $\norm{1-U_p}\le\eta$ for all plaquettes, then
+\begin{equation}\label{eq:gauss-lift}
+ \cV_U(F_1)\cV_U(F_2)=\cV_U(F_1F_2)+O(\eta) ,
+\end{equation}
+in the norm of exponentially weighted row sums. Two paths with the same end points differ by exchanges of neighbouring steps, and each exchange costs one plaquette. So $\mathsf A_s(U)=\cV_U(2P_s-1)$ is a Hermitian matrix whose square is $1+O(\eta)$. The \emph{reference projection} of level $s$ is
+\begin{equation}\label{eq:gauss-PU}
+ P_s(U)=\tfrac12\bigl(1+\sgn\mathsf A_s(U)\bigr)\quad(s<N),\qquad P_N(U)=\tfrac12\bigl(1+\sgn H(U)\bigr).
+\end{equation}
+
+\begin{proposition}[One step in a slowly varying gauge field]\label{prop:curved}
+There are $\eta_j>0$ and, for given $L$, $\delta_L>0$ such that the following holds.
+\begin{enumerate}[label=(\roman*)]
+\item If $\norm{1-U_p}\le\eta_j$ for all $p$, then $P_s(U)$ is a gauge covariant orthogonal projection, smooth in the links, with kernel bounded by $C_j\ee^{-c_j\abs{x-y}}$, and $\rank P_s(U)\equiv\rank\frac12(1+\gamma_5)$ modulo $4$.
+\item Let the plaquettes of the fine field $W$ and of the coarse field $U$ satisfy $\norm{1-W_p},\norm{1-U_p}\le\delta_L$, and let every coarse link differ by at most $\delta_L$ from the product of $W$ along the straight path. Then
+\begin{equation}\label{eq:gauss-transfer}
+ \cC_{S_W}\Psi_{P_{s+1}(W)}=\varLambda(W,U)\,\textstyle\bigwedge(1+\mathsf G')\,\Psi_{P_s(U)},\qquad\varLambda>0 .
+\end{equation}
+The matrix $\mathsf G'$ maps $\operatorname{ran}P_s(U)$ to $\ker P_s(U)$ and vanishes for flat fields. It decays exponentially, and $\log\varLambda$ is a sum over coarse sites of gauge invariant terms with exponentially decaying dependence on the links. The open ends obey \eqref{eq:gauss-position} for $i=0$, with a fixed power of $1+\abs{x/L-y}$ as weight in place of the exponential.
+\item Any fixed number of link derivatives of these quantities is bounded in the same norms by constants $C_j'$.
+\end{enumerate}
+\end{proposition}
+
+A subspace close to $\operatorname{ran}P_s(U)$ is a graph over it, and $\bigwedge(1+\mathsf G')\Psi$ is its filled state. In a curved field the reference state is displaced by $\mathsf G'$, and $\varLambda$ depends on $U$.
+
+\begin{proof}[Proof of (i) and idea of (ii), (iii)]
+The first part of (i) follows from \eqref{eq:gauss-lift}, since $(1+\mathsf r)^{-1/2}$ is given by its power series for small $\mathsf r$. A derivative acts on the transport along a path, and the exponential decay pays for the length. For the rank we connect $P_s$ and $P_N$ at $U=1$. By Proposition~\ref{prop:filter} $v_s$ and $v_N$ have the same pole $2p/p^2$ up to $O(\abs p)$. So there is a \repo{proofs/matter/filter.md}{path of projections} between them whose derivatives in $p$ are bounded, also at $p=0$. By \eqref{eq:gauss-lift} the lifted matrices stay invertible along this path. So $\rank P_s(U)$ is equal to the rank of $\frac12(1+\sgn H)$ on the same lattice, which differs from that of $\frac12(1+\gamma_5)$ by the index $\nu\in4\Z$ of Theorem~\ref{thm:index}.
+
+For (ii) write $\varLambda$ as the determinant of a matrix $\mathsf Z$ that is built from $P_{s+1}(W)$, $P_s(U)$ and $S_W$ and is local. For the free field Lemma~\ref{lem:gauss-ends} gives $\norm{\mathsf Z^{-1}}\le C_jL$. By \eqref{eq:gauss-lift} the lift of the free inverse is an approximate inverse with an error $\delta$ times a power of $L$, and a geometric series gives the exact one. The gap of $\mathsf Z^\dagger\mathsf Z$ makes $\log\det\mathsf Z=\frac12\Tr\log\mathsf Z^\dagger\mathsf Z$ local. The sign is fixed because $\mathsf Z$ commutes with an antiunitary map of square $-1$, the charge conjugation combined with $\gamma_5$. Its singular values come in equal pairs, and the determinant is a product of squares. The number $\delta_L$ is chosen after $L$, so only the free ends enter with their powers of $L$. The details are in the \repo{proofs/matter/filled-states.md}{proof of the transfer in a curved field}, \S5, and the form used in the cluster expansion in the \repo{proofs/matter/kernels.md}{proof of the kernel bounds}.
+\end{proof}
+
+\subsection{The gauge field: why the fluctuations have a gap}\label{sec:gauss-gauge}
+
+For the gauge field write $V=\ee^a$ for the fine and $U=\ee^B$ for the coarse links near the identity. The quadratic part of the action at level $s$ is
+\begin{equation}\label{eq:gauss-K}
+ \tfrac12\ip a{\mathsf K_sa}=\tfrac12\ip{d a}{\mathsf g_s\,d a},
+\end{equation}
+where $d$ is the lattice curl and $\mathsf g_s$ is a translation invariant positive matrix on plaquette functions. At level $N$, $\mathsf g_N=1$. Let $Qa$ be the derivative of the block average of Definition~\ref{def:blockgauge} at $V=1$. It is the average over parallel lines of the sum of $a$ along a line of $L$ links, corrected by a gradient that fixes the frames at the block centres. The Gaussian weight of the coarse link around the average contributes $\frac\alpha2\norm{B-Qa}^2$ with a fixed $\alpha>0$. Minimizing over $a$ we obtain the next quadratic form, on transverse fields
+\begin{equation}\label{eq:gauss-gaugeprop}
+ \mathsf K_s^{-1}(p)=\alpha^{-1}+\sum_lQ_l\,\mathsf K_{s+1}^{-1}(q_l)\,Q_l^\dagger ,\qquad a=\mathsf A B:=\mathsf K_{s+1}^{-1}Q^\dagger \mathsf K_s B .
+\end{equation}
+The principal alias has $Q_0=L\cdot L^{-2}$, the length of the line times the normalization, and $L^{-2}\,(p/L)^{-2}=p^{-2}$. So the Maxwell propagator reproduces itself, as in \eqref{eq:gauss-onestep}, and the coupling is dimensionless.
+
+\begin{lemma}[Linear renormalization of the gauge field]\label{lem:gauss-linear}
+For $L_t\ge L_{\min}(J_t)$ the metrics satisfy $\mathsf g_s(p=0)=1$ and $c_j\le\mathsf g_s\le C_j$, and $\mathsf g_s$, $\mathsf g_s^{-1}$ decay exponentially at a rate $c_j$. The extension $\mathsf A$ of a coarse potential, after a suitable gauge transformation, has weighted row sums
+\begin{equation}\label{eq:gauss-A}
+ \norm{\nabla^i\mathsf A}\le C_jL^{-1-i}\quad(0\le i\le j-2),\qquad \norm{\nabla^i\,d\mathsf A}\le C_jL^{-2-i}\norm{dB}\quad(i=0,1).
+\end{equation}
+\end{lemma}
+
+A gauge potential has dimension one and gains $L^{-1}$, a curvature gains $L^{-2}$, and each derivative one more power. The proof follows that of Proposition~\ref{prop:filter}, with the additional work of separating longitudinal and transverse parts. It is given in the \repo{proofs/gauge/linear-flow.md}{proof of the linear flow}.
+
+We now hold the coarse field fixed and integrate over the fine one. The weight contains $\norm{da}^2$ and $\norm{Qa}^2$. Neither form is positive by itself. The curl does not see gauge transformations, and the average does not see fields that oscillate within a block. The gauge freedom is removed by a tree. In each cell we choose a tree of links from the centre to all other sites and set $a=0$ on it, which is allowed by gauge invariance.
+
+\begin{lemma}[Gap in the tree gauge]\label{lem:gauss-gap}
+If $a=0$ on all tree links, then $\norm a^2\le C_j'\,(\norm{da}^2+\norm{Qa}^2)$, uniformly in the period.
+\end{lemma}
+\begin{proof}
+Let $e$ be a link outside the trees, and let $\pi_e$ be the path from the centre of the cell of its first end point along the tree, across $e$, and along the tree to the centre of the cell of its second end point (Figure~\ref{fig:gauss-tree}). Since $a$ vanishes on the trees, the sum of $a$ along $\pi_e$ is $a_e$. In a box of side $C_jL$ around $e$ let $u(x)$ be the sum of $a$ along the coordinate path from the first centre to $x$. By the lattice Stokes theorem $a-du$ is bounded in the box by $C_j'\max\abs{da}$. If $\pi_e$ is closed, then $du$ does not contribute, and $\abs{a_e}\le C_j'\max\abs{da}$. If $\pi_e$ joins the centres of the neighbouring cells $y$ and $y+\hat\mu$, the sum of $du$ along $\pi_e$ is the difference of $u$ at the two centres. By gauge covariance this is also the value of $Q(du)$ on the coarse link $b=(y,y+\hat\mu)$. Therefore $a_e-(Qa)_b$ is a linear function of $a-du$, and
+\[
+ \abs{a_e}\le\abs{(Qa)_b}+C_j'\max\abs{da}.
+\]
+Square and sum over $e$. Every plaquette occurs in at most $C_j'$ boxes.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=0.55cm,y=0.55cm,font=\footnotesize]
+ \foreach \X in {0,5}{
+  \draw[black!25,dashed] (\X-0.5,-0.5) rectangle (\X+4.5,4.5);
+  \foreach \i in {0,...,4} \foreach \k in {0,...,4} \fill[black!45] (\X+\i,\k) circle (1.1pt);
+  \draw[black!55,line width=0.9pt] (\X,2)--(\X+4,2);
+  \foreach \i in {0,...,4} \draw[black!55,line width=0.9pt] (\X+\i,0)--(\X+\i,4);
+  \fill (\X+2,2) circle (2.6pt);
+ }
+ \draw[blue!65!black,line width=2pt,opacity=0.55] (2,2)--(4,2)--(4,3)--(5,3)--(5,2)--(7,2);
+ \draw[red!75!black,line width=1.6pt] (4,3)--(5,3);
+ \node[red!75!black] at (4.5,3.55){$e$};
+ \node[blue!55!black,fill=white,inner sep=1pt] at (3.5,1.4){$\pi_e$};
+ \node[fill=white,inner sep=1pt] at (1.5,1.45){$y$};
+ \node[fill=white,inner sep=1pt] at (7.5,1.35){$y{+}\hat\mu$};
+ \draw[red!75!black,line width=1.6pt] (1,4)--(2,4);
+ \node[red!75!black] at (1.5,4.95){$e'$};
+\end{tikzpicture}
+\caption{Two neighbouring cells with $L=5$ in two dimensions. Thick grey links belong to the trees, where $a=0$. The sum of $a$ along $\pi_e$ equals $a_e$. It is fixed by the block average between the centres up to plaquettes. A link $e'$ inside a cell closes a loop with the tree and is a sum of plaquettes.}
+\label{fig:gauss-tree}
+\end{figure}
+
+The averages hold the long waves and the tree holds the gauge transformations. All other fluctuations have wavelengths of at most a few blocks and therefore cost a positive energy. This is the reason for the gap. It depends on $L$ but not on the size of the torus. The massless modes belong to the coarse field, which is not integrated in this step.
+
+In the interacting step the coarse field is not flat, and some fine links are held fixed because the field is rough near them. Let $\mathsf L$ consist of the covariant versions of $\mathsf g^{1/2}d$ and $\sqrt\alpha\,Q$, with kernels cut off at a finite distance that is large on the scale $1/c_j$. Let $\mathsf P$ be the projection to the links that are integrated. The \emph{fluctuation form} is
+\begin{equation}\label{eq:gauss-F}
+ \mathsf F=\mathsf P\mathsf L^\dagger\mathsf L\mathsf P+1-\mathsf P .
+\end{equation}
+For a matrix on links let $\norm{\cdot}_c$ be the larger of its row and column sums with the weight $\ee^{c\,d(e,e')}$, $d$ the distance in coarse units. For a set $O$ of links $\mathsf F_O$ is the restriction of $\mathsf F$ to $O$.
+
+\begin{theorem}[Gap, decay and determinant]\label{thm:fluct}\step{07}
+There are $\delta_L,c,K>0$, depending only on $j$ and $L$, such that the following holds if the coarse plaquettes near the integrated links satisfy $\norm{1-U_p}\le\delta_L$.
+\begin{enumerate}[label=(\roman*)]
+\item $K^{-1}\le\mathsf F\le K$ and $\norm{\mathsf F}_{2c}\le K$.
+\item $\norm{((\mathsf F_O+u)^{-1})_{ee'}}\le\frac K{1+u}\,\ee^{-c\,d(e,e')}$ for every set $O$ and all $u\ge0$.
+\item For $r\ge r_0(j,L)$ there is a positive matrix $\mathsf C_r$ with $(\mathsf C_r)_{ee'}=0$ for $d(e,e')>r$ and $\norm{\mathsf C_r-\mathsf F^{-1}}_{c/2}\le K\ee^{-cr/2}$. Its entries are functions of the entries of $\mathsf F$ within distance $r$ of $e$ and $e'$.
+\item With $O_e$ the set of links within distance $r$ of $e$, $\log\det\mathsf F=\sum_e\tr(\log\mathsf F_{O_e})_{ee}+\sum_e\rho_e$. Here $\rho_e$ is a sum of local terms of total size at most $K\ee^{-cr/2}$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) For a flat coarse field the lower bound is Lemma~\ref{lem:gauss-gap} together with $\mathsf g\ge c_j$. For $a$ supported near a point we use the axial gauge of $U$ at this point, in which the coefficients differ from the flat ones by $C_j'\delta_L$. A partition into such regions, of fixed size, gives the bound for all $a$. The details are in the \repo{proofs/gauge/fluctuation.md}{proof of the gap in a background}.
+
+(ii) The bounds (i) hold for $\mathsf F_O$ too. Fix $e'$ and put $\phi(e)=d(e,e')$. For small $c$ the matrix $\ee^{c\phi}\mathsf F_O\ee^{-c\phi}$ differs from $\mathsf F_O$ by less than $\frac12K^{-1}$ in norm, since $\abs{\phi(e)-\phi(e'')}\le d(e,e'')$ and the entries of $\mathsf F$ decay. So $\ee^{c\phi}(\mathsf F_O+u)\ee^{-c\phi}$ has an inverse of norm at most $2/(K^{-1}+u)$. Its entry $(e,e')$ is $\ee^{c\,d(e,e')}$ times that of $(\mathsf F_O+u)^{-1}$.
+
+(iii) Let $\mathsf W_u$ be the matrix whose column $e$ is the column $e$ of $(\mathsf F_{O_e}+u)^{-1}$. Then $(\mathsf F+u)\mathsf W_u=1+\mathsf e_u$. The column $e$ of $\mathsf e_u$ vanishes on $O_e$ and is small outside, because it contains a product of two kernels which together bridge the distance $r$. So $\norm{\mathsf e_u}_{c/2}\le\frac K{1+u}\ee^{-cr/2}$ after a change of $K$ and $c$. Take $\mathsf C_r=\frac12(\mathsf W_0+\mathsf W_0^\dagger)$.
+
+(iv) Insert $(\mathsf F+u)^{-1}=\mathsf W_u\sum_{n\ge0}(-\mathsf e_u)^n$ into $\log\mathsf F=\int_0^\infty[(1+u)^{-1}-(\mathsf F+u)^{-1}]\,\dd u$. The diagonal entry of the term $n=0$ is that of $\log\mathsf F_{O_e}$. The terms with $n\ge1$ are bounded by $K(1+u)^{-2}\ee^{-cnr/2}$ and can be integrated over $u$.
+\end{proof}
+
+We shall use the theorem with $r$ proportional to $(\log x_s)^2$, where $x_s$ is a reference value of $\beta_s$. The error $\ee^{-cr/2}$ is then smaller than every power of the coupling. The normalization of the Gaussian integral is a sum of local terms, and distant fluctuations are exactly independent under the covariance $\mathsf C_r$.
+
+\subsection{Data that reproduce themselves}\label{sec:gauss-stationary}
+
+In a curved background a step displaces the filled state by $\mathsf G'$ and produces the scalar $\log\varLambda$, by \eqref{eq:gauss-transfer}. If we counted these terms as part of the correction, they would be produced again in every step with a size that is too large by a power of $\log x_s$. In the language of perturbation theory these are the one-loop effective interactions of the gluino in a weak background field, and one can bring them to a form which the block transformation maps to itself. We therefore determine a displacement and a scalar that reproduce themselves to second order in the curvature. One part of the scalar cannot be kept fixed: a multiple of the gauge action, which is the contribution of the gluino to the running coupling.
+
+We call a gauge covariant matrix $\mathsf G(x,y)$ a \emph{row of degree $k$} if it is a sum of terms with $k$ factors of curvature and one transport from $y$ to $x$. If $r$ denotes the sum of the distances from $x$ of all objects in a term, the norm is
+\begin{equation}\label{eq:gauss-rownorm}
+ \norm{\mathsf G}_c=\sup\sum_{\text{terms}}(1+r)\,\ee^{cr}\abs{\text{coefficient}},
+\end{equation}
+where one of the points $x,y$ is fixed. A scalar of degree two is a sum over $x$ of invariant products of two curvatures, with the analogous norm. Let $\mathsf G_s$ be a sum of rows of degree one and two and $I_s$ a scalar of degree two, with $\mathsf G_N=I_N=0$. The \emph{stationary gluino state} at level $s$ is
+\begin{equation}\label{eq:gauss-state}
+ \Psi_s(U)=\ee^{-I_s(U)}\,\textstyle\bigwedge\bigl(1+(1-P_s(U))\,\mathsf G_s(U)\,P_s(U)\bigr)\,\Psi_{P_s(U)} .
+\end{equation}
+Let $V(B)$ be the fine field that minimizes the gauge action for the coarse field $U=\ee^B$. One step with $W=V(B)$, applied to $\Psi_{s+1}$, gives a displacement $\mathsf G'(B)$ and a scalar $\varLambda(B)$. We require, for the Taylor polynomials of degree two in $B$,
+\begin{equation}\label{eq:gauss-match}
+\begin{aligned}
+ \bigl[\mathsf G'(B)-(1-P_s)\mathsf G_sP_s\bigr]_{\le2}&=0,\\
+ \bigl[I_{s+1}(V(B))-\log\varLambda(B)+\log\varLambda(0)-I_s(U)\bigr]_{\le2}&=u_{f,s}\,\tfrac12\ip B{\mathsf K_sB},
+\end{aligned}
+\end{equation}
+where the number $u_{f,s}$ is chosen such that $I_s$ contains no multiple of the gauge action. For the gauge field alone, the logarithm of the fluctuation determinant defines in the same way a \emph{loop row} $\cS^{\rm loop}_s$ of degree two and a number $u_{g,s}$. With these definitions the inverse coupling $\beta$ becomes $\beta+u_{g,s}+u_{f,s}$ in one step, to this order.
+
+\begin{theorem}[Stationary data]\label{thm:stationary}
+One can choose the ratios $L(j)$, then the lengths of the intervals of levels with constant index, and then a lower bound on the period such that for all $N$:
+\begin{enumerate}[label=(\roman*)]
+\item There are rows $\mathsf G_s$, scalars $I_s$, $\cS_s^{\rm loop}$ and numbers $u_{f,s}$, $u_{g,s}$ which satisfy \eqref{eq:gauss-match} for a periodic gluino. Their norms at a rate $c_j'>0$ are at most $C_j'$, independently of $s$, $N$ and the period.
+\item For the antiperiodic gluino \eqref{eq:gauss-match} holds with the same data up to $C_j'\ee^{-c_j'n_s}$ per site.
+\item On two tori with the same steps and the same bare spacing the numbers $u_{f,s}$ differ by at most $\exp(-n_s^{3/4})$, where $n_s$ is the smaller number of sites per side.
+\end{enumerate}
+\end{theorem}
+\begin{proof}[Main steps]
+\emph{Inherited rows.} A row $\mathsf G_{s+1}$ of degree $k$ contributes to $\mathsf G_s$ in the same degree $\mathsf E_+^\dagger\,\mathsf G_{s+1}(\mathsf AB)\,\mathsf E_-$, with the free ends of Lemma~\ref{lem:gauss-ends}. We fix one coarse end point and sum absolute values. The first end costs $L^{5/2}$, the second $L^{-3/2}$, and each curvature $L^{-2}$ by \eqref{eq:gauss-A}. The norm is multiplied by at most
+\begin{equation}\label{eq:gauss-rowfactor}
+ C_jL^{\frac52-\frac32-2k}=C_jL^{1-2k},\qquad k=1,2 .
+\end{equation}
+Distances shrink by the factor $L$, so the rate $c$ in \eqref{eq:gauss-rownorm} need not decrease.
+
+\emph{The inherited scalar.} Here the count is $L^4\cdot L^{-2}\cdot L^{-2}=1$. This is the marginal direction. Let the \emph{moment} of a scalar be the sum of its coefficients over all positions. By the lattice symmetries it is a number $\mathfrak m$ times the invariant square of the curvature. The gauge action has moment $\frac12$, since $\mathsf g_s(0)=1$. We subtract $u_{f,s}=2\mathfrak m$ times the action, and the rest has moment zero. For a term of moment zero the product of two curvatures can be replaced by its difference from the product at one common point. This difference contains a derivative of the curvature and is $L^{-1}$ smaller, at the price of one power of the distance $r$. Terms with $r\le\sqrt L$ are treated in this way. For $r>\sqrt L$ the factor $1+r$ in \eqref{eq:gauss-rownorm} gives the gain. The inherited scalar is multiplied by at most $C_jL^{-1/2}$.
+
+\emph{Generated terms and order of choices.} All other contributions contain only data of lower degree. They are finite products of the local kernels of this section and of the cubic part of the classical action of the gauge field, and their norms are finite constants $C_j'$. The cubic part has bounds uniform in the level, because its inherited part gains $L^4\cdot L^{-6}$ from three curvatures. We first choose $L(j)$ such that the three factors $C_jL^{-1}$, $C_jL^{-3}$, $C_jL^{-1/2}$ are at most $\frac14$. Then we choose radii at least four times the generated terms, in the order degree one, degree two, scalar. The recursion maps these balls into themselves. When the index changes, the bounds may be violated for a while. They recover geometrically in a number of steps that depends on $j$ only, and the intervals of constant index are taken longer than that. The complete argument for the gluino, including (ii) and (iii), is the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_stationary_dec26.md}{proof of the stationary history}. The loop row of the gauge field obeys $\norm{\cS^{\rm loop}_s}\le C_j'+C_jL^{-2}\norm{\cS^{\rm loop}_{s+1}}$, see the \repo{proofs/gauge/loop.md}{proof for the gauge determinant}.
+\end{proof}
+
+The numbers $u_{g,s}$ and $u_{f,s}$ are one-loop coefficients, which we compute in Section~\ref{sec:flow}. The Gaussian theory of level $s$ consists of the gauge action with the metric $\mathsf g_s$, the loop row, and the state $\Psi_s(U)$. The next section shows that the interacting density stays close to it.

@@ -1,0 +1,119 @@
+\input{companion-preamble}
+\title{Companion Note C02: Block-Cell Averaging\\ and the Ginsparg--Wilson Relation}
+\author{Botao Li}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{anchorbox}{Main-article location}
+Accompanies \href{\mainurl}{\texttt{paper/flagship/main.pdf}}, Section~2.2 (\emph{The gluino on the lattice} --- paragraph \emph{The overlap operator}) and Section~2.3 (\emph{Exact chiral symmetry and its anomaly}), Equations~(2.15)--(2.16) and~(2.23) (\href{\secIIurl}{\texttt{chapters/sec02.tex}}). This note explains Ginsparg and Wilson's block-averaging derivation of $\gamma_5 D+D\gamma_5=2D\gamma_5 D$, why chiral symmetry remains exact at all nonzero separations, and how Neuberger's overlap operator and L\"uscher's modified chiral rotation realize it.
+\end{anchorbox}
+
+\section{Coarse-graining a continuum chiral fermion over lattice cells}
+
+In the continuum, a massless free Dirac operator $D_{\mathrm{cont}}=\gamma^\mu\partial_\mu$ anticommutes with $\gamma_5$:
+\begin{equation}\label{eq:c02-cont}
+\gamma_5 D_{\mathrm{cont}}+D_{\mathrm{cont}}\gamma_5=0
+\iff
+\gamma_5 D_{\mathrm{cont}}^{-1}(y,y')+D_{\mathrm{cont}}^{-1}(y,y')\,\gamma_5=0 .
+\end{equation}
+By the Nielsen--Ninomiya theorem, no local, translation-invariant lattice operator $\Dov$ free of doublers can satisfy $\gamma_5\Dov+\Dov\gamma_5=0$. Ginsparg and Wilson~(1982) asked instead: \emph{if we start from an exact continuum chiral fermion $\psi(y)$ satisfying~\eqref{eq:c02-cont} and define a lattice fermion $\Psi_x$ by averaging $\psi(y)$ over hypercubic cells $C_x$ of side $a$ around each lattice site $x\in a\Z^4$, what chiral identity does the effective lattice Dirac operator $\Dov$ of $\Psi_x$ satisfy?}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\begin{scope}
+\draw[step=1.15cm,black!35,thin] (0,0) grid (3.45,2.3);
+\fill[blue!8] (1.15,1.15) rectangle (2.3,2.3);
+\draw[blue!60!black,line width=0.9pt] (1.15,1.15) rectangle (2.3,2.3);
+\foreach \ix in {0,1,2} \foreach \iy in {0,1}
+  \fill[black!75] ({0.575+1.15*\ix},{0.575+1.15*\iy}) circle (1.5pt);
+\fill[blue!65!black] (1.725,1.725) circle (2.1pt) node[above=2pt] {$\Psi_x$};
+\node[blue!65!black] at (1.725,1.36) {$C_x$};
+\draw[<->,black!65] (1.15,-0.20)--(2.3,-0.20) node[midway,below=1pt] {$a$};
+\node[align=center,font=\scriptsize] at (1.725,-0.96)
+  {cell average $(\Pi\psi)_x=a^{-4}\!\int_{C_x}\!\dd^4y\,\psi(y)$\\$[\gamma_5,\Pi]=0$};
+\end{scope}
+\draw[->,thick] (3.85,1.15)--(5.70,1.15)
+  node[midway,above=2pt,font=\scriptsize] {Gaussian RG}
+  node[midway,below=2pt,font=\scriptsize] {stiffness $\alpha/a$};
+\begin{scope}[xshift=6.05cm,yshift=0.15cm]
+\node[draw=black!35,rounded corners=2pt,fill=white,inner sep=6pt,align=left] at (3.35,1.0)
+  {$\Dov^{-1}(x,x')=\underbrace{(\Pi D_{\mathrm{cont}}^{-1}\Pi^\dagger)(x,x')}_{\text{anticommutes with }\gamma_5}+\underbrace{\dfrac{a}{\alpha}\,\delta_{x,x'}\mathbf 1_4}_{\text{on-site contact}}$\\[6pt]
+   $\implies\{\gamma_5,\Dov^{-1}(x,x')\}=\begin{cases}0,&x\ne x',\\ \dfrac{2a}{\alpha}\gamma_5,&x=x'.\end{cases}$};
+\end{scope}
+\end{tikzpicture}
+\caption{Block-cell averaging of a continuum massless fermion. Because $\Pi$ averages over space-time coordinates $y\in C_x$ without acting on spinor indices, $\Pi D_{\mathrm{cont}}^{-1}\Pi^\dagger$ still anticommutes strictly with $\gamma_5$; all breaking of naive chiral anticommutation comes from the single-cell Gaussian fluctuation $(a/\alpha)\delta_{x,x'}$ at coincident sites $x=x'$.}
+\label{fig:c02-cells}
+\end{figure}
+
+Partition $\R^4$ into disjoint hypercubes $C_x=x+[-\frac a2,\frac a2)^4$ ($x\in a\Z^4$) and define the cell-averaging operator
+\begin{equation}\label{eq:c02-Pi}
+(\Pi\psi)_x:=\frac1{a^4}\int_{C_x}\dd^4y\,\psi(y),\qquad [\gamma_5,\Pi]=0,
+\end{equation}
+which commutes with $\gamma_5$ because it integrates purely over space-time coordinates. Following Wilson's block-spin renormalization group, couple the coarse lattice spinors $(\bar\Psi_x,\Psi_x)$ to the cell averages $((\Pi\bar\psi)_x,(\Pi\psi)_x)$ through a local Gaussian weight with stiffness $\alpha/a$ ($\alpha>0$):
+\begin{equation}\label{eq:c02-rg}
+\begin{aligned}
+\ee^{-\sum_{x,x'}a^4\bar\Psi_x(\Dov)_{x,x'}\Psi_{x'}}
+:=\frac1{\mathcal N}\int\mathcal D\psi\,\mathcal D\bar\psi\,\exp\Bigl(
+ &-\int_{\R^4}\dd^4y\,\bar\psi D_{\mathrm{cont}}\psi\\
+ &-\frac{\alpha}{a}\sum_{x\in a\Z^4}a^4\bigl(\bar\Psi_x-(\Pi\bar\psi)_x\bigr)\bigl(\Psi_x-(\Pi\psi)_x\bigr)\Bigr).
+\end{aligned}
+\end{equation}
+
+\begin{proposition}[Ginsparg--Wilson relation from cell averaging]\label{prop:c02-gw}
+Integrating out $(\bar\psi,\psi)$ in~\eqref{eq:c02-rg} yields an effective lattice Dirac operator $\Dov$ whose inverse (in the lattice inner product $\sum_x a^4\,\bar\Phi_x\Psi_x$) is
+\begin{equation}\label{eq:c02-prop}
+\Dov^{-1}=\Pi D_{\mathrm{cont}}^{-1}\Pi^\dagger+\frac{a}{\alpha}\,\mathbf 1 .
+\end{equation}
+Consequently $\Dov$ satisfies
+\begin{equation}\label{eq:c02-gw-dim}
+\gamma_5\Dov^{-1}+\Dov^{-1}\gamma_5=\frac{2a}{\alpha}\,\gamma_5
+\iff
+\gamma_5\Dov+\Dov\gamma_5=\frac{2a}{\alpha}\,\Dov\gamma_5\Dov .
+\end{equation}
+Choosing $\alpha=2$ and setting $D:=\frac a2\Dov$ reproduces Equation~(2.15) of the main article, $\gamma_5 D+D\gamma_5=2D\gamma_5 D$.
+\end{proposition}
+\begin{proof}
+In the operator inner product $\ip{\bar\phi}{\psi}=\int\dd^4y\,\bar\phi(y)\psi(y)$ and $\ip{\bar\Phi}{\Psi}_a=\sum_x a^4\bar\Phi_x\Psi_x$, the exponent of~\eqref{eq:c02-rg} is quadratic in $\psi$:
+\begin{align*}
+&\ip{\bar\psi}{D_{\mathrm{cont}}\psi}+\frac{\alpha}{a}\ip{\bar\Psi-\Pi\bar\psi}{\Psi-\Pi\psi}_a\\
+&\qquad=\ip{\bar\psi}{\bigl(D_{\mathrm{cont}}+\tfrac{\alpha}{a}\Pi^\dagger\Pi\bigr)\psi}
+ -\frac{\alpha}{a}\ip{\bar\Psi}{\Pi\psi}_a-\frac{\alpha}{a}\ip{\Pi\bar\psi}{\Psi}_a+\frac{\alpha}{a}\ip{\bar\Psi}{\Psi}_a .
+\end{align*}
+Completing the Gaussian square over $(\bar\psi,\psi)$ and applying the Woodbury identity $(A+UCV)^{-1}=A^{-1}-A^{-1}U(C^{-1}+VA^{-1}U)^{-1}VA^{-1}$ give
+\[
+\Dov=\frac{\alpha}{a}\mathbf 1-\Bigl(\frac{\alpha}{a}\Bigr)^2\Pi\Bigl(D_{\mathrm{cont}}+\frac{\alpha}{a}\Pi^\dagger\Pi\Bigr)^{-1}\Pi^\dagger
+=\Bigl(\Pi D_{\mathrm{cont}}^{-1}\Pi^\dagger+\frac{a}{\alpha}\mathbf 1\Bigr)^{-1},
+\]
+which is~\eqref{eq:c02-prop}. Equivalently, $\Psi_x=(\Pi\psi)_x+\xi_x$ is the sum of the cell-averaged continuum spinor and an independent on-site Gaussian fluctuation $\xi_x$ of covariance $\frac{a}{\alpha}\mathbf 1$. Because $[\gamma_5,\Pi]=0$ and $\gamma_5 D_{\mathrm{cont}}^{-1}+D_{\mathrm{cont}}^{-1}\gamma_5=0$,
+\begin{align*}
+\gamma_5\Dov^{-1}+\Dov^{-1}\gamma_5
+&=\Pi\bigl(\gamma_5 D_{\mathrm{cont}}^{-1}+D_{\mathrm{cont}}^{-1}\gamma_5\bigr)\Pi^\dagger
+ +\frac{a}{\alpha}(\gamma_5+\gamma_5)
+ =\frac{2a}{\alpha}\,\gamma_5 .
+\end{align*}
+Multiplying on both left and right by $\Dov$ gives $\Dov\gamma_5+\gamma_5\Dov=\frac{2a}{\alpha}\Dov\gamma_5\Dov$. Setting $\alpha=2$ and $\Dov=\frac2a D$ yields $\gamma_5 D+D\gamma_5=2D\gamma_5 D$.
+\end{proof}
+
+\section{Physical meaning, Neuberger's solution, and L\"uscher's chiral rotation}
+
+Three features explain why~\eqref{eq:c02-gw-dim} resolves the lattice chirality dilemma:
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Exact chirality at every nonzero separation.} By~\eqref{eq:c02-prop}, for any two distinct lattice sites $x\ne x'$,
+\[
+\gamma_5\Dov^{-1}(x,x')+\Dov^{-1}(x,x')\,\gamma_5=0\qquad(x\ne x').
+\]
+The long-distance propagator is strictly chiral; chiral symmetry is deformed solely by an ultralocal contact term $a\gamma_5\delta_{x,x'}$ arising from averaging inside a single cell of width $a$. No additive mass pole can appear.
+\item \emph{Neuberger's overlap realization.} Rather than performing the continuum integral~\eqref{eq:c02-rg} directly, Neuberger observed that any unitary operator $\mathsf V$ obeying $\gamma_5\mathsf V\gamma_5=\mathsf V^\dagger$ produces an exact closed-form solution $D=\frac12(1+\mathsf V)$, because $\mathsf V\gamma_5\mathsf V=\gamma_5\mathsf V^\dagger\mathsf V=\gamma_5$ implies
+\[
+2D\gamma_5 D=\tfrac12(1+\mathsf V)\gamma_5(1+\mathsf V)=\tfrac12(2\gamma_5+\gamma_5\mathsf V+\mathsf V\gamma_5)=\gamma_5 D+D\gamma_5 .
+\]
+Taking $\mathsf V=\gamma_5\sgn H$ with $H=\gamma_5(\Dw-1)$ gives $D(p)=\frac{\ii}{2}\gamma^\mu p_\mu+O(p^2)$ as $p\to0$ ($\mathsf V(0)=-\mathbf 1$) and $D(p)=\mathbf 1$ at all fifteen doubler corners ($\mathsf V=+\mathbf 1$).
+\item \emph{Exact lattice chiral symmetry and the axial anomaly.} L\"uscher discovered that~\eqref{eq:c02-gw-dim} is not merely an approximate remnant: defining the lattice-deformed chiral generator $\Gamma:=\gamma_5(1-D)$ (which equals $\gamma_5+O(a)$ on smooth modes $D=O(a)$ and vanishes identically on doublers $D=\mathbf 1$), the Majorana kinetic form $\frac12\lambda^T C D\lambda$ is \emph{identically} invariant under $\lambda\mapsto\ee^{\ii\varphi\Gamma}\lambda$:
+\[
+\Gamma^T C D+C D\Gamma=C\bigl(\gamma_5 D+D\gamma_5-2D\gamma_5 D\bigr)=0 .
+\]
+Meanwhile, because $\Gamma\ne\gamma_5$ has nonzero trace $\Tr\Gamma=\Tr(\gamma_5(1-D))=-\frac12\Tr\sgn H=\nu\in\Z$, the Berezin integration measure transforms by $\det(\ee^{\ii\varphi\Gamma})=\ee^{\ii\varphi\nu}$, reproducing the exact chiral anomaly directly on the finite lattice. For our adjoint $\SU(2)$ gluino, Theorem~2.10 of the main article proves $\nu\in4\Z$, making the discrete rotation $\varphi=\frac\pi2$ ($\ee^{\ii\frac\pi2\nu}=1$) an exact symmetry of both action and measure that forbids a gluino mass term $\lambda^T C\lambda$ at every scale.
+\end{enumerate}
+\end{document}

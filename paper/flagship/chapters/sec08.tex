@@ -1,0 +1,254 @@
+\section{Local fields and their products}\label{sec:fields}
+
+Sections~\ref{sec:step}--\ref{sec:vacuum} control the partition function. A quantum field theory also needs correlation functions of local fields, such as $F^A_{\mu\nu}F^A_{\mu\nu}$ or $F^A_{\mu\nu}\gamma_\rho\lambda^A$. On the lattice such a field is a small stencil of links and gluino variables. Which combination of stencils has a limit when the spacing $a_N$ of the original lattice goes to zero? And what is the product of two fields when their points coincide?
+
+Perturbation theory gives a familiar answer to both questions. A field of dimension $w$ is renormalized by a factor $Z$, and it mixes with all fields of the same or lower dimension that the symmetries allow,
+\begin{equation}\label{eq:fields-pert}
+ O_{\rm ren}=Z(a\mu)\,O_a+\sum_{w'<w}a^{-(w-w')}Z'(a\mu)\,O'_a .
+\end{equation}
+Products need further counterterms, which are $\delta$-functions of the differences of the points. All coefficients are fixed by conditions at one momentum scale $\mu$.
+
+We follow the same plan without an expansion in $g$. The insertion is carried through the integrations of Section~\ref{sec:step} together with the density. At every level $s$ we read off the coefficients of the finitely many fields of dimension at most $w$. The rest of the insertion is irrelevant and contracts in each step. We prescribe the coefficients at one fixed level, whose spacing does not change when $N\to\infty$, and follow them back to the original lattice. The bare coefficients are an output. Following them back is stable, because each step only asks for the inverse of a finite matrix that is close to a known diagonal one (Figure~\ref{fig:fields-flow}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Stealth,font=\footnotesize,
+ lev/.style={draw,rounded corners=2pt,minimum width=17mm,minimum height=8mm,align=center}]
+\node[lev](N) at (0,0){level $N$\\ spacing $a_N$};
+\node[lev](M) at (3.5,0){level $s$\\ spacing $a_s$};
+\node[lev,fill=black!8](R) at (7,0){level $r$\\ spacing $a_r$};
+\node[lev](O) at (10.5,0){level $0$\\ spacing $a_0$};
+\foreach \a/\b in {N/M,M/R}{\draw[->,thick]($(\a.east)+(0,.16)$)--($(\b.west)+(0,.16)$);
+ \draw[<-,thick,dashed]($(\a.east)-(0,.16)$)--($(\b.west)-(0,.16)$);}
+\draw[->,thick](R)--(O);
+\node at (3.5,.85){integrate the fine fields (exact); irrelevant terms contract};
+\node at (3.5,-.85){solve for the coefficients of the fields of dimension $\le w$};
+\node[anchor=west] at (7.75,-.85){local part prescribed here};
+\draw[->](7.75,-.8)--(R.south);
+\begin{scope}[shift={(1.2,-3.2)}]
+\draw[step=.2,black!25,very thin](0,0)grid(2.4,1.2);
+\fill(.5,.6)circle(1.6pt);\fill(1.7,.6)circle(1.6pt);
+\draw(.5,.6)circle(.22);\draw(1.7,.6)circle(.22);
+\draw[->](2.7,.6)--(3.4,.6);
+\draw[step=.4,black!25,very thin,shift={(3.7,0)}](0,0)grid(2.4,1.2);
+\fill(4.2,.6)circle(1.6pt);\fill(5.4,.6)circle(1.6pt);
+\draw(4.2,.6)circle(.42);\draw(5.4,.6)circle(.42);
+\draw[->](6.4,.6)--(7.1,.6);
+\draw[step=.6,black!25,very thin,shift={(7.4,0)}](0,0)grid(2.4,1.2);
+\fill(7.9,.6)circle(1.6pt);\fill(9.1,.6)circle(1.6pt);
+\draw(8.5,.6)ellipse(1.05 and .55);
+\end{scope}
+\end{tikzpicture}
+\caption{Top: a field is normalized at the fixed level $r$. Solid arrows are integrations, dashed arrows the solution for the coefficients on the finer lattices. Bottom: two fields with their neighbourhoods on successively coarser lattices. When the spacing reaches the distance of the points, the integration joins them into one local insertion. Such joint insertions are the origin of contact terms.}\label{fig:fields-flow}
+\end{figure}
+
+\subsection{Local polynomials}\label{sec:fields-space}
+
+\begin{definition}[Local polynomials]\label{def:localpoly}
+Give $\lambda$ the dimension $\frac32$, $F_{\mu\nu}$ the dimension $2$ and $\nabla_\mu$ the dimension $1$. For $w>0$ let $\cV_w$ be the complex vector space of gauge invariant polynomials of dimension $w$ in $F$, $\lambda$ and their covariant derivatives at one point. Two polynomials are equal if they agree for all smooth fields. Total derivatives are elements of $\cV_w$, and no field equation is used.
+\end{definition}
+
+Every such polynomial can be written without redundancy in the radial gauge $x^\mu A_\mu(x)=0$ around its point. A smooth gauge field has exactly one gauge transform of this kind near $x=0$, up to a constant colour rotation. If $B$ is a closed two-form whose components are homogeneous polynomials of degree $d$ in $x$, then
+\begin{equation}\label{eq:fields-radial}
+ (A_B)_\mu(x)=\frac1{d+2}\,x^\rho B_{\rho\mu}(x),\qquad \partial_\mu (A_B)_\nu-\partial_\nu (A_B)_\mu=B_{\mu\nu},\qquad x^\mu(A_B)_\mu=0 .
+\end{equation}
+The second equation holds because the Lie derivative of $B$ along $x^\rho\partial_\rho$ is $(d+2)B$, and for closed $B$ it is the exterior derivative of $x^\rho B_{\rho\mu}\dd x^\mu$. So the Taylor coefficients of the field at the point are closed forms $B_1,\dots,B_n$ of degrees $d_i$ and spinor polynomials $\xi_1,\dots,\xi_k$ of degrees $l_j$, all with a colour index. An element of $\cV_w$ is a family of colour invariant multilinear functions of these data, symmetric in the $B_i$ and antisymmetric in the $\xi_j$, with
+\begin{equation}\label{eq:fields-weight}
+ w=\sum_{i=1}^n(2+d_i)+\sum_{j=1}^k\bigl(\tfrac32+l_j\bigr).
+\end{equation}
+One colour vector has no invariant, so there are at least two factors and the lowest dimension is $3$. Table~\ref{tab:fields-dim} lists the first spaces.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+$w$ & monomials & $\dim\cV_w$ & not derivatives\\
+\midrule
+$3$ & $\lambda\lambda$ & $6$ & $6$\\
+$\frac72$ & $F\lambda$ & $24$ & $24$\\
+$4$ & $\lambda\nabla\lambda$, $FF$ & $64+21=85$ & $61$\\
+$\frac92$ & $(\nabla F)\lambda$, $F\nabla\lambda$, $\lambda\lambda\lambda$ & $80+96+20=196$ & $100$\\
+$5$ & $\lambda\nabla^2\lambda$, $\nabla\lambda\nabla\lambda$, $F\nabla F$, $F\lambda\lambda$ & $160+120+120+60=460$ & $156$\\
+\bottomrule
+\end{tabular}
+\caption{Gauge invariant local polynomials of low dimension. The last column counts the fields that remain after total derivatives are removed, see \eqref{eq:fields-free}.}\label{tab:fields-dim}
+\end{table}
+
+Now let $G$ be an insertion at level $s$ near the site $y$: a gauge invariant function of the links and gluino variables of $\Lambda_s$, concentrated near $y$. Recall from Section~\ref{sec:step} that $t_s$ is the size of an admitted small gauge field and $h_s\ge1$ the unit of a gluino variable at level $s$. The \emph{reading} $P_wG\in\cV_w$ is what $G$ gives on slowly varying fields. Insert the links of the potential $t_s\sum_i\varepsilon_iA_{B_i}$ with origin at $y$, and for the gluino variables the polynomials $\xi_j$, and put
+\begin{equation}\label{eq:fields-reading}
+ (P_wG)(B_1,\dots,B_n;\xi_1,\dots,\xi_k)=h_s^k\,\frac{\partial^n}{\partial\varepsilon_1\cdots\partial\varepsilon_n}\Big|_{\varepsilon=0}G^{(k)}\bigl(t_s{\textstyle\sum_i}\varepsilon_iA_{B_i}\bigr)[\xi_1,\dots,\xi_k],
+\end{equation}
+where $G^{(k)}$ is the part of order $k$ in the gluino. For $s<N$ the $\xi_j$ are first projected on the modes that the reference state of Section~\ref{sec:gauss} leaves open, which changes them only by terms with more derivatives. Only terms of $G$ whose support is small and free of large fields are read. The constant part of $G$ is a number and is treated separately.
+
+\begin{lemma}\label{lem:fields-stencil}
+For every $V\in\cV_w$ there is a lattice stencil $G_V$ of fixed range, linear in $V$ and covariant under signed permutations of the axes, with $\norm{G_V}\le C_w\abs V$ and
+\[
+ P_wG_V=V,\qquad P_{w'}G_V=0\quad(w'<w).
+\]
+\end{lemma}
+\begin{proof}
+Replace $\nabla_\mu$ by the centred difference $\frac12\sum_{\varepsilon=\pm1}\varepsilon\,T_{\varepsilon\mu}$, where $T_{\varepsilon\mu}$ is the covariant shift by one site, and $F_{\mu\nu}$ by a multiple of the average of $\varepsilon\varepsilon'(U_p-U_p^\dagger)$ over the four plaquettes at the site, spanned by $\varepsilon\hat\mu,\varepsilon'\hat\nu$. A monomial of dimension $w$ with $k$ gluinos becomes an average over $w-\frac32k$ independent signs, with their product in front. Insert fields of total weight $w'$ with the same $k$. The result is a polynomial of degree at most $w'-\frac32k$ in the signs. The average keeps only monomials that contain every sign an odd number of times. For $w'<w$ there are none. For $w'=w$ only the product of all signs survives, and its coefficient is the continuum polynomial. Terms with a different number of curvatures make the matrix triangular, so it can be inverted. Averaging over the finite group gives the covariance.
+\end{proof}
+
+\subsection{One integration step}\label{sec:fields-step}
+
+Integrate the fine fields of one step in the presence of an insertion and divide by the same integral without it. This defines a linear map $T_s$ from insertions of level $s+1$ to insertions of level $s$. By the exact composition of Theorem~\ref{thm:block},
+\begin{equation}\label{eq:fields-exact}
+ \Bigl\langle\sum_uG_{s+1}^u\Bigr\rangle_{s+1}=\Bigl\langle\sum_yG_s^y\Bigr\rangle_s,\qquad G_s^y=\sum_{u\in y}T_sG_{s+1}^u ,
+\end{equation}
+where $u\in y$ runs over the $L^4$ fine sites in the block of $y$, $L=L_{s+1}$. This is an identity between finite integrals. The estimates only say how large its terms are. We write $\norm G$ for the norm of Definition~\ref{def:norms} at the level of $G$, and $C$ for constants that depend on the smoothing index $J_{s+1}$ of the step but not on $L$.
+
+\begin{proposition}\label{prop:fields-linear}
+Let $w\le J_s$ and $P_{w'}G=0$ for all $w'<w$. If $L$, then the slot weight and then $x_s$ are large enough, depending on $J_{s+1}$ and on the previous choices, then
+\begin{align}
+ \norm{T_sG}&\le C\,L^{-w}\norm G,\label{eq:fields-lin1}\\
+ \abs{P_wT_sG-L^{-w}H_wP_wG}+\sum_{w'<w}\abs{P_{w'}T_sG}&\le C\,L^{-w-1}\norm G .\label{eq:fields-lin2}
+\end{align}
+The matrix $H_w$ is the change of units: it multiplies the terms with $n$ curvatures and $k$ gluinos by $(t_s/t_{s+1})^n(h_s/h_{s+1})^k$, and $\norm{H_w^{-1}}\le2^k$. The number extracted from $T_sG$ also obeys \eqref{eq:fields-lin1}.
+\end{proposition}
+
+This is dimensional analysis with a remainder. On a coarse field that varies on the scale of $L$ fine sites, a potential with curvature of degree $d$ costs $L^{-2-d}$ and a gluino polynomial of degree $l$ costs $L^{-3/2-l}$. The pure gauge part of a potential costs nothing, because $G$ is invariant. So a term of dimension $w$ is multiplied by $L^{-w}$, and this term is the reading $P_wG$ evaluated on the rescaled fields. The Taylor remainder has at least one more power of $L^{-1}$, if the block averages are smooth enough. It has the dimension $w+1$ and contains at least two basic fields, so at most $w-2$ differences fall on one averaging kernel. A kernel with index $J$ has $J-2$ of them (Lemma~\ref{lem:gauss-ends}). This is why the smoothing index $J_s$ has to grow with the level (Section~\ref{sec:vacuum-schedule}): a field of dimension $w$ is under control from the first level with $J_s\ge w$ on. Contractions between two gluino variables of $G$ carry factors $h_{s+1}^{-2}$, and large fields are exponentially rare. Both are smaller than $L^{-w-1}$. The count of all remainders is in the \repo{proofs/matter/limits.md}{proof of the one-step bound}, \S5, and the exact form of a step with an insertion in the \repo{proofs/gauge/expansion.md}{proof of the cluster form of one step}.
+
+There are $L^4$ fine sites in a block. A field of dimension $w$ is therefore multiplied by $L^{4-w}$ in \eqref{eq:fields-exact}. This is the usual power counting: it is relevant for $w<4$, marginal for $w=4$ and irrelevant for $w>4$.
+
+\subsection{Fields normalized at a fixed scale}\label{sec:fields-columns}
+
+Smear a field with a test function $f$. Derivatives of $f$ enter the mixing, since $\partial^\gamma f$ times a field of dimension $w-\abs\gamma$ has the same dimension as $f$ times a field of dimension $w$. The gluino and gauge interactions have range $b_s$ in units of $a_s$, with $b_s\le b_{s+1}\le2b_s$. We measure $f$ on the slightly larger length $\rho_s=b_s^2a_s$, so that $L^{-1}\le\rho_{s+1}/\rho_s\le4L^{-1}$. For a site $y$ and a multi-index $\alpha$ let
+\[
+ \mathsf m_y^{[\alpha]}(x)=\frac1{\alpha!}\Bigl(\frac{x-y}{\rho_s}\Bigr)^{\alpha}.
+\]
+We look for a basis of insertions at each level that is dual to the readings. An element $\mathsf B_s^{(w),y}(f)$ is a linear map from $\cV_w$ to insertions of level $s$ near $y$, linear in $f$.
+
+\begin{theorem}[Basis of local fields]\label{thm:columns}
+For all levels with $J_s\ge w$ there are unique $\mathsf B_s^{(w),y}$ and matrices $\mathsf Z_s^{(w;w',\gamma)}$ such that, starting from the stencils $\mathsf B_N^{(w),y}(f)=G_{(\cdot)}f(y)$ on the original lattice,
+\begin{gather}
+ L^{-4}\sum_{u\in y}T_s\mathsf B_{s+1}^{(w),u}(f)=\sum_{w'+\abs\gamma\le w}\mathsf B_s^{(w'),y}\bigl(\rho_s^{\abs\gamma}\partial^\gamma f\bigr)\,\mathsf Z_s^{(w;w',\gamma)},\label{eq:fields-col}\\
+ P_{w'}\mathsf B_s^{(w),y}\bigl(\mathsf m_y^{[\alpha]}\bigr)=\delta_{w'w}\,\delta_{\alpha0}\qquad(w'+\abs\alpha\le w).\label{eq:fields-norm}
+\end{gather}
+With a constant $K$ that depends only on $J_s$, and $(w',\gamma)\ne(w,0)$ in the last bound,
+\begin{equation}\label{eq:fields-colb}
+ \norm{\mathsf B_s^{(w)}}\le K,\quad \norm{L^w\mathsf Z_s^{(w;w,0)}-H_w}\le L^{-9/10},\quad L^w\norm{\mathsf Z_s^{(w;w',\gamma)}}\le L^{-9/10}.
+\end{equation}
+The matrices do not depend on $y$, and the basis of dimension $w$ does not depend on which other fields are considered.
+\end{theorem}
+\begin{proof}
+Apply the readings $P_{w'}$ at $\mathsf m_y^{[\alpha]}$ to \eqref{eq:fields-col}, in increasing order of $w'+\abs\alpha$. Since $\rho_s^{\abs\gamma}\partial^\gamma\mathsf m_y^{[\alpha]}=\mathsf m_y^{[\alpha-\gamma]}$, condition \eqref{eq:fields-norm} turns the right side into $\mathsf Z_s^{(w;w',\alpha)}$ plus terms with matrices that are already known. This determines the matrices, and then \eqref{eq:fields-col} determines $\mathsf B_s^{(w)}$ by induction on $w$, because $\mathsf Z_s^{(w;w,0)}$ is invertible.
+
+By \eqref{eq:fields-lin2} the leading matrix is $L^{-w}H_w$, and all others vanish up to $CK\,L^{-w-1}$. If $L^{1/10}$ exceeds the constants, this is the second and third part of \eqref{eq:fields-colb}. For the norm write $\mathsf B_{s+1}^{(w)}=G_{(\cdot)}+(\mathsf B_{s+1}^{(w)}-G_{(\cdot)})$. The first term is bounded by Lemma~\ref{lem:fields-stencil} independently of $K$. The second has no reading up to dimension $w$ and contracts by $CL^{-w-1}$; here $f$ is expanded at $y$, and each derivative gives a factor $\rho_{s+1}/\rho_s\le4/L$. Dividing by $\mathsf Z_s^{(w;w,0)}$ gives $\norm{\mathsf B_s^{(w)}}\le C(1+KL^{-9/10})$. Choose first $K\ge4C$ and then $L$ large. Uniqueness gives independence of $y$. The \repo{proofs/matter/limits.md}{complete proof}, \S6, treats the levels at which $J_s$ changes.
+\end{proof}
+
+Collect the matrices for dimensions up to $w$ into one matrix $\mathsf Z_s$. Let $r=r_w$ be the first level with $J_r\ge w$. It does not depend on $N$. For $V\in\cV_w$, expressed in the units of level $r$, the \emph{renormalized field} is
+\begin{equation}\label{eq:fields-ren}
+ O(V;f)=a_s^4\sum_{y\in\Lambda_s}\mathsf B_s^{y}(f)\,\bigl(\mathsf Z_r\mathsf Z_{r+1}\cdots\mathsf Z_{s-1}\bigr)^{-1}V\qquad(r\le s\le N),
+\end{equation}
+and below level $r$ it is transported by \eqref{eq:fields-exact}. The change of units multiplies the terms with $n$ curvatures and $k$ gluinos by $a_r^{-w}t_r^nh_r^k$. The expressions for different $s$ are the same insertion: by \eqref{eq:fields-col} a step replaces $a_{s+1}^4\sum_u\mathsf B_{s+1}^u$ by $a_s^4\sum_y\mathsf B_s^y\mathsf Z_s$, and $\mathsf Z_s$ cancels the last factor of the inverse. At $s=r$ the field has the local part $V$, for every $N$. At $s=N$ it is an explicit sum of stencils on the original lattice.
+
+Equation \eqref{eq:fields-ren} is the nonperturbative form of \eqref{eq:fields-pert}. The inverse product is the matrix of renormalization factors. By \eqref{eq:fields-colb} each step contributes $L^{w}$ up to factors that are smaller than any power of the scale, so for every $\varepsilon>0$
+\begin{equation}\label{eq:fields-inverse}
+ \norm{(\mathsf Z_r\cdots\mathsf Z_{s-1})^{-1}}\le C_\varepsilon\,(a_r/a_s)^{w+\varepsilon}.
+\end{equation}
+A lattice stencil of dimension $w'$ represents $a_N^{w'}$ times a continuum field. Thus the coefficient of a field of dimension $w'<w$ is at most of order $a_N^{-(w-w')-\varepsilon}$. This is the power divergence of \eqref{eq:fields-pert}, and $\varepsilon$ makes room for the logarithms. If the insertion starts at an intermediate level $t<N$ instead of $N$, the inverse \eqref{eq:fields-inverse} changes by a relative amount $C_\varepsilon(a_{t-1}/a_s)^{1/20}$, because the difference of two starting stencils has no reading and contracts. This estimate later gives the limit $N\to\infty$.
+
+\subsection{Products and contact terms}\label{sec:fields-products}
+
+Consider two fields of dimensions $\Delta_1,\Delta_2$ at points $x_1,x_2$. The operator product expansion says that at short distance
+\begin{equation}\label{eq:fields-ope}
+ O_1(x_1)O_2(x_2)\sim\sum_wc_w(x_1-x_2)\,O_w(x_2),\qquad c_w(x)\sim\abs x^{\,w-\Delta_1-\Delta_2}\ \text{ up to logarithms}.
+\end{equation}
+The function $c_w$ is not integrable at $x=0$ if $w\le\Delta_1+\Delta_2-4$. To integrate the product against test functions one has to subtract it at $x=0$. The counterterm is $\delta^{(4)}(x_1-x_2)O_w(x_2)$ or a derivative of it, with a coefficient that diverges like $a_N^{\,w-(\Delta_1+\Delta_2-4)}$.
+
+The renormalization group shows the same mechanism step by step. As long as the two points are far apart in units of $a_s$ they are integrated independently, up to exponentially small terms. When $a_s$ reaches their distance, one step joins them into a single local insertion, as in the lower part of Figure~\ref{fig:fields-flow}. Its part of low dimension grows in the following steps and has to be fixed by a condition at a fixed scale.
+
+For a set $I$ of fields $V_i\in\cV_{\Delta_i}$ with test functions $f_i$ put
+\begin{equation}\label{eq:fields-wI}
+ w_I=4+\sum_{i\in I}(\Delta_i-4).
+\end{equation}
+This is the highest dimension of a contact term in which all points of $I$ coincide: each $\delta$-function takes away four units. For two supercurrents, $\Delta_i=\frac72$ and $w_I=3$, so that $\delta^{(4)}(x_1-x_2)\lambda\lambda$ can occur and, multiplying the unit operator, up to three derivatives of $\delta^{(4)}$. For two fields of dimension $4$ one has $w_I=4$.
+
+At level $s$ a product of smeared fields is a sum over all ways to divide the set of fields into groups. A group $J$ is carried by one local insertion $G_s^y(J)$, summed over $y$. A step maps the family $G_{s+1}$ to
+\begin{equation}\label{eq:fields-step}
+ G_s(I)=T_sG_{s+1}(I)+\bigl[\mathcal N_s(G_{s+1})\bigr]_I ,
+\end{equation}
+where $T_s$ now includes the sum over the block and $\mathcal N_s$ collects the terms in which the integration joins two or more groups with union $I$. Let $q=\max(5,4+\lceil p\max(\Delta-4,0)\rceil)$ and $\norm f_{C^m}$ the maximum of $f$ and its derivatives up to order $m$. Let $r_I$ be the first level with $J_s\ge\max(\abs I,5,4+\lceil\sum_{i\in I}\max(0,\Delta_i-4)\rceil)$ for $\abs I\ge2$, and $r_I=r_{\Delta_i}$ for a single field. Below $r_I$, on finitely many levels that do not depend on $N$, \eqref{eq:fields-step} is used without any subtraction.
+
+\begin{theorem}[Products]\label{thm:products}
+Fix $p$ and $\Delta$ and let $\abs I\le p$, $\Delta_i\le\Delta$. One can add to the bare product, for each $I$ with $\abs I\ge2$, a local term of dimension at most $w_I$, with the same coefficients at every site, such that the $G_s(I)$ obey \eqref{eq:fields-step} exactly, have no reading of dimension $\le w_I$ at the fixed level $r_I$, and satisfy for $r_I\le s\le N$ and every $\varepsilon>0$
+\begin{equation}\label{eq:fields-pb}
+ \norm{G_s(I)}\le C_{\varepsilon}\Bigl(\frac{a_0}{a_s}\Bigr)^{w_I-4+\varepsilon}\prod_{i\in I}\abs{V_i}\,\norm{f_i}_{C^{q+1}},
+\end{equation}
+uniformly in $N$ and in the period $\per$. If the fields are inserted at a level $t<N$ instead of $N$, $G_s(I)$ changes by at most \eqref{eq:fields-pb} times $(a_{t-1}/a_s)^{1/20}$. Moreover:
+\begin{enumerate}[label=(\alph*)]
+\item The added terms contain $f_i$, $i\in I$, only through derivatives at one common point. They vanish if the supports of the $f_i$ have no common point.
+\item If the supports are pairwise disjoint, the product is the ordered product of the single fields \eqref{eq:fields-ren}.
+\item If the supports in $I$ form $m\ge2$ groups with mutual distances $\ge2\delta_0>0$, then $\norm{G_s(I)}\le C\exp\{-c\,(m-1)(a_0/a_s)^{19/20}\}$, with $C,c>0$ depending on $\delta_0$.
+\item Exchanging two fields gives a factor $-1$ if both are odd, and $1$ otherwise. The rules for a set do not depend on which other fields are present.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Construction.} Let $\mathsf B_s[v]$ be the basis of Theorem~\ref{thm:columns} applied to $\prod_if_i$ and its derivatives at coinciding points, with coefficients $v$ for all pairs of a dimension $w$ and derivatives $\alpha$ with $w+\abs\alpha\le w_I$. Its transport is $\sum_{u}T_s\mathsf B_{s+1}^u[v]=L^4\mathsf B_s[\mathsf Z_sv]$, where $\mathsf Z_s$ now also contains the chain rule. Suppose that all proper subsets of $I$ are done. Go down from $s=N$ with $Q_N=0$ and
+\begin{equation}\label{eq:fields-down}
+ A_s=T_sQ_{s+1}+[\mathcal N_s(G_{s+1})]_I,\qquad Q_s=A_s-\mathsf B_s[g_s],
+\end{equation}
+where $g_s$ is chosen such that $Q_s$ has no reading of dimension $\le w_I$. It is the local part generated by the step. Then go up from $v_{r_I}=0$ with
+\begin{equation}\label{eq:fields-up}
+ v_{s+1}=L^{-4}\mathsf Z_s^{-1}(v_s-g_s),\qquad G_s(I)=Q_s+\mathsf B_s[v_s].
+\end{equation}
+The bracket $\mathcal N_s$ contains only proper subsets of $I$, so $Q$ and $g$ are known at all levels before $v$ is computed. The family is exact, since $T_sG_{s+1}+\mathcal N_s=A_s+\mathsf B_s[v_s-g_s]=G_s$. The added term is $\mathsf B_N[v_N]$, a sum of stencils on the original lattice.
+
+\emph{Bounds.} We use induction on $\abs I$. For one field \eqref{eq:fields-pb} is \eqref{eq:fields-inverse}. The joining terms for $I=I_1\sqcup\dots\sqcup I_m$ are at most $p_s^{m-1}\prod_l\norm{G_{s+1}(I_l)}$, where $p_s$ depends on $\abs I$ and grows more slowly than any power of $a_0/a_s$. Because $\sum_l(w_{I_l}-4)=w_I-4$, they have the size \eqref{eq:fields-pb} with a smaller $\varepsilon$. In the linear term $Q_{s+1}$ has no reading up to $w_I$, so it contracts by $CL^{-w_I-1}$, and the sum over the block gives $L^4$. Relative to the growth $L^{w_I-4+\varepsilon/2}$ of the bound in one step the factor is $CL^{-1+\varepsilon/2}\le\frac14$. Hence $Q_s$ and $g_s$ are at most $C(a_0/a_s)^{w_I-4+\varepsilon/2}$. Finally \eqref{eq:fields-up} is solved by
+\[
+ v_s=-\sum_{i=r_I}^{s-1}\Bigl(\frac{a_s}{a_i}\Bigr)^4(\mathsf Z_i\cdots\mathsf Z_{s-1})^{-1}g_i,\qquad
+ \abs{v_s}\le C\Bigl(\frac{a_0}{a_s}\Bigr)^{w_I-4+\varepsilon}\sum_i\Bigl(\frac{a_i}{a_0}\Bigr)^{\varepsilon/2},
+\]
+and the sum converges because $a_i\le3^{-i}a_0$. The same inequalities with one difference inserted give the statement about the start at $t$.
+
+\emph{Properties.} The added terms are derivatives of $\prod_if_i$ on the diagonal. This gives (a), and (a) gives (b). For (c), the support of a joint insertion meets $m$ distant sets. It therefore extends over at least $c\,(m-1)\delta_0/(b_sa_s)$ ranges of the interaction, and $b_sa_s\le C a_0(a_s/a_0)^{19/20}$. The norm contains an exponential weight in this number. The recursion commutes with graded permutations and involves only the fields in $I$. This proves (d). The bound on $\mathcal N_s$ is in the \repo{proofs/matter/limits.md}{proof for the joining terms}, \S7, and the solution of the recursion in the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_products_dec26.md}{proof for products of fields}.
+\end{proof}
+
+The condition $v_{r_I}=0$ is a choice. Another choice changes the product by local terms as in (a), exactly as a change of the renormalization scheme does in perturbation theory.
+
+A step also produces numbers, that is, multiples of the unit operator. They are contact terms without fields and correspond to $\delta$-functions and their derivatives, such as $\partial^\alpha\delta^{(4)}(x_1-x_2)$. For $w_I\ge0$ we subtract from the number at the site $y$ its value on the Taylor polynomial of $\prod_if_i$ of degree $w_I$ at $y$. For one field we subtract the whole number, and for $w_I<0$ nothing. What remains is summable over the levels. A unit volume has $a_s^{-4}$ sites, each number is bounded by \eqref{eq:fields-pb}, and the Taylor remainder gains $\rho_s^{w_I+1}$. Up to powers of $b_s$ the contribution of level $s$ is
+\[
+ \Bigl(\frac{a_0}{a_s}\Bigr)^{4+(w_I-4+\frac1{20})-(w_I+1)}=\Bigl(\frac{a_0}{a_s}\Bigr)^{-19/20}.
+\]
+For $w_I\le-1$ the exponent without subtraction is $w_I+\frac1{20}\le-\frac{19}{20}$, which gives the same bound.
+
+The correlation functions at finite cutoff are now defined. We write
+\begin{equation}\label{eq:fields-corr}
+ \om_{\per,N}\bigl(O(V_1;f_1)\cdots O(V_n;f_n)\bigr)
+\end{equation}
+for the lattice expectation \eqref{eq:lattice-expectation} on the torus of period $\per$ with these bare fields, counterterms and subtractions. There is one division by the partition function for the whole product, and all index sectors are contained in the one integral.
+
+\subsection{Derivatives of fields}\label{sec:fields-deriv}
+
+The derivative $\partial_\mu V$ of a polynomial is an element of $\cV_{w+1}$. We want $O(\partial_\mu V;f)=-O(V;\partial_\mu f)$ inside all products, also at coinciding points. Ward identities are statements about derivatives of currents, so this rule is needed below. It can be imposed as a definition if there are no hidden relations between derivatives of different fields.
+
+\begin{lemma}\label{lem:fields-free}
+There are subspaces $\mathcal U_w\subset\cV_w$, invariant under the signed permutations of the axes, such that every element of $\cV_w$ is a unique sum of derivatives of their elements:
+\begin{equation}\label{eq:fields-free}
+ \cV_w=\bigoplus_\alpha\partial^\alpha\,\mathcal U_{w-\abs\alpha}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let $\mathcal R=\C[p_0,\dots,p_3]$ act on $\cV=\bigoplus_{w>0}\cV_w$ by $p_\mu\mapsto\partial_\mu$. The claim is that $\cV$ is a free module. Since dimensions are bounded below, this follows if the Koszul homology $H_i(\cV)$ of $p_0,\dots,p_3$ vanishes for $i\ge1$. Filter by the number of factors $F,\lambda$. It suffices to consider products of linearized factors, on which $\partial_\mu$ acts by the Leibniz rule. Colour invariants and (anti)symmetric parts are direct summands. The derivatives of one free gluino form a free module, and a tensor product with a free factor is free. For the module $B$ of the derivatives of one curvature there are exact sequences
+\[
+ 0\to B\to\mathcal R\otimes\C^4\to\mathfrak m\to0,\qquad0\to\mathfrak m\to\mathcal R\to\C\to0 .
+\]
+The first says that functions of $\partial A$ depend on $F$ only if they vanish on gradients, and $\mathfrak m$ is the ideal of polynomials without constant term. For any module $M$ they give $H_i(B\otimes M)\cong H_{i+2}(M)$, $i\ge1$. An invariant without gluinos has at least two curvatures, so its homology is $H_{i+4}(M)$. This is zero, because there are only four variables. Take for $\mathcal U_w$ an invariant complement of $\sum_\mu\partial_\mu\cV_{w-1}$.
+\end{proof}
+
+The four dimensions of space-time enter here. For a single curvature the statement is false, because of the Bianchi identity.
+
+\begin{corollary}[Derivatives]\label{cor:derivative}
+Define the renormalized fields and all contact terms first for elements $V\in\mathcal U_w$, and for $\partial^\alpha V$ by replacing $f$ with $(-1)^{\abs\alpha}\partial^\alpha f$. Then
+\begin{equation}\label{eq:fields-deriv}
+ O(\partial^\alpha V;f)=(-1)^{\abs\alpha}O(V;\partial^\alpha f)
+\end{equation}
+inside every product, at coinciding points too. Theorem~\ref{thm:products} remains valid, with $\lceil\Delta\rceil$ more derivatives on each test function.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:fields-free} the rule is a definition without conditions. If $m$ derivatives are moved in total, the fields in $\mathcal U$ have a contact dimension $w_I-m$. A counterterm of dimension $w'$ then has at most $w_I-m-w'$ derivatives on the functions $\partial^{\alpha_i}f_i$, hence at most $w_I-w'$ derivatives on the $f_i$. So it is one of the terms allowed in Theorem~\ref{thm:products}.
+\end{proof}
+
+Every gauge invariant local polynomial now has a renormalized field on the lattice, and products of fields are defined at all points. The bounds are uniform in the cutoff and the period. The next section uses them to take the limits.

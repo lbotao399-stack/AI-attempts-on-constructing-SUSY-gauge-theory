@@ -1,0 +1,237 @@
+\section{The limits and reflection positivity}\label{sec:limits}
+
+We now have finite integrals $\om_{\per,N}(F)$ for all products $F$ of renormalized fields, on a torus of period $\per$ with original spacing $a_N$. In this section we remove the cutoff, $N\to\infty$ at fixed $\per$, and then let $\per\to\infty$. This order is kept throughout.
+
+The limits have to define a quantum theory with a Hilbert space of states. In Euclidean space nothing is said about states, and there is no obvious reason why the limiting correlation functions should come from a positive scalar product. The property that guarantees it is \emph{reflection positivity}. It is also the tool that controls the infinite volume: it bounds the correlation of a few fields on a large torus by a quantity that does not depend on the size of the torus.
+
+A \emph{word} is a product of finitely many renormalized fields smeared with test functions. Its support is the union of the supports of the test functions. The periods $\per$ are powers of $3$ in units in which $1/a_0$ is $32$ times a power of $3$, and they belong to the sequence selected in Theorem~\ref{thm:lower}. On this sequence, for all large $N$,
+\begin{equation}\label{eq:limits-vac}
+ \ee^{-u_s}\cZ_{\per,N}\ge\ee^{-C_sV_s},\qquad V_s=(\per/a_s)^4 ,
+\end{equation}
+where $u_s$ is the logarithm extracted from the integral down to level $s$, and $C_s$ does not depend on $\per$ and $N$. For $s=0$ this is Theorem~\ref{thm:lower}. For $s>0$ it follows from it, because the steps between the levels $s$ and $0$ change the extracted logarithm by at most $C_sV_s$ (Theorem~\ref{thm:onestep}).
+
+\subsection{Removing the cutoff}\label{sec:limits-cutoff}
+
+Fix a word $F$ and a level $s$. Integrate the fields of the levels $N,\dots,s+1$ in the presence of $F$ and divide by $\cZ_{\per,N}$. The result $\varrho_{s,N}[F]$ is a function of the links of level $s$ with values in the finite dimensional exterior algebra of the gluino variables of level $s$. The remaining integral over level $s$ gives $\om_{\per,N}(F)$. If $F$ is inserted at a level $t<N$ in place of $N$, with the renormalized form \eqref{eq:fields-ren} of that level, we write $\varrho_{s,t}[F]$; the integral itself still has cutoff $N$. For test functions and polynomials of norm one
+\begin{equation}\label{eq:limits-density}
+ \sup\abs{\varrho_{s,N}[F]}\le C_{s,\per},\qquad
+ \sup\abs{\varrho_{s,t}[F]-\varrho_{s,N}[F]}\le C_{s,\per}\Bigl(\frac{a_{t-1}}{a_s}\Bigr)^{1/20}\quad(s<t<N).
+\end{equation}
+Indeed the density without insertion is at most $\ee^{u_s+C_sV_s}$. The insertion is a finite sum over divisions of the fields into groups, each bounded by $V_s$ times \eqref{eq:fields-pb}, and the numbers extracted above $s$ are summable. Division by $\cZ_{\per,N}$ costs $\ee^{-u_s+C_sV_s}$ by \eqref{eq:limits-vac}. The second bound uses the second part of Theorem~\ref{thm:products}.
+
+\begin{theorem}[Limit $N\to\infty$]\label{thm:cutofflimit}\step{14}
+There is one sequence of cutoffs $N\to\infty$ along which, for every selected period $\per$ and every word $F$ with smooth test functions, the limits
+\[
+ \om_\per(F)=\lim_{N\to\infty}\om_{\per,N}(F),\qquad \varrho_s[F]=\lim_{N\to\infty}\varrho_{s,N}[F]\ \text{ in }L^1
+\]
+exist for all levels $s$. The functional $\om_\per$ is multilinear, changes sign when two neighbouring odd fields are exchanged, and satisfies $\om_\per(1)=1$. It obeys the derivative rule \eqref{eq:fields-deriv}. The product of fields with pairwise disjoint supports is the ordered product of the single fields. The limits are the same if the words are inserted at levels $t(N)\to\infty$ instead of $N$.
+\end{theorem}
+\begin{proof}
+At fixed $s$ and $\per$ the step from level $s+1$ to level $s$ is an integral operator $\mathcal K_{s,N}$ on densities. Its kernel is a bounded function on a compact space, a product of finitely many copies of $\SU(2)$ and a finite set, with values in finite matrices. It depends on $N$ only through the coupling $\beta_{s+1}$ and the wave factor $z_s$, continuously, and these stay in compact sets by Theorem~\ref{thm:trajectory}. Choose a sequence of cutoffs along which they converge for all $s$ and $\per$. Then the kernels converge in $L^2$, so $\mathcal K_{s,N}\to\mathcal K_s$ in operator norm and $\mathcal K_s$ is compact.
+
+By \eqref{eq:limits-density} the densities $\varrho_{s+1,N}[F]$ are bounded in $L^2$. Since $\varrho_{s,N}[F]=\mathcal K_{s,N}\varrho_{s+1,N}[F]$ differs from $\mathcal K_s\varrho_{s+1,N}[F]$ by a term that vanishes in $L^2$, the sequence $\varrho_{s,N}[F]$ is relatively compact. The spaces $\cV_w$ are finite dimensional, and the test functions have a countable dense subset. A diagonal sequence works for all words built from these. By \eqref{eq:limits-density} and multilinearity it works for all words. The algebraic properties hold for every $N$ by Theorem~\ref{thm:products} and Corollary~\ref{cor:derivative}. The last statement is the second bound in \eqref{eq:limits-density}.
+\end{proof}
+
+\subsection{What reflection positivity means}\label{sec:limits-meaning}
+
+Take ordinary quantum mechanics with a Hamiltonian $\hH\ge0$, a ground state $\Omega$ with $\hH\Omega=0$ and a Hermitian operator $\hat\phi$. The Euclidean correlation function of two operators at times $-\tau$ and $\tau>0$ is
+\[
+ \ip{\Omega}{\hat\phi\,\ee^{-2\tau\hH}\hat\phi\,\Omega}=\norm{\ee^{-\tau\hH}\hat\phi\,\Omega}^2\ge0 .
+\]
+The operator at time $\tau$ prepares a state, and its mirror image at time $-\tau$ prepares the conjugate state. The same holds for any product of operators at positive times. So let $\vartheta$ be the reflection $x^0\mapsto-x^0$, acting on words as an antilinear map that reverses the order of the fields, as Hermitian conjugation does. If the correlation functions come from a quantum theory, then
+\begin{equation}\label{eq:limits-form}
+ \ip FG:=\om\bigl((\vartheta F)\,G\bigr),\qquad \ip FF\ge0,
+\end{equation}
+for words $F,G$ at positive times. This is reflection positivity. Osterwalder and Schrader \cite{OS} showed that it can be read backwards. If \eqref{eq:limits-form} holds, the words at positive times, modulo those of norm zero, \emph{are} the states, with \eqref{eq:limits-form} as scalar product, and translations in time give a Hamiltonian $\hH\ge0$. This is how the Hilbert space is constructed in Section~\ref{sec:minkowski}. Reflection positivity is thus the Euclidean form of a positive scalar product of states.
+
+On a torus time is a circle of length $\per$ and the reflection has two fixed planes, $x^0=0$ and $x^0=\per/2$ (Figure~\ref{fig:limits-reflection}). The correlation function is a trace, and
+\begin{equation}\label{eq:limits-trace}
+ \Tr\bigl(\ee^{-2\tau\hH}\hat\phi\,\ee^{-(\per-2\tau)\hH}\hat\phi\bigr)=\Tr(K^\dagger K)\ge0,\qquad K=\ee^{-(\per/2-\tau)\hH}\,\hat\phi\,\ee^{-\tau\hH}.
+\end{equation}
+For fermions the trace without a sign belongs to antiperiodic fields. A periodic fermion inserts $-1$ for every state of odd fermion number into the trace, and a trace with signs is not positive in general. We need reflections in all four directions below. This is the reason why the gluino was chosen antiperiodic along all four axes.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Stealth,font=\footnotesize]
+\begin{scope}
+\draw[thick](0,0)circle(1.25);
+\draw[dashed](-1.75,0)--(1.75,0);
+\node[anchor=west] at (1.75,0){$x^0=0$};\node[anchor=east] at (-1.75,0){$x^0=\per/2$};
+\fill(55:1.25)circle(2pt)node[above right]{$F$};\fill(100:1.25)circle(2pt);
+\fill(-55:1.25)circle(2pt)node[below right]{$\vartheta F$};\fill(-100:1.25)circle(2pt);
+\draw[<->,black!60](55:1.13)--(-55:1.13);\draw[<->,black!60](100:1.13)--(-100:1.13);
+\end{scope}
+\begin{scope}[shift={(5.6,-1)}]
+\foreach \y in {0,1,2}\draw(0,\y)--(5,\y);
+\foreach \x in {0,1,2,3,4,5}\draw(\x,0)--(\x,2);
+\foreach \x in {0.5,1.5}\foreach \y in {0,1,2}\draw[line width=1.6pt,black!35](\x,\y)--(\x,\y);
+\draw[very thick,dashed](2.5,-.35)--(2.5,2.35);
+\foreach \y in {0,1,2}\draw[line width=1.8pt,black!55](2,\y)--(3,\y);
+\node at (1,-.55){$U_-$};\node at (4,-.55){$U_+$};
+\node at (2.5,2.6){reflection plane};
+\draw[decorate,decoration={snake,amplitude=.7pt,segment length=5pt}](1,1.5)to[bend left=18](4,1.5);
+\end{scope}
+\end{tikzpicture}
+\caption{Left: reflection on the time circle. A word $F$ in one half is paired with its mirror image. Right: a reflection plane between two rows of sites. The gauge action and the Wilson operator $H$ cross the plane only by nearest neighbour terms (thick links). The overlap operator also connects distant sites on the two sides (wavy line), with exponentially small strength.}\label{fig:limits-reflection}
+\end{figure}
+
+For a lattice action one looks at the terms that cross the plane. If the weight is $\ee^{-S_+-\vartheta S_+}\exp\sum_ic_i(\vartheta B_i)B_i$ with $c_i\ge0$ and $B_i$ in the positive half, one expands the last factor. Every term of $\om((\vartheta F)F)$ is then $\vartheta(\cdot)$ times the same expression, that is, a square. The Wilson gauge action and Wilson fermions have this form \cite{os-lattice}. For the overlap operator this argument is not available. It is a function of $H$ whose kernel decays exponentially but connects all time slices (Proposition~\ref{prop:locality}). We therefore compare the overlap integral with a second integral, which is exactly reflection positive and differs from it by terms that vanish in the limit.
+
+\subsection{A comparison integral with an auxiliary time}\label{sec:limits-comparison}
+
+By Proposition~\ref{prop:fock} the gluino integral in a gauge field $U$ is a matrix element in a finite dimensional Fock space, with operators $a^\dagger,a$ for every site, spin and colour. The left vector $\Omega_+$ has all states of positive chirality filled. The right vector $\Psi(U)$ has all eigenstates of $H=H(U)$ with positive eigenvalue filled. A word $F$ is represented by an operator $\hat F$, in which each $\lambda$ is replaced by $\ii$ times the operator $Y=a+\mathcal Ja^\dagger$ at the same site, by \eqref{eq:block-words}. Only $\Psi(U)$ is nonlocal. But a filled state can be reached by a local evolution: for a simple starting vector $\Phi$, evolution with $\ee^{ua^\dagger Ha}$ in an auxiliary time $u$ enhances the states with positive eigenvalue and suppresses the others. This is the mechanism of domain wall fermions \cite{kaplan}, with $u$ as the length of the fifth dimension. Let $\Phi=\exp\bigl(\frac12\sum_{i,k}a^\dagger_i\mathcal J_{ik}a^\dagger_k\bigr)\Omega_0$, where $\Omega_0$ is the empty state and $\mathcal J=-C\gamma_5$. This is a product over the sites. The comparison integral is
+\begin{equation}\label{eq:limits-comp}
+ \widetilde\cZ(F)=\int\prod_{x,\mu}\dd U_{x,\mu}\prod_pW_\beta(U_p)\ \bigl\langle\Omega_+,\ \hat F\;\ee^{mB}\,\ee^{u\,a^\dagger H(U)a}\,\Phi\bigr\rangle ,\qquad B=-\tfrac12Y^TCY .
+\end{equation}
+The number $m$ is the coefficient of a mass term. It is needed below. The exponent $a^\dagger Ha$ couples only nearest neighbours.
+
+The gauge weight has to be positive across the plane as well. By Lemma~\ref{lattice:weight} the matrices $W_\beta(U_i^{-1}U_j)$ are positive semidefinite, so there are vectors $\psi(U)$ in a Hilbert space with $W_\beta(U_1^{-1}U_2)=\ip{\psi(U_1)}{\psi(U_2)}$. This is why the cutoff $c$ in Definition~\ref{def:weight} is a convolution. A sharp cutoff in $U_p$ would not have the property.
+
+\begin{proposition}\label{prop:limits-comp}
+Let the plane lie halfway between two rows of sites, let the gluino be antiperiodic in the direction orthogonal to it, and let $F,G$ be gauge invariant words of fields in the open positive half. On every finite lattice, for all real $m$ and $u,\beta\ge0$, $(F,G)\mapsto\widetilde\cZ((\vartheta F)G)$ is a positive semidefinite form.
+\end{proposition}
+\begin{proof}
+\emph{Reflection in Fock space.} Take the direction $0$, a spin basis with $\gamma^0,\gamma_5$ and $C$ real, and $R=\gamma^0\gamma_5$ combined with the reflection of sites, so $R^2=-1$. On fields $\vartheta\lambda=C\gamma^0\lambda$ at the reflected site. Let $\vartheta_F$ be the antilinear map on operators that preserves the order of products and acts by
+\begin{equation}\label{eq:limits-theta}
+ \vartheta_Fa^\dagger(v)=-\ii a(Rv),\qquad\vartheta_Fa(v)=\ii a^\dagger(Rv).
+\end{equation}
+For a word with $k$ gluinos, reversing the order costs $(-1)^{k(k-1)/2}$ and the factors $\ii Y$ give $\ii^k$. Together $\widehat{\vartheta F}=\ii^{\,\kappa}\,\vartheta_F\hat F$ with $\kappa=k\bmod2$. For operators $P,S$ of the positive half with common parity $\kappa$ put $[P,S]_\kappa=\ii^\kappa(\vartheta_FP)S$. Since odd operators of different halves anticommute,
+\begin{equation}\label{eq:limits-bracket}
+ [P,S]_\kappa\,[P',S']_{\kappa'}=[PP',SS']_{(\kappa+\kappa')\bmod2}.
+\end{equation}
+\emph{Evolution.} A gauge transformation at the sites just below each of the two planes sets the crossing links to $1$. By gauge invariance and invariance of the Haar measure the integral does not change. Let $A_+$ be the part of $a^\dagger Ha$ inside the positive half. The part inside the negative half is $\vartheta_FA_+$. The hopping terms from the positive to the negative side are $-\gamma_5\frac{1-\gamma^0}2$ at the plane $x^0=0$ and, with the antiperiodic sign, $+\gamma_5\frac{1+\gamma^0}2$ at $x^0=\per/2$. Now $R\frac{1\mp\gamma^0}2=\pm\gamma_5\frac{1\mp\gamma^0}2$, and by \eqref{eq:limits-theta}
+\[
+ [a(v),a(v)]_1+[a^\dagger(v),a^\dagger(v)]_1=-a^\dagger(Rv)a(v)-a^\dagger(v)a(Rv).
+\]
+Summed over a basis $v$ of the range of $\frac{1\mp\gamma^0}2$ on the row above, respectively below, the plane, this is exactly the crossing term. So the crossing terms $C_1,C_2$ are sums of brackets $[S,S]_1$ with coefficient $+1$. With a periodic gluino one sign would be wrong.
+
+\emph{Sum of squares.} By Trotter's formula $\ee^{ua^\dagger Ha}$ is the limit $n\to\infty$ of the $n$th power of $\ee^{\frac un\vartheta_FA_+}\ee^{\frac unA_+}(1+\frac unC_1)(1+\frac unC_2)$. Similarly $\ee^{mB}=[\ee^{mB_+},\ee^{mB_+}]_0$, and $\Phi=[\ee^{S_+},\ee^{S_+}]_0\,\Omega_+$ with a pair operator $S_+$ of the positive half. Expand the product. By \eqref{eq:limits-bracket} each term is one bracket $[S_\alpha(F),S_\alpha(G)]_\kappa$ with a nonnegative coefficient. The state $\Omega_+$ is a product over the halves, so its expectation is zero for $\kappa=1$ and $\overline{\langle S_\alpha(F)\rangle}\langle S_\alpha(G)\rangle$ for $\kappa=0$. A plaquette that crosses the plane has the weight $W_\beta(U_-^{-1}U_+)=\ip{\psi(U_-)}{\psi(U_+)}$, where $U_\pm$ are its links parallel to the plane. Integrating $\langle S_\alpha(F)\rangle$, the weights of the positive half and $\bigotimes\psi(U_+)$ over the links of the positive half gives a vector $K_\alpha(F)$ in a Hilbert space, and $\widetilde\cZ((\vartheta F)G)=\lim_{n\to\infty}\sum_\alpha\ip{K_\alpha(F)}{K_\alpha(G)}$.
+\end{proof}
+
+How far is $\ee^{ua^\dagger Ha}\Phi$ from the overlap state? The matrix $\mathcal J$ pairs eigenstates of $H$ with the same eigenvalue $h$. A pair contributes $1+\ee^{2uh}\,a_1^\dagger a_2^\dagger$. Factor out the larger term, using $\Tr H=0$. The result is
+\begin{equation}\label{eq:limits-heat}
+ \ee^{u\,a^\dagger Ha}\,\Phi=\ee^{\frac u2\Tr\abs H}\,\ee^{D_u}\,\Psi(U),
+\end{equation}
+where $D_u$ is quadratic in the operators $a^\dagger,a$, with coefficients $\ee^{-2u\abs h}$. By the spectral gap $H^2\ge\frac12$ of Proposition~\ref{prop:gap} they are at most $\ee^{-\sqrt2u}$, and $D_u$ is exponentially local. The factor $\ee^{\frac u2\Tr\abs H}$ depends only on the gauge field. For the free gluino, where all links are $1$, it is a constant, and $u\to\infty$ at $m=0$ shows that the overlap integral itself is reflection positive. For a dynamical gauge field the factor couples the two halves and changes the gauge action. We take $u=b_N\ge(\log x_N)^2$, where $x_N$ is the comparison value of the bare coupling $\beta_N$. Then $D_u$ is smaller than any power of $1/x_N$, and $\frac u2\Tr\abs H$, minus its value at $U=1$, is a gauge invariant local term that starts at second order in the curvature. It is an irrelevant change of the action plus a shift of the coupling.
+
+The comparison integral can therefore be integrated by the same renormalization group. Two parameters have to be adjusted. The first is $\beta$, such that both flows end at the same coupling. The second is $m$. The overlap integral has the exact discrete chiral symmetry of Theorem~\ref{thm:nomass}, which forbids a gluino mass, but $D_u$ breaks it. A mass grows by a factor of order $L$ in every step, so $m$ is determined backwards from the condition that no mass is left at level $0$. The physical integral is not changed, and its bare mass is exactly zero.
+
+\begin{lemma}\label{lem:limits-two}
+For $u=b_N$ there are real $m$ and $\beta>0$ such that the comparison integral has a flow on all levels $0\le s\le N$ as in Theorem~\ref{thm:trajectory}, with regular part of size at most $2x_s^{-7/8}$ and the same coupling as the overlap integral at level $0$. At level $s$ the couplings, the wave factors and the corrections $E_s,K_s$ of the two integrals, in the units of that level, differ by at most $C\,2^{-(N-s)}$. The effective densities, with the extracted numbers removed, differ by at most $C_{\per,s}2^{-(N-s)}$.
+\end{lemma}
+
+The two integrals differ only by their starting data at level $N$. In each step the difference of the irrelevant parts contracts by a factor below $\frac1{32}$ in suitable units, while the relevant ones, the mass and the coupling, are fixed at level $0$ and solved backwards. The combined map is a contraction even if differences at level $s$ are given the weight $2^{N-s}$. This yields the rate $2^{-(N-s)}$. The estimates are carried out in the \repo{proofs/matter/limits.md}{proof for the two flows}, \S\S4 and~8, which also contains the bounds on \eqref{eq:limits-heat}.
+
+\subsection{Positivity up to an error, and in the limit}\label{sec:limits-rp}
+
+The reflection planes are $x^\mu=(k+\frac12)a_0$, $k\in\Z$, for any axis $\mu$. Because all block ratios are odd, such a plane lies halfway between two rows of sites on the lattice of every level. On the torus it comes with the parallel plane at distance $\per/2$. The \emph{positive half} lies between $x^\mu=(k+\frac12)a_0$ and $x^\mu=(k+\frac12)a_0+\per/2$. (In the other half the same statements hold with an additional sign in $\vartheta F$ for odd words, since then $(\vartheta F)F=-F\,\vartheta F$.)
+
+\begin{proposition}[Finite cutoff]\label{prop:limits-approx}\step{05}
+Let $F_1,\dots,F_n$ be words supported in the open positive half. For every sufficiently large level $t$ and all $N\ge N(t)$ there is a positive semidefinite matrix $P$ with
+\begin{equation}\label{eq:limits-error}
+ \bigl|\om_{\per,N}\bigl((\vartheta F_i)F_l\bigr)-P_{il}\bigr|\le C_{\per,t}\,2^{-(N-t)}+C_\per\,(a_{t-1}/a_0)^{1/20}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+\emph{Time axis.} Insert the words $(\vartheta F_i)F_l$ at level $t$ instead of $N$. By \eqref{eq:limits-density} this changes the expectation by at most the second term. Now replace the density of the overlap integral at level $t$, divided by $\cZ$, by that of the comparison integral, divided by $\widetilde\cZ(1)$. By Lemma~\ref{lem:limits-two} the densities with extracted numbers removed differ by $C_{\per,t}2^{-(N-t)}$, and by \eqref{eq:limits-vac} the denominator $\cZ$ is at least $\ee^{-C_tV_t}$ in the same units. For large $N$ the difference is less than half of this, so $\widetilde\cZ(1)>0$, and the quotients differ by the first term of \eqref{eq:limits-error}. The integrations below $t$ also depend on the couplings and wave factors, which differ by the same amount. Let $P_{il}$ be the resulting expectation in the comparison integral, with the coefficients of the insertion taken from the overlap theory.
+
+To see that $P$ is positive, express the insertion at level $t$ by fields of level $N$. The conditional integral from $N$ to $t$ is local. An insertion at distance $8b_ta_t$ from the planes depends only on fine fields in its own half, and $b_ta_t\to0$ as $t\to\infty$. By Theorem~\ref{thm:products}(a) no counterterm joins the two halves, and reflected words have reflected counterterms. So the insertion becomes $(\vartheta F_i')F_l'$ with gauge invariant $F_i'$ in the open half, and Proposition~\ref{prop:limits-comp} applies.
+
+\emph{Other axes.} Exchange the axis $\mu$ with the time axis and reverse one more axis, about a point whose coordinates are half-integer multiples of $a_0$. This is a rotation of determinant one. It maps the lattices of all levels, $H$, the weights and the block maps to themselves. It preserves the boundary conditions, because the gluino is antiperiodic along all four axes. Hence it is an exact symmetry and carries the result to the axis $\mu$.
+\end{proof}
+
+\begin{theorem}[Reflection positivity]\label{thm:rp}\step{18}
+Let $F_1,\dots,F_n$ be words, even or odd, supported in the open positive half for a pair of reflection planes orthogonal to any of the four axes. Then for all $c_1,\dots,c_n\in\C$
+\begin{equation}\label{eq:limits-rp}
+ \sum_{i,l}\bar c_i\,c_l\;\om_\per\bigl((\vartheta F_i)F_l\bigr)\ge0 .
+\end{equation}
+\end{theorem}
+\begin{proof}
+In \eqref{eq:limits-error} let first $N\to\infty$ at fixed $t$, then $t\to\infty$. Both errors vanish, and the positive semidefinite matrices form a closed set.
+\end{proof}
+
+\subsection{The chessboard inequality}\label{sec:limits-chess}
+
+Reflection positivity gives a scalar product, hence a Cauchy--Schwarz inequality,
+\begin{equation}\label{eq:limits-cs}
+ \bigl|\om_\per\bigl((\vartheta F)G\bigr)\bigr|^2\le\om_\per\bigl((\vartheta F)F\bigr)\;\om_\per\bigl((\vartheta G)G\bigr).
+\end{equation}
+It replaces a product by products that are symmetric under one reflection. Repeating this for many planes bounds a word in one small cell by the same word repeated in every cell of the torus \cite{fils}.
+
+Divide the torus into $n_{\rm c}^4$ cubic cells of side $\per/n_{\rm c}$, $n_{\rm c}$ even, with faces on reflection planes. With $\per=3^i$ and cells of side $3^k2^{-j}$, $1\le j\le5$, this is possible, and $n_{\rm c}=2^j3^{i-k}$. For a word $A_c$ in the open cell $c$ let $A_c^{(c')}$ be its image in the cell $c'$ under repeated reflections in the faces. A reflection changes the parity of the position of a cell and $n_{\rm c}$ is even, so the image does not depend on the path, up to a sign for odd words.
+
+\begin{proposition}[Chessboard inequality]\label{prop:chess}
+For words $A_c$ that are even or odd,
+\begin{equation}\label{eq:limits-chess}
+ \Bigl|\om_\per\Bigl(\prod_cA_c\Bigr)\Bigr|\le\prod_c\Bigl|\om_\per\Bigl(\prod_{c'}A_c^{(c')}\Bigr)\Bigr|^{1/n_{\rm c}^4}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Consider one axis and $n_{\rm c}$ slabs in cyclic order. Let $B_1,\dots,B_n$ be words in one slab. For an assignment $\sigma$ of one of them to each slab let $M(\sigma)$ be the absolute value of the expectation of the product, with the images of the $B_j$ in their slabs. Cut the circle by two opposite faces. By \eqref{eq:limits-cs} $M(\sigma)^2\le M(\sigma')M(\sigma'')$, where $\sigma'$ and $\sigma''$ repeat one half of $\sigma$ by reflection. We claim $M(\sigma)\le\prod_iM(\overline{\sigma(i)})^{1/n_{\rm c}}$, where $\bar\jmath$ assigns $B_j$ to all slabs. Both sides scale in the same way when a $B_j$ is multiplied by a positive number, so we may assume $M(\bar\jmath)\le1$ and have to show $M\le1$. (If $M(\bar\jmath)=0$, the factor may be arbitrarily large, and the result is $M(\sigma)=0$ whenever $B_j$ occurs.)
+
+Suppose the maximum of $M$ exceeds $1$. If $\sigma$ is a maximizer, so are $\sigma'$ and $\sigma''$. Take a maximizer with the longest run of equal neighbours. The run does not fill the circle, because $M(\bar\jmath)\le1$. If its length is at most $n_{\rm c}/2$, cut at its end and reflect the half that contains it: the run doubles (Figure~\ref{fig:limits-chess}). If it is longer, reflect a half that lies inside the run: the assignment becomes constant. Both contradict the choice. This proves the claim for one axis. Applied to the four axes in turn it gives \eqref{eq:limits-chess}.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=.62,>=Stealth,font=\small]
+\foreach \i/\t in {0/2,1/1,2/1,3/3,4/2,5/3}{\draw(\i,0)rectangle +(1,1);\node at (\i+.5,.5){$\t$};}
+\draw[very thick](3,-.3)--(3,1.3);\draw[very thick](0,-.3)--(0,1.3);\node at (3,-.75){$\sigma$};
+\draw[->](6.5,.5)--(8.2,.5);
+\foreach \i/\t in {0/2,1/1,2/1,3/1,4/1,5/2}{\draw(\i+8.7,0)rectangle +(1,1);\node at (\i+9.2,.5){$\t$};}
+\draw[very thick](11.7,-.3)--(11.7,1.3);\draw[very thick](8.7,-.3)--(8.7,1.3);\node at (11.7,-.75){$\sigma'$};
+\end{tikzpicture}
+\caption{The reflection argument for six slabs on a circle. The left half ends with a run of two equal words. Its reflection in the thick face doubles the run.}\label{fig:limits-chess}
+\end{figure}
+
+\subsection{Bounds that do not depend on the volume}\label{sec:limits-volume}
+
+The right side of \eqref{eq:limits-chess} contains fields in every cell. A crude bound for such a product is sufficient, if it is exponential in the volume.
+
+\begin{lemma}\label{lem:limits-filled}
+Let every cell contain a word $A_c$ of at most $p$ fields of dimension at most $\Delta$, with norms at most one and at distance $\ge\delta_0$ from the faces. There is a constant $C$, depending on $p$, $\Delta$, $\delta_0$ and the size of the cells but not on $\per$, with $\abs{\om_\per(\prod_cA_c)}\le C^{\,n_{\rm c}^4}$.
+\end{lemma}
+
+Theorem~\ref{thm:products} is not uniform in the number of fields, so it is applied in each cell separately. Fields in different cells have no contact terms, and their joint insertions are exponentially small by part (c). Give every field of level $s$ a small weight, proportional to $(a_s/a_0)^{\max(\Delta-4,0)+1/(10p)}$ above a fixed level. The sum of all weighted insertions at a site is then small uniformly in $\per$, and the expansion of Section~\ref{sec:step} converges with these insertions as part of the interaction. Each field occurs once, so removing the weights costs a constant per field, $C^{pn_{\rm c}^4}$. The extracted numbers and the division by $\cZ$ with \eqref{eq:limits-vac} cost $\ee^{C\per^4}$, which is again a constant per cell. The \repo{proofs/matter/limits.md}{proof of the bound on the filled torus}, \S9, gives the details.
+
+Now put one word $A$ in one cell and the unit in all others. The empty cells contribute $\om_\per(1)=1$ to \eqref{eq:limits-chess}, and the filled product is raised to the power $n_{\rm c}^{-4}$. Thus
+\begin{equation}\label{eq:limits-uniform}
+ \abs{\om_\per(A)}\le C\prod_i\abs{V_i}\,\norm{f_i}_{C^{q+1}},\qquad C\text{ independent of }\per,
+\end{equation}
+for all sufficiently large selected $\per$, with $q$ as in Theorem~\ref{thm:products}. The bad factor $\ee^{C\per^4}$ has disappeared. Only a lower bound on the partition function with a constant per unit volume was used, and no information about the behaviour at large distance.
+
+\begin{theorem}[Infinite volume]\label{thm:volume}\step{15}
+There is a sequence of periods $\per\to\infty$ along which $\om_\per(F)$ converges for every word $F$ with compactly supported smooth test functions on $\R^4$. After a local change of the contact terms without fields, the limit $\om$ has the following properties.
+\begin{enumerate}[label=(\alph*)]
+\item $\om(1)=1$, and exchanging two neighbouring fields gives $-1$ if both are odd and $+1$ otherwise.
+\item $\om$ is invariant under all translations of $\R^4$ and covariant under signed permutations of the axes of determinant one.
+\item $\om(\vartheta F)=\overline{\om(F)}$, and $\sum_{i,l}\bar c_ic_l\,\om((\vartheta F_i)F_l)\ge0$ for the reflection $\vartheta$ in any hyperplane $x^\mu=c$, $c\in\R$, and all words supported in $x^\mu>c$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\emph{Convergence.} A compact set lies inside one cell of the grid, if the cells are large and the grid is shifted by a multiple of $a_0$. So \eqref{eq:limits-uniform} bounds $\om_\per(F)$ uniformly. A diagonal sequence of periods works for a countable dense set of test functions, and by \eqref{eq:limits-uniform} for all. Symmetry under permutations of the axes, (a), and positivity for the planes $x^\mu=(k+\frac12)a_0$ pass to the limit, since the second plane moves to infinity. A positive form is Hermitian. With the unit as one argument this gives $\om(\vartheta F)=\overline{\om(F)}$ for $F$ in a half space. Two parallel planes give it for all $F$, as the product of the two reflections is a translation in $a_0\Z^4$.
+
+\emph{Translations.} The bare action and the coefficients of the bare fields and counterterms are the same at every site. Only the subtraction of numbers after Theorem~\ref{thm:products} refers to the blocks, and it is invariant only under $a_0\Z^4$. Multiply each field by an anticommuting or nilpotent commuting parameter, let $\mathcal G(f)=1+\dots$ be the finite polynomial that generates the correlation functions, and $\mathcal W=\log\mathcal G$. Then $\mathcal G=\ee^{-\Sigma}\mathcal G^0$, where $\Sigma(f)$ is the sum of the subtractions and $\mathcal G^0$ is invariant under $a_N\Z^4$. So $\Sigma+\mathcal W$ is invariant under $a_N\Z^4$. For a single field this means $\mathcal W(f)=\int c(x)f(x)\,\dd x$ with a function $c$ of period $a_0$, which comes from the subtraction, and we replace $c$ by its mean value. In general we proceed in the same way. Let $\operatorname{av}$ be the average over the translations in $a_N\Z^4$ modulo $a_0\Z^4$. It commutes with the signed permutations. Replacing $\Sigma$ by $\operatorname{av}\Sigma$ multiplies $\mathcal G$ by
+\begin{equation}\label{eq:limits-average}
+ \ee^{\Sigma-\operatorname{av}\Sigma}=\ee^{\operatorname{av}\mathcal W-\mathcal W},\qquad\text{so that}\qquad \mathcal W\ \longrightarrow\ \operatorname{av}\mathcal W .
+\end{equation}
+The left form shows that this is a change of local contact terms. The right form has a limit, because $\mathcal W$ is bounded and equicontinuous in the translation: at fixed $\per$ uniformly in $N$ by \eqref{eq:limits-density}, and for the limits $N\to\infty$ uniformly in $\per$ by \eqref{eq:limits-uniform}. In the limit $\operatorname{av}\mathcal W=a_0^{-4}\int_{[0,a_0)^4}\mathcal W(f(\cdot-v))\,\dd^4v$. This is invariant under all translations, and it obeys the same bounds, since only translated test functions enter.
+
+\emph{Positivity after the change.} Contact terms do not connect the two sides of a plane. So the factor \eqref{eq:limits-average} is a product of a factor for each side, and these are mirror images. The new form of $F$ and $G$ is the old form of $\mathcal AF$ and $\mathcal AG$, where $\mathcal A$ adds to a word its shorter words with contact coefficients. It is positive for the planes above, and by translation invariance for all parallel planes.
+\end{proof}
+
+The change concerns products in which all points of a group coincide, and the constants $\om(O(V;f))$, which become multiples of $\int f$. The connected correlation functions at separated points are not affected.
+
+\begin{proposition}[Tempered extension]\label{prop:regular}\step{16}
+For $p$ fields of dimension at most $\Delta$ let $q=\max(5,4+\lceil p\max(\Delta-4,0)\rceil)$ and $r=(q+5+\lceil\Delta\rceil)p+2$. The correlation functions extend uniquely from products of test functions to all Schwartz functions $\Phi(x_1,\dots,x_p)$ on $\R^{4p}$, coinciding points included, with
+\begin{equation}\label{eq:limits-tempered}
+ \abs{\om(\Phi)}\le C\,\max_{\abs\alpha\le r}\ \sup_{x\in\R^{4p}}(1+\abs x)^{4p+2}\,\abs{\partial^\alpha\Phi(x)} .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Let $\Phi$ have support in a product of boxes. Expand it in a Fourier series on a larger box, $\Phi=\sum_{n\in\Z^{4p}}\hat\Phi_n\mathsf e_n$, and multiply by a fixed cutoff function of each point. Each $\mathsf e_n$ is a product of functions of single points. By \eqref{eq:limits-uniform} and Corollary~\ref{cor:derivative} its value is at most $C(1+\abs n)^{p(q+1+\lceil\Delta\rceil)}$, while $\abs{\hat\Phi_n}\le C(1+\abs n)^{-r}\norm\Phi_{C^r}$. The product is $C(1+\abs n)^{-4p-2}\norm\Phi_{C^r}$, which is summable over $\Z^{4p}$.
+
+The constant does not depend on the position of the $p$ boxes. Take cells whose side is larger than $p$ times the size of a box with its margin. Along each axis the $p$ boxes exclude only some positions of the faces, so a grid exists whose faces avoid all boxes. At most $p$ cells are occupied, and \eqref{eq:limits-chess} gives the same constant for all positions. A partition of unity into boxes and the summability of $(1+\abs x)^{-4p-2}$ over $\Z^{4p}$ prove \eqref{eq:limits-tempered}.
+\end{proof}
+
+We have obtained correlation functions of all gauge invariant local polynomials on $\R^4$. They are tempered, invariant under translations, symmetric under the rotations of the hypercube, and reflection positive in the four coordinate directions. The next sections derive the Ward identities of this theory.

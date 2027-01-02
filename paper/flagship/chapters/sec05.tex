@@ -1,0 +1,445 @@
+\section{One integration step with interaction}\label{sec:step}
+
+We now integrate over the fields of one scale with all interactions present. The input is a density on the lattice of level $s+1$. The output is a density of the same form on the coarser lattice of level $s$. If the output is again an admissible input, the step can be repeated any number of times, and the bounds do not depend on the number of steps. This is what a rigorous renormalization group consists of: one theorem about one step, in norms that reproduce themselves.
+
+The difficulty is visible in a simple count. With $L=L_{s+1}$ a coarse cell contains $L^4$ fine sites. A correction term of size $\epsilon$ at each fine site gives $L^4\epsilon$ at each coarse site. The correction can return with a smaller norm only if each term is expressed by smoother and smaller coarse fields. We shall see that this gain beats $L^4$ for all local terms except four, and that these four are excluded by a symmetry or can be absorbed in $u_s$, $\beta_s$ and the normalization of the gluino.
+
+\subsection{The density at one level}\label{sec:step-density}
+
+At level $s$ the density is a function of the links $U$ with values in the exterior algebra of the gluino (Proposition~\ref{prop:fock}). We write it as
+\begin{equation}\label{eq:density}
+ \rho_s(U)=\exp\bigl\{u_s-\beta_sS_{\mathrm{cl},s}(U)-\cS^{\rm loop}_s(U)\bigr\}\ \mathrm{ev}_U\bigl[\ee^{E_s(U)}\,\mathcal P(K_s)(U)\bigr]\,\Psi_s(U).
+\end{equation}
+The number $u_s$ collects the vacuum energy. The action $S_{\mathrm{cl},s}$ is what the plaquette action becomes under the block map without fluctuations. It is defined recursively: one minimizes $S_{\mathrm{cl},s+1}$ over the finer fields whose average is $U$. On good fields it is the quadratic form \eqref{eq:gauss-K}, written with covariant curvatures, plus local terms of third and fourth order in the curvature and its derivatives, which are chosen such that it agrees with the exact minimum of the finer action up to fifth order. The higher terms contract, since three curvatures gain $L^{-6}$ against the $L^4$ sites of a cell. Their bounds, uniform in the number of steps, are the first entry in the \repo{proofs/SOURCES.md}{list of inputs of the complete proofs}. The row $\cS_s^{\rm loop}$ and the filled state $\Psi_s(U)$ are the stationary data of Theorem~\ref{thm:stationary}. All these parts are known explicitly up to the two numbers $u_s$ and $\beta_s$.
+
+The corrections $E_s$ and $K_s$ are sums of local terms. A term depends on the links in a finite set $X$ of sites, its \emph{support}, and is a product of gluino \emph{slots}. A slot is a site, a spin and a colour index, together with the instruction to create or to remove a particle. The map $\mathrm{ev}_U$ turns a slot into an operator. A creating slot is first projected to the empty states $\ker P_s(U)$, a removing slot to the filled states $\operatorname{ran}P_s(U)$. The filled state itself is thus the vacuum, and slots describe excitations of it. The coefficients are gauge covariant, invariant under the symmetries of the lattice, and even in the slots. They change the number of positive minus negative chiralities by multiples of four. This is true for the bare density, and every step preserves it (Theorem~\ref{thm:nomass}). It is carried along in the induction over the levels.
+
+Why do we split the density in this way? The action is of order $\beta_s$ and must be treated exactly, because an error in it is multiplied by a large number. The small local terms need not be known. It is enough that they are small in a norm. So the infinite-dimensional problem reduces to a flow of few numbers and an inequality for the rest.
+
+\subsection{Small fields and large fields}\label{sec:step-fields}
+
+A typical fluctuation of a plaquette has the size $\beta_s^{-1/2}$. The logarithm of the density and its Taylor expansion make sense only if the field is not much larger. We cannot assume this everywhere: in a large volume there are always some places where the field is large. So we separate the two cases locally.
+
+Let $x_s=x+\frac{11}{3\pi^2}\log M_{0,s}$ be the reference value of $\beta_s$, with a large number $x$. It fixes the scales below. The estimates use only that $\beta_s/x_s$ stays between two positive constants. We put
+\begin{equation}\label{eq:step-scales}
+ b_s=\lceil(\log x_s)^2\rceil,\qquad S_s=\exp\bigl((\log\log x_s)^2\bigr),\qquad t_s=x_s^{-1/2}S_s .
+\end{equation}
+A plaquette is \emph{good} if $\norm{1-U_p}\le t_s$ and \emph{bad} otherwise. The corners of bad plaquettes are the \emph{flagged} sites, and they form the set $\mathrm{Bad}(U)$. The factor $S_s$ grows faster than every power of $\log x_s$ and more slowly than every power of $x_s$. A bad plaquette has the weight $\exp(-cS_s^2)$ and is very rare. On good plaquettes $t_s$ is still a small expansion parameter. The length $b_s$ is the range at which we cut off exponentially decaying kernels.
+
+A term of the \emph{regular} correction $E_s$ is multiplied by the indicator that its support contains no flagged site. A term of the \emph{exceptional} correction $K_s$ has a support $X$ and a nonempty set $\mathcal F\subset X$, and it is multiplied by the indicator of $\mathrm{Bad}(U)\cap X=\mathcal F$. The flagged sites are distributed over exceptional terms,
+\begin{equation}\label{eq:step-packing}
+ \mathcal P(K)(U)=\sum\ \prod_iK_{X_i,\mathcal F_i}(U),
+\end{equation}
+where the sum runs over families with pairwise disjoint $X_i$ and $\bigcup_i\mathcal F_i=\mathrm{Bad}(U)$ (Figure~\ref{fig:step-fields}). If all plaquettes are good, then $\mathcal P(K)=1$ and the correction is an ordinary exponential. In a region of large fields we only bound the absolute value of the density. We never take its logarithm there.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=0.52cm,y=0.52cm,font=\footnotesize]
+ \draw[black!22] (0,0) grid (18,7);
+ \foreach \x/\y in {4/3,5/4,14/2}{
+  \fill[red!55] (\x,\y) rectangle (\x+1,\y+1);
+  \foreach \a in {0,1} \foreach \c in {0,1} \fill[red!60!black] (\x+\a,\y+\c) circle (1.9pt);}
+ \draw[red!70!black,thick,rounded corners=5pt] (2.6,1.6) rectangle (7.4,6.4);
+ \draw[red!70!black,thick,rounded corners=5pt] (12.6,0.6) rectangle (16.4,4.4);
+ \node[red!60!black,fill=white,inner sep=1.5pt] at (3.4,5.5){$K$};
+ \node[red!60!black,fill=white,inner sep=1.5pt] at (15.6,1.35){$K$};
+ \draw[blue!65!black,thick,rounded corners=4pt] (8.6,3.6) rectangle (11.4,6.4);
+ \draw[blue!65!black,thick,rounded corners=4pt] (10.6,2.6) rectangle (12.35,4.4);
+ \draw[blue!65!black,thick,rounded corners=4pt] (8.6,0.6) rectangle (10.4,2.4);
+ \draw[blue!65!black,thick,rounded corners=4pt] (15.6,4.65) rectangle (17.4,6.4);
+ \node[blue!60!black,fill=white,inner sep=1.5pt] at (9.5,5.5){$E$};
+ \node[blue!60!black,fill=white,inner sep=1.5pt] at (11.5,3.5){$E$};
+ \node[blue!60!black,fill=white,inner sep=1.5pt] at (9.5,1.5){$E$};
+ \node[blue!60!black,fill=white,inner sep=1.5pt] at (16.5,5.5){$E$};
+\end{tikzpicture}
+\caption{The two kinds of corrections. Filled squares are bad plaquettes, dots are flagged sites. Supports of exceptional terms $K$ are disjoint and together contain all flagged sites. Supports of regular terms $E$ contain no flagged site; they come from expanding $\ee^{E}$ and may overlap.}
+\label{fig:step-fields}
+\end{figure}
+
+\subsection{How the corrections are measured}\label{sec:step-norms}
+
+The norm has to register how far a term extends, how many gluinos it contains, and how strongly it varies with the links. For the extent let the \emph{cover number} $n_r(X)$ be the smallest number of balls of radius $r$ that cover $X$ and are connected by their overlaps. It satisfies
+\begin{equation}\label{eq:step-cover}
+ \abs X\le(2r+1)^4n_r(X),\qquad n_r(X\cup Y)\le n_r(X)+n_r(Y)\quad\text{if }X\cap Y\ne\emptyset .
+\end{equation}
+Every term has an \emph{anchor} $o\in X$, a chosen site at which it is counted. For a list $I$ of slots let $\abs I$ be their number and $d_o(I)$ the largest distance of a slot from $o$. Let $J_s$ be the smoothing index of Section~\ref{sec:gauss}. We allow directions of the links with
+\begin{equation}\label{eq:step-directions}
+ \abs{\xi_e}\le t_s\,(1+d(o,e))^{J_s-2}.
+\end{equation}
+
+\begin{definition}[Norms at level $s$]\label{def:norms}
+Let $\abs F_o$ be the supremum of $F$ and of its derivatives $\partial_{\xi_1}\cdots\partial_{\xi_k}F$, $k\le J_s+1$, over all fields without a flagged site in the support and over all directions \eqref{eq:step-directions}. For $A\ge1$ and a slot weight $h_s\ge1$ the norm of a regular array is
+\begin{equation}\label{eq:step-norm}
+ \norm E_A=\sup_o\sum_{\text{terms with anchor }o}\ee^{A\,n_{b_s}(X)}\sum_Ih_s^{\abs I}\,(1+d_o(I))^{J_s-2}\,\abs{E_{X,I}}_o .
+\end{equation}
+The \emph{hit norm} is the same expression with the sum over all terms whose support contains a given site. The norm of an exceptional array is the hit norm with the supremum of the modulus and no derivatives, taken with the additional weight $\exp[\re\beta_s\,\Pi_s(U)]$ for the bad plaquettes with corners in $\mathcal F$, where
+\begin{equation}\label{eq:step-linprice}
+ \Pi_s(U)=c_\Pi\,t_s\sum_{p\ \mathrm{bad}}\norm{1-U_p}
+\end{equation}
+and $c_\Pi>0$ is a small constant that depends on $J_s$.
+\end{definition}
+
+Each weight has a purpose. The exponential of the cover number makes the sum over all supports through a point converge, and it pays for the entropy of the cluster expansion. The balls have radius $b_s$, since the cut-off kernels connect sites at this distance at no price. The weight $h_s$ makes contractions cheap. If two slots are contracted, the output has two slots fewer and gains $h_s^{-2}$. The links are tested with variations of the size $t_s$ of admitted fields, so $k$ derivatives of a term of degree $k$ are not larger than the term. The directions may grow with the distance, because a potential of bounded curvature grows. The power $J_s-2$ is the number of differences that the kernels of Section~\ref{sec:gauss} admit, and local fields of higher dimension need higher powers.
+
+The hit norm is natural for summing over trees of intersecting supports, the anchored norm for the contraction. Since $n_{b_s}(X)\ge d(o,o')/(2b_s+1)$ for $o,o'\in X$, the hit norm with exponent $A-1$ is at most $C(1+b_s)^4\norm E_A$. This factor is a power of $\log x_s$. It is harmless in front of a second small factor. It would be fatal in front of the main term, whose gain is only $1/L$. The inherited terms are therefore always estimated in the anchored norm.
+
+The four local terms that do not contract have to be absent from the input. We require this for \emph{short} terms, with $n_{b_{s+1}}(X)<m:=\lceil L^{1/3}\rceil$. The others are suppressed by $\ee^{-m}$.
+
+\begin{definition}[Short zeros]\label{def:step-zeros}
+An array $E$ on level $s+1$ has the short zeros if
+\begin{enumerate}[label=(\roman*)]
+\item for every site $o$ the sum $f$ of all short terms without slots and with anchor $o$ satisfies $f(1)=0$, and the second derivative of $f(\ee^a)$ at $a=0$ vanishes on pairs of affine potentials $a_\mu(x)=c_\mu+\sum_\nu c_{\mu\nu}(x-o)_\nu$;
+\item the sum $k(\zeta)$ of the coefficients of all short terms with one creating and one removing slot at displacement $\zeta$, taken at $V=1$ and averaged over translations, gives a kernel $k_P=(1-P_{s+1})\,k\,P_{s+1}$ with $\sum_\zeta k_P(\zeta)=0$ and $\sum_\zeta\zeta_\mu k_P(\zeta)=0$.
+\end{enumerate}
+\end{definition}
+
+Condition (i) excludes a constant and a gauge kinetic term, condition (ii) a mass and a kinetic term of the gluino.
+
+\subsection{The order in which the constants are chosen}\label{sec:step-order}
+
+The estimate of the inherited terms has the form $C/L$. It is useful only if $C$ is known before $L$ is chosen. The logic of the proof is therefore an order of choices, given in Table~\ref{tab:step-order}. As in Section~\ref{sec:gauss}, $j=J_{s+1}$, constants $C_j$ depend on item 1 only, and $C_j',c_j'$ may depend on items 1 to 3.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}clp{9.4cm}@{}}
+\toprule
+ & chosen quantity & condition\\
+\midrule
+1 & orders and exponents $A$ & finite lists for the index $j$ and its neighbours\\
+2 & $L=L(j)$, a power of $3$ & $C_j/L\le1/2000$ for finitely many constants $C_j$; $Am\le L$\\
+3 & slot weight $h=h(j)$ & $\varkappa_L\,h^{-2}\le L^{-j-3}$, where $\varkappa_L$ from \eqref{eq:step-pair} bounds a contraction\\
+4 & lower bound on $x_s$ & all $C_j'$ and $1/c_j'$ are at most $(1+\log\log x_s)^{1/10}$\\
+5 & number of sites $n_s$ per side & $n_s\ge b_s^2$ at all levels that are used\\
+\bottomrule
+\end{tabular}
+\caption{The order of choices. Every item may depend on the previous ones and on nothing below it.}\label{tab:step-order}
+\end{table}
+
+Item 4 says that the index $j$ is introduced only at levels where the coupling is already weak enough for it. We abbreviate
+\begin{equation}\label{eq:step-letters}
+ y=x_{s+1},\quad g=y^{-1/2},\quad S=S_{s+1},\quad t=t_{s+1}=gS,\quad b=b_{s+1},\quad w_s=g\,t_s .
+\end{equation}
+The number $w_s$ is the allowed size of the corrections. It is the product of a typical and of an admitted field. We write $p_s$ for any quantity bounded by $C_j'(1+b+S)^{C_j'}$. For large $x_s$
+\begin{equation}\label{eq:step-compare}
+ p_s\le\ee^{(1+\log\log x_s)^3},\qquad C_j'(1+b)^{C_j'}\le S_s^{1/10},\qquad p_s\,y^{C_j'}\ee^{-c_j'\min(b,S^2)}\le\ee^{-(\log x_s)^{3/2}} .
+\end{equation}
+To see this, put $\ell=\log\log x_s$. Then $\log S_s=\ell^2$, $\log b_s\le2\ell+1$, and the exponents $C_j'$ are at most $(1+\ell)^{1/10}$. So a power of $S$ is paid by a small power of $g$, a power of $b$ already by a small power of $S^{-1}$, and a tail $\ee^{-c_j'b}$ is smaller than every power of $g$.
+
+\subsection{The theorem}\label{sec:step-theorem}
+
+An \emph{admissible input} consists of a coupling $\beta=\beta_{s+1}$ and corrections $E,K$ on level $s+1$ with the symmetries of Section~\ref{sec:step-density}, such that $E$ has the short zeros and
+\begin{equation}\label{eq:step-domain}
+ \tfrac y2\le\re\beta\le2y,\qquad\abs{\im\beta}\le\frac{3y}{(1+\log y)^{30}},\qquad\norm E\le16w_s,\qquad\norm K\le16w_s .
+\end{equation}
+Complex couplings are admitted because Section~\ref{sec:flow} finds the trajectory with holomorphic functions. In the step we multiply the averaged gluino by $\ee^{z/2}$ with a small number $z$, the \emph{wave factor}. Its value is free, and it will be used to normalize the kinetic term.
+
+\begin{theorem}[One integration step]\label{thm:onestep}\step{10}
+Choose the constants as in Table~\ref{tab:step-order}. For every admissible input and $\abs z\le g$ the integral over the fine fields at fixed coarse links $U$ is, for almost every $U$,
+\begin{equation}\label{eq:step-output}
+ \rho_s=\exp\bigl\{u'-\beta'S_{\mathrm{cl},s}-\cS_s^{\rm loop}\bigr\}\,\mathrm{ev}_U\bigl[\ee^{F(z)}\mathcal P(K'(z))\bigr]\Psi_s(U),\qquad \beta'=\beta+u_{g,s}+u_{f,s},
+\end{equation}
+where $u_{g,s},u_{f,s}$ are the numbers of Theorem~\ref{thm:stationary}. The corrections satisfy
+\begin{equation}\label{eq:step-main}
+\begin{gathered}
+ \norm{F(0)}_A\le C_j\frac{w_s}L,\qquad\norm{F(z)-F(0)-z\cD}_A\le p_s\,g\,\abs z,\qquad\norm{K'(z)}\le C_j'\ee^{-c_j'S^2},\\
+ \abs{u'-u_{s+1}}\le C_j'(1+\log y)\,n_s^4 .
+\end{gathered}
+\end{equation}
+Here $\cD$ is the two-slot term with the symbol $-(1-P_s(p))\frac{1+\gamma_5}2P_s(p)$. All output data have the symmetries of Section~\ref{sec:step-density} and are holomorphic in $z$ and along holomorphic families of inputs. The constants do not depend on $s$, on $N$ or on the period.
+\end{theorem}
+
+The new correction is $C_j/L$ times the old bound and is thus smaller than what we admitted. It does not yet have the short zeros. Section~\ref{sec:flow} restores them: the constants go to $u_s$, the choice $z=z_s$ removes the gluino kinetic term, and a multiple of $S_{\mathrm{cl},s}$ is moved to the coupling. Since the last operation costs $t_s^{-2}$, the additional change of the coupling is at most
+\begin{equation}\label{eq:step-delta}
+ \abs{\Delta_s}\le C_j\,\frac{w_s}{L\,t_s^2}\le\frac{C_j}{L\,S_s} .
+\end{equation}
+This is small against the one-loop change, which is of order one. After these operations the corrections have norm at most $w_s/1000$ and are admissible for the next step.
+
+The rest of the section proves the theorem. The fine fields are first written as a Gaussian fluctuation around a smooth field. A cluster expansion then takes the logarithm. Its terms fall into three classes, with the sizes
+\[
+ \text{large fields: }\ee^{-cS^2},\qquad\text{generated by the action: }g^2(1+b)^{C'_j},\qquad\text{inherited: }\frac{C_j}L\norm E .
+\]
+
+\subsection{The fluctuations}\label{sec:step-law}
+
+Let $V$ be the fine links. Fix a tree gauge in each cell as in Lemma~\ref{lem:gauss-gap}. For given $U$ let $\bar V(U)$ be the fine field that minimizes the quadratic part of the action. On the links outside the trees we set
+\begin{equation}\label{eq:step-chart}
+ V_e=\ee^{a_e}\,\bar V_e(U),\qquad a=\bar a(U)+g\,Z ,
+\end{equation}
+where $\bar a(U)$ is the shift that completes the square. To leading order $Z$ is Gaussian with the covariance $(y/\beta)\,\mathsf C$, where $\mathsf C$ is the matrix of finite range $r=C_j'b$ of Theorem~\ref{thm:fluct}(iii). The components of $Z$ are of order one. We need three properties of this chart, for coarse fields that are good near the point considered. The covariance $\mathsf C$ and its derivatives are bounded and local. If $\abs{Z_e}\le c_j'S$ for the links near a plaquette, then this plaquette is small. In a direction \eqref{eq:step-directions} of $U$, the variation of the fine links is again of the form \eqref{eq:step-directions} on level $s+1$, with a constant $C_j$ that does not depend on $L$. The proofs are in the \repo{proofs/gauge/predictor.md}{proof for the minimizer} and the \repo{proofs/gauge/fluctuation.md}{proof for the fluctuation form}.
+
+The gluino is integrated exactly at fixed $U$ and $V$. By Proposition~\ref{prop:curved} this produces the scalar $\log\varLambda(V,U)$ and replaces each fine slot. A product of slots becomes a sum over partial pairings. A pair $(i,i')$ gives a number $\mathsf Q(i,i')$, and a slot that is not paired is replaced by the open end $\sum_Y\mathsf E(i,Y)\,\psi_Y$ with coarse slots $\psi_Y$. By \eqref{eq:gauss-position} and by the exponential decay of $\mathsf Q$
+\begin{equation}\label{eq:step-pair}
+ \sup_i\sum_Y(1+l)^{J_s-2}\abs{\mathsf E(i,Y)}\le C_jL^{-3/2},\qquad\sup_i\sum_{i'}\abs{\mathsf Q(i,i')}\le\varkappa_L ,
+\end{equation}
+where $l$ is the coarse distance between $i$ and $Y$.
+
+\begin{lemma}[Cost of a slot]\label{lem:step-slot}
+For a product of $d$ distinct slots the sum over all pairings and all coarse slots, relative to the weight $h^d$, is at most $(C_jL^{-3/2}+2\sqrt{\varkappa_L}/h)^d$.
+\end{lemma}
+\begin{proof}
+A pair removes two slots and carries $h^{-2}$. Order the slots, and call the smaller slot of a pair the sender and the larger one the acceptor. Give each acceptor the factor $u=\sqrt{\varkappa_L}/h$ and each sender $u^{-1}$. Now forget that senders and acceptors have to match. Each slot is then either open, at the cost $C_jL^{-3/2}$, or a sender that chooses its partner freely, at the cost $\varkappa_L/(uh^2)=u$, or an acceptor, at the cost $u$.
+\end{proof}
+
+There is no factorial, although the number of pairings is of order $\sqrt{d!}$. This is the Pauli principle at work: the slots of a product are distinct. By item 3 of Table~\ref{tab:step-order} the bracket is at most $C_jL^{-3/2}$.
+
+For complex $\beta$ the Gaussian density of $Z$ is complex. If all coordinates that a term does not read are integrated first, the marginal on the remaining $d$ coordinates has the modulus of a real Gaussian density times
+\begin{equation}\label{eq:step-modulus}
+ \Bigl(\frac{\abs\beta}{\re\beta}\Bigr)^{d/2}\le\exp\Bigl\{\frac{9\,d}{(1+\log y)^{60}}\Bigr\}.
+\end{equation}
+A support of cover number $n$ reads at most $C_j'(1+b)^4n$ coordinates, and $b\le2(\log y)^2$. So the exponent is a small fraction of $n$ and is paid by the weight in \eqref{eq:step-norm}. An estimate of the modulus before the marginal is taken would lose a factor exponential in the volume.
+
+Before we expand, we extract the value of the Gaussian integral at $U=1$. A coarse lattice with $n_s^4$ sites has $4L^4n_s^4$ fine links, of which $(L^4-1)n_s^4$ lie on trees. The remaining $(3L^4+1)n_s^4$ integrals contribute at most $C_j'(1+\log y)$ each. This is the last bound in \eqref{eq:step-main}.
+
+\subsection{The cluster expansion}\label{sec:step-cluster}
+
+After the extraction the integrand is a normalized Gaussian law times many local factors $1+f_\gamma$ close to one. They come from the cubic and higher terms of the action, from $\log\varLambda$, from $E$ and from $K$. We want the logarithm of the integral as a sum of local terms. A naive expansion in powers is useless, since the number of factors is proportional to the volume. The \emph{cluster expansion} uses that distant factors are independent.
+
+Expand the product, $\prod_\gamma(1+f_\gamma)=\sum_G\prod_{\gamma\in G}f_\gamma$, and decompose each set $G$ into connected components of overlapping supports, where the supports are enlarged by the range of $\mathsf C$. Different components are independent under the Gaussian law. The integral is therefore a sum over families of disjoint \emph{clusters} $\Gamma_i$ with the activities $\rho(\Gamma)=\int\prod_{\gamma\in\Gamma}f_\gamma$. Such a sum is the partition function of a dilute gas, whose only interaction is that the clusters may not overlap. Its logarithm converges if the activities are small.
+
+\begin{proposition}[Logarithm of a dilute gas]\label{prop:tree}
+Let the activities $\rho(\Gamma)$ be even elements of a normed exterior algebra with supports $X_\Gamma$. Put $v=(2r+1)^4$ and
+\begin{equation}\label{eq:step-B}
+ B=\sup_x\sum_{\Gamma:\,x\in X_\Gamma}\abs{\rho(\Gamma)}\,\ee^{(A+1)n_r(X_\Gamma)} .
+\end{equation}
+If $4vB\le\frac12$, the logarithm of the sum over disjoint families is an absolutely convergent sum over families with a connected graph of overlaps. The terms with at least $k_0+1$ clusters whose union $X$ contains a given site, weighted with $\ee^{An_r(X)}$, sum to at most $2B(4vB)^{k_0}$.
+\end{proposition}
+\begin{proof}
+Write the condition that $\Gamma_1,\dots,\Gamma_k$ are disjoint as $\prod_{i<i'}(1-1_{ii'})$, where $1_{ii'}$ is one if the supports meet. Expand this product. It becomes a sum over graphs on $k$ vertices, and the sum over all graphs is the exponential of the sum over connected graphs. So the logarithm is
+\[
+ \sum_{k\ge0}\frac1{(k+1)!}\sum_{\Gamma_0,\dots,\Gamma_k}\varphi(\mathcal G)\prod_i\rho(\Gamma_i),\qquad\varphi(\mathcal G)=\sum_{\mathcal C\subset\mathcal G\text{ connected}}(-1)^{\abs{\mathcal C}},
+\]
+where $\mathcal G$ is the graph of overlaps and $\mathcal C$ runs over its connected subgraphs with all vertices. There are large cancellations. If three clusters all meet each other, the three trees contribute $+1$ each and the triangle $-1$, so that $\varphi=2$ (Figure~\ref{fig:step-penrose}). Assign to $\mathcal C$ the tree that joins every vertex to the neighbour with the smallest label that is closer to the vertex $0$. The graphs $\mathcal C$ with the same tree $T$ form an interval $T\subset\mathcal C\subset T\cup\mathcal M(T)$. The alternating sum over the interval vanishes unless $\mathcal M(T)=\emptyset$. So $\abs{\varphi(\mathcal G)}$ is at most the number of spanning trees of $\mathcal G$ (Penrose; see \cite{brydges}, and \cite{kp} for a related criterion).
+
+Now fix a tree and sum the clusters from the leaves to the root, whose support contains the given site. A child of $\Gamma$ meets $X_\Gamma$ in one of at most $v\,n_r(X_\Gamma)$ sites, by \eqref{eq:step-cover}. A vertex with $q$ children thus costs $(v\,n)^q\le v^q\,q!\,\ee^n$, and the spare unit of exponent in \eqref{eq:step-B} pays for $\ee^n$. A tree contributes at most $B^{k+1}v^k\prod_iq_i!$. The sum of $\prod_iq_i!$ over labelled trees is $k!$ times the number of plane trees with $k$ edges, which is at most $4^k$. This gives $B\sum_{k\ge k_0}(4vB)^k$.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth]
+\begin{scope}[scale=0.88]
+\draw[blue!60!black,fill=blue!8,fill opacity=0.75,thick] (-0.65,0.48) circle (0.85);
+\draw[blue!60!black,fill=blue!8,fill opacity=0.75,thick] (0.65,0.48) circle (0.85);
+\draw[blue!60!black,fill=blue!8,fill opacity=0.75,thick] (0,-0.52) circle (0.85);
+\node at (-0.9,0.72) {$X_{\Gamma_1}$};
+\node at (0.9,0.72) {$X_{\Gamma_2}$};
+\node at (0,-0.52) {$X_{\Gamma_0}$};
+\fill (0,-1.05) circle (1.6pt);
+\node[below=3pt,font=\scriptsize] at (0,-1.38) {root site $x\in X_{\Gamma_0}$};
+\end{scope}
+\node at (2.15,0.0) {$\Longrightarrow$};
+\begin{scope}[xshift=3.45cm,yshift=-0.05cm,scale=0.85,
+ v/.style={circle,fill=black!80,inner sep=1.4pt}]
+\node[font=\scriptsize] at (0.7,1.45) {connected $\mathcal C\subset\mathcal G$};
+\node[v] (a0) at (0.7,-0.55) {}; \node[v] (a1) at (0,0.65) {}; \node[v] (a2) at (1.4,0.65) {};
+\draw[blue!65!black,line width=1pt] (a0)--(a1) (a0)--(a2);
+\draw[black!22,densely dashed] (a1)--(a2);
+\node[below,font=\scriptsize] at (0.7,-0.65) {$+1$};
+
+\begin{scope}[xshift=2.35cm]
+\node[v] (b0) at (0.7,-0.55) {}; \node[v] (b1) at (0,0.65) {}; \node[v] (b2) at (1.4,0.65) {};
+\draw[blue!65!black,line width=1pt] (b0)--(b1) (b1)--(b2);
+\draw[black!22,densely dashed] (b0)--(b2);
+\node[below,font=\scriptsize] at (0.7,-0.65) {$+1$};
+\end{scope}
+
+\begin{scope}[xshift=4.7cm]
+\node[v] (c0) at (0.7,-0.55) {}; \node[v] (c1) at (0,0.65) {}; \node[v] (c2) at (1.4,0.65) {};
+\draw[red!65!black,line width=1pt] (c0)--(c2) (c1)--(c2);
+\node[below,font=\scriptsize,red!65!black] at (0.7,-0.65) {$+1$};
+\end{scope}
+
+\begin{scope}[xshift=7.05cm]
+\node[v] (d0) at (0.7,-0.55) {}; \node[v] (d1) at (0,0.65) {}; \node[v] (d2) at (1.4,0.65) {};
+\draw[red!65!black,line width=1pt] (d0)--(d1)--(d2)--cycle;
+\node[below,font=\scriptsize,red!65!black] at (0.7,-0.65) {$-1$};
+\end{scope}
+\draw[decorate,decoration={brace,mirror,amplitude=3.5pt},red!65!black] (4.65,-1.18)--(8.5,-1.18)
+  node[midway,below=4pt,font=\scriptsize] {cancel ($+1-1=0$)};
+\node[font=\scriptsize] at (4.25,-2.28) {Ursell weight $\varphi(K_3)=1+1+(1-1)=2\le3$ spanning trees};
+\end{scope}
+\end{tikzpicture}
+\caption{Penrose tree cancellation in the cluster expansion (Proposition~\ref{prop:tree}). Left: three mutually overlapping polymer supports on the lattice have complete overlap graph $\mathcal G=K_3$. Right: pairing each tree $T$ with the chords $\mathcal M(T)$ that create no shorter path to vertex $0$ cancels the third tree against the triangle, bounding $\abs{\varphi(\mathcal G)}$ by the number of surviving trees.}
+\label{fig:step-penrose}
+\end{figure}
+
+We apply the proposition with $r$ equal to $b$ up to a constant. The condition $4vB\le\frac12$ then contains a power of $\log y$ and is satisfied if all activities have at least a small power of $g$ or the factor $S^{-1}$. The sizes of the factors follow from \eqref{eq:step-chart}. In a gauge adapted to the support the fine field is at most $C_j'(1+b)^{C_j'}t+g\abs Z$, which is $p_s\,g$. A cubic term of the action costs $\beta(p_sg)^3=p_sg$, a quartic one $p_sg^2$. A term of degree $k$ in $\log\varLambda$ has no factor $\beta$ and costs $p_sg^k$. A term of $E$ costs $p_s\norm E$. The \repo{proofs/gauge/expansion.md}{exact form of the expansion} contains the bookkeeping of the indicators, and its \S7 treats the slots and the $J_s+1$ derivatives.
+
+\subsection{Large fields}\label{sec:step-large}
+
+At a \emph{seed} the fine curvature, or the deviation of $U$ from the block average of $V$, exceeds a fixed multiple of $t$. Near a seed there is no small expansion parameter. The contribution is small because the action is large. A term of the incoming correction $K$ contains a flagged site of level $s+1$ and therefore a seed. So its contribution is much smaller than the bound $16w_s$ that we assume for $K$.
+
+How large is the action of a rough field after many steps? A bad plaquette of the fine field may produce several bad plaquettes of the coarse field. If we only counted them, the suppression per plaquette would lose a constant factor in every step. The \emph{price} \eqref{eq:step-linprice} is instead linear in the curvature. The average over parallel loops of side $L$ spreads the curvature of one fine plaquette over $L^4$ positions, and a loop has area $L^2$. So the sum of the coarse curvatures is at most $C_jL^{-2}$ times the sum of the fine ones, plus the noise. The price of an inherited rough region decreases from step to step, and the difference pays for the new step.
+
+\begin{proposition}[Large fields]\label{prop:large}\step{09}
+The clusters that contain a seed, a flagged site or a coordinate $\abs{Z_e}\ge c_j'S$ sum in the hit norm to at most $C_j'\ee^{-c_j'S^2}$. The same holds for all terms of the logarithm in which such a cluster occurs.
+\end{proposition}
+\begin{proof}
+\emph{The gain.} Let a cluster contain $n$ seeds. Let $\mathcal T(U,V)$ be the action of the fine field plus the noise term, and $S(U)$ the classical action of the coarse field, both without the terms at bad plaquettes. For all $U$ and $V$, near the cluster and up to terms of order $t^3$ per site,
+\begin{equation}\label{eq:step-rough}
+ \mathcal T(U,V)+\Pi_{s+1}(V)\ \ge\ S(U)+\Pi_s(U)+c_j\,t^2n .
+\end{equation}
+The reason is convexity. Let $\hat F$ be the curvature of the linear interpolation \eqref{eq:gauss-A} of the coarse curvature. It is at most $C_jL^{-2}t$. At a good plaquette the action is a parabola and lies above its tangent at $\hat F_p$. At a bad plaquette the linear price lies above the same tangent, whatever the size of the curvature, because the slope $\abs{\hat F_p}$ of the tangent is much smaller than $t$. By Stokes' theorem and the equation of motion the sum of the tangents is $S(U)$. In a rough nonabelian field Stokes' theorem and the Bianchi identity have errors. They are linear in the large curvatures with a coefficient $C_jL^{-1}t$, so a small part of the price covers them. The choice \eqref{eq:block-axial} of the frames enters here. The details are in the \repo{proofs/gauge/rough.md}{proof of the energy bound near rough fields}. The weight in the norm of $K$ provides $\Pi_{s+1}(V)$, and \eqref{eq:step-rough} returns $\Pi_s(U)$ for the next step. There remains the factor $\exp(-c_j'\re\beta\,t^2n)$, and
+\begin{equation}\label{eq:step-price}
+ \re\beta\;t^2\ge\tfrac y2\,g^2S^2=\tfrac12S^2 .
+\end{equation}
+
+\emph{The losses.} In a neighbourhood of a seed, with at most $C_j'(1+b)^4$ links, the fine links are integrated with Haar measure and not with the normalized Gaussian measure. This costs a factor $C_jy^{3/2}$ per link. The filled state of the gluino has to be replaced by the reference state of a repaired field. The change is an ordered product of exponentials of quadratic operators and costs $\exp\{C_j'(1+b)^{C_j'}\}$ per seed, also if the number of filled states changes. No inverse of an overlap operator occurs. The number of connected regions with $n$ seeds through a given site is at most $\exp\{C_j'n(1+\log(1+b))\}$. The exponent is therefore at most
+\begin{equation}\label{eq:step-balance}
+ -\tfrac12c_j'S^2n+C_j'(1+b)^{C_j'}(1+\log y)\,n .
+\end{equation}
+By \eqref{eq:step-compare} the losses are at most $S^{1/5}n$, and the first term wins.
+
+\emph{Large coordinates.} The probability that $\abs{Z_e}\ge c_j'S$ at $q$ given links is at most $C_j'^{\,q}\ee^{-c_j'qS^2}$, by Chebyshev's inequality for $\exp(\delta\sum Z_e^2)$.
+
+\emph{The logarithm.} Multiply the activity of each cluster with $n$ seeds by $\ee^{cS^2n}$ with a small $c$. Proposition~\ref{prop:tree} still applies. Every term with such a cluster contains the multiplier at least once, and removing it gives $\ee^{-cS^2}$. The treatment of the filled state is in the \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_regions_dec24.md}{proof for regions of large fields}, and that of the indicators in the \repo{proofs/gauge/expansion.md}{proof of the cluster bounds}, \S7.
+\end{proof}
+
+The balance \eqref{eq:step-balance} explains the choice of $S$. With a constant $S$ the losses would win. If $S$ were a power of $y$, then $t$ would not be a small enough expansion parameter. The function $S=\exp((\log\log y)^2)$ lies in between.
+
+\subsection{Terms generated by the action}\label{sec:step-generated}
+
+Even if the input has no correction, the step produces one. Its size must be compared with $w_s=g\,t_s$. A term of order $g^2$ has the ratio
+\begin{equation}\label{eq:step-ratio}
+ \frac{g^2}{w_s}=\frac g{t_s}=\frac1{S_s}\sqrt{\frac{x_s}{x_{s+1}}}\le\frac1{S_s} .
+\end{equation}
+So $g^2$ times a power of $b$ is allowed, while $g^2S$ is not.
+
+\begin{proposition}[Generated terms]\label{prop:generated}
+For $E=0$ and $z=0$ the regular correction in \eqref{eq:step-output} satisfies
+\begin{equation}\label{eq:step-generated}
+ \norm{F(0)}_A\le C_j'\,g^2(1+b)^{C_j'}+p_s\,g^3\le\frac{w_s}L .
+\end{equation}
+\end{proposition}
+\begin{proof}
+\emph{Two orders suffice.} Multiply each local factor of order $g^k$, $k=1,2$, by $\zeta^k$ and all smaller factors by $\zeta^3$. Proposition~\ref{prop:tree} applies for $\abs\zeta\le1/(p_sg)$, and the logarithm is holomorphic there and bounded by one. By Cauchy's inequality the terms of order $\zeta^3$ and higher sum to at most $p_sg^3$. The first two orders are Gaussian moments. The cubic term of the action is $\beta R_3$. Let $W_1,W_2$ be the terms of degree one and two in the links of the exponent that the gluino integral leaves relative to $\Psi_s$ and to $u_{f,s}S_{\mathrm{cl},s}$. Then the part that contains the gluino is
+\begin{equation}\label{eq:step-moments}
+ \mathbb E(W_1+W_2)-\beta\,\mathrm{Cov}(W_1,R_3)+\tfrac12\mathrm{Cov}(W_1,W_1).
+\end{equation}
+
+\emph{Counting.} Each contraction of two fluctuations gives $\beta^{-1}$, and each uncontracted factor is a coarse field of size $p_st_s$. The completely contracted terms are of order $\beta^{-1}$ and contain no coarse field, hence no power of $S$. They give the first term in \eqref{eq:step-generated}. Terms with $\beta^{-1}$ and a coarse field, and terms of order $\beta^0$ and degree at least three in the coarse field, are at most $p_sg^3$. There remain the terms of order $\beta^0$ and degree one and two. They are too large and must cancel.
+
+\emph{Cancellation.} Let $U=\ee^B$, let $a_1(B)$ and $a_2(B)$ be the terms of degree one and two of the exact minimizer of the action, and let $\nu_2(B)$ be the term of degree two of the shift $\bar a$. The minimum condition at second order reads $a_2=\nu_2-\mathsf F^{-1}\partial_aR_3(a_1,B)$, with the fluctuation form $\mathsf F$. Integration by parts in the Gaussian integral gives
+\begin{equation}\label{eq:step-mixed}
+ (\partial_aW_1)\,\nu_2-\beta\,\mathrm{Cov}(W_1,R_3)=(\partial_aW_1)\bigl\{\nu_2-\mathsf F^{-1}\partial_aR_3(a_1,B)\bigr\}=(\partial_aW_1)\,a_2(B).
+\end{equation}
+A term quadratic in $Z$ was dropped here, because its mean is a colour vector that is invariant under colour rotations. So the remaining terms are $W_1(a_1)$ and $W_2(a_1)+(\partial_aW_1)a_2$. These are the Taylor polynomials of the gluino exponent on the exact minimizer. By the defining equations \eqref{eq:gauss-match} of the stationary data they vanish. The cut-off of the kernels at distance $b$ gives errors $p_s\ee^{-c_j'b}$. The pure gauge terms cancel in the same way against $u_{g,s}$ and the loop row (\repo{proofs/gauge/loop.md}{proof for the low orders}). The localization of the gluino terms is in the \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_generated_dec24.md}{proof of the generated terms} and the \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_mixed_dec24.md}{proof of the mixed terms}.
+\end{proof}
+
+Equation \eqref{eq:step-mixed} shows why the gauge field and the gluino are integrated in the same step. The gluino responds to the minimizer of the interacting action. The Gaussian mean alone gives the wrong displacement $\nu_2$, and the correlation with the cubic vertex corrects it.
+
+\subsection{Why the inherited corrections contract}\label{sec:step-inherited}
+
+We come to the heart of the section. Consider a local term of $E$ with $d$ slots, $k$ curvatures and $i$ additional derivatives. By Lemma~\ref{lem:gauss-ends} a slot gains $L^{-3/2}$, by Lemma~\ref{lem:gauss-linear} a curvature gains $L^{-2}$, and each derivative gains $L^{-1}$. There are $L^4$ such terms in a cell. The step multiplies the term by
+\begin{equation}\label{eq:step-count}
+ L^{\,4-\frac32d-2k-i} .
+\end{equation}
+This is the power counting in four dimensions, with the exponent $4$ minus the dimension of the operator. The \emph{relevant} terms have a positive exponent, the \emph{marginal} ones the exponent zero. We go through the list, where $d$ is even.
+
+Without gluinos, $d=0$, there are the constant with $L^4$ and $F_{\mu\nu}F_{\mu\nu}$ with $L^0$. A term linear in $F$ is excluded because no colour vector is invariant, and $F\widetilde F$ is excluded by the reflection of one axis. For $d=2$ there are the mass $\lambda\lambda$ with $L^1$ and the kinetic term $\lambda\gamma^\mu\nabla_\mu\lambda$ with $L^0$. The next terms, for example $\lambda\,\gamma^\mu\gamma^\nu F_{\mu\nu}\lambda$, have $L^{-1}$. For $d\ge4$ the factor is at most $L^{4-6}=L^{-2}$.
+
+Only the constant, the mass, the kinetic term and the gauge action survive. The mass is excluded by the charge modulo four, and at $p=0$ also by the rotations of the lattice (Theorem~\ref{thm:nomass}). The short zeros remove all four, and what is left has at least one power $L^{-1}$. The theorem turns this count into an estimate for arbitrary terms, which are not local monomials.
+
+\begin{theorem}[Inherited corrections contract]\label{thm:inherited}\step{08}
+Let the input be admissible and $z=0$. The regular corrections in \eqref{eq:step-output} with and without $E$ differ, for every exponent $A$ of item 1, by an array with norm at most
+\begin{equation}\label{eq:step-inherited}
+ \Bigl(\frac{C_j}L+\varepsilon\Bigr)\norm E,\qquad\varepsilon=C_j'(1+b)^{C_j'}\bigl(p_sg+S^{-1}+\ee^{-c_j'b}\bigr)\le L^{-j-2}.
+\end{equation}
+\end{theorem}
+
+The proof sorts the terms into the classes of Table~\ref{tab:step-classes}.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+class of terms & gain & times $L^4$ anchors\\
+\midrule
+long, $n^3\ge L$ & $\ee^{-n/2}\le CL^{-5}$ & $C_j/L$\\
+short, $d\ge4$ & $(C_jL^{-3/2})^4$ & $C_j/L^2$\\
+short, $d=2$, pair contracted & $\varkappa_L/h^2\le L^{-j-3}$ & $1/L^{j-1}$\\
+short, $d=2$, open slots & $L^{-3}$ from the slots, $L^{-2}$ from the zeros & $C_j/L$\\
+short, $d=0$ & $L^{-5}$ from the zeros & $C_j/L$\\
+\bottomrule
+\end{tabular}
+\caption{The contraction of the inherited terms. The first three classes contract without any cancellation, the last two because of the short zeros.}\label{tab:step-classes}
+\end{table}
+
+\begin{proof}
+\emph{Reduction to one term.} Terms of the logarithm that contain $E$ and a second small factor are at most $p_s\,g\norm E$, by the argument with multipliers in the last proof. There remains the linear term. Let $f$ be one term of $E$ with cover number $n$, $d$ slots and anchor $o$. Its contribution is the Gaussian mean of $f(V(U,Z))$ with the slots replaced. The new anchor is the coarse site $o'$ of the cell of $o$, so there are $L^4$ old anchors for a new one. Balls shrink by $L$, and the new cover number is at most $C_j(1+n/L+d)$ plus a contribution of the length of the kernels. Lemma~\ref{lem:step-slot} pays for $d$, the choice of $L$ for $C_jAn/L\le n/4$. Table~\ref{tab:step-classes} gives the result for each class of terms.
+
+\emph{The fine field.} In the axial gauge at $o'$ write $U=\ee^{t_s\mathsf y}$ and $V=\ee^{t\mathsf u}$ on the support of $f$. Up to errors that belong to $\varepsilon$ we have $\mathsf u=T\mathsf y+S^{-1}Z$ with a linear map $T$, and
+\begin{equation}\label{eq:step-split}
+ T\mathsf y=\mathsf c+\mathsf l+\mathsf r,\qquad\norm{\mathsf c}\le\frac{C_j}L,\quad\norm{\mathsf l}\le\frac{C_j}{L^2},\quad\norm{\mathsf r}\le\frac{C_j}{L^3} .
+\end{equation}
+Here $\mathsf c$ is constant, $\mathsf l$ is linear in $x-o$, and $\mathsf r$ is the Taylor remainder, which grows at most quadratically. These are the bounds \eqref{eq:gauss-A} for a potential and its first two differences (\repo{proofs/gauge/predictor.md}{proof for the minimizer}). The norm of $\mathsf r$ is finite because the directions \eqref{eq:step-directions} may grow with a power $J_s-2\ge2$ of the distance.
+
+\emph{Scalars, $d=0$.} Let $f$ be the sum of the short terms with anchor $o$, and $\hat f(\mathsf u)=f(\ee^{t\mathsf u})$. We claim that, for constant $\mathsf c,\mathsf c_i$, affine $\mathsf l,\mathsf l'$ and arbitrary $\mathsf v$, the following derivatives at $\mathsf u=0$ vanish:
+\begin{equation}\label{eq:step-zeros}
+ \hat f,\ \ D\hat f[\mathsf v],\ \ D^2\hat f[\mathsf c,\mathsf v],\ \ D^2\hat f[\mathsf l,\mathsf l'],\ \ D^3\hat f[\mathsf c_1,\mathsf c_2,\mathsf c_3],\ \ D^3\hat f[\mathsf c_1,\mathsf c_2,\mathsf l],\ \ D^4\hat f[\mathsf c_1,..,\mathsf c_4].
+\end{equation}
+The first and the fourth are the short zeros. The second is an invariant linear function of colour vectors. The third follows from gauge invariance, since a constant potential is a pure gauge to first order. For the last three let $\mathsf u_\sigma=\sigma\mathsf c+\sigma^2\mathsf l$. The curvature of this field is $\sigma^2$ times a constant matrix, up to $O(\sigma^3)$. In the axial gauge at $o$ it is therefore described by the potential $\sigma^2\mathsf l''+O(\sigma^3)$ with an affine $\mathsf l''$, and the first four zeros give $\hat f(\mathsf u_\sigma)=O(\sigma^5)$. On the other hand the coefficients of $\sigma^3$ and $\sigma^4$ in $\hat f(\sigma\mathsf c+\sigma^2\mathsf l)$ are
+\[
+ \tfrac16D^3\hat f[\mathsf c,\mathsf c,\mathsf c],\qquad\tfrac1{24}D^4\hat f[\mathsf c,\mathsf c,\mathsf c,\mathsf c]+\tfrac12D^3\hat f[\mathsf c,\mathsf c,\mathsf l].
+\]
+Both vanish. Take $\mathsf l=0$ first, and then polarize.
+
+Now insert \eqref{eq:step-split} into the Taylor expansion of $\hat f(T\mathsf y)$. The expressions \eqref{eq:step-zeros} are linear in $f$. For a single term they need not vanish, but they cancel in the sum over the terms at $o$ and can be dropped from each of them. The surviving terms of lowest order are
+\begin{equation}\label{eq:step-five}
+\begin{aligned}
+ D^2\hat f[\mathsf l,\mathsf r]&:\ L^{-2-3}, & D^3\hat f[\mathsf c,\mathsf c,\mathsf r],\ D^3\hat f[\mathsf c,\mathsf l,\mathsf l]&:\ L^{-1-1-3},\ L^{-1-2-2},\\
+ D^4\hat f[\mathsf c,\mathsf c,\mathsf c,\mathsf l]&:\ L^{-1-1-1-2}, & D^5\hat f&:\ L^{-5}.
+\end{aligned}
+\end{equation}
+Every term has five powers. In the language of operators this says that a gauge invariant scalar without a constant and without $F^2$ has at least dimension five. A derivative with respect to $\mathsf y$ replaces an argument by one of the same size, so the count holds for all derivatives in the norm. In the fluctuation the first order vanishes because the law of $Z$ is even, and the second order costs $S^{-2}$ and belongs to $\varepsilon$. It uses at most six derivatives of $f$, and we have $J_s+1\ge7$.
+
+\emph{Two open slots.} Transport the colour of both slots to $o$. The first derivative of the coefficient at $\mathsf u=0$ vanishes on constant fields, again by gauge invariance. By \eqref{eq:step-split} the coefficient differs from its value at $V=1$ by at most $C_jL^{-2}$, which is the gain we need. For the value at $V=1$ sum over all short terms and average over translations. We may insert the projections of $\mathrm{ev}$ and obtain the kernel $k_P(\zeta)$ of Definition~\ref{def:step-zeros}, whose first two moments vanish. The new coefficient is
+\[
+ \sum_{x,\zeta}\mathsf E(x,Y)\,k_P(\zeta)\,(T_\zeta\mathsf E)(x,Y'),\qquad(T_\zeta\phi)(x)=\phi(x+\zeta).
+\]
+By the zeros $T_\zeta$ can be replaced by $Q_\zeta=T_\zeta-1-\sum_\mu\zeta_\mu(T_{\hat\mu}-1)$. By \eqref{eq:gauss-position} a term with $i\le2$ differences on the second kernel and a shift by $u$ costs
+\begin{equation}\label{eq:step-basic}
+ C_jL^{\frac52}\cdot L^{-\frac32-i}\Bigl(1+\frac{\abs u}L\Bigr)^{J_s-2}=C_jL^{1-i}\Bigl(1+\frac{\abs u}L\Bigr)^{J_s-2}.
+\end{equation}
+Let $r=\abs\zeta_1$. If $r\le L$, then $Q_\zeta$ is a sum of at most $r^2$ second differences and costs $C_jr^2/L$. If $r>L$, we estimate its three parts separately and get $C_j\{L(1+r/L)^{J_s-2}+L+r\}$. Since $J_s-2\ge2$, both bounds are at most
+\begin{equation}\label{eq:step-two}
+ C_jL^{-1}(1+r)^{J_s-2}.
+\end{equation}
+The power of $r$ is the one contained in the norm, so the sum over $\zeta$ is bounded by $C_jL^{-1}\norm E$. We did not use a higher moment of $k_P$, which the output would not control. This is why the estimate can be iterated. The replacement of the ends by their free values and the change of the indicators belong to $\varepsilon$ (\repo{proofs/matter/filled-states.md}{proof for two slots}, \S9.1, and \repo{proofs/gauge/expansion.md}{proof for the scalars}, \S8).
+\end{proof}
+
+The leading factor $C_j/L$ contains no logarithm of the coupling. A step keeps only this small part of the old correction and adds the generated terms, which are determined by the action at the current scale. In this sense the theory forgets the details of the finer lattices, apart from the coupling and the normalizations that Section~\ref{sec:flow} extracts.
+
+\subsection{The first step and the end of the proof}\label{sec:step-end}
+
+The induction starts from the lattice theory of Section~\ref{sec:lattice}. Its plaquette weight is $c(U_p)\,\ee^{\frac{\beta_{\rm bare}}2\Tr U_p}$ with the smooth factor $c$ of Definition~\ref{def:weight}, which vanishes for $\norm{1-U_p}\ge1/120$. With $r_p=\norm{1-U_p}$ we have $r_p^2=2-\Tr U_p$. The function $c$ is smooth, positive near $1$ and maximal at $1$, so for small $r_p$
+\begin{equation}\label{eq:step-collar}
+ \log\frac{c(U_p)}{c(1)}=-\kappa\,r_p^2+O(r_p^4),\qquad\kappa\ge0 .
+\end{equation}
+The quadratic term adds to the action. Hence the coupling with which the flow starts is
+\begin{equation}\label{eq:step-shift}
+ \beta_N=\beta_{\rm bare}+2\kappa ,
+\end{equation}
+and the correction begins at order $t_N^4$.
+
+\begin{lemma}[The bare density]\label{lem:step-first}
+Let $\re\beta_N\ge x_N/2$ and $\abs{\beta_N}\le3x_N$. Up to a constant factor the bare density has the form \eqref{eq:density} at level $N$, with the short zeros, and with
+\[
+ \norm{E_N}\le C_j'(1+b_N)^{C_j'}\bigl(x_Nt_N^5+x_Nt_N^3\,\ee^{-c_j'b_N}+t_N^4\bigr)\le\frac{w_N}{1000},\qquad\norm{K_N}\le C_j'\ee^{-c_j'S_N^2}\le\frac{w_N}{1000},
+\]
+where $w_N=x_{N+1}^{-1/2}t_N$.
+\end{lemma}
+\begin{proof}
+On good plaquettes the correction consists of the remainder in \eqref{eq:step-collar} and of the terms by which the plaquette action differs from its form used in the induction. The latter are of fifth order in the field and carry a factor $\beta_N$. Divided by $w_N$ the three terms are $x_N^{-1/2}S_N^4$, $x_N^{1/2}S_N^2\ee^{-c_j'b_N}$ and $x_N^{-1}S_N^3$, up to powers of $b_N$. They tend to zero. On bad plaquettes we do not take a logarithm, since $c$ has zeros. We use $0\le c(U_p)\le c(1)$. A bad plaquette contributes at most $\ee^{4\kappa}\exp(-\frac38\re\beta_N\,r_p^2)$. The price takes at most $\frac14\re\beta_N\,r_p^2$ of the exponent, and there remains $\ee^{4\kappa}\exp(-\frac1{16}S_N^2)$. The factor $\ee^{4\kappa}$ comes from \eqref{eq:step-shift} and $r_p\le2$, and a part of the quadratic action was used to dominate the linear terms. The change of the filled state costs $\exp(C_j'(1+b_N)^4)$ per flagged site, as in Proposition~\ref{prop:large}. The details are in the \repo{proofs/gauge/expansion.md}{proof for the plaquette density} and the \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_startup_dec24.md}{proof for the gluino state}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:onestep}]
+Fix $\abs z\le g$. All activities of the cluster expansion are at most $p_s g$ or $C_j'\ee^{-c_j'S^2}$, by Section~\ref{sec:step-cluster} and Proposition~\ref{prop:large}. A change of $z$ from zero costs $p_s\abs z\le p_sg$. So the condition of Proposition~\ref{prop:tree} holds for large $x_s$, and the integral has the form \eqref{eq:step-output}. The clusters with flagged sites form $K'(z)$ and are bounded by Proposition~\ref{prop:large}. All series converge absolutely and uniformly in the period, and their terms are holomorphic in $z$, $\beta$, $E$ and $K$. Hence so are the sums. The operations respect gauge covariance and the lattice symmetries, and they change the number of particles in pairs of one creating and one removing slot.
+
+For $z=0$, Proposition~\ref{prop:generated} and Theorem~\ref{thm:inherited} give
+\[
+ \norm{F(0)}_A\le C_j'g^2(1+b)^{C_j'}+p_sg^3+\Bigl(\frac{C_j}L+L^{-j-2}\Bigr)\,16\,w_s\le C_j\frac{w_s}L .
+\]
+For the dependence on $z$, the term that is linear in $z$ and has no other small factor is the response of the free filled state to $\ee^{z/2}$. The factor multiplies the propagator by $\ee^z$. Differentiating $P[\ee^zv]$ in \eqref{eq:gauss-Pv} at $z=0$ gives $(1-P)\,\partial_zP\,P=-(1-P)\frac{1+\gamma_5}2P$, which is $\cD$. All other terms contain $z$ and a further factor $p_sg$ or $z$, and are at most $p_s\,g\,\abs z$ by the argument with multipliers. The paths and supports in the linear term are treated in the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_step_dec26.md}{proof of the step with a growing index}, \S3. The bound on $u'$ was shown in Section~\ref{sec:step-law}. The period entered only through $n_s\ge b_s^2$, which ensures that supports of bounded cover number do not wind around the torus, and through errors $\ee^{-c_j'n_s}$.
+\end{proof}
+
+The four coefficients that the step does not contract are the subject of the next section.

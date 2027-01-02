@@ -1,0 +1,89 @@
+\input{companion-preamble}
+\title{Companion Note C01: Antiperiodic Fourier Modes\\ and Lattice Fermion Doubling}
+\author{Botao Li}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{anchorbox}{Main-article location}
+Accompanies \href{\mainurl}{\texttt{paper/flagship/main.pdf}}, Section~2.2 (\emph{The gluino on the lattice}, paragraph \emph{Fermion doubling}), Equations~(2.13)--(2.14), in \href{\secIIurl}{\texttt{chapters/sec02.tex}}. This note derives the adjoint shift $T_\mu^\dagger$, the exact diagonalization of $T_\mu$, $s_\mu$, and $u_\mu$ on antiperiodic plane waves $\psi_p(x)=\ee^{\ii p\cdot x}$, and the emergence and Wilson lifting of the fifteen Brillouin-zone doublers.
+\end{anchorbox}
+
+\section{Covariant shift and its adjoint under antiperiodic seams}
+
+On the four-dimensional torus $\Lambda=(\Z/n)^4$ ($n$ even, identified with lattice coordinates $x=(x^0,x^1,x^2,x^3)\in\{0,1,\dots,n-1\}^4$ in lattice units $a=1$, written $x_\mu\equiv x^\mu$ when indexing the $\mu$-th axis), the gluino carries antiperiodic boundary conditions along every axis $\mu\in\{0,1,2,3\}$. Equation~(2.13) of the main article encodes antiperiodicity through the forward shift operator
+\begin{equation}\label{eq:c01-T}
+(T_\mu\psi)(x)=\epsilon_\mu(x)\,\Ad U_{x,\mu}\,\psi(x+\hat\mu\bmod n),\qquad
+\epsilon_\mu(x)=\begin{cases}
++1,&0\le x_\mu\le n-2,\\
+-1,&x_\mu=n-1.
+\end{cases}
+\end{equation}
+
+\begin{lemma}[Backward adjoint shift]\label{lem:c01-adj}
+With respect to the $\ell^2(\Lambda)$ inner product $\ip{\phi}{\psi}=\sum_{x\in\Lambda}\phi(x)^\dagger\psi(x)$, the operator $T_\mu$ is unitary and its adjoint acts by
+\begin{equation}\label{eq:c01-Tdag}
+(T_\mu^\dagger\psi)(x)=\epsilon_\mu(x-\hat\mu\bmod n)\,\bigl(\Ad U_{x-\hat\mu,\mu}\bigr)^{-1}\psi(x-\hat\mu\bmod n).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Relabelling the summation variable by $y=x+\hat\mu\bmod n$ and using $(\Ad U_{x,\mu})^\dagger=(\Ad U_{x,\mu})^T=(\Ad U_{x,\mu})^{-1}\in\SO(3)$ give
+\begin{align*}
+\ip{\phi}{T_\mu\psi}
+&=\sum_{x\in\Lambda}\phi(x)^\dagger\,\epsilon_\mu(x)\,\Ad U_{x,\mu}\,\psi(x+\hat\mu\bmod n)\\
+&=\sum_{y\in\Lambda}\Bigl(\epsilon_\mu(y-\hat\mu\bmod n)\,\bigl(\Ad U_{y-\hat\mu,\mu}\bigr)^{-1}\phi(y-\hat\mu\bmod n)\Bigr)^\dagger\psi(y),
+\end{align*}
+which proves~\eqref{eq:c01-Tdag}. Since $\epsilon_\mu(x)^2=1$, composing~\eqref{eq:c01-Tdag} with~\eqref{eq:c01-T} yields $T_\mu^\dagger T_\mu=T_\mu T_\mu^\dagger=\mathbf 1$.
+\end{proof}
+
+\section{Exact diagonalization on antiperiodic plane waves}
+
+Set $U_{x,\mu}=\mathbf 1_2$ ($\Ad U_{x,\mu}=\mathbf 1_3$). Because of the seam factor $\epsilon_\mu(n-1)=-1$, periodic plane waves with integer frequencies $p_\mu\in\frac{2\pi}{n}\Z$ fail to be eigenfunctions of $T_\mu$ at $x_\mu=n-1$. Shifting the frequencies by half a unit of $\frac{2\pi}{n}$ absorbs the seam sign globally.
+
+\begin{proposition}[Antiperiodic Fourier modes]\label{prop:c01-fourier}
+For each half-integer lattice momentum
+\begin{equation}\label{eq:c01-momenta}
+p=(p_0,p_1,p_2,p_3),\qquad p_\mu=\frac{2\pi}{n}\Bigl(m_\mu+\frac12\Bigr)\quad(m_\mu\in\{0,1,\dots,n-1\}),
+\end{equation}
+define $\psi_p(x):=\ee^{\ii p\cdot x}$ on $x\in\{0,1,\dots,n-1\}^4$, where $p\cdot x=p_\nu x^\nu=\sum_{\nu=0}^3 p_\nu x^\nu$. At $U=1$, every $\psi_p$ is a simultaneous eigenfunction of $T_\mu$, $T_\mu^\dagger$, $s_\mu=\frac12(T_\mu-T_\mu^\dagger)$, and $u_\mu=1-\frac12(T_\mu+T_\mu^\dagger)$ across all sites $x\in\Lambda$:
+\begin{equation}\label{eq:c01-eigs}
+T_\mu\psi_p=\ee^{\ii p_\mu}\psi_p,\qquad
+T_\mu^\dagger\psi_p=\ee^{-\ii p_\mu}\psi_p,\qquad
+s_\mu\psi_p=(\ii\sin p_\mu)\,\psi_p,\qquad
+u_\mu\psi_p=(1-\cos p_\mu)\,\psi_p .
+\end{equation}
+\end{proposition}
+\begin{proof}
+From~\eqref{eq:c01-momenta} one has $\ee^{-\ii np_\mu}=\ee^{-2\pi\ii(m_\mu+1/2)}=-1$. Evaluating $(T_\mu\psi_p)(x)$ separately on interior sites and across the seam $x_\mu=n-1$ gives
+\begin{align*}
+0\le x_\mu\le n-2:\quad (T_\mu\psi_p)(x)
+&=(+1)\,\ee^{\ii p\cdot x+\ii p_\mu}=\ee^{\ii p_\mu}\psi_p(x),\\
+x_\mu=n-1:\quad (T_\mu\psi_p)(x)
+&=(-1)\,\ee^{\ii p\cdot x+\ii p_\mu(1-n)}=(-1)\,\ee^{-\ii np_\mu}\ee^{\ii p_\mu}\psi_p(x)=\ee^{\ii p_\mu}\psi_p(x),
+\end{align*}
+because $(x+\hat\mu\bmod n)_\mu=0=x_\mu+1-n$ at $x_\mu=n-1$. Unitarity $T_\mu^\dagger=T_\mu^{-1}$ immediately yields $T_\mu^\dagger\psi_p=\ee^{-\ii p_\mu}\psi_p$, and taking half-differences and half-sums gives
+\[
+s_\mu\psi_p=\frac{\ee^{\ii p_\mu}-\ee^{-\ii p_\mu}}{2}\,\psi_p=(\ii\sin p_\mu)\,\psi_p,\qquad
+u_\mu\psi_p=\Bigl(1-\frac{\ee^{\ii p_\mu}+\ee^{-\ii p_\mu}}{2}\Bigr)\psi_p=(1-\cos p_\mu)\,\psi_p .
+\]
+\end{proof}
+
+\section{Physical-unit continuum limit and the fifteen doublers}
+
+Restoring the lattice spacing $a$ via physical coordinates $x_{\mathrm{phys}}^\mu=a x^\mu$ and physical momenta $k_\mu=p_\mu/a$ ($\ee^{\ii k_\nu x_{\mathrm{phys}}^\nu}=\ee^{\ii p_\nu x^\nu}$), the naive symmetric-difference Dirac operator $\frac1a\sum_{\mu=0}^3\gamma^\mu s_\mu$ acts in momentum space as
+\[
+\frac1a\sum_{\mu=0}^3\gamma^\mu s_\mu\,\psi_{ak}=\Bigl(\frac{\ii}{a}\sum_{\mu=0}^3\gamma^\mu\sin(a k_\mu)\Bigr)\psi_{ak}.
+\]
+In the limit $a\to0$ ($n=\ell/a\to\infty$), low-lying modes around each of the $2^4=16$ corners $p^{(c)}\in\{0,\pi\}^4$ expand with $p_\mu=p^{(c)}_\mu+a k_\mu$ ($k_\mu$ fixed). Because $\sin(\pi+a k_\mu)=-\sin(a k_\mu)=-a k_\mu+O(a^3)$,
+\[
+\frac{\ii}{a}\sum_{\mu=0}^3\gamma^\mu\sin\bigl(p^{(c)}_\mu+a k_\mu\bigr)
+=\ii\sum_{\mu=0}^3(-1)^{p^{(c)}_\mu/\pi}\gamma^\mu k_\mu+O(a^2).
+\]
+Flipping the sign of $r$ gamma matrices flips the chirality eigenvalue of $\gamma_5=\gamma^0\gamma^1\gamma^2\gamma^3$ by $(-1)^r$: the $\binom{4}{0}+\binom{4}{2}+\binom{4}{4}=8$ even-$r$ corners carry one chirality and the $\binom{4}{1}+\binom{4}{3}=8$ odd-$r$ corners carry the opposite chirality, producing sixteen massless continuum fermions from one lattice spinor field.
+
+Adding Wilson's second-difference term $\frac1a u_\mu$ in~(2.14) shifts the momentum-space operator to
+\[
+\frac1a\Dw(p)=\frac1a\sum_{\mu=0}^3\bigl(1-\cos p_\mu+\ii\gamma^\mu\sin p_\mu\bigr).
+\]
+Near $p=0$, $\frac1a\sum_\mu(1-\cos(a k_\mu))=\frac a2\delta^{\mu\nu}k_\mu k_\nu+O(a^3)\to0$, leaving the physical mode massless; near any corner $p^{(c)}\ne0$ with $r\in\{1,2,3,4\}$ components equal to $\pi$, $1-\cos\pi=2$ supplies a real scalar mass $\frac{2r}{a}\to\infty$ that decouples all fifteen doublers, at the price of breaking $\{\gamma_5,\Dw\}=0$ explicitly.
+\end{document}

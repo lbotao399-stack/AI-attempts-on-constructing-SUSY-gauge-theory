@@ -1,0 +1,123 @@
+\input{companion-preamble}
+\title{Companion Note C04: Exponential Locality of the Overlap\\ Operator and Smoothness via Dunford--Taylor Contours}
+\author{Botao Li}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{anchorbox}{Main-article location}
+Accompanies \href{\mainurl}{\texttt{paper/flagship/main.pdf}}, Section~2.2 (\emph{The gluino on the lattice}), Proposition~2.7 (\emph{Locality}), Equation~(2.20), pp.~15--16, in \href{\secIIurl}{\texttt{chapters/sec02.tex}}. This note explains step by step why polynomial approximation on the gapped spectrum $\operatorname{spec}(H^2)\subset[\frac12,169]$ turns finite hopping range into exponential decay $\norm{D(x,y)}\le C_0\ee^{-\kappa_0\abs{x-y}}$ (both via an elementary binomial series yielding $\rho_0=\frac{511}{512}$ and via Bernstein's Chebyshev theorem), and why the Dunford--Taylor contour integral makes $D(U)$ smooth on $\norm{1-U_p}<\frac1{100}$.
+\end{anchorbox}
+
+\section{From finite hopping range to off-diagonal matrix-element bounds}
+
+On $\Lambda=(\Z/n)^4$, measure distance by the periodic $\ell^1$ (graph) metric
+\begin{equation}\label{eq:c04-dist}
+\abs{x-y}:=\sum_{\mu=0}^3\min_{m\in\Z}\abs{x^\mu-y^\mu-mn}.
+\end{equation}
+For any operator $A$ on $\ell^2(\Lambda;\C^{12})$, let $A(x,y)\in\mathrm{End}(\C^{12})$ denote its $(x,y)$ block, defined by $(A\psi)(x)=\sum_{y\in\Lambda}A(x,y)\psi(y)$, and measure $A(x,y)$ by the $\C^{12}$ operator norm $\norm{A(x,y)}$.
+
+\begin{lemma}[Hopping range and block norm bound]\label{lem:c04-hop}
+Let $H=\gamma_5(\Dw-1)$. Then:
+\begin{enumerate}[label=(\arabic*)]
+\item For every degree-$k$ polynomial $q_k(z)=\sum_{m=0}^k c_m z^m$, the odd polynomial $Hq_k(H^2)$ has hopping range at most $2k+1$:
+\begin{equation}\label{eq:c04-vanish}
+\abs{x-y}>2k+1\implies\bigl(Hq_k(H^2)\bigr)(x,y)=0 .
+\end{equation}
+\item For every bounded operator $A$ on $\ell^2(\Lambda;\C^{12})$ and all sites $x,y\in\Lambda$, $\norm{A(x,y)}\le\norm{A}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Each shift $T_\mu$ or $T_\mu^\dagger$ moves a site by one lattice step ($\abs{x-y}=1$), so $H(x,y)=0$ whenever $\abs{x-y}>1$. By induction on $r\ge1$,
+\[
+(H^r)(x,y)=\sum_{z_1,\dots,z_{r-1}\in\Lambda}H(x,z_1)H(z_1,z_2)\cdots H(z_{r-1},y)=0\qquad(\abs{x-y}>r),
+\]
+because $\abs{x-z_1}+\dots+\abs{z_{r-1}-y}\ge\abs{x-y}>r$ forces at least one factor to jump by more than $1$. Since $Hq_k(H^2)=\sum_{m=0}^k c_m H^{2m+1}$ has degree at most $2k+1$ in $H$, \eqref{eq:c04-vanish} follows.
+
+For~(2), embed any unit vectors $u,v\in\C^{12}$ at sites $x,y$ as $\phi_x(z):=\delta_{z,x}u$ and $\psi_y(z):=\delta_{z,y}v$ ($\norm{\phi_x}_{\ell^2}=\norm{\psi_y}_{\ell^2}=1$). Cauchy--Schwarz gives
+\[
+\norm{A(x,y)}=\sup_{\norm{u}=\norm{v}=1}\abs{u^\dagger A(x,y)v}
+=\sup_{\norm{u}=\norm{v}=1}\abs{\ip{\phi_x}{A\psi_y}}
+\le\norm{A}.
+\]
+\end{proof}
+
+Equation~\eqref{eq:c04-vanish} is the bridge between spatial decay and spectral approximation: whenever $\abs{x-y}>2k+1$, subtracting zero in the form $\bigl(Hq_k(H^2)\bigr)(x,y)=0$ and applying Lemma~\ref{lem:c04-hop}(2) with the spectral theorem for the Hermitian operator $H^2$ give
+\begin{equation}\label{eq:c04-bridge}
+\begin{aligned}
+\norm{(\sgn H)(x,y)}
+&=\bigl\lVert\bigl(H(H^2)^{-1/2}-Hq_k(H^2)\bigr)(x,y)\bigr\rVert
+ \le\bigl\lVert H\bigl((H^2)^{-1/2}-q_k(H^2)\bigr)\bigr\rVert\\
+&\le\norm{H}\cdot\norm{(H^2)^{-1/2}-q_k(H^2)}
+ \le\norm{H}\sup_{z\in\operatorname{spec}(H^2)}\abs{z^{-1/2}-q_k(z)}.
+\end{aligned}
+\end{equation}
+
+\section{Exponential polynomial approximation of \texorpdfstring{$z^{-1/2}$}{z\^{}(-1/2)} on \texorpdfstring{$[\frac12,169]$}{[1/2, 169]}}
+
+When $\norm{1-U_p}\le\frac1{120}$ for all plaquettes, Proposition~2.6 of the main article proves $\frac12\le H^2\le169$ ($\norm{H}\le13$), so $\operatorname{spec}(H^2)\subset[\frac12,169]$ is bounded strictly away from the singularity $z=0$ of $z^{-1/2}$.
+
+\begin{proposition}[Elementary binomial approximation and the ratio $\frac{511}{512}$]\label{prop:c04-binom}
+Fix $M=256$ and define the degree-$k$ polynomial
+\begin{equation}\label{eq:c04-qk}
+q_k(z):=\frac1{16}\sum_{m=0}^k\binom{2m}{m}\frac1{4^m}\Bigl(1-\frac{z}{256}\Bigr)^m .
+\end{equation}
+Then for every $z\in[\frac12,169]$ and every $k\ge0$, with $\rho_0:=1-\frac{1/2}{256}=\frac{511}{512}$,
+\begin{equation}\label{eq:c04-binom-err}
+\abs{z^{-1/2}-q_k(z)}\le32\,\Bigl(\frac{511}{512}\Bigr)^{k+1}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $z=256(1-u)$, so $z\in[\frac12,169]$ implies $u=1-\frac{z}{256}\in[\frac{87}{256},\frac{511}{512}]\subset[0,\rho_0]$. Since $\abs{u}\le\rho_0<1$ and $4^{-m}\binom{2m}{m}=\prod_{j=1}^m\frac{2j-1}{2j}\le1$, the convergent binomial series $z^{-1/2}=\frac1{16}(1-u)^{-1/2}=\frac1{16}\sum_{m=0}^\infty\binom{2m}{m}4^{-m}u^m$ has tail bounded by
+\[
+\abs{z^{-1/2}-q_k(z)}=\frac1{16}\sum_{m=k+1}^\infty\binom{2m}{m}\frac{u^m}{4^m}
+\le\frac1{16}\sum_{m=k+1}^\infty\rho_0^m
+=\frac{\rho_0^{k+1}}{16(1-\rho_0)}
+=32\,\Bigl(\frac{511}{512}\Bigr)^{k+1}.
+\]
+\end{proof}
+
+Proposition~\ref{prop:c04-binom} needs zero complex-analysis machinery and explains the explicit base $\frac{511}{512}$ formalized in \texttt{Paper.step02} of the main article. Bernstein's theorem achieves a faster decay rate $\rho<\rho_0$ by replacing Taylor expansion around $z=256$ with \emph{Chebyshev polynomials} on $[a_0,b_0]=[\frac12,169]$: mapping $w\in[-1,1]$ affinely to $z(w)=\frac{b_0+a_0}{2}+\frac{b_0-a_0}{2}w$, the function $f(w)=z(w)^{-1/2}$ is holomorphic away from the branch point $w_*=-\frac{b_0+a_0}{b_0-a_0}=-\frac{339}{337}<-1$, hence inside every Bernstein ellipse $E_R=\{\frac12(\zeta+\zeta^{-1}):1\le\abs{\zeta}\le R\}$ with $1<R<\abs{w_*}+\sqrt{w_*^2-1}=\frac{\sqrt{338}+1}{\sqrt{338}-1}$. Expanding $f(w)$ in Chebyshev polynomials $T_m(w)$ truncates with geometric error $C\rho^k$ for any $\rho>R^{-1}=\frac{\sqrt{338}-1}{\sqrt{338}+1}\approx0.897$.
+
+In either construction, for any $x,y\in\Lambda$ with $r:=\abs{x-y}\ge2$, choose $k:=\lfloor(r-2)/2\rfloor\ge0$, so $r\ge2k+2>2k+1$ and $k>\frac{r}{2}-2$. Combining $D(x,y)=\frac12\delta_{x,y}+\frac12\gamma_5(\sgn H)(x,y)$ with~\eqref{eq:c04-bridge} yields
+\[
+\norm{D(x,y)}=\tfrac12\norm{(\sgn H)(x,y)}\le\tfrac{13}{2}C\rho^k
+\le\bigl(\tfrac{13}{2}C\rho^{-2}\bigr)\ee^{-\frac12(\log\frac1\rho)\abs{x-y}}
+=:C_0\,\ee^{-\kappa_0\abs{x-y}},
+\]
+which also holds trivially for $r\in\{0,1\}$ upon taking $C_0\ge\ee^{\kappa_0}$. Note why the spectral gap $H^2\ge\frac12>0$ is essential: if $0\in\operatorname{spec}(H^2)$, $z^{-1/2}$ is singular at the endpoint of the spectrum, polynomial errors decay only algebraically, and $D(x,y)$ loses exponential locality.
+
+\section{Smoothness in the gauge links via Dunford--Taylor contours}
+
+Why does Proposition~2.7 enlarge $\norm{1-U_p}\le\frac1{120}$ slightly to the open set $\mathcal U:=\{U:\norm{1-U_p}<\frac1{100}\ \forall p\}$ and invoke a Dunford--Taylor contour integral? Differentiation requires an open domain, and on $\mathcal U$ one has $\varepsilon\le2\norm{1-U_p}<\frac1{50}$, so Proposition~2.6 still guarantees $H(U)^2\ge1-30\cdot\frac1{50}=\frac25$ and $\norm{H(U)}\le13$. Thus every eigenvalue of $H(U)$ lies in the disjoint union
+\[
+K:=\bigl[-13,-\sqrt{2/5}\,\bigr]\cup\bigl[\,\sqrt{2/5},13\bigr],\qquad \sqrt{2/5}\approx0.632 .
+\]
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,scale=0.38]
+\draw[->] (-15.5,0)--(16.0,0) node[right] {$\operatorname{Re}z$};
+\draw[->] (0,-4.2)--(0,4.5) node[above] {$\operatorname{Im}z$};
+\draw[blue!70!black,line width=2.2pt] (-13,0)--(-1.4,0);
+\draw[red!70!black,line width=2.2pt] (1.4,0)--(13,0);
+\fill[blue!70!black] (-13,0) circle (5pt) node[below=4pt,font=\scriptsize] {$-13$};
+\fill[blue!70!black] (-1.4,0) circle (5pt) node[below=4pt,font=\scriptsize] {$-\sqrt{2/5}$};
+\fill[red!70!black] (1.4,0) circle (5pt) node[below=4pt,font=\scriptsize] {$\sqrt{2/5}$};
+\fill[red!70!black] (13,0) circle (5pt) node[below=4pt,font=\scriptsize] {$13$};
+\draw[blue!60!black,thick,rounded corners=4pt] (-14.2,-2.3) rectangle (-0.55,2.3);
+\draw[->,blue!60!black,thick] (-7.0,2.3)--(-7.4,2.3) node[above=2pt] {$\Gamma_-$ ($\operatorname{sgn}=-1$)};
+\draw[red!65!black,thick,rounded corners=4pt] (0.55,-2.3) rectangle (14.2,2.3);
+\draw[->,red!65!black,thick] (7.0,2.3)--(6.6,2.3) node[above=2pt] {$\Gamma_+$ ($\operatorname{sgn}=+1$)};
+\end{tikzpicture}
+\caption{Fixed Dunford--Taylor contours $\Gamma_\pm\subset\{\pm\operatorname{Re}z>0\}$ in the complex spectral plane of $H(U)$ (horizontal spacing near $0$ exaggerated for clarity). For all $U\in\mathcal U$ ($\norm{1-U_p}<\frac1{100}$), $\operatorname{spec}(H(U))\subset K$ stays at distance at least $\delta_0>0$ from $\Gamma_+\cup\Gamma_-$, so $(z\mathbf 1-H(U))^{-1}$ is smooth in $U$ uniformly along $\Gamma_\pm$.}
+\label{fig:c04-contours}
+\end{figure}
+
+Choose two \emph{fixed} positively oriented rectangular contours $\Gamma_+\subset\{\operatorname{Re}z\ge\frac12\sqrt{2/5}\}$ enclosing $[\sqrt{2/5},13]$ and $\Gamma_-\subset\{\operatorname{Re}z\le-\frac12\sqrt{2/5}\}$ enclosing $[-13,-\sqrt{2/5}]$ (Figure~\ref{fig:c04-contours}). On $\{\operatorname{Re}z>0\}\cup\{\operatorname{Re}z<0\}$, the function $f(z)=\pm1$ is holomorphic! By Cauchy's integral formula applied to each eigenspace of $H(U)=\sum_j\lambda_j\Pi_j$ (the \emph{Dunford--Taylor holomorphic functional calculus}),
+\begin{equation}\label{eq:c04-dt}
+\sgn H(U)=\frac1{2\pi\ii}\oint_{\Gamma_+}(z\mathbf 1-H(U))^{-1}\,\dd z
+-\frac1{2\pi\ii}\oint_{\Gamma_-}(z\mathbf 1-H(U))^{-1}\,\dd z .
+\end{equation}
+Because $\Gamma_\pm$ do not depend on $U$ and $\norm{(z\mathbf 1-H(U))^{-1}}=\operatorname{dist}(z,\operatorname{spec}H(U))^{-1}\le(\frac12\sqrt{2/5})^{-1}$ is uniformly bounded for all $z\in\Gamma_+\cup\Gamma_-$ and $U\in\mathcal U$, any link directional derivative $\partial_\alpha$ acts directly under the finite contour integral via the resolvent identity $\partial_\alpha(z\mathbf 1-H)^{-1}=(z\mathbf 1-H)^{-1}(\partial_\alpha H)(z\mathbf 1-H)^{-1}$. Iterating this rule to arbitrary order proves that $U\mapsto\sgn H(U)$, and hence $U\mapsto D(U)$, is $C^\infty$ on $\mathcal U$.
+\end{document}

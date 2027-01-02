@@ -1,0 +1,392 @@
+\section{Gluino mass, wave function and coupling}\label{sec:flow}
+
+One integration step makes almost every coefficient of the action smaller. The exceptions are the terms of dimension at most four (Table~\ref{tab:flow-coordinates}). A mass term $\lambda^{T}C\lambda$ would grow by the factor $L$ in each step, and in a lattice theory with Wilson fermions its bare coefficient must be tuned to an accuracy that increases with every scale. The gluino kinetic term and the gauge action neither grow nor shrink by power counting. We show that the mass is absent for an exact reason, that the kinetic term only fixes the normalization of $\lambda$, and that the coupling runs with the coefficient $b_0=6$ of the supersymmetric theory.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+term & dimension & factor per step & what happens to it\\
+\midrule
+$1$ & $0$ & $L^4$ & collected in the number $u_s$ (Section~\ref{sec:vacuum})\\
+$\lambda^TC\lambda,\ \lambda^TC\gamma_5\lambda$ & $3$ & $L$ & excluded by charge modulo four (Theorem~\ref{thm:nomass})\\
+$\lambda^TC\gamma^\mu\nabla_\mu\lambda$ & $4$ & $1$ & normalized by one number $z_s$ (Proposition~\ref{prop:wavefit})\\
+$F_{\mu\nu}^AF_{\mu\nu}^A$ & $4$ & $1$ & moves with the one-loop coefficient (Theorem~\ref{thm:oneloop})\\
+\bottomrule
+\end{tabular}
+\caption{The local terms that do not contract. $F\widetilde F$ is excluded by reflections of one axis.}\label{tab:flow-coordinates}
+\end{table}
+
+We use the notation of Section~\ref{sec:step} for the step from level $s+1$ to level $s$ with $L=L_{s+1}$: the reference coupling $x_s$ and the scales $b_s$, $S_s$, $t_s$ of \eqref{eq:step-scales}, the size $w_s=g\,t_s$ of the interaction with $g=x_{s+1}^{-1/2}$, and the constants $C_j$, $C_j'$ and $p_s$. The weight of a gluino slot in the norm $\norm{\cdot}_A$ of Definition~\ref{def:norms} is $h=h_{s+1}$. A support is \emph{short} if it is covered by fewer than $m=\lceil L(J_s)^{1/3}\rceil$ balls of radius $b_s$, where $L(J_s)$ is the ratio of the next step.
+
+\subsection{Charge modulo four}\label{sec:flow-mass}
+
+In the classical massless theory the rotation $\lambda\to\ee^{\ii\alpha\gamma_5}\lambda$ is a symmetry, and it forbids a mass. In the quantum theory it is anomalous. A gauge field of index $\nu$ has a surplus of $\nu$ zero modes of one chirality, and the integral over $\lambda$ picks up the phase $\ee^{\ii\alpha\nu}$. For the adjoint representation of $\SU(2)$ the index is a multiple of four (Theorem~\ref{thm:index}). The rotation by $\alpha=\pi/2$ therefore survives. It changes the sign of $\lambda^TC\lambda$, and this is enough to forbid a mass. What has to be shown is that the argument holds for the exact integral, at gauge fields where $D$ is not invertible, and after any number of averages.
+
+Let $D=\frac12(1+\mathsf V)$ be the massless overlap operator, with $\mathsf V=\gamma_5\sgn H$ unitary and $\gamma_5\mathsf V\gamma_5=\mathsf V^{-1}$. Let $\eta$ be a Grassmann source with twelve components at each site. Put
+\[
+ Z_U(\eta)=\int\dd\lambda\,\exp\Bigl(\tfrac12\lambda^TCD\lambda+\eta^T\lambda\Bigr),\qquad
+ \Phi_U(\eta)=\ee^{-\frac12\eta^TC^{-1}\eta}\,Z_U(\eta).
+\]
+The factor in $\Phi_U$ removes a contact term which couples $\eta$ to itself at one site and does not affect correlations between different sites. It carries the whole breaking of $\gamma_5$ in the Ginsparg--Wilson relation (Proposition~\ref{prop:gw}). We call $\Phi_U$ the \emph{centred} source polynomial. Write $P_\pm=\frac12(1\pm\gamma_5)$ and $\eta_\pm=P_\pm^T\eta$; this is the source of $P_\pm\lambda$. The \emph{charge} of a monomial is the number of its factors $\eta_+$ minus the number of its factors $\eta_-$. A mass deformation along the homotopy $D_t=t+(1-t)D$ ($0\le t\le1$) of \eqref{eq:lattice-overlap} would produce the monomials $\eta_+\eta_+$ and $\eta_-\eta_-$ of charge $\pm2$: indeed, the part of $D_t^{-1}-1$ that commutes with $\gamma_5$ is
+\[
+ \frac{t(1-t)}2\,\bigl(D_t^\dagger D_t\bigr)^{-1}\Bigl(1-\frac{\mathsf V+\mathsf V^{-1}}2\Bigr),
+\]
+which vanishes only for $t=0$ and $t=1$.
+
+At level $s$ and fixed coarse links $U$ let $\Phi_s(U;\eta)$ be the centred source polynomial of the density obtained by the blocking of Section~\ref{sec:block}. In the logarithmic form \eqref{eq:density} of this density the gluino enters through slots, which create or remove a particle relative to the filled state of the reference projection $P_s(U)$ of Section~\ref{sec:gauss}. The regular interaction $E_s$ and the exceptional one $K_s$ are families of coefficients of products of slots.
+
+\begin{theorem}[No gluino mass]\label{thm:nomass}\step{11}
+Let the bare mass be zero.
+\begin{enumerate}[label=(\alph*)]
+\item For every link field $U$ in the support of the weight all monomials of $\Phi_U$ have the same charge $\nu(U)\in4\Z$, also if $D$ has zero modes.
+\item For every level $s$ and every coarse field $U$ all monomials of $\Phi_s(U;\eta)$ have charge $0$ modulo $4$. In particular the coefficients of $\eta_+\eta_+$ and $\eta_-\eta_-$ vanish.
+\item All coefficients of $E_s$ and $K_s$ have charge $0$ modulo $4$. At $U=1$ the two-slot coefficient on short supports, projected to one empty and one filled state of $P_s$, vanishes at zero momentum.
+\end{enumerate}
+Hence the gluino mass is zero at every level, and no bare parameter is tuned for this.
+\end{theorem}
+
+\begin{proof}[Proof of (a)]
+\emph{The propagator.} Where $D$ is invertible,
+\begin{equation}\label{eq:flow-prop}
+ D^{-1}-1=\frac{1-\mathsf V}{1+\mathsf V},\qquad \gamma_5\,\frac{1-\mathsf V}{1+\mathsf V}\,\gamma_5=\frac{1-\mathsf V^{-1}}{1+\mathsf V^{-1}}=-\frac{1-\mathsf V}{1+\mathsf V}.
+\end{equation}
+So $D^{-1}-1$ anticommutes with $\gamma_5$, and $P_a(D^{-1}-1)P_a=0$ for $a=\pm$.
+
+\emph{The kernel.} $D$ is normal, and its kernel $\mathcal K$ is the eigenspace $\mathsf V=-1$. If $Vk=-k$, then $\mathsf V\gamma_5k=\gamma_5\mathsf V^{-1}k=-\gamma_5k$. So $\gamma_5$ acts on $\mathcal K$, and there is an orthonormal basis $k_1,\dots,k_r$ of $\mathcal K$ with $n_+$ vectors of chirality $+1$ and $n_-$ vectors of chirality $-1$. Let $P_{\mathcal K}$ be the orthogonal projection onto $\mathcal K$, and let $D^+$ be the inverse of $D$ on $\mathcal K^\perp$, extended by zero to $\mathcal K$. The vectors of $\mathcal K$ are null vectors of the antisymmetric form $CD$. If $\lambda=\sum_i\zeta_ik_i+\lambda_\perp$, the quadratic form does not contain the $\zeta_i$. They occur only in $\eta^T\lambda$, and their integral gives $\pm\prod_i(\eta^Tk_i)$.
+
+\emph{The other modes.} From $(CD)^T=-CD$ and $C^T=-C$ we get $D^T=CDC^{-1}$, hence also $P_{\mathcal K}^T=CP_{\mathcal K}C^{-1}$, since $P_{\mathcal K}$ is a polynomial in $D$. For $a=D^+C^{-1}\eta$ this gives $CD\,a=C(1-P_{\mathcal K})C^{-1}\eta=\eta-P_{\mathcal K}^T\eta$. The components of $P_{\mathcal K}^T\eta$ are linear combinations of the $\eta^Tk_i$, so they vanish after multiplication by $\prod_i(\eta^Tk_i)$. The shift $\lambda_\perp\to\lambda_\perp+a$ completes the square and leaves the exponent $\frac12\eta^TD^+C^{-1}\eta$. With a constant $c_U\ne0$ we obtain
+\begin{equation}\label{eq:flow-Phi}
+ \Phi_U(\eta)=c_U\,\prod_{i=1}^r(\eta^Tk_i)\ \exp\Bigl(\tfrac12\,\eta^T\bigl(D^+-1+P_{\mathcal K}\bigr)C^{-1}\eta\Bigr).
+\end{equation}
+The term with $P_{\mathcal K}$ was added freely, because $\eta^TP_{\mathcal K}C^{-1}\eta$ contains a factor $\eta^Tk_i$.
+
+\emph{Counting.} Since $C^{-1}P_b^T=P_bC^{-1}$, the part of the exponent that contains $\eta_a$ and $\eta_b$ has the kernel $P_a(D^+-1+P_{\mathcal K})P_bC^{-1}$. On $\mathcal K^\perp$, which is invariant under $\gamma_5$, the computation \eqref{eq:flow-prop} applies. So this kernel vanishes for $a=b$, and the exponential has charge zero. A factor $\eta^Tk_i$ contains only $\eta_+$ or only $\eta_-$, according to the chirality of $k_i$. The product has charge $n_+-n_-=\nu$, which is divisible by four by Theorem~\ref{thm:index}.
+\end{proof}
+
+\begin{proof}[Proof of (b)]
+By Theorem~\ref{thm:block} the averaged gluino has the source polynomial $\ee^{\frac12\eta^TC^{-1}\eta}\,\Phi_s(U;\eta)$ with the \emph{same} contact term at every level, and the centred polynomials obey
+\[
+ \Phi_s(U;\eta)=\int\dd V\ \sum_\tau p(\tau\mid V)\,k_\tau(V,U)\ \Phi_{s+1}\bigl(V;\ee^{z_s/2}S_\tau^T\eta\bigr).
+\]
+Here $V$ are the finer links, $p(\tau\mid V)\,k_\tau\ge0$ is the kernel of the gauge block with its auxiliary choices $\tau$, $S_\tau$ is the average of the gluino (Definition~\ref{def:blockgluino}), and $z_s$ is the wave factor of Section~\ref{sec:flow-wave}. The matrix $S_\tau$ acts by real adjoint transports on colour and as the identity on spin, so $S_\tau^T\eta_\pm=(S_\tau^T\eta)_\pm$. The substitution keeps the charge of each monomial. The weight, the kernel and the Haar measure are numbers. A sum of polynomials with charges in $4\Z$ has charges in $4\Z$. Induction from the bare level, where (a) holds, proves the claim. No step divides by the gluino integral at a fixed gauge field, so fields with zero modes contribute like all others.
+\end{proof}
+
+For (c) we need a small fact about spin matrices. Let
+\[
+ \Upsilon_\mu=\tfrac{\ii}2P_+\gamma_\mu P_-,\qquad \Tr \Upsilon_\mu^\dagger \Upsilon_\nu=\tfrac14\Tr P_-\gamma_\mu\gamma_\nu P_-=\tfrac12\delta_{\mu\nu}.
+\]
+The four $\Upsilon_\mu$ are a basis of the matrices that map negative to positive chirality, and the lattice rotations act on them as on a vector. An invariant matrix $\sum_\mu\kappa_\mu \Upsilon_\mu$ vanishes, because the rotation that reverses the axes $\mu$ and $\nu$ gives $\kappa_\mu=-\kappa_\mu$. A family $k_\mu$ that transforms as a vector is $k_\mu=J\,\Upsilon_\mu$ with one number $J$: reversing $\mu$ and a third axis removes the coefficient of $\Upsilon_\nu$ in $k_\mu$ for $\nu\neq\mu$, and permutations make the diagonal coefficients equal.
+
+\begin{proof}[Proof of (c)]
+Creation at positive chirality and removal at negative chirality correspond to $\eta_+$ and $\eta_-$ (Proposition~\ref{prop:fock}). So by (b) the number of particles in the density at level $s$ differs from $\rank P_+$ by a multiple of four. By Proposition~\ref{prop:curved} also $\rank P_s(U)\equiv\rank P_+$ modulo $4$. Relative to the filled state of $P_s(U)$ every term thus creates and removes numbers of particles that agree modulo four. The operations that produce $E_s$ and $K_s$ preserve this property for each coefficient: a contraction takes away one creating and one removing slot, the quadratic graph and the wave factor conserve the particle number, the logarithm is taken in the commutative algebra of even elements, and the integration over links does not touch the slots. A coefficient with two slots of the same type would have charge $\pm2$ and vanishes.
+
+It remains to treat one creating and one removing slot. At $U=1$ and on short supports let $k(d)$ be their coefficient at displacement $d$. It commutes with constant colour rotations and is a spin matrix times the unit matrix of colour. With the reference projection $P_s(p)$ in momentum space put
+\begin{equation}\label{eq:flow-Pshort}
+ \mathsf P_<(p)=\bigl(1-P_s(p)\bigr)\Bigl(\sum_d\ee^{\ii p\cdot d}k(d)\Bigr)P_s(p).
+\end{equation}
+By Proposition~\ref{prop:filter}, $P_s(0)=P_-$. So $\mathsf P_<(0)$ maps negative to positive chirality. A short support does not wind around the torus, hence the boundary signs of the gluino can be removed there and $\mathsf P_<(0)$ is invariant under all rotations of the lattice. By the remark on $\Upsilon_\mu$ it is zero.
+\end{proof}
+
+Differentiating \eqref{eq:flow-Pshort} at $p=0$ and using $\mathsf P_<(0)=0$ one finds a vector of matrices of the same kind, so $\partial_\mu\mathsf P_<(0)=J_<\,\Upsilon_\mu\otimes1$. The number $J_<$ is real, by the reality of the adjoint links. It is the coefficient of a kinetic term.
+
+The theorem admits terms of charge $\pm4$. They are present: on a gauge field with $\nu=4$ formula \eqref{eq:flow-Phi} begins with four sources of one chirality. This is 't~Hooft's vertex of an $\SU(2)$ instanton with its four adjoint zero modes. The exact symmetry $\eta_\pm\to\ee^{\pm\ii\pi/2}\eta_\pm$ is the discrete chiral group $\Z_4$ of super Yang--Mills theory. With 't~Hooft's magnetic fluxes $b_{\mu\nu}\in\{0,1\}$ \cite{thooft} \repo{n1/research/overlap_adjoint_20261205/nonabelian_center_index.md}{the index is $2(b_{01}b_{23}+b_{02}b_{13}+b_{03}b_{12})$ modulo $4$}, and the symmetry is lost if the bracket is odd. For the periodic links used here all $b_{\mu\nu}$ vanish. A version of (b), for a gluino which is first averaged with a Gaussian at each site and then blocked an arbitrary number of times, is checked in Lean as \lean{Paper/Step11.lean}{Paper.step11}.
+
+\subsection{The gluino kinetic term}\label{sec:flow-wave}
+
+The coefficient of the kinetic term is kept fixed by rescaling the averaged gluino. The step contains a real parameter $z$: after the average the state is multiplied by $\ee^{-zA_0}$ on each particle, with $A_0=P_+-\frac12$, and by a compensating number. A source $\eta_+$ creates a particle at positive chirality, $\eta_-$ removes one at negative chirality, and both acquire the factor $\ee^{z/2}$. So $z$ multiplies the two-point function by $\ee^{z}$. It is the wave function renormalization of one step.
+
+The coefficient must be read from the complete regular interaction, including supports that wind around the torus, and at momenta that exist on every torus. Take $Q_s=32\cdot3^{k(J_s)}$ with $2\pi/Q_s\le\ee^{-L(J_s)}$ and $Q_s\le b_s$, and put $q_{f,s}=\pi/Q_s$, $q_{g,s}=2\pi/Q_s$. The sides are $32$ times powers of three, so $n_s/Q_s$ is odd, $\pm q_{f,s}(1,1,1,1)$ are momenta of the antiperiodic gluino, and $q_{g,s}$ is a momentum of the periodic gauge field. Let $\mathsf P_E(p)$ be the sum \eqref{eq:flow-Pshort} over all supports of a regular array $E$. With $q=q_{f,s}$ and $n=(1,1,1,1)$ define
+\[
+ W^\chi(E)=\frac23\Tr\Bigl[(\Upsilon_0^\dagger\otimes1)\,\frac{\mathsf P_E(qn)-\mathsf P_E(-qn)}{2q}\Bigr].
+\]
+If $\mathsf P_E$ is linear in $p$ the result is $\frac23\cdot3\cdot\frac12\,J_<=J_<$: the colour trace gives $3$ and $\Tr \Upsilon_0^\dagger \Upsilon_\mu=\frac12\delta_{0\mu}$. In general, by Taylor's formula on short supports and one derivative on long ones,
+\begin{equation}\label{eq:flow-Wb}
+ \abs{W^\chi(E)}+\abs{J_<(E)}\le C_wh^{-2}\norm E_A,\qquad \abs{W^\chi(E)-J_<(E)}\le C_wh^{-2}(q+\ee^{-Am})\norm E_A .
+\end{equation}
+
+Let $F(z)$ be the regular interaction that the integration of Section~\ref{sec:step} produces with the parameter $z$. The free theory tells us how it depends on $z$. At $U=1$ the filled state of $P_s$ responds with
+\[
+ \cD(p)=-(1-P_s(p))P_+P_s(p),\qquad \cD(0)=0,\qquad\partial_\mu\cD(0)=-\Upsilon_\mu ,
+\]
+because $P_s(p)=P_-+\frac\ii2\gamma_5\gamma_\mu p_\mu+O(p^2)$ and $P_+\gamma_5\gamma_\mu P_-=P_+\gamma_\mu P_-$. The reading of $\cD$ is therefore $-1+O(q)$.
+
+\begin{lemma}[Response to the wave factor]\label{flow:response}
+For $\abs z\le g$
+\begin{equation}\label{eq:flow-F}
+ \norm{F(0)}_A\le C_j\tfrac{w_s}L,\ \ \norm{\cD}_A\le C_jh^2,\ \ \abs{1+W^\chi(\cD)}\le C_jq_{f,s},\ \ \norm{F(z)-F(0)-z\cD}_A\le p_s\,g\,\abs z .
+\end{equation}
+\end{lemma}
+The first bound collects the inherited terms (Theorem~\ref{thm:inherited}) and the newly generated ones (Proposition~\ref{prop:generated}). In the last one, the term linear in $z$ at $U=1$ is exactly $z\cD$. A curved link costs one weak factor $g$, up to logarithms. The quadratic term is at most $p_s\abs z^2\le p_sg\abs z$. The estimate for each part of the cluster expansion is in \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_wave_dec24.md}{the proof of the wave response}, and for a varying smoothing index in \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_step_dec26.md}{the proof for one step of the schedule}, \S3.
+
+\begin{proposition}[Wave factor]\label{prop:wavefit}
+Let $L$ be large depending on $C_w,C_j$, then $h$, then $x$, so that $C_jq_{f,s}\le\frac1{32}$, $C_wh^{-2}p_sg\le\frac1{32}$ and $r_z:=32C_wC_jw_s/(Lh^2)<g/2$. There is exactly one $z_s$ with $\abs{z_s}\le r_z/2$ and $W^\chi(F(z_s))=0$. It is real for real couplings, holomorphic in the couplings, and
+\begin{equation}\label{eq:flow-zbound}
+ h^2\abs{z_s}+\norm{F(z_s)}_A\le\widetilde C_j\,\frac{w_s}L ,
+\end{equation}
+with $\widetilde C_j$ fixed before $L$. The coefficient $J_<$ can afterwards be moved to supports of cover number $m$, without changing $W^\chi$ and at a cost of the same size.
+\end{proposition}
+\begin{proof}
+Let $\phi(z)=z+W^\chi(F(z))$. A fixed point of $\phi$ is a zero of the reading. By linearity
+\[
+ \phi(z)=W^\chi(F(0))+z\bigl(1+W^\chi(\cD)\bigr)+W^\chi\bigl(F(z)-F(0)-z\cD\bigr).
+\]
+For $\abs z\le r_z$ the three terms are at most $r_z/32$ each, so $\abs{\phi}\le\frac3{32}r_z$. Cauchy's estimate gives $\abs{\phi'}\le\frac{3r_z/32}{r_z/2}=\frac3{16}$ for $\abs z\le r_z/2$. So $\phi$ is a contraction of this disk into itself. Its fixed point is the limit of the iteration from $z=0$, which converges uniformly in the couplings; this gives holomorphy and reality. It satisfies $\abs{z_s}\le\frac3{32}r_z$, that is $h^2\abs{z_s}\le3C_wC_jw_s/L$. Insert this into \eqref{eq:flow-F} and use $p_sg\le h^2/(32C_w)$ to obtain \eqref{eq:flow-zbound}.
+
+Now let $Z=J_<(F(z_s))$. The complete reading vanishes, so \eqref{eq:flow-Wb} gives $h^2\abs Z\le C_w(q+\ee^{-Am})\norm{F(z_s)}_A$. Add $Z$ times the nearest-neighbour term with symbol $-\sum_\mu \Upsilon_\mu\sin p_\mu$ on short supports and subtract the same term on supports enlarged to cover number $m$. The two cancel in $\mathsf P_E$, and the new short coefficient is $J_<-Z=0$. The enlargement costs $C_jh^2\ee^{Am}\abs Z\le2C_jC_w\norm{F(z_s)}_A$, because $Am\le L(J_s)$ and $q\le\ee^{-L(J_s)}$. The differences of indicator functions are supported on failed tests and go to $K_s$.
+\end{proof}
+
+The gain $1/L$ must beat $\widetilde C_j$, so $\widetilde C_j$ may not depend on $L$. This is why the reading is taken at a momentum as small as $\ee^{-L}$.
+
+\subsection{The gauge coupling}\label{sec:flow-coupling}
+
+The action at level $s$ is $\beta_sS_{\mathrm{cl},s}$ plus terms without a factor $\beta_s$. The Gaussian integrals over the fluctuating links and over the gluino respond to the background curvature. This gives the one-loop numbers $u_{g,s}$ and $u_{f,s}$ of Theorem~\ref{thm:stationary}, which do not depend on $\beta$. In addition the regular interaction contains some multiple of the gauge action, which has to be moved to $\beta$.
+
+This multiple is read in two parts, as for the gluino. Take first the scalar coefficients on short supports. Their constants at $U=1$ go to $u_s$. A first derivative there is an invariant linear form on the adjoint representation and vanishes. By gauge covariance the second derivative on potentials that are affine in $x$ depends only on their constant curvature. Summed over supports it is invariant under rotations of colour and signed permutations. A reflection of an axis that belongs to exactly one of two different planes removes their mixed term, and permutations make the six diagonal terms equal. So one number $d_{\rm loc}$ remains, the coefficient of $\frac12\sum_{\mu<\nu}\abs{F_{\mu\nu}}^2$. The directions in the norm have size $t_s$ and two derivatives cost $t_s^{-2}$, hence $\abs{d_{\rm loc}}\le C_jt_s^{-2}\norm{F(z_s)}_A$. For the long supports take the plane wave $A_q(u,\mu)=\delta_{\mu1}X\sin(qu_0)/q$ with a unit vector $X\in\su(2)$ and $q=q_{g,s}$. The second derivative $G_q$ of the array along $A_q$, per site, equals $\kappa_q$ for the action $S_{\mathrm{cl},s}$. The curvature of $A_q$ is $2\sin(q/2)\cos(q(u_0+\frac12))X/q$, and its mean square $2\sin^2(q/2)/q^2$ is at least $2/\pi^2$. So $\kappa_q\ge c>0$, and $d_q=-G_q/\kappa_q$ is well defined.
+
+\begin{proposition}[Coupling]\label{flow:couplingfit}\label{prop:couplingfit}
+Move $d_{\rm loc}S_{\mathrm{cl},s}$ out of the interaction and $d_qS_{\mathrm{cl},s}$ into it, the latter on supports of cover number at least $m$. The new regular interaction satisfies $W^\chi=0$, $G_{q_{g,s}}=0$, its short constants, short affine second derivatives, $\mathsf P_<(0)$ and $J_<$ vanish, and its norm is at most $\widehat C_jw_s/L$ with $\widehat C_j$ fixed before $L$. The couplings are related by
+\begin{equation}\label{eq:flow-beta}
+ \beta_s=\beta_{s+1}+u_{g,s}+u_{f,s}-\Delta_s,\qquad \Delta_s=d_{\rm loc}-d_q,
+\end{equation}
+\begin{equation}\label{eq:flow-Delta}
+ \abs{\Delta_s}\le\frac{C_jw_s}{L\,t_s^2}=\frac{C_j}{L\,S_s}\sqrt{\frac{x_s}{x_{s+1}}}\le d_s:=\frac{(\log x_s)^{1/100}}{S_s}.
+\end{equation}
+\end{proposition}
+The signs follow from $\ee^{-\beta S_{\rm cl}+E}=\ee^{-(\beta-d)S_{\rm cl}+(E-dS_{\rm cl})}$. For $d_q$ one uses the periodic gauge transformation that removes the value of $A_q$ at the anchor of a term. The remaining field grows at most linearly with the distance, which the norm admits, and its deviation from an affine potential is at most $Cq(1+\text{distance})^2$. So $\abs{G_q}\le Ct_s^{-2}(q+\ee^{-Am})\norm{E}_A$, and the enlargement of supports costs $\ee^{Am}(q+\ee^{-Am})\le2$. The equality in \eqref{eq:flow-Delta} is the definition of $w_s$ and $t_s$, and $C_j\le(\log x_s)^{1/100}$ holds when the index $j$ is introduced late enough. The bookkeeping of the indicator functions is in \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_reset_dec24.md}{the proof of the coupling fit}, \S\S2--3. For $\widehat C_j/L\le1/2000$ the output has $\norm{E_s}+\norm{K_s}\le w_s/1000$ and the zeros that the contraction of the next step needs. So the step can be repeated.
+
+\subsection{The coefficient of the running coupling}\label{sec:flow-oneloop}
+
+The logarithmic part of the sum of $u_{g,s}+u_{f,s}$ over many scales is the one-loop coefficient of the continuum theory \cite{gross-wilczek,politzer}. We derive it with a background field, since the same decomposition is used on the lattice.
+
+Split the gauge field into a smooth background $B$ and a fluctuation. With $S=\frac1{g^2}\int(\frac14F^2+\frac12\bar\lambda\gamma^\mu\nabla_\mu\lambda)$ and the gauge condition $\nabla_\mu a_\mu=0$ of the background, the quadratic terms are $\frac12a_\mu(\Delta_1)_{\mu\nu}a_\nu$ for the fluctuation, $\Delta_0$ for the ghosts, and the operator $\gamma^\mu\nabla_\mu$ for the gluino, whose negative square is $\Delta_{1/2}$:
+\begin{equation}\label{eq:flow-operators}
+ \Delta_0=-\nabla^2,\qquad(\Delta_1)_{\mu\nu}=-\nabla^2\delta_{\mu\nu}+2\ii F_{\mu\nu},\qquad\Delta_{1/2}=-\nabla^2+\tfrac\ii2\gamma^\mu\gamma^\nu F_{\mu\nu}.
+\end{equation}
+Here $\nabla=\partial-\ii B$, $[\nabla_\mu,\nabla_\nu]=-\ii F_{\mu\nu}$ and $F_{\mu\nu}=F^A_{\mu\nu}T_A$ in the adjoint representation, $\tr T_AT_B=C_A\delta_{AB}$ with $C_A=2$. A Majorana field gives a Pfaffian, the square root of a determinant, and passing to the square of the operator gives another root. The one-loop effective action is
+\begin{equation}\label{eq:flow-Gamma}
+ \Gamma[B]=\tfrac12\log\det\Delta_1-\log\det\Delta_0-\tfrac14\log\det\Delta_{1/2}.
+\end{equation}
+To second order $\Gamma=\frac12\int_q B^A_\mu(-q)\,(q^2\delta_{\mu\nu}-q_\mu q_\nu)\,\Pi(q)\,B^A_\nu(q)$, and $\Pi$ adds to $1/g^2$. Every operator in \eqref{eq:flow-operators} is $-\nabla^2$ plus a spin term. The orbital part $-\nabla^2$ gives the diamagnetism of a charged scalar particle, the spin term the paramagnetism of its magnetic moment. Mixed terms vanish because the spin matrices are traceless. This gives the four graphs of Figure~\ref{fig:flow-graphs}.
+
+\begin{figure}[t]
+\centering
+\small
+\renewcommand{\arraystretch}{1.0}
+\begin{tabular}{@{}>{\centering\arraybackslash}m{37mm}>{\raggedright\arraybackslash}m{40mm}>{\raggedright\arraybackslash}m{49mm}>{\centering\arraybackslash}m{23mm}@{}}
+\toprule
+graph & vertex & unintegrated contribution to $\Pi$ & result\\
+\midrule
+\begin{tikzpicture}[baseline=(c.center),scale=0.68,
+ ext/.style={decorate,decoration={snake,amplitude=0.9pt,segment length=4.5pt}}]
+ \coordinate(c) at (0,0);
+ \draw[ext](-1.35,0)--(-0.62,0);\draw[ext](0.62,0)--(1.35,0);
+ \draw[dashed,thick](0,0)circle(0.62);\fill(-0.62,0)circle(1.6pt);\fill(0.62,0)circle(1.6pt);
+ \node[font=\scriptsize]at(0,0.82){$p+q$};\node[font=\scriptsize]at(0,-0.84){$p$};
+ \begin{scope}[shift={(2.45,-0.3)}]
+ \draw[dashed,thick](0,0.38)circle(0.38);\fill(0,0)circle(1.6pt);
+ \draw[ext](-0.85,-0.1)--(0,0);\draw[ext](0,0)--(0.85,-0.1);
+ \end{scope}
+\end{tikzpicture}
+& gauge and ghosts, orbital\newline $-(2p+q)_\mu T_A$,\newline $\delta_{\mu\nu}\{T_A,T_B\}$;\newline weight $\frac12\cdot4-1=1$
+& $\displaystyle-\frac{C_A}{q^2}\,\frac{(2p_1)^2}{p^2(p+q)^2}$\newline even in $q$:\  $\displaystyle\frac{C_A}{r^4}\,(4\omega_1^2-16\omega_0^2\omega_1^2)$
+& $\displaystyle+\frac{C_A}3$\\
+\midrule
+\begin{tikzpicture}[baseline=(c.center),scale=0.68,
+ ext/.style={decorate,decoration={snake,amplitude=0.9pt,segment length=4.5pt}}]
+ \coordinate(c) at (0,0);
+ \draw[ext](-1.35,0)--(-0.62,0);\draw[ext](0.62,0)--(1.35,0);
+ \draw[ext](0,0)circle(0.62);
+ \foreach\x in{-0.62,0.62}{\draw[fill=white](\x,0)circle(3pt);\draw(\x-0.07,-0.07)--(\x+0.07,0.07);\draw(\x-0.07,0.07)--(\x+0.07,-0.07);}
+\end{tikzpicture}
+& gauge field, spin\newline $2\ii F^A_{\mu\nu}(q)\,T_A$;\newline weight $\frac12$
+& $\displaystyle-8C_A\cdot\frac12\cdot\frac1{p^2(p+q)^2}$\newline $\displaystyle\to\ -\frac{4C_A}{r^4}$
+& $-4C_A$\\
+\midrule
+\begin{tikzpicture}[baseline=(c.center),scale=0.68,
+ ext/.style={decorate,decoration={snake,amplitude=0.9pt,segment length=4.5pt}}]
+ \coordinate(c) at (0,0);
+ \draw[ext](-1.35,0)--(-0.62,0);\draw[ext](0.62,0)--(1.35,0);
+ \draw[thick](0,0)circle(0.62);\fill(-0.62,0)circle(1.6pt);\fill(0.62,0)circle(1.6pt);
+\end{tikzpicture}
+& gluino, orbital\newline $-(2p+q)_\mu T_A$,\newline $\delta_{\mu\nu}\{T_A,T_B\}$;\newline weight $-\frac14\cdot4=-1$
+& $\displaystyle-\frac{C_A}{r^4}\,(4\omega_1^2-16\omega_0^2\omega_1^2)$
+& $\displaystyle-\frac{C_A}3$\\
+\midrule
+\begin{tikzpicture}[baseline=(c.center),scale=0.68,
+ ext/.style={decorate,decoration={snake,amplitude=0.9pt,segment length=4.5pt}}]
+ \coordinate(c) at (0,0);
+ \draw[ext](-1.35,0)--(-0.62,0);\draw[ext](0.62,0)--(1.35,0);
+ \draw[thick](0,0)circle(0.62);
+ \foreach\x in{-0.62,0.62}{\draw[fill=white](\x,0)circle(3pt);\draw(\x-0.07,-0.07)--(\x+0.07,0.07);\draw(\x-0.07,0.07)--(\x+0.07,-0.07);}
+\end{tikzpicture}
+& gluino, spin\newline $\frac\ii2\gamma^\mu\gamma^\nu F^A_{\mu\nu}(q)\,T_A$;\newline weight $-\frac14$
+& $\displaystyle-4C_A\cdot\Bigl(-\frac14\Bigr)\frac1{p^2(p+q)^2}$\newline $\displaystyle\to\ +\frac{C_A}{r^4}$
+& $+C_A$\\
+\bottomrule
+\end{tabular}
+\caption{The one-loop graphs in a background field (wavy external lines). Dots are orbital vertices ($p\to p+q$), crossed circles spin vertices. The dashed line is a component of the gauge fluctuation or a ghost, the inner wavy line the gauge fluctuation, the solid line the gluino. The background has momentum $q=\abs q\,e_0$ and polarization in direction $1$; $r=\abs p$ and $\omega=p/r$. The tadpole belonging to each orbital graph does not depend on $q$ and cancels the value of the first graph at $q=0$. The last column multiplies $\frac1{8\pi^2}\log\frac\ell a$ in $1/g^2$.}\label{fig:flow-graphs}
+\end{figure}
+
+\emph{Orbital graphs.} The expansion of $\log\det(-\nabla^2)$ to second order gives, for one component,
+\[
+ q^2\Pi^{\rm orb}(q)\Bigl(\delta_{\mu\nu}-\frac{q_\mu q_\nu}{q^2}\Bigr)=C_A\int\!\frac{\dd^4p}{(2\pi)^4}\Bigl[\frac{2\delta_{\mu\nu}}{p^2}-\frac{(2p+q)_\mu(2p+q)_\nu}{p^2(p+q)^2}\Bigr].
+\]
+Take $\mu=\nu=1$ and $q=\abs qe_0$. The coefficient of $q^2$ in $(p+q)^{-2}$ is $(4\omega_0^2-1)/r^4$, up to terms odd in $p$. So the integrand of $\Pi^{\rm orb}$ is $C_Ar^{-4}(4\omega_1^2-16\omega_0^2\omega_1^2)$. On the unit sphere in $\R^4$ the averages are $\overline{\omega_1^2}=\frac14$, $\overline{\omega_1^4}=\frac18$ and $\overline{\omega_0^2\omega_1^2}=\frac1{24}$: a rotation by $\pi/4$ gives $\overline{\omega_1^4}=3\,\overline{\omega_0^2\omega_1^2}$, and $1=\overline{(\sum\omega_\mu^2)^2}$ fixes the values. The average of the bracket is $1-\frac{16}{24}=\frac13$. With $\int\frac{\dd^4p}{(2\pi)^4}r^{-4}=\frac1{8\pi^2}\int\frac{\dd r}r$ this is $\Pi^{\rm orb}=\frac{C_A}3\,\frac1{8\pi^2}\log\frac\ell a$ for momenta between $1/\ell$ and $1/a$.
+
+\emph{Spin graphs.} The second-order term is $-\frac12\Tr(GMGM)$ with $G=1/p^2$ and $M$ the spin term. The spin traces are
+\[
+ (2\ii)^2F_{\mu\nu}F_{\nu\mu}=4F_{\mu\nu}F_{\mu\nu},\qquad \bigl(\tfrac\ii2\bigr)^2\Tr(\gamma^\mu\gamma^\nu\gamma^\rho\gamma^\sigma)F_{\mu\nu}F_{\rho\sigma}=2F_{\mu\nu}F_{\mu\nu}.
+\]
+Since $F^A_{\mu\nu}F^A_{\mu\nu}=2B^A_\mu(q^2\delta_{\mu\nu}-q_\mu q_\nu)B^A_\nu$ to second order, a trace $\kappa F_{\mu\nu}F_{\mu\nu}$ contributes $-2\kappa C_A/(p^2(p+q)^2)$ to the integrand of $\Pi$. This is $-8C_A$ for the vector and $-4C_A$ for the spinor, before the weights $\frac12$ and $-\frac14$ of \eqref{eq:flow-Gamma}.
+
+The sum of the four graphs is
+\begin{equation}\label{eq:flow-b0}
+ \frac1{g^2(a)}-\frac1{g^2(\ell)}=\frac{b_0}{8\pi^2}\log\frac\ell a,\qquad
+ b_0=\underbrace{C_A\Bigl(4-\frac13\Bigr)}_{22/3}-\underbrace{C_A\Bigl(1-\frac13\Bigr)}_{4/3}=6 .
+\end{equation}
+The two orbital parts cancel. They count states without regard to spin, and supersymmetry provides as many bosonic as fermionic ones. What remains is $b_0=C_A(4-1)$, the paramagnetism of the vector minus that of the spinor. In the variable $\beta=4/g^2$ the slopes are $4/(8\pi^2)$ times these numbers: $\frac{11}{3\pi^2}$ for the gauge field, $-\frac2{3\pi^2}$ for the gluino, and $\frac3{\pi^2}$ together.
+
+\begin{theorem}[One-loop flow]\label{thm:oneloop}\step{12}
+Let $c_0=x$ and $c_{s+1}=c_s-u_{g,s}-u_{f,s}$.
+\begin{enumerate}[label=(\alph*)]
+\item For a fixed smoothing index and ratio $L$ there are constants $C_g,Z_L$, independent of $i$, $k$, the cutoff and the period, with
+\begin{equation}\label{eq:flow-two}
+ \Bigl\lvert\sum_{s=i}^{i+k-1}u_{g,s}+\frac{11}{3\pi^2}k\log L\Bigr\rvert\le2C_g,\qquad
+ \Bigl\lvert\sum_{s=i}^{i+k-1}u_{f,s}-\frac{2}{3\pi^2}k\log L\Bigr\rvert\le Z_L .
+\end{equation}
+\item If the index grows as in Section~\ref{sec:vacuum}, then for all $i\le t\le N$ with $n_i\ge b_i^2$
+\begin{equation}\label{eq:flow-centre}
+ \Bigl\lvert c_t-c_i-\frac3{\pi^2}\log M_{i,t}\Bigr\rvert\le C\bigl(1+(\log x_t)^{1/100}\bigr),\qquad\tfrac34x_s\le c_s\le\tfrac32x_s .
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+\subsection{Why the lattice increments add up}\label{sec:flow-telescope}
+
+An estimate of each increment is not sufficient. An error $\varepsilon$ in $u_{g,s}+\frac{11}{3\pi^2}\log L$ would grow to $k\varepsilon$ after $k$ steps and change the slope. The remedy is that an increment is a difference of two values of one function. We add first and estimate afterwards.
+
+For the links let $\mathsf P_s(d)$ be the coefficient of $q^2$ in the response of $\frac12\log\det\Delta_1-\log\det\Delta_0$, computed with the quadratic action of level $s$ in infinite volume and with the loop momentum restricted to $\abs{p_3}>d$. The direction $3$ is orthogonal to the momentum and to the polarization of the background, so the restriction respects the Ward identity.
+
+\begin{lemma}[Endpoints]\label{flow:endpoint}
+The integrand of $\mathsf P_s$ is $4C_Ar^{-4}(4\omega_1^2-16\omega_0^2\omega_1^2-4)$ with an error at most $C_gr^{-3}$ near $p=0$, and it is bounded elsewhere, uniformly in $s$ and $N$. Moreover $u_{g,s}=\lim_{d\downarrow0}\{\mathsf P_{s+1}(d)-\mathsf P_s(Ld)\}$.
+\end{lemma}
+The first statement says that the averaged action has the continuum propagator and vertices at small momentum; its integrand is the sum of the first two rows of Figure~\ref{fig:flow-graphs}, multiplied by $4$ because $\beta=4/g^2$. The second is an identity of determinants. The joint Gaussian integral over fine and coarse links can be done in two orders. Integrating the fine links first gives the determinant of the step times that of level $s$. Integrating the coarse links first gives the determinant of level $s+1$. A fine momentum $d$ is the coarse momentum $Ld$. Both statements are proved in \repo{proofs/gauge/loop.md}{the proof of the one-loop flow of the gauge field}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:oneloop}, gauge field]
+Put $H_s(d)=\mathsf P_s(d)+\frac{11}{3\pi^2}\log\frac1d$. We claim that $\abs{H_s(d)}\le C_g$ for $0<d\le1$, with a larger $C_g$. The error $C_gr^{-3}$ is integrable against $r^3\dd r$. The restriction removes all points with $r\le d$, and from a shell of radius $r\ge d$ a fraction at most $Cd/r$; the sum over dyadic shells is bounded. The rest is the integral of the leading term over $d<r<1$, which is $-\frac{11}{3\pi^2}\log\frac1d$ by the angular averages. Lemma~\ref{flow:endpoint} now reads
+\begin{equation}\label{eq:flow-tele}
+ u_{g,s}+\frac{11}{3\pi^2}\log L=\lim_{d\downarrow0}\bigl\{H_{s+1}(d)-H_s(Ld)\bigr\}.
+\end{equation}
+In the sum over $i\le s<i+k$ take the cut $M_{s+1,i+k}\,d$ on the fine side of step $s$. Its coarse side then has the cut $M_{s,i+k}\,d$, which is the fine side of the next step. All intermediate terms cancel, and two terms of size $C_g$ remain (Figure~\ref{fig:flow-telescope}).
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,x=1.0cm,y=0.85cm]
+\node[draw=blue!60!black,fill=blue!7,rounded corners=2pt,inner sep=4pt] (h3) at (0,0)
+  {$+H_{i+k}(d)$};
+\node[draw=black!45,fill=black!5,rounded corners=2pt,inner sep=4pt] (h2a) at (3.2,0.55)
+  {$-H_{i+k-1}(Ld)$};
+\node[draw=black!45,fill=black!5,rounded corners=2pt,inner sep=4pt] (h2b) at (3.2,-0.55)
+  {$+H_{i+k-1}(Ld)$};
+\node at (5.75,0) {$\cdots$};
+\node[draw=black!45,fill=black!5,rounded corners=2pt,inner sep=4pt] (h1a) at (8.2,0.55)
+  {$-H_{i+1}(M_{i+1,i+k}d)$};
+\node[draw=black!45,fill=black!5,rounded corners=2pt,inner sep=4pt] (h1b) at (8.2,-0.55)
+  {$+H_{i+1}(M_{i+1,i+k}d)$};
+\node[draw=blue!60!black,fill=blue!7,rounded corners=2pt,inner sep=4pt] (h0) at (11.75,0)
+  {$-H_i(M_{i,i+k}d)$};
+\draw[->,blue!60!black,thick] (h3)--(h2a) node[midway,above left=-1pt,font=\scriptsize] {step $i{+}k{-}1$};
+\draw[->,black!60,thick] (h2b)--(5.25,0);
+\draw[->,black!60,thick] (6.25,0)--(h1a);
+\draw[->,blue!60!black,thick] (h1b)--(h0) node[midway,below right=-1pt,font=\scriptsize] {step $i$};
+\draw[red!65!black,thick,<->] (h2a)--(h2b) node[midway,right=2pt,font=\scriptsize] {cancel};
+\draw[red!65!black,thick,<->] (h1a)--(h1b) node[midway,right=2pt,font=\scriptsize] {cancel};
+\end{tikzpicture}
+\caption{Telescoping of the one-loop lattice increments in \eqref{eq:flow-tele}. Rescaling the infrared momentum cut $d$ by the block ratio $L$ at each step aligns the coarse term $-H_s(M_{s,i+k}d)$ of step $s$ with the fine term $+H_s(M_{s,i+k}d)$ of step $s-1$, leaving only the two endpoint remainders bounded by $2C_g$ regardless of the number $k$ of steps.}
+\label{fig:flow-telescope}
+\end{figure}
+
+\begin{proof}[Proof of Theorem~\ref{thm:oneloop}, gluino]
+On a finite torus let $\Pi_s$ be the second derivative of the negative logarithm of the gluino overlap $\ip{\Omega_+}{v_s}$ of the stationary data at level $s$, along the two waves $X\cos(q\cdot u)$, $X\sin(q\cdot u)$ of direction $1$ with $q=\frac{2\pi}{n_s}e_0$. Put $\mathcal J_s=\Pi_s/(n_s^4q^2)$. Expanding at small momentum and subtracting the response to a longitudinal wave, which is zero by gauge invariance, one finds for $r\ge3\abs q$ the integrand
+\[
+ \frac8{r^4}\bigl(16\omega_0^2\omega_1^2-16\omega_1^4+8\omega_1^2\bigr)+O(r^{-3})+O(\abs qr^{-5}).
+\]
+Its average $8(\frac{16}{24}-\frac{16}8+\frac84)=\frac{16}3$ equals $4C_A(1-\frac13)$, four times the sum of the gluino rows of Figure~\ref{fig:flow-graphs}. The two integrands differ by a function of $\omega$ with average zero, which comes from the longitudinal subtraction. A dyadic shell contains at most $Cn_s^4r^4$ momenta, so the errors sum to a constant. Antiperiodicity keeps the finitely many momenta with $r<3\abs q$ at a distance of order $1/n_s$ from zero, and they contribute a bounded amount. Hence
+\begin{equation}\label{eq:flow-Jend}
+ \Bigl\lvert\mathcal J_s-\frac2{3\pi^2}\log n_s\Bigr\rvert\le C_L,\qquad \abs{\mathcal J_s+u_{f,s}-\mathcal J_{s+1}}\le C_L\,\frac{1+\log n_s}{n_s}.
+\end{equation}
+The second bound holds because a wave of momentum $q$ at level $s$ becomes at level $s+1$ the wave of momentum $q/L$ with amplitude $L^{-1}(1+O(q))$, and $n_{s+1}^4(q/L)^2L^{-2}=n_s^4q^2$; all other fine momenta enter with amplitude $O(q^2)$. The errors of the second bound are summable, since $n_s$ grows geometrically. The first bound is used only at the two ends, and \eqref{eq:flow-two} follows. The estimates at the pole are in \repo{n1/research/overlap_adjoint_20261205/overlap_occupied_screening_dec24.md}{the proof of the screening sum}, \S\S2--4, and for antiperiodic signs in four directions and growing index in \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_stationary_dec26.md}{the proof for the schedule}, \S4.
+\end{proof}
+
+\begin{proof}[Proof of (b)]
+The identities \eqref{eq:flow-tele} and \eqref{eq:flow-Jend} hold for steps between different indices, with constants $C'_j$ of the two indices. The cancellation is the same. Only the constants at $i$ and $t$ and the sum of $C'_j(1+\log n_s)/n_s$ enter. An index $j$ is introduced only when $C'_j\le(\log x_s)^{1/100}$, which gives the first part of \eqref{eq:flow-centre}. For the second, $x_s-x=\frac{11}{3\pi^2}\log M_{0,s}$ gives $c_s=x+\frac9{11}(x_s-x)+O((\log x_s)^{1/100})$. The error is at most $\frac3{44}x_s$ for large $x$, and $\frac9{11}-\frac3{44}=\frac34$.
+\end{proof}
+
+\subsection{All couplings at once}\label{sec:flow-trajectory}
+
+We want to prescribe the coupling at the coarse level $0$. The recursion \eqref{eq:flow-beta} runs from fine to coarse, and $\Delta_s$ depends on everything that happened at finer levels. The corrections accumulated from a guessed $\beta_N$ are not bounded, because $\sum_sd_s$ diverges as $N\to\infty$. We therefore treat the vector $(\beta_0,\dots,\beta_N)$ as one unknown and solve all equations together. The centre of the search is the one-loop trajectory $c_s$, and the admitted deviation at level $s$ is $r_s=x_s/(1+\log x_s)^{30}$, which grows with $s$ (Figure~\ref{fig:flow-tube}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>=Latex,x=1.05cm,y=0.62cm,font=\footnotesize]
+ \fill[black!9](0,1.05)--(8.6,3.55)--(8.6,5.05)--(0,1.55)--cycle;
+ \draw[->](-0.2,0)--(9.6,0)node[below]{$\log(a_0/a_s)$};
+ \draw[->](0,-0.2)--(0,5.6)node[left]{$\beta=4/g^2$};
+ \draw[thick](0,1.3)--(8.6,4.3)node[right]{$c_s$, slope $3/\pi^2$};
+ \draw[dashed](0,1.3)--(8.6,5.35)node[right]{$x_s$, slope $11/3\pi^2$};
+ \foreach\d/\e in{0.13/0.35,-0.12/-0.3}{
+  \draw[blue!60!black,thick]plot[smooth]coordinates{(0,1.3+\d)(2,1.9977+\d+0.2*\e)(4,2.6953+\d+0.35*\e)(6,3.393+\d+0.7*\e)(8.6,4.3+\d+\e)};
+  \fill[blue!60!black](8.6,4.3+\d+\e)circle(1.6pt);\fill[blue!60!black](0,1.3+\d)circle(1.6pt);}
+ \draw[dotted](8.6,0)--(8.6,3.7);\node[below left]at(8.75,-0.05){bare level $N$};
+ \node[below]at(0.35,-0.05){level $0$};
+ \draw[<->](4.3,2.32)--(4.3,3.28)node[pos=0.1,below=3pt]{$2r_s$};
+ \draw[->](7.4,0.75)--(3.4,0.75)node[midway,above]{integration};
+ \node[left]at(0,1.3){$x+\delta$};
+\end{tikzpicture}
+\caption{The trajectory of couplings. The value $x+\delta$ at the coarse level is prescribed. Around the one-loop line $c_s$ the exact couplings stay in a tube whose width $r_s$ grows with $s$. The dashed line is the reference $x_s$ from which the field sizes and ranges are computed.}\label{fig:flow-tube}
+\end{figure}
+
+\begin{theorem}[Trajectory]\label{thm:trajectory}\step{13}
+Let $x$ be sufficiently large and $\abs\delta<r_0/8$. For every number $N\ge1$ of levels and every period with $n_0\ge b_0^2$ there is exactly one vector $(\beta_0,\dots,\beta_N)$ with $\beta_0=x+\delta$ and $\abs{\beta_s-c_s}\le r_s$ which satisfies \eqref{eq:flow-beta} at every step. It is holomorphic in $\delta$, real for real $\delta$, and
+\begin{equation}\label{eq:flow-dev}
+ \abs{\beta_t-c_t-\delta}\le\tfrac14(r_t-r_0).
+\end{equation}
+The bare theory has gluino mass zero and coupling $\beta_{\rm bare}=\beta_N-2\kappa$, where $\kappa$ is the slope of the plaquette cutoff $c(U)$ at $U=1$, and
+\begin{equation}\label{eq:flow-slope}
+ \frac{398}{399}\le\frac{\dd\beta_{\rm bare}}{\dd\delta}\le\frac{400}{399}\qquad(\delta\text{ real}).
+\end{equation}
+\end{theorem}
+\begin{proof}
+\emph{The map.} Run the steps with trial couplings in the domain $\abs{\beta_s-c_s}<3r_s$, whether or not they agree with the output couplings. By Theorem~\ref{thm:onestep} and Proposition~\ref{flow:couplingfit} the interactions stay in the admitted ball. So $\Delta_s$ is a holomorphic function of $\beta_{s+1},\dots,\beta_N$ there, with $\abs{\Delta_s}\le d_s$. The ranges and indicator functions are computed from $x_s$ and do not vary with the trial. By definition of $c_s$, equation \eqref{eq:flow-beta} says $(\beta_{s+1}-c_{s+1})-(\beta_s-c_s)=\Delta_s$. With $\beta_0=c_0+\delta$ the system is the fixed point problem
+\begin{equation}\label{eq:flow-map}
+ \beta=\Phi_\delta(\beta),\qquad\Phi_\delta(\beta)_t=c_t+\delta+\sum_{0\le s<t}\Delta_s(\beta).
+\end{equation}
+
+\emph{Two inequalities.} Let $Y(v)=1+\log v$ and $\ell_s=x_{s+1}-x_s=\frac{11}{3\pi^2}\log L_{s+1}$. The number $d_s$ decreases faster than any power of $\log x_s$, while $\ell_s$ is bounded below. So for large $x$ we have $400\,d_sY(x_{s+1})^{32}\le\ell_s$ at every level. Then
+\begin{equation}\label{eq:flow-num}
+ 4d_s\le r_{s+1}-r_s,\qquad\frac{400\,d_s}{r_{s+1}}\le\frac1{Y(x_s)}-\frac1{Y(x_{s+1})}.
+\end{equation}
+The first follows from $(v\,Y^{-30})'=Y^{-30}(1-30/Y)\ge\frac12Y^{-30}$. In the second, $\log(x_{s+1}/x_s)\ge\ell_s/x_{s+1}$ bounds the right side from below by $\ell_s\,x_{s+1}^{-1}Y(x_{s+1})^{-2}$.
+
+\emph{Invariance.} Let $\mathcal B$ be the set $\abs{\beta_t-c_t}\le r_t$. By \eqref{eq:flow-num}, $\sum_{s<t}\abs{\Delta_s}\le\frac14(r_t-r_0)$. So $\Phi_\delta(\beta)_t$ has distance at most $\frac18r_0+\frac14(r_t-r_0)\le\frac14r_t$ from $c_t$, and $\Phi_\delta$ maps $\mathcal B$ into itself.
+
+\emph{Contraction.} Use the maximum norm. Take a point of $\mathcal B$ and a direction $\xi$ of norm one. The function $\Delta_s(\beta+\zeta\xi)$ contains only coordinates $u\ge s+1$. For $\abs\zeta<r_{s+1}\le r_u$ these stay within $2r_u$ of $c_u$, inside the trial domain. Cauchy's estimate bounds the derivative at $\zeta=0$ by $d_s/r_{s+1}$. Integration along the segment between two points of $\mathcal B$ and \eqref{eq:flow-num} give
+\begin{equation}\label{eq:flow-contr}
+ \norm{\Phi_\delta(\beta)-\Phi_\delta(\beta')}\le\sum_{0\le s<N}\frac{d_s}{r_{s+1}}\,\norm{\beta-\beta'}\le\frac1{400}\norm{\beta-\beta'} .
+\end{equation}
+The sum telescopes, so the bound does not depend on $N$. Banach's theorem gives existence and uniqueness. The iteration from $(c_t)$ converges uniformly, and its terms are holomorphic in $\delta$ and real for real $\delta$. The estimate of the invariance gives \eqref{eq:flow-dev}.
+
+\emph{Slope.} Let $\beta,\beta'$ belong to $\delta,\delta'$, and let $\mathbf1=(1,\dots,1)$. From \eqref{eq:flow-map} and \eqref{eq:flow-contr}, $\norm{\beta-\beta'-(\delta-\delta')\mathbf1}\le\frac1{400}\norm{\beta-\beta'}$. So $\norm{\beta-\beta'}\le\frac{400}{399}\abs{\delta-\delta'}$, and the left side is at most $\frac1{399}\abs{\delta-\delta'}$. The coordinate $t=N$ gives \eqref{eq:flow-slope}. Finally, the plaquette weight $c(U)\ee^{\frac\beta2\Tr U}$ is brought to the form of Theorem~\ref{thm:onestep} by writing $c(U)=c(1)\ee^{-\kappa(2-\Tr U)}$ times a function with vanishing second derivative at $U=1$. It changes $\beta_{\rm bare}$ into $\beta_{\rm bare}+2\kappa=\beta_N$.
+\end{proof}
+
+The sum of the equations \eqref{eq:flow-beta} is the bare coupling as a function of the renormalized one,
+\[
+ \beta_{\rm bare}=\beta_0-2\kappa-\sum_{0\le s<N}(u_{g,s}+u_{f,s})+\sum_{0\le s<N}\Delta_s .
+\]
+The first sum is $-\frac3{\pi^2}\log\frac{a_0}{a_N}$ up to $C(1+(\log x_N)^{1/100})$. The second is at most $\frac14r_N$, which is smaller than $x_N$ by the factor $(1+\log x_N)^{-30}$. With $\beta=4/g^2$
+\begin{equation}\label{eq:flow-af}
+ \frac1{g^2_{\rm bare}}=\frac1{g_0^2}+\frac6{8\pi^2}\log\frac{a_0}{a_N}\,\bigl(1+o(1)\bigr)\qquad(a_N\to0).
+\end{equation}
+The bare coupling tends to zero as asymptotic freedom requires. By \eqref{eq:flow-slope} it is, at each cutoff and period, a strictly monotonic function of the prescribed coupling $\beta_0=4/g_0^2$. This one real parameter amounts, by dimensional transmutation, to a choice of the unit of length. All inequalities are local in $s$. The theorem therefore also holds for a history that ends at a level $i>0$ with $n_i\ge b_i^2$, with $c_i$ and $r_i$ in place of $c_0=x$ and $r_0$.

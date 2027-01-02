@@ -1,0 +1,174 @@
+\section{The partition function}\label{sec:vacuum}
+
+\subsection{Why a lower bound is needed}\label{sec:vacuum-why}
+
+A correlation function on the lattice is a quotient,
+\[
+ \langle\mathcal Y\rangle=\frac1\cZ\int\dd U\,\prod_pW_\beta(U_p)\int\dd\lambda\ \mathcal Y\,\ee^{\frac12\lambda^TCD\lambda},\qquad
+ \cZ=\int\dd U\,\prod_pW_\beta(U_p)\,\Pf(CD_U).
+\]
+The steps of Sections~\ref{sec:block}--\ref{sec:flow} bound the numerator. After the integration down to the coarse level $0$, with $V_0=n_0^4$ sites, it is at most $B(\mathcal Y)\,\ee^{u_0}\ee^{MV_0}$. Here $u_0$ is the sum of the constants extracted on the way, and it grows with the cutoff like the number of sites of the original lattice. The denominator contains the same large number. For correlations to stay finite when the cutoff is removed we need
+\begin{equation}\label{eq:vacuum-aim}
+ \ee^{-u_0}\cZ\ \ge\ \ee^{-CV_0}
+\end{equation}
+with $C$ independent of the cutoff. For the limit of infinite volume $C$ must not depend on the period either.
+
+In a theory with a positive weight one restricts the integral to small fields and finds \eqref{eq:vacuum-aim} at once. Here the weight contains $\Pf(CD_U)$. It is nonnegative by Proposition~\ref{prop:pf}, so $\cZ$ is a sum without cancellations and $\cZ>0$. But the Pfaffian vanishes on some gauge fields. It does so on every field of nonzero index, and also on fields without any curvature, which no test of the plaquettes recognizes. We look at these first.
+
+\subsection{Flat gauge fields with zero modes}\label{sec:vacuum-flat}
+
+\begin{lemma}\label{vacuum:flat}
+Let all plaquettes of a periodic $\SU(2)$ link field on a torus with $n$ sites per side be $1$. Up to a gauge transformation $U_{x,\mu}=\exp(\ii\varphi_\mu\sigma_3/n)$ with constants $\varphi_\mu$. For the antiperiodic gluino, $D_U$ has a zero mode if and only if $\varphi_\mu=\frac\pi2$ modulo $\pi$ in all four directions. Then its kernel has dimension $8$, with four modes of each chirality.
+\end{lemma}
+\begin{proof}
+If all plaquettes are $1$, the product of links along a path depends only on the homotopy class of the path. The products along the four periods starting at one site commute. So they lie in one maximal torus of $\SU(2)$ and can be written as $h_\mu=\exp(\ii\varphi_\mu\sigma_3)$. A gauge transformation distributes them evenly over the links. In the adjoint representation $\sigma_3$ acts with charges $2q$, $q\in\{0,1,-1\}$. A gluino component of charge $q$ is a sum of plane waves with
+\[
+ p_\mu=\frac{2\pi k_\mu+\pi+2q\varphi_\mu}n,\qquad k_\mu\in\Z .
+\]
+The free overlap operator $D(p)$ is singular only at $p=0$ modulo $2\pi$, where it vanishes on all four spin components by \eqref{eq:lattice-free}. For $q=0$ the value $p=0$ does not occur. For $q=\pm1$ it occurs if and only if $2\varphi_\mu=\pi$ modulo $2\pi$ for all $\mu$. Then both charges contribute four modes, two of each chirality.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.54,font=\footnotesize,>=Latex]
+\foreach\s/\dx/\dy/\t in{0/0.5/0.5/{$\varphi=0$},6.6/0.78/0.68/{$0<\varphi_\mu<\frac\pi2$},13.2/1/1/{$\varphi_\mu=\frac\pi2$}}{
+ \begin{scope}[shift={(\s,0)}]
+ \draw[->](-2.3,0)--(2.45,0)node[right]{$p_1$};\draw[->](0,-2.3)--(0,2.45)node[above]{$p_0$};
+ \begin{scope}\clip(-2.25,-2.25)rectangle(2.25,2.25);
+ \foreach\a in{-4,...,3}\foreach\b in{-4,...,3}{\fill[blue!65!black](\a+\dx,\b+\dy)circle(2.1pt);
+   \draw[red!75!black](\a+0.5,\b+0.5)circle(3.4pt);}
+ \end{scope}
+ \node at(0,-2.85){\t};\end{scope}}
+\draw[thick](13.2,0)circle(6.5pt);
+\end{tikzpicture}
+\caption{Momenta of the antiperiodic gluino on a flat gauge field, two of four directions, in units of $2\pi/n$. Open circles: the neutral colour, always at distance at least $2\pi/n$ from the origin in four dimensions. Dots: the colour of charge $q=1$, whose mesh is shifted by the holonomy. At $\varphi_\mu=\frac\pi2$ in all directions a dot sits at $p=0$, and the antiperiodic sign is compensated completely.}\label{fig:vacuum-mesh}
+\end{figure}
+
+There are eight such fields up to gauge transformations, with $h_\mu=\pm\ii\sigma_3$ and an overall sign that a gauge transformation reverses. Their index is $0$, so the zero modes are not protected by topology. If $\varphi_\mu$ moves away from $\frac\pi2$, the charged colours have the smallest momentum $\abs p=2\abs{\varphi-\frac\pi2}/n$ and the Pfaffian grows like $\abs p^4$. At the point itself the first nonvanishing correlation function contains eight gluinos. The gauge weight is maximal on all flat fields. A twist of the boundary condition by the centre of $\SU(2)$ does not help, because the adjoint representation does not see it.
+
+Thus the integrand has no positive lower bound at a fixed gauge field, and the logarithm of the gluino integral at fixed $U$ is unbounded. The proof uses neither of them. We never divide by the gluino integral at a fixed $U$, and logarithms of it are taken only near $U=1$, where the constants $u_s$ and the increments of the coupling are read. The normalizations that occur inside a step are overlaps of the filled state of level $s+1$ with that of level $s$. These see one scale only and have a gap (Proposition~\ref{prop:curved}). The dangerous quantity is the overlap $\ip{\Omega_+}{v_0(U)}$ of the filled state $v_0$ with the state $\Omega_+$ that ends the integral over $\lambda$. It is kept as a factor of the density at level $0$. For upper bounds its modulus at most $1$ is enough. For lower bounds we use positivity after the finer links have been integrated, and we drop the part of the integral where holonomies are not small. This works on small tori. Large tori are reached by comparing them with small ones, and no gauge field has to be excluded there.
+
+\subsection{Why the smoothing index must grow}\label{sec:vacuum-schedule}
+
+The theory should contain local fields of every dimension. The coefficient of a field of dimension $w$ is multiplied by $L^{-w}$ in each step, that of an admixture of dimension $w'>w$ by $L^{-w'}$. To use this difference one subtracts all admixtures up to a given dimension, by Taylor expansion of the block kernels to about that order. The kernels must then have about $w$ finite moments, and the average must reproduce polynomials of about degree $w$. A kernel built from $J$ successive averages has a symbol that vanishes to order $J$ at the momenta $2\pi l/L$, $l\ne0$, and so it reproduces polynomials only up to a degree fixed by $J$. At a level with index $J_s$ even fields with $w\le J_s$ and odd fields with $w\le J_s-\frac12$ are admitted.
+
+With a fixed index one obtains finitely many fields. A separate construction for each $w$ would give separate limits, and the product of two fields, which contains all dimensions, would belong to none of them. So the index has to grow along one history. A \emph{schedule} is a sequence with $J_0\ge6$ and $J_{s+1}-J_s\in\{0,1\}$, together with ratios $L_{s+1}=L(J_{s+1})$. A maximal interval with $J_s=j$ is a plateau. A larger cutoff adds new levels with larger indices at the fine end and leaves the existing levels unchanged. A field of dimension $w$ is admitted from some level on, and only finitely many coarser levels are left.
+
+The constants are chosen for one index after the other. First come the constants $C_j$ of the kernels, then $L(j)$ so large that all factors $C_j/L$ are below their targets, then the slot weight $h(j)$, then the constants $C'_j$ which depend on $L(j)$ and $h(j)$. The plateau $j$ begins only when $x_s$ is so large that $L(j)$, $h(j)$, $C'_j$ and $1/c'_j$ are at most $(1+\log\log x_s)^{1/10}$. It lasts at least a prescribed number of levels, which is large compared with the lengths of all earlier plateaus. In the schedule of our theory it also lasts until $x_s$ has reached the cube of its initial value. All this is possible because $x_s\to\infty$.
+
+The conditions under which a step can be carried out are lower bounds on $x_s$ and on the lengths of the plateaus. They remain true if $x_s$ is replaced by a larger number. This allows the following change, which we shall use to compare tori of different size. For $m\ge0$ let $\mathcal S^{(m)}$ be the schedule with $m$ additional steps of index $J_0$ and ratio $L=L(J_0)=3^k$ at the \emph{coarse} end,
+\begin{equation}\label{eq:vacuum-family}
+ J^{(m)}_s=J_0\quad(0\le s<m),\qquad J^{(m)}_s=J_{s-m}\quad(s\ge m).
+\end{equation}
+The number $x$ always belongs to the lowest level, which is called $0$ in every $\mathcal S^{(m)}$. So the step that was $s+1\to s$ is now $s+m+1\to s+m$, and its reference value has grown from $x_{s+1}$ to $x_{s+1}+\frac{11}{3\pi^2}m\log L$. These conditions still hold, with the same constants. Hence Theorems~\ref{thm:onestep}, \ref{thm:oneloop} and \ref{thm:trajectory} hold for all $\mathcal S^{(m)}$ uniformly in $m$. The theory that we construct belongs to $m=0$.
+
+\subsection{Positivity and small tori}\label{sec:vacuum-small}
+
+Periods are labelled by $i\ge0$. The side at level $0$ is $n_0(i)=3^in_0$, where $n_0=32\cdot3^{j_0}$ is the smallest such number with $n_0\ge b_0^2$, so $n_0$ is comparable with $(\log x)^4$. By Theorem~\ref{thm:trajectory} the couplings are holomorphic functions of the displacement $\delta=\frac{r_0}8z$ with $\abs z<1$, and $\beta_0=x+\delta$. Put
+\[
+ \mathcal D^{(m)}_{i,N}(z)=\ee^{-u_0}\cZ ,\qquad V_0=n_0(i)^4 ,
+\]
+where $\cZ$ is the partition function for the schedule $\mathcal S^{(m)}$ with $N$ steps.
+
+\begin{lemma}\label{vacuum:upper}
+There is $M$ of order $1+x$ with $\abs{\mathcal D^{(m)}_{i,N}(z)}\le\ee^{MV_0}$ for all $i$, $N$, $m$ and $\abs z<1$. For real $z$ the density of the coarse links, integrated over $\lambda$ and all finer links, is nonnegative at every level.
+\end{lemma}
+\begin{proof}
+By Theorem~\ref{thm:block} $\cZ$ is the integral over the links of level $0$, with Haar measure, of the pairing of the level-$0$ density with $\Omega_+$. In this density, divided by $\ee^{u_0}$, the action costs at most $C(1+x)$ per plaquette. The states have norm one, and slots have norm at most one, so the regular part costs at most $\norm{E_0}V_0$ and the exceptional part at most $\exp(\norm{K_0}V_0)$. For the second claim undo the integrals over the averaged gluinos at fixed links of all levels. The state $\Omega_+$ passes through each average unchanged. What remains is the integral of the weight, of the nonnegative block kernels and of $\Pf(CD)\ge0$. The details are in \repo{proofs/matter/limits.md}{the proof of the lower bound}, \S3.
+\end{proof}
+
+\begin{lemma}[Small tori]\label{vacuum:small}
+There is $A_0$ with $\mathcal D^{(m)}_{i,N}(z)\ge\ee^{-A_0V_0}$ for $0\le i<k$, all $N\ge1$, $m\ge0$ and real $z$, $\abs z<1$.
+\end{lemma}
+\begin{proof}
+The integrand over the links of level $0$ is nonnegative. We keep only the set where all $4V_0$ links are within distance $1/x$ of the identity. There all fields are small and the exceptional part is absent. The holonomies are within $n/x$ of $1$, where $n=n_0(i)\le C(\log x)^4$, so the fields of Lemma~\ref{vacuum:flat} with zero modes are far away.
+
+At $U=1$ all momenta satisfy $\abs p\ge2\pi/n$. The overlap of the filled state with $\Omega_+$ is a product over momenta. By Proposition~\ref{prop:filter} each of its $6V_0$ factors is at least $c\abs p\ge c'/n$. Links within $1/x$ of $1$ move the reference projection by at most $C_L/x$, which is much smaller than $c'/n$. So the overlap is at least $(c'/2n)^{6V_0}$, and its phase is positive.
+
+The interaction is estimated relative to this overlap. Let $X$ be the matrix that generates the filled state from $\Omega_+$. At momentum $p$ it has norm at most $C/\abs p$. A slot at one site then becomes a sum of two slots, whose norms are bounded by
+\[
+ \norm{X\mathbf e}^2+\norm{X^\dagger\mathbf e}^2\le\frac C{n^4}\sum_p\frac1{\abs p^2}\le C' ,
+\]
+since the shell $\abs p\approx r$ contains at most $C(nr)^4$ momenta. In four dimensions the pole of the gluino propagator is square summable. The slot weight $h$ was chosen larger than $C'$. Hence the full pairing divided by the overlap differs from $1$ by at most
+\[
+ \exp\bigl\{V_0\bigl(w_0+C_{L}/x\bigr)\bigr\}-1\le\tfrac12 ,
+\]
+because $V_0\le C(\log x)^{16}$ while $w_0\le S_0/x$. The gauge weight on the set is at least $\ee^{-MV_0}$ after an increase of $M$, and the ball of radius $1/x$ in $\SU(2)$ has Haar measure at least $c_1x^{-3}$. Together
+\[
+ \mathcal D^{(m)}_{i,N}(z)\ge\tfrac12\,\ee^{-MV_0}(c_1x^{-3})^{4V_0}\Bigl(\frac{c'}{2n}\Bigr)^{6V_0}\ge\ee^{-A_0V_0}.
+\]
+Only quantities of level $0$ occur. Their index is $J_0$, and their constants do not depend on $m$ and $N$. The bound for the moved projection is in \repo{proofs/matter/limits.md}{the proof of the lower bound}, Lemma 3.2.
+\end{proof}
+
+\subsection{Large tori}\label{sec:vacuum-large}
+
+For large $n$ the exponent $V_0w_0$ is not small and the last argument fails. But a large torus becomes small after more steps. The torus $i$ at level $0$ is the same lattice as the torus $i-k$ at level $1$, since $3^in_0=3^{i-k}n_0L$. If we add a step at the coarse end, the history of the torus $i$ with the schedule $\mathcal S^{(m)}$ and $N$ steps becomes the beginning of a history of the smaller torus $i-k$ with the schedule $\mathcal S^{(m+1)}$ and $N+1$ steps. The bare theory is the same, only the point where the coupling is prescribed has moved by one level. The induction runs over all $m$ at once.
+
+\begin{lemma}\label{vacuum:shift}
+There is $\eta$ such that for $i\ge k$, $N\ge1$, $m\ge0$ and every real $\abs y\le\frac18$ there is a real $\abs t\le\frac14$ with $\mathcal D^{(m)}_{i,N}(t)\ge\ee^{-\eta V_0}\,\mathcal D^{(m+1)}_{i-k,N+1}(y)$.
+\end{lemma}
+\begin{proof}
+Let $\beta'$ be the trajectory of $(m+1,i-k,N+1)$ at $y$, and drop its last step. By \eqref{eq:vacuum-family} the remaining steps have the indices and ratios of $\mathcal S^{(m)}$, also where the index changes. The conditions that determine $z_s$ and $\beta_s$ in Section~\ref{sec:flow} read the complete density at fixed momenta. They do not see that the ranges of level $s$ are now computed from $x_s+\frac{11}{3\pi^2}\log L$ in place of $x_s$. So $(\beta'_{s+1})_{s\ge0}$ satisfies the equations of $(m,i,N)$. By \eqref{eq:flow-dev} it deviates from $c_s$ by at most $\frac18r_0+\frac14(r_s-r_0)+C_L\le r_s$. By the uniqueness in Theorem~\ref{thm:trajectory} it is the trajectory of $(m,i,N)$ at some $t$ with $\abs t\le\abs y+C_L/r_0\le\frac14$. The two partition functions are equal. The two extracted constants are read at $U=1$ from the same density, along the filled state, and differ there by at most $w_0V_0$. The dropped step changes the constant by at most $C(1+\log x)V_0/L^4$. See \repo{proofs/matter/limits.md}{the proof of the lower bound}, Lemma 3.3.
+\end{proof}
+
+The price $\eta V_0$ is paid at every enlargement of the torus, but the volume grows by $L^4$ each time and the sum of the prices is dominated by the last one. The point $t$ is not under our control. Here the holomorphic dependence on the coupling helps: a bounded holomorphic function which is not small at one point is not small at most points.
+
+\begin{proposition}\label{vacuum:some}
+There is $A$ with $\displaystyle\max_{-1/8\le y\le1/8}\mathcal D^{(m)}_{i,N}(y)\ge\ee^{-AV_0}$ for all $i\ge0$, $N\ge1$ and $m\ge0$.
+\end{proposition}
+\begin{proof}
+Suppose $\abs{\mathcal D}\le\ee^{-AV_0}$ on $[-\frac18,\frac18]$, and consider $\mathcal D\bigl(\frac1{16}(\ee^\zeta+\ee^{-\zeta})\bigr)$ in the strip $0\le\re\zeta\le\log7$. On the left edge the argument is $\frac18\cos\im\zeta$. In the strip its modulus is at most $\frac1{16}(7+\frac17)<1$, and the points with $\re\zeta\le\log4$ cover $[-\frac14,\frac14]$. By the three lines theorem
+\begin{equation}\label{eq:vacuum-three}
+ \abs{\mathcal D(t)}\le\exp\{[M-\theta(M+A)]V_0\}\quad\text{for }\abs t\le\tfrac14,\qquad\theta=1-\frac{\log4}{\log7}>0.28 .
+\end{equation}
+Since $\theta>L^{-4}$ we can choose $A\ge A_0$ with $\theta(M+A)>M+\eta+AL^{-4}$. Now use induction on $i$ in steps of $k$, for all $N$ and $m$ at once. For $i<k$ the claim is Lemma~\ref{vacuum:small}. For $i\ge k$ let $y$ be the maximum for $(m+1,i-k,N+1)$, a torus of volume $V_0L^{-4}$. Lemma~\ref{vacuum:shift} gives $\abs t\le\frac14$ with $\mathcal D^{(m)}_{i,N}(t)\ge\ee^{-(\eta+AL^{-4})V_0}$. If the claim failed for $(m,i,N)$, this would contradict \eqref{eq:vacuum-three}.
+\end{proof}
+
+\begin{proposition}[One coupling for infinitely many tori]\label{prop:target}
+There is a sequence of cutoffs $N_1<N_2<\cdots$ such that for all $i$ and $m$ the functions $\mathcal D^{(m)}_{i,N_l+m}$ converge to a function $\mathcal D^{(m)}_i\not\equiv0$, locally uniformly in the unit disk. For almost every $t\in(0,\frac18)$ there are $C_*<\infty$ and infinitely many periods $i$ with
+\begin{equation}\label{eq:vacuum-target}
+ \mathcal D^{(0)}_{i,N_l}(t)\ge\ee^{-C_*V_0}\qquad\text{for all }l\ge l(i).
+\end{equation}
+Moreover there are $\eta_0>0$ and $C$, independent of $i$ and $m$, with
+\begin{equation}\label{eq:vacuum-moment}
+ \int_0^{1/8}\exp\bigl\{\eta_0\bigl(M-V_0^{-1}\log\mathcal D^{(m)}_i(t)\bigr)\bigr\}\,\dd t\le C .
+\end{equation}
+\end{proposition}
+\begin{proof}
+At fixed $i$ the functions are bounded on the unit disk uniformly in $N$ and $m$. By Montel's theorem there is one sequence $N_l$ with the stated convergence for all $i$ and $m$. We write $\mathcal D_i$ for one of the limits. By Proposition~\ref{vacuum:some} there is a real $\abs{y_i}\le\frac18$ with $\mathcal D_i(y_i)\ge\ee^{-AV_0}$. We claim that
+\begin{equation}\label{eq:vacuum-int}
+ \int_0^{1/8}\Bigl(M-\frac{\log\mathcal D_i(t)}{V_0}\Bigr)\dd t\le\frac{4(M+A)}{\log(3/2)} .
+\end{equation}
+Let $a$ run over the $q$ zeros of $\mathcal D_i$ with $\abs{a-y_i}\le\frac12$. With $r=\frac34$ the factor
+\[
+ B_a(z)=\frac{r(z-a)}{r^2-\overline{(a-y_i)}\,(z-y_i)}
+\]
+has modulus $1$ on the circle $\abs{z-y_i}=r$ inside the unit disk, and $\abs{B_a(y_i)}\le\frac23$. So $F=\mathcal D_i/\prod_aB_a$ still satisfies $\abs F\le\ee^{MV_0}$ in the circle, and
+\[
+ q\log\tfrac32+\bigl(MV_0-\log\abs{F(y_i)}\bigr)\le(M+A)V_0 .
+\]
+The function $MV_0-\log\abs F$ is harmonic and nonnegative for $\abs{z-y_i}<\frac12$. By Harnack's inequality it is at most three times its central value for $\abs{z-y_i}\le\frac14$, hence on $(0,\frac18)$. A zero contributes $\log\abs{B_a(t)}^{-1}\le\log\frac2{\abs{t-\re a}}$, whose integral over $(0,\frac18)$ is less than $4$. This gives \eqref{eq:vacuum-int}, with a bound that does not depend on $i$. If $\eta_0q\le\frac12V_0$, the inequality of the arithmetic and geometric mean bounds $\prod_a\abs{B_a(t)}^{-\eta_0/V_0}$ by $1+\frac1q\sum_a(2/\abs{t-\re a})^{1/2}$. The integral of this is bounded, and \eqref{eq:vacuum-moment} follows.
+
+Now let $m=0$. The integrands in \eqref{eq:vacuum-int} are nonnegative, so by Fatou's lemma
+\[
+ \liminf_{i\to\infty}\Bigl(M-\frac{\log\mathcal D_i(t)}{V_0}\Bigr)<\infty\quad\text{for almost every }t.
+\]
+For such a $t$ infinitely many $i$ satisfy $\mathcal D_i(t)\ge2\,\ee^{-C_*V_0}$. The convergence gives \eqref{eq:vacuum-target}.
+\end{proof}
+
+We fix such a $t$ once and for all and put $x_*=x+\frac{r_0}8t$. This is the renormalized coupling of the theory. The periods in \eqref{eq:vacuum-target} and the cutoffs $N_l$ are called \emph{selected}.
+
+\subsection{The lower bound}\label{sec:vacuum-lower}
+
+\begin{theorem}[Lower bound of the partition function]\label{thm:lower}
+Let the coupling at level $0$ be $x_*$. There is $C<\infty$ such that for every selected period $\per$ and every selected cutoff $N\ge N(\per)$
+\begin{equation}\label{eq:vacuum-lower}
+ \ee^{-u_0}\,\cZ_{\per,N}\ge\ee^{-CV_0},\qquad V_0=(\per/a_0)^4 .
+\end{equation}
+The constant depends neither on $\per$ nor on $N$. For every fixed level $s$ the same holds with $u_s$, $V_s$ and a constant $C_s$.
+\end{theorem}
+\begin{proof}
+The first claim is \eqref{eq:vacuum-target}. By Theorem~\ref{thm:onestep} the step $r+1\to r$ changes the constant by $\abs{u_{r+1}-u_r}\le C'_j(1+\log x_{r+1})V_r$ with $j=J_{r+1}$, and $V_r=M_{r,s}^{-4}V_s$. The sum over the finitely many $r<s$ is at most $C_sV_s$.
+\end{proof}
+
+With the bound of the numerator we obtain $\abs{\langle\mathcal Y\rangle}\le B(\mathcal Y)\,\ee^{(M+C)V_0}$. At a fixed period this is uniform in the cutoff, which is what the limit $N\to\infty$ in Section~\ref{sec:limits} requires. For a bounded function $f$ of finitely many links positivity gives more, $\abs{\langle f\rangle}\le\norm f_\infty$ on every torus. For general insertions reflection positivity removes the exponential of the volume in Section~\ref{sec:limits}, and there $C$ has to be the same for all periods.

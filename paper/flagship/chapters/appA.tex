@@ -1,0 +1,48 @@
+\section{Conventions and symbols}\label{app:notation}
+
+The conventions for fields in Minkowski space and for spinors are those of \cite{wb,srednicki}.
+
+\subsubsection*{Space-time and spinors}
+Directions are $\mu\in\{0,1,2,3\}$, and $0$ is time. In Minkowski space $\eta=\mathrm{diag}(-1,1,1,1)$. Along the path-integral Wick contour $x_L^0=-\ii\tau$ ($\ee^{\ii S_L}=\ee^{-S_E}$, $S_E=-\ii S_L$), Noether charges defined uniformly by \eqref{eq:intro-noether} obey $\hQ_{L,A}=\ii\,\hQ_{E,A}$ by default; in the Osterwalder--Schrader Hilbert space (Section~\ref{sec:minkowski}), positive-time words $[E]$ ordered at $0<\tau_1<\dots<\tau_n$ from left to right represent the forward-tube boundary value $x_j^0=+\ii\tau_j$, where $[\partial_0E]=-\hH[E]$ and $[\partial_kE]=-\ii\hP_k[E]$. Weyl indices are $a,b\in\{+,-\}$ and $\dot a,\dot b\in\{\dot+,\dot-\}$, raised with $v^a=\varepsilon^{ab}v_b$ and lowered with $v_a=\varepsilon_{ab}v^b$, where $\varepsilon^{+-}=\varepsilon^{\dot+\dot-}=1=-\varepsilon_{+-}=-\varepsilon_{\dot+\dot-}$. The Weyl matrices are $\sigma_L^\mu=(\mathbf 1_2,\bm\sigma)$ in Minkowski space and $\sigma_E^\mu=(-\ii\mathbf 1_2,\bm\sigma)$ in Euclidean space, with $\bar\sigma^{\mu\dot a b}=\varepsilon^{\dot a\dot c}\varepsilon^{bd}\sigma^\mu_{d\dot c}$. In the basis $(a,\dot a)$ the Euclidean Dirac matrices are Hermitian,
+\begin{equation}\label{eq:app-gamma}
+ \gamma^\mu=-\ii\begin{pmatrix}0&\sigma_E^\mu\\\bar\sigma_E^\mu&0\end{pmatrix},\qquad
+ \{\gamma^\mu,\gamma^\nu\}=2\delta^{\mu\nu},\qquad \gamma_5=\gamma^0\gamma^1\gamma^2\gamma^3=\mathrm{diag}(1,1,-1,-1).
+\end{equation}
+The charge conjugation matrix $C=(C^{\alpha\beta})=\mathrm{diag}(\varepsilon^{ab},\varepsilon_{\dot a\dot b})$ is antisymmetric (with inverse $C^{-1}=(C_{\alpha\beta})=\mathrm{diag}(\varepsilon_{ab},\varepsilon^{\dot a\dot b})$), $C\gamma^\mu$ is symmetric, and $C\gamma_5$ is antisymmetric. In the Weinberg--Srednicki four-spinor column basis $\alpha=(a,\dot a)$ (lower undotted $a$, upper dotted $\dot a$), four-component Majorana columns decompose into two-component Weyl blocks as $\lambda_\alpha^A=-\ii(\lambda_a^A,\bar\lambda^{\dot a A})_\alpha$, $J_{\mu\alpha}=\ii(J_{\mu a},\bar J_\mu{}^{\dot a})_\alpha$ (with $\bar J_{\mu\dot a}=\varepsilon_{\dot a\dot b}\bar J_\mu{}^{\dot b}$), and $\hQ_\alpha=\ii(\hQ_a,\widehat{\bar Q}^{\dot a})_\alpha$ (with $\widehat{\bar Q}_{\dot a}=\hQ^\dagger_{\dot a}$ on $\cH$). A Majorana field has $\bar\lambda^\alpha=\lambda_\beta C^{\beta\alpha}$ ($\bar\lambda=\lambda^{T}C$) in Euclidean space; there is no independent conjugate field. $\lambda_\pm=\frac12(1\pm\gamma_5)\lambda$. The \emph{chirality} of a monomial is the number of $\lambda_+$ minus the number of $\lambda_-$.
+
+\subsubsection*{Gauge field}
+The generators of $\su(2)$ are $t_A=\frac12\sigma_A$, $A=1,2,3$, with $[t_A,t_B]=\ii\epsilon^{ABC}t_C$. The covariant derivative is $\nabla_\mu=\partial_\mu-\ii A_\mu^A\rho(t_A)$ in the representation $\rho$, and $F_{\mu\nu}=\ii[\nabla_\mu,\nabla_\nu]$. The coupling stands in front of the action \eqref{eq:intro-action}, and $\beta=4/g^2$. The one-loop coefficient is $b_0=\frac{11}3\cdot2-\frac23\cdot2=6$. Per factor $L$ in the lattice spacing $\beta$ changes by $\frac{4b_0}{8\pi^2}\log L=\frac3{\pi^2}\log L$; the gauge field alone gives $\frac{11}{3\pi^2}\log L$.
+
+\subsubsection*{Scales and constants}
+Levels are numbered from the coarsest, $s=0$, to the finest, $s=N$, the original lattice. A step goes from the level $s+1$ to the level $s$. All operators on the lattice of the level $s$ are written in units of $a_s$. The letters $C$ and $c$ denote positive constants that may change from line to line. They never depend on the number of levels, on the volume, or on the gauge field; other dependences are stated. ``For small coupling'' means that the prescribed value of $\beta_0$ is large.
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{40mm}>{\raggedright\arraybackslash}p{112mm}@{}}
+\caption{Symbols used in several sections.}\label{tab:app-symbols}\\
+\toprule Symbol & Meaning\\ \midrule\endfirsthead
+\toprule Symbol & Meaning\\ \midrule\endhead
+\bottomrule\endfoot
+$a_s$, $L_s$, $M_{s,t}$ & lattice spacing, ratio of a step, $M_{s,t}=a_s/a_t$ for $s\le t$\\
+$\per$, $n_s$, $V_s$ & period, $n_s=\per/a_s$, $V_s=n_s^4$\\
+$\Lambda_s=(\Z/n_s)^4$ & lattice of the level $s$\\
+$U_{x,\mu}$, $U_p$, $\Ad U$ & link variable, plaquette, adjoint representation in $\SO(3)$\\
+$W_\beta(U)=c(U)\ee^{\frac\beta2\Tr U}$ & weight of a plaquette; $c$ is a smooth cutoff\\
+$\Dw$, $H$, $D$, $\Dov$ & Wilson operator, $H=\gamma_5(\Dw-1)$, $D=\frac12(1+\gamma_5\sgn H)$, $\Dov=\frac2aD$\\
+$\Gamma=\gamma_5(1-D)$, $\nu=\Tr\Gamma$ & generator of the lattice chiral rotation, index\\
+$\Pf(CD)$, $\cZ$ & gluino weight, partition function\\
+\midrule
+$\beta_s=4/g_s^2$, $x_s$ & running inverse coupling, its comparison value\\
+$t_s$, $b_s$, $J_s$ & size of small fields, range of local terms, smoothing index\\
+$E_s$, $K_s$, $w_s$ & local interaction for small fields, terms of the large fields, their size\\
+$z_s$ & wave function factor of the gluino\\
+\midrule
+$O(V;f)$ & renormalized field of the polynomial $V$, smeared with $f$\\
+$\om_{\per,N}$, $\om_\per$, $\om$ & expectation at finite cutoff, limit $N\to\infty$, limit $\per\to\infty$\\
+$\Theta_{\mu\nu}$, $\evac$ & stress tensor, energy density of the vacuum\\
+$\mathfrak B_\alpha$ & lattice supersymmetry QME defect (breaking)\\
+$\mathsf S_{\mu\alpha}$, $\mathsf T_{\mu\alpha}$, $J_{\mu\alpha}$ & the two four-spinor currents \eqref{eq:intro-currents}, the conserved supercurrent $\ii(J_{\mu a},\bar J_\mu{}^{\dot a})_\alpha$\\
+$\q_a$, $\qb_{\dot a}$ & flux of the supercurrent through a closed surface\\
+$\cZ_A$, $\cZ_P$ & partition functions with antiperiodic gluino, and with periodic gluino and colour seams\\
+\midrule
+$\cH$, $\Omega$, $\cD_\infty$ & Hilbert space, vacuum, common domain of the fields\\
+$\hP_\mu$, $\hH=-\hP_0$, $\hQ_a$ & momentum, energy, supercharges\\
+\end{longtable}

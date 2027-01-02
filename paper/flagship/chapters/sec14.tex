@@ -1,0 +1,180 @@
+\section{Supercharges}\label{sec:algebra}
+
+The flux of the supercurrent acts on Euclidean fields, and by Proposition~\ref{prop:minkowski-cone} it vanishes at infinity. This is all we need to define the supercharges on the Hilbert space. We show that they are limits of integrals of the current over space, compute their action on the local fields, and derive the supersymmetry algebra. At the end we show that the theory is not a free field theory.
+
+\subsection{The charges as operators}\label{sec:algebra-charges}
+
+Formally $\hQ_a=\int\dd^3x\,J_{0a}(t,\mathbf x)$. In infinite volume this integral does not converge as an operator. If it is cut off at $\abs{\mathbf x}=R$, the current creates states near the boundary from the vacuum, and their norm grows with $R$. The commutator with a local field does not notice the boundary, and this is what converges. The construction therefore starts from the flux. For a word $E$ in $x_0>0$ and its vector $[E]\in\cH$ we put
+\begin{equation}\label{eq:algebra-def}
+ \hQ_a[E]=[\q_aE],\qquad \hQ^\dagger_{\dot a}[E]=[\qb_{\dot a}E] .
+\end{equation}
+The proof of \eqref{eq:minkowski-adjoint} shows that these operators are well defined and that the second is the adjoint of the first on the span $\cD_0$ of the vectors $[E]$. The empty word gives $\hQ_a\Omega=\hQ_{\dot a}^\dagger\Omega=0$.
+
+For the comparison with the integral of the current let $\eta\in C_c^\infty(\R)$ with $\int\eta=1$ and support in $\abs t\le\tau$, let $\chi\in C_c^\infty(\R^3)$ be one for $\abs{\mathbf x}\le1$, and with the operators of Theorem~\ref{thm:operators}
+\begin{equation}\label{eq:algebra-localized}
+ \hQ_a(R,\eta)=\int\dd t\,\dd^3x\;\eta(t)\,\chi(\mathbf x/R)\,J_{0a}(t,\mathbf x) .
+\end{equation}
+This is an operator on the common domain $\cD_\infty=\bigcap_kD(\hH^k)$. We write $[X,Y\}=XY-(-1)^{\abs X\abs Y}YX$.
+
+\begin{theorem}\label{thm:charges}\step{28}
+The operators \eqref{eq:algebra-def} have closed extensions $\hQ_a$, $a\in\{+,-\}$, with the following properties.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $\hQ_{\dot a}^\dagger$ is the adjoint of $\hQ_a$. For $\Psi\in D(\hH^{1/2})$ and a unit vector $\xi\in\C^2$ with $\mathbf n=\bar\xi\vec\sigma^{\,T}\xi$ the operator $\hQ_\xi=\sum_a\xi_a\hQ_a$ satisfies
+\begin{equation}\label{eq:algebra-norm}
+ \norm{\hQ_\xi\Psi}^2+\norm{\hQ_\xi^\dagger\Psi}^2=2\,\norm{(\hH-\mathbf n\cdot\hat{\mathbf P})^{1/2}\Psi}^2 .
+\end{equation}
+The charges commute with translations and map $\cD_\infty$ to itself.
+\item For an operator $A$ that is a polynomial in fields smeared over $\abs t+\abs{\mathbf x}<\varrho$, and $R>2\varrho+\tau$, we have $[\hQ_a(R,\eta),A\}=[\hQ_a,A\}$ on $\cD_\infty$.
+\item For $\Psi,\Psi'\in\cD_0$ the matrix elements $\ip{\Psi'}{\hQ_a(R,\eta)\Psi}$ converge to $\ip{\Psi'}{\hQ_a\Psi}$ with an error $O(R^{-1}(\log R)^{1/2})$. The limit does not depend on $\chi$, $\eta$ or the time.
+\item For every $p\ge2$ there are complex functions $\eta_R$ supported in $\abs t\le\tau$ with $\int\eta_R=1$, such that for all $A$ as in \textup{(b)} and all $k$
+\begin{equation}\label{eq:algebra-strong}
+ \bigl\lVert(1+\hH)^k\bigl(\hQ_a(R,\eta_R)-\hQ_a\bigr)A\Omega\bigr\rVert\le C\,R^{\frac12-p} .
+\end{equation}
+\end{enumerate}
+The same holds for the integrals of $\bar J$ and $\hQ_{\dot a}^\dagger$.
+\end{theorem}
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=0.95,>={Stealth},font=\small]
+\fill[blue!8](-4,-.35)rectangle(4,.35);\draw[blue!60!black](-4,-.35)rectangle(4,.35);
+\fill[blue!30](-4,-.35)rectangle(-3.2,.35);\fill[blue!30](3.2,-.35)rectangle(4,.35);
+\draw[->](-4.9,0)--(5.1,0)node[right]{$\mathbf x$};\draw[->](0,-1.55)--(0,1.8)node[right]{$t$};
+\draw[thick,fill=red!10](0,.95)--(.95,0)--(0,-.95)--(-.95,0)--cycle;\node at (.28,.25){$A$};
+\foreach\s in{1}{\draw[densely dashed,gray](\s*3.2,.35)--(\s*2.0,1.55)(\s*3.2,-.35)--(\s*2.0,-1.55);}
+\node[below] at (3.6,-.38){$\partial\chi\ne0$};\node[below] at (-3.6,-.38){$\partial\chi\ne0$};
+\node[blue!60!black,above] at (-2.3,.33){$\eta(t)\chi(\mathbf x/R)$};
+\end{tikzpicture}
+\caption{The localized charge. The current is smeared over the slab. It differs from a conserved charge only in the dark region, where the cutoff decreases. This region is spacelike to the operator $A$, so the commutator with $A$ is that of the full charge.}\label{fig:algebra-localized}
+\end{figure}
+
+\begin{proof}
+(a) By \eqref{eq:minkowski-positive} and $\hH\ge\abs{\hat{\mathbf P}}$ both operators in \eqref{eq:algebra-def} are bounded by $2\norm{\hH^{1/2}\Psi}$. The span $\cD_0$ is invariant under $\ee^{-t\hH}$ and is therefore a core of $\hH^{1/2}$. So the operators extend to $D(\hH^{1/2})$, with \eqref{eq:algebra-norm}. Let $\hQ_a$ be the closure and let $\Psi$ be in the domain of its adjoint. Since fluxes commute with time translations, $\hQ_a^*\ee^{-t\hH}\Psi=\ee^{-t\hH}\hQ_a^*\Psi$. The vector $\ee^{-t\hH}\Psi$ is in $D(\hH^{1/2})$, where $\hQ_a^*$ is given by $\qb_{\dot a}$. For $t\to0$ it follows that the closure of $[E]\mapsto[\qb_{\dot a}E]$ is the full adjoint.
+
+(b) The difference of two such commutators with different cutoffs $\chi$ or profiles $\eta$ is a commutator of $A$ with $J_{0a}(\partial_th)$ or $J_{0a}(h)$, where in the first case $\partial_0J_0=-\partial_kJ_k$ moves the derivative to $\chi$. In both cases the current is smeared where $\chi(\mathbf x/R)$ is not constant. For $R>2\varrho+\tau$ this region is spacelike to $A$ (Figure~\ref{fig:algebra-localized}), and the commutator vanishes by Theorem~\ref{thm:operators}(c). So the commutator does not depend on $R$. In the limit $R\to\infty$ it is $[\hQ_a,A\}$ by (c).
+
+(c) At Euclidean times the matrix element is an integral of the function $\om(\vartheta(E')J_{0a}(x)E)$, and the difference to the flux \eqref{eq:algebra-def} is the flux through the region $\abs{\mathbf x}\sim R$ and a plane at $x_0\sim R$. As in the proof of Theorem~\ref{thm:rotations} we bound the current at the distance $\abs x$ by reflecting in the middle. An odd word satisfies $\norm{[T_rE]}\le Cr^{-3/2}(\log r)^{1/2}$, by the argument given there for even words, applied to the part of the two-point function that is odd in time. For the current covariance gives $\norm{[J_{\mu a}(re_0)]}\le Cr^{-5/2}$. So the correlation is at most $C\abs x^{-4}(\log\abs x)^{1/2}$, and the flux through a surface of size $R^3$ is $O(R^{-1}(\log R)^{1/2})$. The bound also holds at complex times up to $\frac18\abs{\mathbf x}$, by the inequality $\hH\ge\abs{\hat{\mathbf P}}$ for an axis in space. This allows the passage to real time.
+
+(d) By (b) and $\hQ_a\Omega=0$ the vector in \eqref{eq:algebra-strong} is $\pm A\,\hQ_a(R,\eta_R)\Omega$ for large $R$. It is enough to make $\hQ_a(R,\eta_R)\Omega$ small. Its norm follows from the covariant spectral measure of the current. With $\hat\eta(E)=\int\ee^{\ii Et}\eta\,\dd t$ and a positive measure $\nu$ in the mass $m$, which grows at most like a power,
+\begin{equation}\label{eq:algebra-vacuum}
+ \sum_a\norm{\hQ_a(R,\eta)\Omega}^2=R\int\dd^3k\;\mathbf k^2\abs{\hat\chi(\mathbf k)}^2\int\dd\nu(m)\,\abs{\hat\eta(E)}^2,\qquad E=\sqrt{m^2+\mathbf k^2/R^2} .
+\end{equation}
+Only $E>0$ occurs, while $\int\eta=1$ is the condition $\hat\eta(0)=1$. Let
+\begin{equation*}
+ \hat\eta_R(E)=\prod_{j\ge1}\frac{\sin(\tau_jE)}{\tau_jE}\cdot\frac{\cos\sqrt{ME-b^2}}{\cosh b},\qquad \tau_j=\frac{\tau\,j^{-4/3}}{\sum_ii^{-4/3}},\quad b=p\log R,\quad M=b^2R^p .
+\end{equation*}
+This is an entire function of exponential type $\tau$. The cosine grows like $\ee^{(M\abs E)^{1/2}}$ for $E\to-\infty$, and the product decreases like $\ee^{-c\abs E^{3/4}}$. By the theorem of Paley and Wiener $\eta_R$ is smooth with support in $\abs t\le\tau$. The value at $0$ is $\cos(\ii b)/\cosh b=1$. For $E\ge b^2/M=R^{-p}$ the second factor is at most $1/\cosh b\le2R^{-p}$, and between $0$ and $R^{-p}$ it is at most one. In \eqref{eq:algebra-vacuum} the region $E\ge R^{-p}$ contributes $O(R^{1-2p})$. The region $E<R^{-p}$ requires $\abs{\mathbf k}<R^{1-p}$ and contributes at most $CR\cdot R^{5(1-p)}\leq CR^{1-2p}$. This gives \eqref{eq:algebra-strong} for $k=0$. For $k>0$ use the decrease of the product and the bounds of Theorem~\ref{thm:operators}(a). See the complete proofs of \repo{n1/research/overlap_adjoint_20261205/overlap_closed_adjoint_domains_dec26.md}{(a)}, \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_operators_dec26.md}{(b)}, \repo{n1/research/overlap_adjoint_20261205/overlap_charge_limits_dec26.md}{(c)} and \repo{n1/research/overlap_adjoint_20261205/overlap_norm_charges_dec26.md}{(d)}.
+\end{proof}
+
+The profiles have to depend on $R$. For a fixed $\eta$ the right-hand side of \eqref{eq:algebra-vacuum} is proportional to $R$, unless $\hat\eta$ vanishes on the support of $\nu$. Then only the matrix elements in (c) converge.
+
+\subsection{The action on the fields}\label{sec:algebra-action}
+
+\begin{proposition}\label{prop:action}\step{29}
+For each local field $V$ and each $h\in\mathcal S(\R^4)$, with the maps $\mathsf Q_a$, $\bar{\mathsf Q}_{\dot a}$ of Proposition~\ref{prop:flux}, on $\cD_\infty$
+\begin{equation}\label{eq:algebra-commutator}
+ [\hQ_a,O_V(h)\}=O_{\mathsf Q_aV}(h),\qquad[\hQ^\dagger_{\dot a},O_V(h)\}=O_{\bar{\mathsf Q}_{\dot a}V}(h) .
+\end{equation}
+There is a scalar bilinear $\varphi$ of the gluino, unique up to a factor, that is the lowest member of a chiral multiplet. With $\Lambda_a=\mathsf Q_a\varphi$, $\mathsf F=-2\,\mathsf Q_+\mathsf Q_-\varphi$ and $\partial_{a\dot a}=-2\ii\sum_\nu\sigma^\nu_{a\dot a}\partial_\nu$
+\begin{equation}\label{eq:algebra-multiplet}
+\begin{aligned}
+ \bar{\mathsf Q}_{\dot a}\varphi&=0,&\qquad \mathsf Q_a\Lambda_b&=\tfrac12\varepsilon_{ab}\mathsf F,&\qquad\mathsf Q_a\mathsf F&=0,\\
+ \mathsf Q_a\varphi&=\Lambda_a,& \bar{\mathsf Q}_{\dot a}\Lambda_b&=\partial_{b\dot a}\varphi,&\bar{\mathsf Q}_{\dot a}\mathsf F&=-2\,\varepsilon^{ab}\partial_{a\dot a}\Lambda_b .
+\end{aligned}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Take a word $E$ in $x_0>\varepsilon$ and a test function $f$ supported in $0<x_0<\varepsilon$. The Leibniz rule \eqref{eq:energy-leibniz} for $O(V;f)E$ and Proposition~\ref{prop:flux}, where the constants vanish by Proposition~\ref{prop:minkowski-cone}, give
+\begin{equation*}
+ [\q_a(O(V;f)E)]=[O(\mathsf Q_aV;f)E]+(-1)^{\abs V}[O(V;f)\,\q_aE] .
+\end{equation*}
+This is \eqref{eq:algebra-commutator} for the operators \eqref{eq:minkowski-slab}. The charges commute with $\ee^{-t\hH}$. Hence the relation holds for the field at a sharp time, by varying $f$, and after conjugation with $\ee^{\ii t\hH}$ and integration over $t$ for $O_V(h)$.
+
+\emph{The chiral field.} We first show which bilinear is annihilated by $\bar{\mathsf Q}$. Let $\mathcal U$ be the two-dimensional space of the scalar bilinears of $\lambda$, and $B\in\mathcal U$. The field $\bar{\mathsf Q}_{\dot a}B$ has dimension at most $\frac72$, one dotted index, and the charge $-1$ modulo $4$ under the rotation by $\pi/2$. There is only one such field, the contraction of the antiselfdual curvature with the gluino of the same chirality. We call it $\bar\Psi_{\dot a}$. So $\bar{\mathsf Q}_{\dot a}B=\bar l(B)\bar\Psi_{\dot a}$ with a linear function $\bar l$ on $\mathcal U$. In the same way $\mathsf Q_aB=l(B)\Psi_a$. If $l$ and $\bar l$ both vanished on some $B\ne0$, \eqref{eq:energy-algebra} would give $\partial_\nu B=0$. This is false, since $B$ has nontrivial correlations. So $l$ and $\bar l$ have different kernels, each of dimension one. We take $\varphi$ in the kernel of $\bar l$ and $\bar\varphi$ in the kernel of $l$. At short distance they become the bilinears of definite chirality of the free gluino.
+
+\emph{The multiplet.} The other relations follow from this and \eqref{eq:energy-algebra}. The field $\mathsf Q_a\mathsf Q_b\varphi$ is antisymmetric in $a,b$, which defines $\mathsf F$, with $\varepsilon_{+-}=-1$. Up to the normalization of the charges it is the field of \eqref{eq:current-chiral}. Next, $\bar{\mathsf Q}_{\dot a}\mathsf Q_b\varphi=\{\bar{\mathsf Q}_{\dot a},\mathsf Q_b\}\varphi$. A product of three $\mathsf Q$'s vanishes, since two indices are equal. Finally,
+\begin{equation*}
+ \bar{\mathsf Q}_{\dot a}\mathsf Q_+\Lambda_-=\partial_{+\dot a}\Lambda_--\mathsf Q_+\partial_{-\dot a}\varphi=\partial_{+\dot a}\Lambda_--\partial_{-\dot a}\Lambda_+ .
+\end{equation*}
+The \repo{n1/research/overlap_adjoint_20261205/overlap_supercharge_algebra_dec25.md}{table for the whole multiplet} contains also the currents.
+\end{proof}
+
+In the classical theory $\varphi=\lambda^{A}\lambda^{A}$ with the two components of one chirality contracted. The transformation $\mathsf Q_a\lambda_b\propto F_{ab}$, with $F_{ab}$ the selfdual part of the curvature, gives $\Lambda_a\propto F^A_{ab}\lambda^{A\,b}$ and $\mathsf F\propto F^A_{ab}F^{A\,ab}+\cdots$. In the quantum theory \eqref{eq:algebra-multiplet} \emph{defines} the renormalized composite fields $\Lambda$ and $\mathsf F$ from $\varphi$. The gluino itself is not gauge invariant and has no transformation law as an operator on $\cH$. Because of the anomaly (Theorem~\ref{thm:anomaly}) this multiplet is linked to the current. The spinor trace $\gamma^\mu J_\mu$, which would vanish in a superconformal theory, is a nonzero multiple of $\Lambda$ and its conjugate, and $\Theta_{\mu\mu}$ and $\partial_\mu R_\mu$ are combinations of $\mathsf F$ and its conjugate. This is the multiplet of Ferrara and Zumino~\cite{fz}.
+
+The top component $\mathsf F$ is a variation. So its expectation value vanishes in almost every sector, and with it the value of $\Theta_{\mu\mu}$. For $\varphi$ this argument gives nothing.
+
+For the current itself \eqref{eq:energy-contact} with $\evac=0$ becomes
+\begin{equation*}
+ [\hQ^\dagger_{\dot a},J_{\mu a}\}=-2\ii\sum_\nu\sigma^\nu_{a\dot a}\Theta_{\mu\nu}+\text{(derivatives)}
+\end{equation*}
+at Euclidean times. The integral of the component $\mu=0$ over space is the anticommutator of two charges, and the integral of $\Theta_{0\nu}$ gives energy and momentum. So the stress tensor is the variation of the supercurrent, and the algebra below is the integrated form of this relation. The derivatives do not contribute to the integral.
+
+\subsection{The algebra}\label{sec:algebra-algebra}
+
+\begin{theorem}\label{thm:algebra}\step{30}
+On $D(\hH)$, and in particular on $\cD_\infty$,
+\begin{equation}\label{eq:algebra-algebra}
+ \{\hQ_a,\hQ^\dagger_{\dot b}\}=-2\sigma^\mu_{a\dot b}\hP_\mu=2\,(\hH-\vec\sigma\cdot\hat{\mathbf P})_{a\dot b},\qquad \{\hQ_a,\hQ_b\}=\{\hQ^\dagger_{\dot a},\hQ^\dagger_{\dot b}\}=0 ,
+\end{equation}
+with $\sigma^\mu=(1,\vec\sigma)$, $\hP_0=-\hH$, and
+\begin{equation*}
+ \hQ_a\Omega=\hQ^\dagger_{\dot a}\Omega=0 .
+\end{equation*}
+A vector is annihilated by all charges if and only if it is invariant under translations. The charges are not zero. They transform as a Weyl spinor, $U(g)\hQ_aU(g)^{-1}=\sum_b(g^{-1})_a{}^b\hQ_b$ for $g\in\SL(2,\C)$. They are decomposable in the decomposition of Theorem~\ref{thm:sectors}, and all statements of this section up to here hold in almost every sector, where $\Omega_v$ is up to a factor the only vector annihilated by all charges.
+\end{theorem}
+
+\begin{proof}
+On $\cD_0$ \eqref{eq:algebra-def} and \eqref{eq:energy-algebra} give $\{\hQ_a,\hQ_{\dot b}^\dagger\}[E]=-2\ii\sum_\nu\sigma^\nu_{a\dot b}[\partial_\nu E]$ with the Euclidean matrices $(-\ii,\vec\sigma)$. By \eqref{eq:minkowski-derivatives} the time component is $-2\ii\cdot(-\ii)\cdot(-\hH)=2\hH$ and the others are $-2\ii\sigma_k(-\ii\hP_k)=-2\sigma_k\hP_k$. This is \eqref{eq:algebra-algebra}. By \eqref{eq:algebra-norm} products of two charges are bounded by $\hH$, and $\cD_0$ is a core of $\hH$, so the relation extends to $D(\hH)$. If all charges vanish on $\Psi$, the trace of \eqref{eq:algebra-algebra} gives $\hH\Psi=0$, and then $\hat{\mathbf P}\Psi=0$. The converse is \eqref{eq:algebra-norm}. If the charges were zero, $\hH$ would be zero, and all correlations constant.
+
+\emph{Lorentz transformations.} The commutator of the moment \eqref{eq:minkowski-moment} with the flux $\q_a$ is a flux around $J$. It is the rotation of the index $a$, because the remaining terms are fluxes of the conserved current with the function $(x_\rho\partial_\sigma-x_\sigma\partial_\rho)f$, which vanishes near all fields. So $\q_a(R_\theta E)=\sum_bd(\theta)_{ab}R_\theta(\q_bE)$, with the spinor matrix $d$. For the planes $(0k)$ we continue this to $\theta=-\ii\beta$ as in \eqref{eq:minkowski-boost}.
+
+\emph{Sectors.} The operators $\hat z$ in the proof of Theorem~\ref{thm:sectors} act by $\hat zA\Omega=Az\Omega$ with a translation-invariant vector $z\Omega$, on which the charges vanish. So $\hQ_a\hat zA\Omega=[\hQ_a,A\}z\Omega=\hat z\hQ_aA\Omega$. The charges commute with the $\hat z$ and are decomposable. The identities above hold in almost every sector, first on a countable set of vectors that is a core. The \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_sectors_dec26.md}{complete proof} contains the domains.
+\end{proof}
+
+No constant appears in \eqref{eq:algebra-algebra}, although a priori the energy density $\evac$ could have entered through \eqref{eq:energy-contact}. The energy in the algebra is the generator with $\hH\Omega=0$. In a sector, all states with nonzero energy come in pairs of a boson and a fermion with the same momentum. A particle of mass $m>0$, if there is one, belongs to a multiplet with $4(2j+1)$ states, on which $\hQ_a/\sqrt{2m}$ act in the rest frame as two fermionic annihilation operators.
+
+\subsection{Interaction}\label{sec:algebra-interaction}
+
+At short distance the theory approaches free fields. We have to exclude that it is free at all distances. For a free field and its composites the leading behaviour of a two-point function at short distance is a pure power. Here the correlation of $\varphi$ and $\bar\varphi$ contains the logarithm of Section~\ref{current:sec-short}, which comes from the running coupling.
+
+Let $\bar\varphi$ be the reflection of $\varphi$, and let $\om^{\rm c}$ denote connected correlations. For a smooth function $f$ of several points, with compact support where the points are different, let $f_r(x_1,\dots)=f(x_1/r,\dots)$.
+
+\begin{theorem}\label{thm:interaction}\step{22}
+\begin{enumerate}[label=\textup{(\alph*)},topsep=2pt]
+\item There is $\mathfrak b>0$ such that for all $f$, in the functional $\om$ and for $r\to0$,
+\begin{equation}\label{eq:algebra-log}
+ r^{-2}\bigl(\log\tfrac1r\bigr)^2\int\om\bigl(\varphi(x)\bar\varphi(y)\bigr)f_r(x,y)\,\dd x\,\dd y\longrightarrow\mathfrak b\int\frac{f(x,y)}{\abs{x-y}^6}\,\dd x\,\dd y .
+\end{equation}
+The function $r^{-4}(\log\frac1r)^4\om^{\rm c}(\varphi\bar\varphi\varphi\bar\varphi;f_r)$ converges to the integral of $f$ with a multiple of the connected four-point function of the free massless bilinears, which is not zero.
+\item There is one sequence $r_j\to0$ such that in almost every sector $r_j^6(\log\frac1{r_j})^2\,\om^{\rm c}_v(\varphi(x_j)\bar\varphi(0))\to\mathfrak b$ for $\abs{x_j}=r_j$. In particular this function is not zero, and it is not asymptotic to $c\abs x^{-d}$ for $x\to0$ with any numbers $c\ne0$ and $d$.
+\item In $\om$ and in almost every sector the two-point functions of $\varphi,\bar\varphi,R_\mu$ are not those of the bilinears of a Majorana field in the adjoint representation with a Gaussian distribution, whatever its two-point function is.
+\item In almost every sector some four-point function of the fields of the form $F^A_{\rho\sigma}\lambda^A_\alpha$ is not the antisymmetrized sum of products of two-point functions.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) At the scale $r=a_q$ let $\varphi^{[q]}$, $\bar\varphi^{[q]}$ be the bilinears normalized at the level $q$. By Proposition~\ref{prop:asymptotic} their correlations at distances of order $a_q$ tend to those of free fields. The physical fields are the normalized ones multiplied by the wave factors of all steps between $a_q$ and $a_0$. By \eqref{eq:current-factor} the product behaves like $\beta_q^{-1}$, up to a factor that converges, and $\beta_q\sim\frac3{\pi^2}\log\frac1{a_q}$. The proof of the limit and of $\mathfrak b>0$ is in the \repo{n1/research/overlap_adjoint_20261205/overlap_running_witness_dec25.md}{proof of the logarithm}, Theorems 2 and 4, for steps with a constant ratio. The bilinears obtained with the two ways of integration \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_older_fields_dec26.md}{have the same correlations}.
+
+(b) We compare a sector with the average. Let $X_q$ be a product of two of the normalized fields, smeared at the scale $a_q$ in $x_0>0$. Its value in the sector is $\om_v(X_q)=(\mathsf E[X_q])_v$, where $\mathsf E$ projects to the translation-invariant vectors. For every $T>0$
+\begin{equation}\label{eq:algebra-variance}
+ \int\abs{\om_v(X_q)}^2\dd\mu=\norm{\mathsf E[X_q]}^2\le\norm{\ee^{-Ta_q\hH}[X_q]}^2 .
+\end{equation}
+The right-hand side is a four-point function at the scale $a_q$. For $q\to\infty$ it tends to its free value, and for $T\to\infty$ this tends to $\abs{\langle X\rangle_0}^2$, the square of the free expectation value, since the free vacuum is unique. The mean of $\om_v(X_q)$ tends to $\langle X\rangle_0$. So the variance over the sectors tends to zero. Along a subsequence the values converge for almost every $v$, for a countable dense set of test functions. Multiplying with the factors in (a), which do not depend on $v$, we get \eqref{eq:algebra-log} for $\om_v$ along $r_j=a_{q_j}$. By Theorem~\ref{thm:sectors} $\om_v^{\rm c}(\varphi(x)\bar\varphi(0))$ is a function $G(\abs x)$. By reflection positivity it is a matrix element of $\ee^{-\abs x\hH}$, so it decreases. The decreasing functions $s\mapsto r_j^6(\log\frac1{r_j})^2G(r_js)$ converge to $\mathfrak bs^{-6}$ when integrated with test functions, and the limit is continuous. So they converge at each $s$. If $G(r)\sim cr^{-d}$, then $r^{6-d}(\log\frac1r)^2$ would have a finite nonzero limit along $r_j$, which is impossible for every $d$.
+
+(c) Let $\psi$ be a Gaussian adjoint Majorana field with $\langle\psi^A_\alpha(x)\psi^B_\beta(0)\rangle=\delta^{AB}S_{\alpha\beta}(x)$. Its bilinears without derivatives are $X_\Gamma=\frac12\Gamma^{\alpha\beta}\psi^A_\alpha\psi_\beta^A$ with antisymmetric $\Gamma$, a six-dimensional space, and $\langle X_\Gamma(x)X_{\Gamma'}(0)\rangle^{\rm c}$ is a constant times $\Gamma^{\alpha\beta}(S\Gamma'S^T)_{\alpha\beta}$. Since $\Pf(S\Gamma'S^T)=\det S\,\Pf\Gamma'$, the $6\times6$ matrix $W(x)$ of the two-point functions in a basis $\Gamma_i$ satisfies
+\begin{equation}\label{eq:algebra-pfaffian}
+ W(x)^TK^{-1}W(x)=\kappa(x)\,K ,
+\end{equation}
+where $K$ is the matrix of the quadratic form $\Pf\Gamma$, a fixed symmetric invertible matrix, and $\kappa$ is a number. In our theory \repo{n1/research/overlap_adjoint_20261205/overlap_sector_wick_dec26.md}{the argument of (b) for all six bilinears} gives for $x=r_je_0$
+\begin{equation*}
+ r^6\,\Delta\,W(re_0)\,\Delta\longrightarrow\begin{pmatrix}\mathfrak b\,\begin{psmallmatrix}0&1\\1&0\end{psmallmatrix}&0\\0&\mathfrak a\,(2e_0e_0^T-1)\end{pmatrix},\qquad\Delta=\mathrm{diag}\bigl(\log\tfrac1r,\log\tfrac1r,1,1,1,1\bigr),\quad\mathfrak a>0 .
+\end{equation*}
+Suppose that \eqref{eq:algebra-pfaffian} holds with some $K$. Multiply it by $r^{12}$. On the left all entries with an index of $\varphi$ or $\bar\varphi$ tend to zero, and the block of $R_\mu$ tends to $\mathfrak a^2\rho(K^{-1})_{22}\rho$ with the orthogonal matrix $\rho=2e_0e_0^T-1$. If $r^{12}\kappa\to0$ along a subsequence, then $(K^{-1})_{22}=0$. If not, $K$ has zero entries outside the block of $R_\mu$. An invertible symmetric $6\times6$ matrix allows neither: it has no vanishing $4\times4$ diagonal block and no vanishing row.
+
+(d) An identity between the four-point and two-point functions of these fields would hold for the fields normalized at the level $q$ as well. The argument of (b) holds for products of any number of fields. So the identity would pass to the free fields. Take there $\Phi=B^A\zeta^A$ with a component $B=F_{12}$ and a combination $\zeta$ of the $\lambda_\alpha$ that has a nonzero propagator with itself along the time axis. At the times $0,\epsilon,2\epsilon,3\epsilon$ the products of two propagators for the pairings $(12)(34)$, $(13)(24)$, $(14)(23)$ are $1,\frac1{256},\frac1{81}$ for $B$ and $1,-\frac1{64},\frac1{27}$ for $\zeta$, in units of $c_B^2\epsilon^{-8}$ and $c_\zeta^2\epsilon^{-6}$. Equal pairings of $B$ and $\zeta$ have the colour factor $9$ and are the products of two-point functions. Different pairings have the factor $3$, and their sum is
+\begin{equation*}
+ 3\Bigl(-\tfrac1{64}+\tfrac1{27}+\tfrac1{256}\bigl(1+\tfrac1{27}\bigr)+\tfrac1{81}\bigl(1-\tfrac1{64}\bigr)\Bigr)c_B^2c_\zeta^2\,\epsilon^{-14}=\tfrac{65}{576}\,c_B^2c_\zeta^2\,\epsilon^{-14}\ne0 .\qedhere
+\end{equation*}
+\end{proof}
+
+By (b) the theory is neither free, with any mass, nor scale invariant. By (c) and (d) this remains true if one admits Gaussian fields with other two-point functions, for the gluino or for the composite fields $F\lambda$. The proof uses only short distances and gives no information on the spectrum of $\hH$ above the vacuum.
