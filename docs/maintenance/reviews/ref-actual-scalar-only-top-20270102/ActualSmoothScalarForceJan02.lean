@@ -247,9 +247,7 @@ lemma smoothCutKeyEchoJan02 (i : Key (More n)) (U : Pane n) :
   unfold smoothCutKeyJan02 Key.frame
   rw [echo_p]
   simp_rw [faceValue,echo_t]
-  have hc (g : E) : SU.group.price (qG g)=SU.group.price g := by
-    rw [←mul_right_inj' (by norm_num : (2:ℝ) ≠ 0),
-      ←Gauge.chord_price,←Gauge.chord_price,Reef.cool]
+  have hc (g : E) : SU.group.price (qG g)=SU.group.price g := Reef.cold g
   simp only [hc,Healthy,Beau.flags_l]
 
 lemma smoothCutOwnerEchoJan02 (D : Support (More n)) (U : Pane n) :
@@ -367,6 +365,58 @@ lemma smoothScalarTopHoloJan02 (Z:Set ℂ)(f:ℂ→ℂ)(H:IsOpen Z)
       ((hg _ hz).differentiableAt (H.mem_nhds hz))).differentiableWithinAt
   apply (hp.smul (differentiableOn_const (1:Cipher n))).congr
   intro y _; congr 1; apply Complex.ext <;> simp [Complex.mul_re,Complex.mul_im]
+
+/-- The cutoff cost is paid from the same existing strong seed price.
+This is not an extra rarity or a new owner. -/
+lemma smoothScalarMintPriceJan02 (σ C : ℝ) (D : Support (More n)) (U : Pane n)
+    (H : Decent c b) (hA : ∀ x, |A x| ≤ ‖x‖)
+    (hb : 0 ≤ z.re)
+    (hC : |smoothCutOwnerJan02 b k κ D U| ≤ Real.exp (C*D.card))
+    (hσ : σ ≤ z.re*gain b-C) :
+    |smoothScalarMintJan02 c b k κ z A D U| ≤ offer σ D := by
+  unfold smoothScalarMintJan02 offer
+  split
+  next hd =>
+    apply (hA _).trans
+    rw [norm_mul,Complex.norm_real,Complex.norm_exp,Complex.mul_re,Complex.ofReal_re,
+      Complex.ofReal_im,mul_zero,sub_zero,Complex.neg_re]
+    have he := mul_le_mul_of_nonneg_left (smoothTagPriceJan02 c b D U H hd) hb
+    calc
+      |smoothCutOwnerJan02 b k κ D U| * Real.exp (-z.re * tagEnergy c b b D U)
+          ≤ Real.exp (C*D.card) * Real.exp (-z.re * tagEnergy c b b D U) :=
+            mul_le_mul_of_nonneg_right hC (Real.exp_pos _).le
+      _ ≤ Real.exp (-σ*D.card) := by
+        rw [←Real.exp_add,Real.exp_le_exp]
+        linarith [mul_le_mul_of_nonneg_right hσ (show (0:ℝ) ≤ D.card by positivity)]
+  · rw [abs_zero]; positivity
+
+/-- Exact widened-owner version of original WilsonStartup.charge_sum.
+The original parts are wider, but the owned exponent key radius is unchanged. -/
+lemma smoothChargeSumJan02 (U : Pane n) (H : Decent c b) :
+    ∑ D ∈ parts (widen b) (flags b.threshold U), charge c b D U =
+      share * ∑ i : Key (More n), Key.owed c b i U := by
+  let D := flags b.threshold U
+  unfold charge; rw [← Finset.mul_sum,Finset.sum_comm]; congr 1
+  refine Finset.sum_congr rfl fun i _ => ?_
+  have hb(q : Support (More n)) : halo b.B q ⊆ region (widen b) q := by
+    change halo _ _ ⊆ tiles b q
+    rw [tiles_spec]
+    exact Corona.halo_mono (by omega) (Subset.refl _)
+  by_cases hx : i.native ∈ halo b.B D
+  · obtain ⟨x,hx,he⟩ := halo_spec.mp hx
+    let Y := Ac.burst (pad (widen b)) D x
+    have hY : Y ∈ parts (widen b) D := Finset.mem_image_of_mem _ hx
+    have hy : i.native ∈ halo b.B Y :=
+      halo_spec.mpr ⟨x,(Ac.bright ..).mpr ⟨hx,.refl⟩,he⟩
+    rw [Finset.sum_eq_single_of_mem Y hY _, if_pos hy]
+    intro z hz hn; rw [if_neg]
+    exact fun h => Finset.disjoint_left.mp (Ac.separate _ D hz hY hn) (hb z h) (hb Y hy)
+  have ht (Y : Support (More n)) (hY : Y ∈ parts (widen b) D) :
+      i.native ∉ halo b.B Y := by
+    intro h; obtain ⟨y,hy,hz⟩ := halo_spec.mp h
+    exact hx (halo_spec.mpr ⟨y,(Ac.lives (pad (widen b)) D hY).1 hy,hz⟩)
+  rw [Key.owed_zero c b i H hx]
+  exact Finset.sum_eq_zero (fun Y hY => if_neg (ht Y hY))
 
 end YM.CF.SplitFlag
 end

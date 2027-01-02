@@ -252,3 +252,37 @@ Dark, real slice, and exact complex parameter holomorphic pair. The cutoff
 factor has no z dependence and is constant on the fixed field.
 They have not been elaborated; full native startup and all later fitted
 source remain open.
+
+## 6. The actual prepared branch assembly
+
+The added source candidate `ActualSmoothScalarPreparedJan02.lean` now
+combines the literal new regular array and the true scalar force into
+one start pair on each original Spine and Month; its force is the actual
+original real-linear Re/Im scalar mint. Native Charged has distinct
+IncX and Dark fields, each with the same dleaf/1000 cap (not an addition
+that consumes twice that cap). The regular Ionic and mintv tests use the
+literal native identity/two-jet as already proved source-level, not the
+forced component. `scalarPhysicalBonJan02` preserves the original can,
+prices, late, and pilot fields and replaces only cap/film of the sharp
+zero start, explicitly via the concrete new start. The new
+`scalarPhysicalRepJan02` reduces actual top representation to
+`Branch.gram_top` and the literal same real trial.
+
+The candidate `scalarPhysicalDenZJan02` states the exact final local
+substitution: with hE/hK the newly registered scalar regular and force
+values and hScalar the already established signed physical scalar
+identity, the entire native vector is the same physical raw vector.
+It uses native GramM.board, betaL, zero slip, Vale.pig_b,
+Vale.curtain, and the actual tank algebra hom on the *genuinely guarded*
+repaired field supplied by Roof.paid. If the scalar owner product u=0,
+the board and physical scalar both vanish, before any required equality
+of raw and repaired references. Otherwise the fixed small cutoff
+ensures u≠0 implies all J.k flags empty: zero cutoff physical face would
+be an actual stage flag with a literal zero key factor on its unique
+owner. Thus Roof.lamp supplies literal S(v)=v. The scalar equality does
+not require any massless determinant division. This is exactly the
+earliest local receipt needed by the prior PhysicalParcel preparation
+and still must be elaborated. No claim that the source candidate is a
+complete native proof. The source includes actual widened charge sum
+and mint value bound, keeping the original key halo radius separate
+from the wider tiles.
