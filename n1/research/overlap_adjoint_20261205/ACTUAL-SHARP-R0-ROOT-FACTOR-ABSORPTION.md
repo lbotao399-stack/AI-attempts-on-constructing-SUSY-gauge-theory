@@ -146,3 +146,13 @@ bound, not an independent graph score. The true geometry
 length/placement estimate pays the expanded query hit; the
 receiver itself does not infer its sum from compact
 finite existence.
+The finite realized intrinsic stage slice now has the explicit
+true preliminary hit norm with exp(A*n_b(full component support))
+at the original outgoing reference and the exact rho-weighted
+absolute output coefficient sum. The per-trace absolute integral
+receiver preserves this rho weight outside the same physical h=1
+integral. Thus the canonical local label mass can consume the
+weighted R0 once and the original physical cover directly, not
+an arbitrary coverWeight callback. The complete potential
+all-Config local compiler and genuine primitive root sum remain
+needed before claiming the actual all-depth norm.

@@ -23108,6 +23108,77 @@ theorem actualExplicitMasterResolvedAbsMassLeJointJan02(anchor:Key)(σ:Signature
       rw [integral_finset_sum Finset.univ (fun out _=>(hI out).norm)]
     _=_:=by simp [f,norm_mul,Finset.sum_mul]
 
+/-- Weighted exterior mass of one actual resolved trace.
+The proof weight rho stays outside the physical integral
+(h=1), once per actual output monomial, on the same used
+marginal. No independent per-basis normalization. -/
+theorem actualExplicitMasterResolvedWeightedAbsMassLeJointJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ρ:ℝ)(hρ:0≤ρ)(odd:Mark→Bool)
+    (hI:∀out:Finset (SignedSlot NS),Integrable (fun z:(Aσ anchor σ).used→ℝ=>
+      actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z*
+      actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w
+        (Aσ anchor σ).rows (Aσ anchor σ).used y) β z)):
+    (∑out:Finset (SignedSlot NS),ρ^out.card*
+      ‖actualExplicitMasterLocalResolvedIntegralJan02 anchor σ ls odd out‖)≤
+      ∫z:(Aσ anchor σ).used→ℝ,
+        (∑out:Finset (SignedSlot NS),ρ^out.card*
+          ‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+            (allClassMargins anchor σ ls) odd out z‖)*
+        ‖actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w
+          (Aσ anchor σ).rows (Aσ anchor σ).used y) β z‖:=by
+  let f:=fun out:Finset (SignedSlot NS)=>fun z:(Aσ anchor σ).used→ℝ=>
+      actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z*
+      actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w
+        (Aσ anchor σ).rows (Aσ anchor σ).used y) β z
+  calc
+    _≤∑out:Finset (SignedSlot NS),ρ^out.card*(∫z,‖f out z‖):=by
+      apply Finset.sum_le_sum
+      intro out _
+      exact mul_le_mul_of_nonneg_left (norm_integral_le_integral_norm (f out))
+        (pow_nonneg hρ _)
+    _=∫z,∑out:Finset (SignedSlot NS),ρ^out.card*‖f out z‖:=by
+      simp_rw [←integral_const_mul]
+      rw [integral_finset_sum Finset.univ (fun out _=>(hI out).norm.const_mul _)]
+    _=_:=by simp [f,norm_mul,Finset.sum_mul,mul_assoc]
+
+/-- The actual finite-stage slice preliminary hit mass uses
+the literal original minimum connected coarse cover at the
+true outgoing reference scale, not a free coverWeight
+callback. The canonical local trace is evaluated once;
+rho is the proof-only output degree weight. This is still
+the realized finite stage image; the all-Config potential
+local compiler must supply its full intrinsic slice. -/
+def actualOutsideFreeMasterSliceWeightedRootedMassJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (root:NativeSite M.val)(Acover ρ:ℝ)(odd:Mark→Bool):ℝ:=
+  ∑l:actualOutsideFreeMasterStageSliceJan02,
+    if root∈l.val.support then Real.exp (Acover*
+      actualHistoricalCoverNumberJan02
+        (actualHistoricalOutputCoverJan02 H.x0 H.ratio H.level) l.val.support)*
+      ∑B:Finset (SignedSlot NS),ρ^B.card*
+        ‖actualOutsideFreeMasterSliceCoefficientJan02 l odd B‖ else 0
+
+theorem actualOutsideFreeMasterSliceWeightedRootedMassBoundJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (root:NativeSite M.val)(Acover ρ:ℝ)(odd:Mark→Bool)
+    (price:actualOutsideFreeMasterStageSliceJan02→ℝ)
+    (hp:∀l,(∑B:Finset (SignedSlot NS),ρ^B.card*
+      ‖actualOutsideFreeMasterSliceCoefficientJan02 l odd B‖)≤price l):
+    actualOutsideFreeMasterSliceWeightedRootedMassJan02 H root Acover ρ odd≤
+      ∑l:actualOutsideFreeMasterStageSliceJan02,
+        if root∈l.val.support then Real.exp (Acover*
+          actualHistoricalCoverNumberJan02
+            (actualHistoricalOutputCoverJan02 H.x0 H.ratio H.level) l.val.support)*price l else 0:=by
+  unfold actualOutsideFreeMasterSliceWeightedRootedMassJan02
+  apply Finset.sum_le_sum
+  intro l _
+  split
+  · exact mul_le_mul_of_nonneg_left (hp l) (Real.exp_nonneg _)
+  · rfl
+
 /-- Actual finite stage rooted positive mass, over physical
 intrinsic trace labels ONCE. Positive physical cover weight is
 supplied by the original rooted norm. Every local coefficient
