@@ -165,3 +165,50 @@ Remaining: actual full global numerical scalar/exterior coefficient
 identity and complete all-Config potential local population, local
 prior E/K source and chronology, true all-role uniform rooted small
 weighted cap and one fitted law. No U03/U1 gate increase.
+
+## 16:19 UTC update (supersedes the earlier status above)
+
+Verified remote head 37290f847bae039c948ed71dbdcb1b2fcf83267e,
+tree 023f39d05a9ac84d50d5b9c9e0e0b0da90f6c444, final direct master blob
+c06b740869ab88cea060684d35151b2d5ecc8adb (1292596 bytes).
+Byte-verified chunks and lease update used for all publications.
+Original native 15 modules/100 standard reports complete. Latest strict
+OriginalActualWickLiteralPathExpansion851 commit364b35bdb173bd668beb3fc858e4bc67203e5fdc
+source ea7b4fd317301682faf9427534f89af825015605
+log a78d3a246b4a2d56a7c8821c45d4314005e286c3
+receipt c68211d7a1f1ee56c9db8113a687cc44fb2bfecd.
+Sole live CPU6 original WickCoefficientRead851 session97704
+launched about 16:11 UTC, last wait still active; do not duplicate.
+Next exact tracked modules per native-wick/order.txt.
+
+Actual source milestones:
+- Full actual repaired Aintact Wick/region/post/current/owner/ratio/rare/guard
+  numerical reentry of the actual selected local trace; direct full original
+  chronological selected coefficient `actualExplicitMasterWholeAssignedJan02`
+  and central scalar weight. No product definition of whole coefficient.
+  Exact original first exponent divisor from all-or-zero copy counts
+  (e4e62eb811f83a7601311f42e0c275e7b49e1c15).
+- ACTUAL-WHOLE-SIGNED-EXTERIOR-REASSEMBLY.md exact source-level mathematical
+  proof: comparison raw even stable component grouping; original marked
+  first bank combined-even regroup; record permutation exact sign; input
+  A/C shuffles cancel; only true external Koszul and final output basis
+  shuffle survive. Diagnostic PASS1000 exact rational cases. Source-only
+  native candidate ActualExplicitSelectedComparisonPartitionJan02.lean.
+- Fresh genuine fix to pathless/long D: both actual exterior sites in
+  pregraph structural stencil/query independent of length and no new hard
+  numeric factors. Source theorem actualExplicitMasterPostExteriorProjected.
+  Explicit actual open target projected; actual unique output allocation
+  and exact original mark/output shuffle functions by selected anchor order.
+- Formal lane now has direct local own-chart numerical source (no global
+  GB) with true all-Config sector/owner/Bad, static finite potential
+  grammar, exact region/absolute matching and actual local source decoder;
+  local original pregraph and actual whole-site geometry source. Completing
+  exact local complete remote and physical registry. Physical lane actual
+  weighted sharp per-ticket, prior flag guard and root cap, derivative
+  protected row/det/Haar original exact suppliers.
+
+Still open: native elaboration of the large master; native composition
+of the whole signed exterior algebra identities; previous-q local-only
+event and complete intrinsic population (no global witness as zero
+condition), prior induction, actual uniformly small weighted all-role
+root cap and same-law fit. No score or mass gap claimed.
