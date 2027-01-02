@@ -89,7 +89,7 @@ theorem actualRawSharedFrameParentRadiusJan02(y:Site M.val)(e:Link N.val)
   rcases he with ((hroot|hpair)|haxial)|(hedge|hface)
   · obtain ⟨i,_,h⟩:=Finset.mem_biUnion.mp hroot
     obtain ⟨o,_,h⟩:=Finset.mem_biUnion.mp h
-    have h0:=rawRouteFromSite T y _ _ e (4*B)
+    have h0:=rawRouteFromSite (step:=step) (hNM:=hNM) y _ _ e (4*B)
       (rawParentSite T axialDecode member decode δF δQ Cn B hB y P.r0)
       (List.mem_toFinset.mp h)
     have hl:=rawRootLen T B hB i o
@@ -98,7 +98,7 @@ theorem actualRawSharedFrameParentRadiusJan02(y:Site M.val)(e:Link N.val)
   · obtain ⟨i,_,h⟩:=Finset.mem_biUnion.mp hpair
     obtain ⟨j,_,h⟩:=Finset.mem_biUnion.mp h
     obtain ⟨o,_,h⟩:=Finset.mem_biUnion.mp h
-    have h0:=rawRouteFromSite T y _ _ e (4*B)
+    have h0:=rawRouteFromSite (step:=step) (hNM:=hNM) y _ _ e (4*B)
       (rawParentSite T axialDecode member decode δF δQ Cn B hB y i)
       (List.mem_toFinset.mp h)
     have hl:=rawPairLen T B hB i j o
@@ -106,7 +106,7 @@ theorem actualRawSharedFrameParentRadiusJan02(y:Site M.val)(e:Link N.val)
       change 4*B+(actualOrderedLiftRoute o (Lift j-Lift i)).length≤_;omega))
   · obtain ⟨a,_,h⟩:=Finset.mem_biUnion.mp haxial
     obtain ⟨i,_,h⟩:=Finset.mem_biUnion.mp h
-    have h0:=rawRouteFromSite T y _ _ e (4*B)
+    have h0:=rawRouteFromSite (step:=step) (hNM:=hNM) y _ _ e (4*B)
       (rawParentSite T axialDecode member decode δF δQ Cn B hB y (axialDecode y a).1)
       (List.mem_toFinset.mp h)
     have hl:=rawPairLen T B hB (axialDecode y a).1 i (axialDecode y a).2
@@ -124,11 +124,11 @@ theorem actualRawSharedFrameParentRadiusJan02(y:Site M.val)(e:Link N.val)
     · rw [he]
       exact ht.trans (by exact_mod_cast (show 4*B≤12*B+2 by omega))
     · rw [he]
-      exact (dist_triangle _ _ _).trans (by push_cast at ht ⊢
+      exact (dist_triangle (toNativeSite y) (p (G.site y f.val.1)) _).trans (by push_cast at ht ⊢
         linarith [actualOldNativeParentAdvanceDist432 step.L hNM
           (G.site y f.val.1) f.val.2.1])
     · rw [he]
-      exact (dist_triangle _ _ _).trans (by push_cast at ht ⊢
+      exact (dist_triangle (toNativeSite y) (p (G.site y f.val.1)) _).trans (by push_cast at ht ⊢
         linarith [actualOldNativeParentAdvanceDist432 step.L hNM
           (G.site y f.val.1) f.val.2.2])
     · rw [he]
