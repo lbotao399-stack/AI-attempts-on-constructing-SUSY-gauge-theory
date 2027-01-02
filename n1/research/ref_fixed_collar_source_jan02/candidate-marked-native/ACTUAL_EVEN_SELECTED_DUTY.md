@@ -1,0 +1,5 @@
+# Actual early even selected history duty
+
+Original Tar/Duty Provides/Duty: no change to physical endpoint or field identities. ProvidesEven admits the real full even bank rather than demanding quarter neutral. At full ordinary rank use actual EvenLaurel (same zero slip, Ionic and true mixed mintv). At sparse rank use actual EvenIncX/EvenDark with true ply_U subgroup and zero slip. ArcEven and EvenLotR are then obtained directly from those same prices and exact original zero slip; no unrelated bank. Grade and physical selected field identity in DutyEven are the literal original ones, same covariance, scalar pressure and beta shift.
+
+This carrier is adequate for the fixed finite initial Move/Vault prefix where sizeK2 may grow by fixed factors. It cannot justify original all-depth Hold contraction for an unseparated relevant charge2 mass: that channel grows L rather than 1/4. The later mass-inclusive selected history must explicitly separate relevant mass and zero-read residual or prove the actual backwards-fit cap. No hidden assertion of Hold contraction. Source candidate adapted from exact original Tar/Duty, not elaborated/kernel checked, no gate.
