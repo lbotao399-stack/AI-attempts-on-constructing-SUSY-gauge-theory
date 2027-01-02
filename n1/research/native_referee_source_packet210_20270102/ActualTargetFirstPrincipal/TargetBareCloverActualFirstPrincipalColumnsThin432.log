@@ -1,0 +1,9 @@
+TargetBareCloverActualFirstPrincipalColumnsThin432.lean:95:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TargetBareClover.actualFirstOpenPairScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.actualFirstRadialOpenStrengthDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]

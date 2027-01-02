@@ -1,0 +1,11 @@
+{
+  "module": "ActualProtectedRecordRootedLinearCore432",
+  "sourceSHA256": "9404d286b246ccd0aad0a1ff2e2bfa11bf88f92399e657b3e15fca796c72a0cc",
+  "logSHA256": "5a59af1d5d138e5aee018588a64e81af8ca7892a4d2ceeb3be4cda598b94956a",
+  "objectSHA256": "6098726dc10fec3b8e2571e97c567cda31fbf72570eab3b737699b34c6898adc",
+  "exit": 0,
+  "wallSeconds": 8.781843464001213,
+  "directImports": {
+    "ActualOldNativeDirectStationaryRootedBondGradient432": "21f1bf9b7e52ace3c351c06e1b85d72b90a3eefd92abf72bae630d850f8a98df"
+  }
+}
