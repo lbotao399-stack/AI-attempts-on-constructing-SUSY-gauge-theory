@@ -1,0 +1,4 @@
+PASS 16 exact injective Euclidean periodic lift balls including seam centers
+PASS 253200 actual positive face records, complete four-vertex incidence and 24(4R+1)^4 bound
+PASS l-infinity box is strictly larger for nonzero radius (not identical roster)
+Scope: exact finite integer diagnostic; no analytic probability estimate or Lean credit.
