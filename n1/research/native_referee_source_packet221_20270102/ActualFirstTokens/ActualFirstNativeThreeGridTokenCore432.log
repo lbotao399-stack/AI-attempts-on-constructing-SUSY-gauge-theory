@@ -1,0 +1,10 @@
+'Step17Source.Occupied.Marked.ActualFirstPhysicalRead432.rawSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualFirstPhysicalRead432.midRawSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualFirstPhysicalRead432.compatibleSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeW1OriginalTokenInjective432' depends on axioms: [propext]

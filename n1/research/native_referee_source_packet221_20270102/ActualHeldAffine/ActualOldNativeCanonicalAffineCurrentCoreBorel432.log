@@ -1,0 +1,23 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeCanonicalAffineCurrentCoreBorel432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeCanonicalAffineMeanCoreBorel432`:
+  [NeZero n]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-uniform-hessian/src/ActualOldNativeCanonicalAffineCurrentCoreBorel432.lean:25:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeCanonicalAffineCorePacketOrder432`:
+  [NeZero n]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalAffineCurrentCoreBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalAffineMeanCoreBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalAffineCorePacketOrder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

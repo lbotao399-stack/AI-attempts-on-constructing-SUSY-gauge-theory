@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeBandErrorBinomialPhysicalC2_432",
+  "sourceSHA256": "ad4d1b911549851e26dc9cf1f346084b3a88f8e5882797ba651ec45cd9247090",
+  "logSHA256": "cf608852ae680b6c228e74faac636b8ef4945e70d3a26c7cb5ee4b048a2091fc",
+  "objectSHA256": "c35579bf27aecf4aed8c85962fe32c724c53464d069db69988e8689302f2be12",
+  "directImportObjects": {
+    "ActualOldNativeBandCommonJetAdapter432": "85d04a1b776fb3f916c4085aee23cb091ea16e10d6405b4824e326fc2c46ec40",
+    "ActualNativeQuarterBinomialFieldC2_432": null
+  },
+  "exit": 0,
+  "wallSeconds": 160.74536699099917
+}

@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeCommonQuarterFromUniformMoment432",
+  "sourceSHA256": "fb7c78f92fae51b8ad634784854d08039b95a1128f243a6b493323c6a078df38",
+  "logSHA256": "024f5fef9565a4459067092a938605d8b51000881e8998f476a2a03c59567f22",
+  "objectSHA256": "68c250e4ded2c9ee1525f19aa4d4ce948f2b181ac94e757418a30d65190011e8",
+  "directImportObjects": {
+    "ActualOldNativeBandFourierMomentUniform432": null,
+    "ActualOldNativeBandErrorChooseSmall432": null
+  },
+  "exit": 0,
+  "wallSeconds": 107.04838919000031
+}

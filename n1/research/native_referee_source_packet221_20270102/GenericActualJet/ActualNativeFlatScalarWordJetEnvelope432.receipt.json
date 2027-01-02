@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeFlatScalarWordJetEnvelope432",
+  "sourceSHA256": "b487c666d03587f74ff02e52d3dc97f7c82e3a54a6fea0a07c59508cb572a838",
+  "logSHA256": "38d3d9e22ced5851d694526edb414ad6a7ab38cf04628f4a201b403b8d68644d",
+  "objectSHA256": "10d7d5532c51f28bee0bd013ca6991b1c92064ab4a3f06f94450e3bdcb03ebff",
+  "exit": 0,
+  "wallSeconds": 5.861035758000071,
+  "directImports": {
+    "ActualNativePathCommonJetEnvelope432": "1fa3ae13d4207f6d8ff8093d63f00b3c15dfb3d4b21b972b087dbc7da494cffa",
+    "Mathlib.Analysis.Complex.Exponential": "43155a7680c51e2e721cf6af791ed64315159df39369428bbaeee18be18a6058"
+  }
+}

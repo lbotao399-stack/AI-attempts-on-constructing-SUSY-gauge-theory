@@ -1,0 +1,65 @@
+ActualFirstSignedHardOddRoot432.lean:37:39: warning: This simp argument is unused:
+  Int.cast_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵m̵u̵l̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵n̵e̵g̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵o̵f̵N̵a̵t̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲I̲n̲t̲.̲c̲a̲s̲t̲_̲a̲d̲d̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲m̲u̲l̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲o̲f̲N̲a̲t̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲n̲a̲t̲C̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedHardOddRoot432.lean:44:13: warning: This simp argument is unused:
+  Int.cast_add
+
+Hint: Omit it from the simp argument list.
+  simp only [̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵m̵u̵l̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵n̵e̵g̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵o̵f̵N̵a̵t̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲I̲n̲t̲.̲c̲a̲s̲t̲_̲m̲u̲l̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲n̲e̲g̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲o̲f̲N̲a̲t̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲n̲a̲t̲C̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedHardOddRoot432.lean:75:15: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵s̵,̵Bool.false_eq_true, ̲if_false, ̲if_true, ̲actualFirstHardDoubleLiftSub432,
+        actualFirstHardDoubleLiftNeg432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedHardOddRoot432.lean:92:8: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵i̵g̵n̵e̵d̵S̵i̵t̵e̵4̵3̵2̵,̵P̵a̵p̵e̵r̵.̵u̵n̵i̵t̵S̵t̵e̵p̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵,̵h̵k̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵k̵,̵k̵,̵h̵k̵S̵,̵h̵i̵S̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲i̲g̲n̲e̲d̲S̲i̲t̲e̲4̲3̲2̲,̲ ̲P̲a̲p̲e̲r̲.̲u̲n̲i̲t̲S̲t̲e̲p̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲j̲,̲ ̲h̲k̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲j̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲k̲,̲ ̲k̲,̲ ̲h̲k̲S̲,̲ ̲h̲i̲S̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedHardOddRoot432.lean:92:30: warning: This simp argument is unused:
+  Ne.symm hj
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵i̵g̵n̵e̵d̵S̵i̵t̵e̵4̵3̵2̵,̵P̵a̵p̵e̵r̵.̵u̵n̵i̵t̵S̵t̵e̵p̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵,̵h̵k̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵k̵,̵k̵,̵h̵k̵S̵,̵h̵i̵S̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲i̲g̲n̲e̲d̲S̲i̲t̲e̲4̲3̲2̲,̲ ̲P̲a̲p̲e̲r̲.̲u̲n̲i̲t̲S̲t̲e̲p̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲j̲,̲ ̲h̲k̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲k̲,̲ ̲k̲,̲ ̲h̲k̲S̲,̲ ̲h̲i̲S̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedHardOddRoot432.lean:92:41: warning: This simp argument is unused:
+  Ne.symm hk
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵i̵g̵n̵e̵d̵S̵i̵t̵e̵4̵3̵2̵,̵P̵a̵p̵e̵r̵.̵u̵n̵i̵t̵S̵t̵e̵p̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵,̵h̵k̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵k̵,̵k̵,̵h̵k̵S̵,̵h̵i̵S̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲i̲g̲n̲e̲d̲S̲i̲t̲e̲4̲3̲2̲,̲ ̲P̲a̲p̲e̲r̲.̲u̲n̲i̲t̲S̲t̲e̲p̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲j̲,̲ ̲h̲k̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲j̲,̲ ̲k̲,̲ ̲h̲k̲S̲,̲ ̲h̲i̲S̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedHardOddRoot432.lean:92:58: warning: This simp argument is unused:
+  hiS
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵i̵g̵n̵e̵d̵S̵i̵t̵e̵4̵3̵2̵,̵P̵a̵p̵e̵r̵.̵u̵n̵i̵t̵S̵t̵e̵p̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵,̵h̵k̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵k̵,̵k̵,̵h̵k̵S̵,̵h̵i̵S̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲i̲g̲n̲e̲d̲S̲i̲t̲e̲4̲3̲2̲,̲ ̲P̲a̲p̲e̲r̲.̲u̲n̲i̲t̲S̲t̲e̲p̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲j̲,̲ ̲h̲k̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲j̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲k̲,̲ ̲k̲,̲ ̲h̲k̲S̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedHardOddRoot432.lean:88:99: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualFirstSignedFineOddRoot432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstSignedSiteUnitStep432' depends on axioms: [propext, Quot.sound]

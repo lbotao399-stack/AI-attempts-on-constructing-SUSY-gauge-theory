@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeBandProjectionPhysicalC2_432",
+  "sourceSHA256": "5281a4b65c9f8c89e3ba182c3d0d6c22f249aaca18923aacaff9a3308a87095b",
+  "logSHA256": "e08814199bc53af21f78ac7c7115cf9f64dfe65b9c1f8f0af1b968d91b0eac08",
+  "objectSHA256": "c5f7aeae8843d84456abbab7d4c058d4425cfd304348098118d17038129c966c",
+  "directImportObjects": {
+    "ActualOldNativeBandCommonJetAdapter432": "85d04a1b776fb3f916c4085aee23cb091ea16e10d6405b4824e326fc2c46ec40",
+    "ActualOldNativePhysicalBandFieldCommonJetBound432": "76cd95e4b9f97b158cbe0fd33e434ed07d62276870bae76117dba7915c9b3c1f",
+    "ActualNativeHalfProjectionBudget432": null
+  },
+  "exit": 0,
+  "wallSeconds": 7.0849225189995195
+}
