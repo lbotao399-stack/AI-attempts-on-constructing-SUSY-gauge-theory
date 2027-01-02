@@ -1,0 +1,14 @@
+{
+  "module": "ActualNativePhysicalStrongBareProjection432",
+  "sourceSHA256": "34f58a73585359c16cc7e39c789561fe6958ff6f6e36e74e513bfcdaf067dc42",
+  "logSHA256": "52308d4c918aa178e4bba125c2d4d1bfff200b5cc178bbc73893adbe009d95f8",
+  "objectSHA256": "4451d59137ab6a4107c7bf2dbc4f6fcdceec689bd158285fd1c6f18d50ad12f8",
+  "directImportObjects": {
+    "ActualNativePhysicalBareProjectionReach432": "5fcea1fff268ee22d24cc2210f7d645fb825e7b4c865e3996370d50bb68d07c8",
+    "ActualNativePhysicalStrongBareGrouped432": "fa04bb2f9fb04e851b5d0ca481c11a34ffce64552eb1853a4b0cd67ba04e2ef5",
+    "ActualNativePhysicalLeafReachRate432": "541ad639597f3a143260e724f28b6b2340bf4419fb8dc743ae1052e4d0b3553a",
+    "ActualOldNativeBareDirectHTDUniform432": "33d7210577ab20b17026733e934bab812ca35cf6913af7d9b28cd144dbf2e987"
+  },
+  "exit": 0,
+  "wallSeconds": 5.104855546000181
+}
