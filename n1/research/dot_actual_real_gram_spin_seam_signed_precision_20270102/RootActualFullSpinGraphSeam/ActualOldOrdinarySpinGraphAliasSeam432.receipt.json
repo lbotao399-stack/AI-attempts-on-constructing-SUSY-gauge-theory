@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualHistoryAliasSeam432": "562cc0b65862a3ae877690629ecf0ee210e3d9538931d364922569802c9a343c",
+    "ActualOldOrdinaryVariableSpinPrincipalSplit432": "496806f8dc19a090746ff93c7221811115c2129e48804504849077ef259881aa"
+  },
+  "exit": 0,
+  "logSHA256": "f7989446cfd7f5890a5195b9ba7563451b0433a1c8ab355a964d7d38a77e4121",
+  "module": "ActualOldOrdinarySpinGraphAliasSeam432",
+  "objectSHA256": "13d8aab7121b2fc2e5889a9643c2f756b0c4b922adbefc97c3539b104adf2e4a",
+  "planSHA256": "103df12732a1bc5babb28a08edf11f21ac10dfc3a12c794b861974ddcfe01940",
+  "sourceSHA256": "9c522aa094ee8ae135d88def1698d73b82db7eff00c6cd4a1ef5b06fb7de40dd",
+  "wallSeconds": 209.24242816401238
+}
