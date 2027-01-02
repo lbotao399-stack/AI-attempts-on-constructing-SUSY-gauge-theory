@@ -50,7 +50,7 @@ theorem actualShortAffineCoordinateLeRadiusJan02(z:A.used→ℝ)(q:Col):
   unfold actualCorrectedShortAffineRadiusJan02
   exact abs_le_of_sq_le_sq (hq.trans_eq (Real.sq_sqrt hn).symm) (Real.sqrt_nonneg _)
 
-private theorem actualListProfileProductRangeJan02 {I:Type}(f:I→ℝ)
+theorem actualListProfileProductRangeJan02 {I:Type}(f:I→ℝ)
     (l:List I)(h:∀i,0≤f i∧f i≤1):0≤(l.map f).prod∧(l.map f).prod≤1:=by
   induction l with
   | nil=>simp
