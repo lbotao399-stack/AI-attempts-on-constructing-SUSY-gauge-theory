@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativePhysicalCompleteWeightDom432",
+  "sourceSHA256": "99306e4827d3bf01c5bf883e273da11014dd54c15478a2425fbd4ec9b5a03f4d",
+  "logSHA256": "f9eac88aa71e277e7786d61524ee5b64e36cfba4c9228b32a91a5533d0e25ab0",
+  "objectSHA256": "23e97beecd669541f93253c409d023f0826ba5587ff98acd02f4d48b71e225c3",
+  "directImportObjects": {
+    "ActualNativePhysicalWeightDominatesLift432": "0835917138aeb5e1010512efc16fec3afe0ad7dd51f2912209766d66acb10fb9",
+    "ActualNativePhysicalLeafLiftLen432": "354424a30e1ac322b8401912c61bd44a9d301c7fad0c502ec9a3ea85dbfcdd3d",
+    "ActualNativePhysicalBareProjectionReach432": "5fcea1fff268ee22d24cc2210f7d645fb825e7b4c865e3996370d50bb68d07c8"
+  },
+  "exit": 0,
+  "wallSeconds": 198.14199145300154
+}

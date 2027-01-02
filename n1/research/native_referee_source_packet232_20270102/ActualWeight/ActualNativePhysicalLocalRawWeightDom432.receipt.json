@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativePhysicalLocalRawWeightDom432",
+  "sourceSHA256": "1a88169f97195044291e789d24ffc9e6b9c4f912b296d1e7257e0b78d0675c63",
+  "logSHA256": "2578813096931a107c4a697598c013e7424ea2c22afc45b89dd9909afd8f27a9",
+  "objectSHA256": "069e76d6dfd0941cd6cbafc2b24cfc4bd2fbb3e3354542f41aac9b2582d30ee9",
+  "directImportObjects": {
+    "ActualNativePhysicalWeightDominatesLift432": "0835917138aeb5e1010512efc16fec3afe0ad7dd51f2912209766d66acb10fb9",
+    "ActualNativePhysicalCompleteWeightDom432": "23e97beecd669541f93253c409d023f0826ba5587ff98acd02f4d48b71e225c3",
+    "ActualNativePhysicalLocalResidualReach432": "8205dac47ac061dd0491dcef443b7811b4458b38be11164f0138505d8ad8d148"
+  },
+  "exit": 0,
+  "wallSeconds": 111.89976484599902
+}

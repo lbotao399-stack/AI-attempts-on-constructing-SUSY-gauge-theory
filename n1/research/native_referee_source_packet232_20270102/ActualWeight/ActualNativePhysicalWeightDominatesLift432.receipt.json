@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativePhysicalWeightDominatesLift432",
+  "sourceSHA256": "8cc73ab017fa5d24bcf6a22e327077055a1057d557c46c904147962cdda70720",
+  "logSHA256": "ba4d01eb148fd84d7e2d0652a01901c818ff7942b4762b2ab5f1fdd3a48e47e3",
+  "objectSHA256": "0835917138aeb5e1010512efc16fec3afe0ad7dd51f2912209766d66acb10fb9",
+  "directImportObjects": {
+    "ActualNativePhysicalLiftLen432": "fae677832655764df7c0e0b9480695837462dde75c48fea44db379e1b465fe74"
+  },
+  "exit": 0,
+  "wallSeconds": 111.7736156280007
+}

@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeStructuralZeroMask432",
+  "sourceSHA256": "29d721c2910e9da5837a949e0416542054da21f3899745b74005763133765b19",
+  "logSHA256": "752e07de7a393066b264f9ec02240b754e38947a49bc396d48a976fd1caced26",
+  "objectSHA256": "4ea59ba48535b64d52d4fa0ef9f1ad49452f3b3214e75a05db8ba1ade736dbb2",
+  "exit": 0,
+  "wallSeconds": 77.1376434010017,
+  "directImports": {
+    "ActualNativeWeightedShortLongBudget432": "da02ec1bf14dfab186a3380118a6c0b12e016595b5bca953ee00670905e6f201"
+  }
+}
