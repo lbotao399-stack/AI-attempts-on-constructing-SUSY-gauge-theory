@@ -1,0 +1,671 @@
+{
+  "issues": [],
+  "nodes": {
+    "ActualFirstVariableBox432": {
+      "imports": [
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Data.Complex.Basic",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Abel"
+      ],
+      "oldObject": "../../cold2-lane/imports/ActualFirstVariableBox432.olean",
+      "oldSHA256": "fd11dec144922c2ee1d5821d3a1b45e537b86c41a4805824f5cec6e83701801d",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/ActualFirstVariableBox432.lean",
+      "sourceSHA256": "cbcc7282f8b563976074e43eee71d3325919e2e9c2c598e92cb9d4cb8854b258",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/ActualFirstVariableBox432.olean",
+      "stepSHA256": "fd11dec144922c2ee1d5821d3a1b45e537b86c41a4805824f5cec6e83701801d"
+    },
+    "ActualOldNativeFineCenterCore432": {
+      "imports": [
+        "ActualOldUncutPhysicalCellEquivCore432"
+      ],
+      "oldObject": "../../author-lane/ActualOldNativeFineCenterCore432.olean",
+      "oldSHA256": "32493b985623a55df7ab65105576d821b002fadc8a34a2cc1ad0edf7f1da6e52",
+      "source": "../../author-lane/ActualOldNativeFineCenterCore432.lean",
+      "sourceSHA256": "18655931283efc7906d180130a4e6889d9c8188b15e7e841733c53b0ee6295d5",
+      "stepObject": "../../author-lane/ActualOldNativeFineCenterCore432.olean",
+      "stepSHA256": "32493b985623a55df7ab65105576d821b002fadc8a34a2cc1ad0edf7f1da6e52"
+    },
+    "ActualOldNativeFineCenterStraightCore432": {
+      "imports": [
+        "ActualOldNativeFineCenterCore432",
+        "ActualOldReplicaCoordAdvanceCore432",
+        "OriginalActualNativeCanonicalLiftPath851"
+      ],
+      "oldObject": "../../author-lane/ActualOldNativeFineCenterStraightCore432.olean",
+      "oldSHA256": "97009a5b6060831394569cebeb724bfe827f4ea4b312a10063caaa0129e44d21",
+      "source": "../../author-lane/ActualOldNativeFineCenterStraightCore432.lean",
+      "sourceSHA256": "5194518ae7dd180bc7364d11cbf37d40486ab957dfea1e9d3a6b7050a81c0b59",
+      "stepObject": "../../author-lane/ActualOldNativeFineCenterStraightCore432.olean",
+      "stepSHA256": "97009a5b6060831394569cebeb724bfe827f4ea4b312a10063caaa0129e44d21"
+    },
+    "ActualOldNativeLiteralCenteredT0432": {
+      "imports": [
+        "ActualOldSharedProtectedSiteGeometryCoreUnified432",
+        "ActualOldNativePatchAllRouteLength432"
+      ],
+      "oldObject": "../../u13-weak-independent/ActualOldNativeLiteralCenteredT0432.olean",
+      "oldSHA256": "344a1b12bff34ea9cf9eb886ead1a031125956ccf87d34117e128312ade628f8",
+      "source": "../../u13-weak-independent/ActualOldNativeLiteralCenteredT0432.lean",
+      "sourceSHA256": "2ad292a71de18bdabc735a23dd6b2e128f2f4b4dfb525f2e7413dcdc2236e8c3",
+      "stepObject": "../../u13-weak-independent/ActualOldNativeLiteralCenteredT0432.olean",
+      "stepSHA256": "344a1b12bff34ea9cf9eb886ead1a031125956ccf87d34117e128312ade628f8"
+    },
+    "ActualOldNativeLiteralT0Tags432": {
+      "imports": [
+        "ActualOldNativeLiteralCenteredT0432",
+        "ActualOldNativeRawTagWeightCore432"
+      ],
+      "oldObject": "../../u13-weak-independent/ActualOldNativeLiteralT0Tags432.olean",
+      "oldSHA256": "dd03207877c05cca01dae8937b66b4d4b8f8e7ea5fca498263d2fec18722570c",
+      "source": "../../u13-weak-independent/ActualOldNativeLiteralT0Tags432.lean",
+      "sourceSHA256": "90fc3f178ec12cd0423ffe057346f17b14bee954691cdbedab08514796e65453",
+      "stepObject": "../../u13-weak-independent/ActualOldNativeLiteralT0Tags432.olean",
+      "stepSHA256": "dd03207877c05cca01dae8937b66b4d4b8f8e7ea5fca498263d2fec18722570c"
+    },
+    "ActualOldNativePatchAllRouteLength432": {
+      "imports": [
+        "ActualOrderedLiftRouteCore432"
+      ],
+      "oldObject": "../../u13-weak-independent/ActualOldNativePatchAllRouteLength432.olean",
+      "oldSHA256": "322c3b0b3dec98089937e15666b7d4e9c73edcb5530833077678feaf996dd50b",
+      "source": "../../u13-weak-independent/ActualOldNativePatchAllRouteLength432.lean",
+      "sourceSHA256": "025de995692a72b3d35f4f22269de416bf68f6fdd91bfa3479687eb8afbc66a8",
+      "stepObject": "../../u13-weak-independent/ActualOldNativePatchAllRouteLength432.olean",
+      "stepSHA256": "322c3b0b3dec98089937e15666b7d4e9c73edcb5530833077678feaf996dd50b"
+    },
+    "ActualOldNativeRawTagWeightCore432": {
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Field",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "oldObject": "../../author-lane/ActualOldNativeRawTagWeightCore432.olean",
+      "oldSHA256": "20fc41edb16677373674bc7a13a0614b4075a8fb5c558182f1a9aec60eeee35e",
+      "source": "../../author-lane/ActualOldNativeRawTagWeightCore432.lean",
+      "sourceSHA256": "2fb87d710c8b24a23bc5a5a46907af370952a795bed5d2604647eaf65dac1989",
+      "stepObject": "../../author-lane/ActualOldNativeRawTagWeightCore432.olean",
+      "stepSHA256": "20fc41edb16677373674bc7a13a0614b4075a8fb5c558182f1a9aec60eeee35e"
+    },
+    "ActualOldReplicaCoordAdvanceCore432": {
+      "imports": [
+        "OriginalActualNativeCenteredSiteCore851"
+      ],
+      "oldObject": "../../author-lane/ActualOldReplicaCoordAdvanceCore432.olean",
+      "oldSHA256": "fc32176e70204d4b46db5ec0d8b8b34746140bfb2d742c08af6980ea25cb6a94",
+      "source": "../../author-lane/ActualOldReplicaCoordAdvanceCore432.lean",
+      "sourceSHA256": "97be6385ce7ce8d5cafc954f2a48c3f1b25e5caca3bc27d1ac837c469b236e0f",
+      "stepObject": "../../author-lane/ActualOldReplicaCoordAdvanceCore432.olean",
+      "stepSHA256": "fc32176e70204d4b46db5ec0d8b8b34746140bfb2d742c08af6980ea25cb6a94"
+    },
+    "ActualOldSharedProtectedSiteGeometryCoreUnified432": {
+      "imports": [
+        "ActualProtectedRecordGeometryCore432",
+        "ActualOldNativeFineCenterStraightCore432"
+      ],
+      "oldObject": "../../author-lane/ActualOldSharedProtectedSiteGeometryCoreUnified432.olean",
+      "oldSHA256": "c7a4d41ea7a962c2b598260c669553b9d4f83b087ec9d70acdd3f6c5b69a2c77",
+      "source": "../../author-lane/ActualOldSharedProtectedSiteGeometryCoreUnified432.lean",
+      "sourceSHA256": "d2575c416318202972efa607111589745f31a5e1eed7da3b445139a6a0edd0e5",
+      "stepObject": "../../author-lane/ActualOldSharedProtectedSiteGeometryCoreUnified432.olean",
+      "stepSHA256": "c7a4d41ea7a962c2b598260c669553b9d4f83b087ec9d70acdd3f6c5b69a2c77"
+    },
+    "ActualOldUncutPhysicalCellEquivCore432": {
+      "imports": [
+        "OriginalActualCenteredCellDigitCore851",
+        "Mathlib.Data.Fintype.EquivFin"
+      ],
+      "oldObject": "../../author-lane/ActualOldUncutPhysicalCellEquivCore432.olean",
+      "oldSHA256": "53a56a7e68ae5c78fea52bee7536c37ea4c0fa43855a499af01710d21640c851",
+      "source": "../../author-lane/ActualOldUncutPhysicalCellEquivCore432.lean",
+      "sourceSHA256": "22f1c1a7ff2fc98486b3d29117e0e7b602b437a999708a91b097b1c1a0cf6b36",
+      "stepObject": "../../author-lane/ActualOldUncutPhysicalCellEquivCore432.olean",
+      "stepSHA256": "53a56a7e68ae5c78fea52bee7536c37ea4c0fa43855a499af01710d21640c851"
+    },
+    "ActualOrderedLiftRouteCore432": {
+      "imports": [
+        "OriginalActualNativeCanonicalLiftPath851"
+      ],
+      "oldObject": "../../cold2-lane/imports/ActualOrderedLiftRouteCore432.olean",
+      "oldSHA256": "1eb308bd071c3ef8c5fc3fdce1b8c4b4a8db643b66002d6c3aeda12ee3bf5ab0",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/ActualOrderedLiftRouteCore432.lean",
+      "sourceSHA256": "779f0efed0333e06982a3c305481dcea2a4f97041fd99aff190720696bd11c73",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/ActualOrderedLiftRouteCore432.olean",
+      "stepSHA256": "1eb308bd071c3ef8c5fc3fdce1b8c4b4a8db643b66002d6c3aeda12ee3bf5ab0"
+    },
+    "ActualProtectedRecordGeometryCore432": {
+      "imports": [
+        "ActualOrderedLiftRouteCore432",
+        "OriginalActualNativeGroupedPathPrice851",
+        "OriginalActualNativePermPath948",
+        "ActualFirstVariableBox432"
+      ],
+      "oldObject": "../../cold2-lane/imports/ActualProtectedRecordGeometryCore432.olean",
+      "oldSHA256": "836943135601f92da7556e5e6156fa238252de7625d89d5a8110dbe6ff1c2a4c",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/ActualProtectedRecordGeometryCore432.lean",
+      "sourceSHA256": "5b30c036770f03542d97b26b9f1250bb5b5295c27843def8aaaab9995d97b5b3",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/ActualProtectedRecordGeometryCore432.olean",
+      "stepSHA256": "836943135601f92da7556e5e6156fa238252de7625d89d5a8110dbe6ff1c2a4c"
+    },
+    "Mathlib.Algebra.BigOperators.Field": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Field.olean",
+      "oldSHA256": "2c7158c759eb3f3a65bc9a8302a6be88f225b7a80ce667a046017fc53ede28ab",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Field.olean",
+      "stepSHA256": "2c7158c759eb3f3a65bc9a8302a6be88f225b7a80ce667a046017fc53ede28ab"
+    },
+    "Mathlib.Algebra.BigOperators.Fin": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Fin.olean",
+      "oldSHA256": "f020a449eabb0413235f73e7418cdf5ef32fa048380f3ce12538b5036177cf29",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Fin.olean",
+      "stepSHA256": "f020a449eabb0413235f73e7418cdf5ef32fa048380f3ce12538b5036177cf29"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Ring/Finset.olean",
+      "oldSHA256": "c7e5f04a69633a14b57a58099c82285c8250b738c4cd38ac256fcae7e26c7bbb",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Ring/Finset.olean",
+      "stepSHA256": "c7e5f04a69633a14b57a58099c82285c8250b738c4cd38ac256fcae7e26c7bbb"
+    },
+    "Mathlib.Analysis.CStarAlgebra.Matrix": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/CStarAlgebra/Matrix.olean",
+      "oldSHA256": "f1b10b2dff76086dbb9162e47e3c60a0dd6d1bfd2b8e94d8e2945c4d751537a9",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/CStarAlgebra/Matrix.olean",
+      "stepSHA256": "f1b10b2dff76086dbb9162e47e3c60a0dd6d1bfd2b8e94d8e2945c4d751537a9"
+    },
+    "Mathlib.Analysis.Complex.Basic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/Complex/Basic.olean",
+      "oldSHA256": "dfa9a3a478830714fb3105c2c4d3007720cebf25ec85bf8c29c3e71d8bb0aba5",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/Complex/Basic.olean",
+      "stepSHA256": "dfa9a3a478830714fb3105c2c4d3007720cebf25ec85bf8c29c3e71d8bb0aba5"
+    },
+    "Mathlib.Analysis.Matrix.Normed": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/Matrix/Normed.olean",
+      "oldSHA256": "1d2c9e20f44df8f04198895de8b0790dc484ca7696df0b9eb63c02a1342d1de6",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/Matrix/Normed.olean",
+      "stepSHA256": "1d2c9e20f44df8f04198895de8b0790dc484ca7696df0b9eb63c02a1342d1de6"
+    },
+    "Mathlib.Analysis.Real.Sqrt": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/Real/Sqrt.olean",
+      "oldSHA256": "6eae01d1c7066dcc655056018715479c3fbb831d06307e7ba79d34388d7c041f",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/Real/Sqrt.olean",
+      "stepSHA256": "6eae01d1c7066dcc655056018715479c3fbb831d06307e7ba79d34388d7c041f"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Pow/Real.olean",
+      "oldSHA256": "a5d5ea7762c34422200b8549a96342c0b6a89b65e30f5daa8111a9c85026fab3",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Pow/Real.olean",
+      "stepSHA256": "a5d5ea7762c34422200b8549a96342c0b6a89b65e30f5daa8111a9c85026fab3"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Sqrt": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Sqrt.olean",
+      "oldSHA256": "65f0d6fdb66f98002d9e8e9cb16b2545728018764f1acf20be4fbf72e8abca3b",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Sqrt.olean",
+      "stepSHA256": "65f0d6fdb66f98002d9e8e9cb16b2545728018764f1acf20be4fbf72e8abca3b"
+    },
+    "Mathlib.Data.Complex.Basic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Complex/Basic.olean",
+      "oldSHA256": "0d29b239ede2b8e108d7432e83b050475b3df599e97b47fc5e19f49523ba445d",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Complex/Basic.olean",
+      "stepSHA256": "0d29b239ede2b8e108d7432e83b050475b3df599e97b47fc5e19f49523ba445d"
+    },
+    "Mathlib.Data.Fintype.BigOperators": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean",
+      "oldSHA256": "e9e47e19312252f1f7e73800173cc8e4a5001517a7f385665af244b0423c998e",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/BigOperators.olean",
+      "stepSHA256": "e9e47e19312252f1f7e73800173cc8e4a5001517a7f385665af244b0423c998e"
+    },
+    "Mathlib.Data.Fintype.Card": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Card.olean",
+      "oldSHA256": "f76174422d100fe3ca9d354613cb3293d8e0b3dad55692a71096b3f23ead651d",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/Card.olean",
+      "stepSHA256": "f76174422d100fe3ca9d354613cb3293d8e0b3dad55692a71096b3f23ead651d"
+    },
+    "Mathlib.Data.Fintype.EquivFin": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/EquivFin.olean",
+      "oldSHA256": "39d157c63464325937f2a097e24a31df3d9cbe502e6c480ddd3ac26062bd51e9",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Fintype/EquivFin.olean",
+      "stepSHA256": "39d157c63464325937f2a097e24a31df3d9cbe502e6c480ddd3ac26062bd51e9"
+    },
+    "Mathlib.Data.List.Perm.Basic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/List/Perm/Basic.olean",
+      "oldSHA256": "3a55fad06a696917553c500893adb7a78828f68f44054a72508e7568fa99fc68",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/List/Perm/Basic.olean",
+      "stepSHA256": "3a55fad06a696917553c500893adb7a78828f68f44054a72508e7568fa99fc68"
+    },
+    "Mathlib.Data.Matrix.Basic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Matrix/Basic.olean",
+      "oldSHA256": "18b1e650cf045d0ba14d59bb7b0cad91910f5d25c78046b52f69611d4826eb40",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Matrix/Basic.olean",
+      "stepSHA256": "18b1e650cf045d0ba14d59bb7b0cad91910f5d25c78046b52f69611d4826eb40"
+    },
+    "Mathlib.Data.Real.Basic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Real/Basic.olean",
+      "oldSHA256": "8097d6032476af4520f0c0a08f69eb04c7adbdedb5fc0e719af580878d817d6e",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/Real/Basic.olean",
+      "stepSHA256": "8097d6032476af4520f0c0a08f69eb04c7adbdedb5fc0e719af580878d817d6e"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean",
+      "oldSHA256": "0598740d212f37ce0e8fb28030f09909e85158caba6d92b980b4e91b149e1901",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean",
+      "stepSHA256": "0598740d212f37ce0e8fb28030f09909e85158caba6d92b980b4e91b149e1901"
+    },
+    "Mathlib.GroupTheory.Perm.Sign": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean",
+      "oldSHA256": "095c45fbee6d24adfd64a9f79d9ec26a50a43c3472bcdbb175c447a8d4a050fd",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Sign.olean",
+      "stepSHA256": "095c45fbee6d24adfd64a9f79d9ec26a50a43c3472bcdbb175c447a8d4a050fd"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Adjugate": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Adjugate.olean",
+      "oldSHA256": "6212f52160cd6583bb77e15e101938b98088ed9578bded212d8d15aa64fd7a4a",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Adjugate.olean",
+      "stepSHA256": "6212f52160cd6583bb77e15e101938b98088ed9578bded212d8d15aa64fd7a4a"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Trace": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Trace.olean",
+      "oldSHA256": "0b26568f8ae4c07ce546d6e53963a339da7ae69e98cd899f777b304e50bdc9df",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Trace.olean",
+      "stepSHA256": "0b26568f8ae4c07ce546d6e53963a339da7ae69e98cd899f777b304e50bdc9df"
+    },
+    "Mathlib.LinearAlgebra.UnitaryGroup": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/UnitaryGroup.olean",
+      "oldSHA256": "9f5f97182d99d07a90ae36758ebb78ad307b21f9f93308a54f1f441067aab8c9",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/UnitaryGroup.olean",
+      "stepSHA256": "9f5f97182d99d07a90ae36758ebb78ad307b21f9f93308a54f1f441067aab8c9"
+    },
+    "Mathlib.Logic.Equiv.Fin.Basic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean",
+      "oldSHA256": "0f72df41ce07055954fe1ad3e063c8f08cb0ca28c733aa74a5ca41d35adf3626",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean",
+      "stepSHA256": "0f72df41ce07055954fe1ad3e063c8f08cb0ca28c733aa74a5ca41d35adf3626"
+    },
+    "Mathlib.MeasureTheory.Constructions.BorelSpace.Complex": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Constructions/BorelSpace/Complex.olean",
+      "oldSHA256": "25536cc89857ed109eb5569c5d901d1d29177804c0e373f119a1e8aa891ca23f",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Constructions/BorelSpace/Complex.olean",
+      "stepSHA256": "25536cc89857ed109eb5569c5d901d1d29177804c0e373f119a1e8aa891ca23f"
+    },
+    "Mathlib.MeasureTheory.Constructions.Pi": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Constructions/Pi.olean",
+      "oldSHA256": "e04afb9e9d28496d2a296b3c8828215c0f30d2ebcd703511d0566f27b783e4c9",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Constructions/Pi.olean",
+      "stepSHA256": "e04afb9e9d28496d2a296b3c8828215c0f30d2ebcd703511d0566f27b783e4c9"
+    },
+    "Mathlib.MeasureTheory.Integral.Bochner.Basic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Integral/Bochner/Basic.olean",
+      "oldSHA256": "cc4220ae5eec426402f36199e383cbd32bee76b191bf2798afeed69452f7f26e",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Integral/Bochner/Basic.olean",
+      "stepSHA256": "cc4220ae5eec426402f36199e383cbd32bee76b191bf2798afeed69452f7f26e"
+    },
+    "Mathlib.MeasureTheory.Measure.Haar.Basic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Measure/Haar/Basic.olean",
+      "oldSHA256": "e8436483e0755b8819e969d31b5505d190a6040ea6c406e0c25b6a065a670257",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Measure/Haar/Basic.olean",
+      "stepSHA256": "e8436483e0755b8819e969d31b5505d190a6040ea6c406e0c25b6a065a670257"
+    },
+    "Mathlib.Tactic": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean",
+      "oldSHA256": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean",
+      "stepSHA256": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+    },
+    "Mathlib.Tactic.Abel": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/Abel.olean",
+      "oldSHA256": "b7c76163442c9c42272b3b0d4de1e7e80e98da925b8226315a69befbbf295240",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/Abel.olean",
+      "stepSHA256": "b7c76163442c9c42272b3b0d4de1e7e80e98da925b8226315a69befbbf295240"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean",
+      "oldSHA256": "2e4e3b4384f5a4c133704ff6ccb90e7cbca90ce65ed34e2662f75a2dd7526dc9",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean",
+      "stepSHA256": "2e4e3b4384f5a4c133704ff6ccb90e7cbca90ce65ed34e2662f75a2dd7526dc9"
+    },
+    "Mathlib.Tactic.FinCases": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.olean",
+      "oldSHA256": "768410b204858d98ae3e571beb8c1c0ff12268fa4706d42a7b0b1ecc28a2d643",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.olean",
+      "stepSHA256": "768410b204858d98ae3e571beb8c1c0ff12268fa4706d42a7b0b1ecc28a2d643"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean",
+      "oldSHA256": "bbe0c9d1f3d5471ae115ccd10d9ef2f6dc5ec645bad49ee5a04830c178e42091",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean",
+      "stepSHA256": "bbe0c9d1f3d5471ae115ccd10d9ef2f6dc5ec645bad49ee5a04830c178e42091"
+    },
+    "Mathlib.Tactic.LinearCombination": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean",
+      "oldSHA256": "e4487ef3e033c8a8cfe8562ee7a96d2926444bd73c7f138f265b58a8d1d14c08",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/LinearCombination.olean",
+      "stepSHA256": "e4487ef3e033c8a8cfe8562ee7a96d2926444bd73c7f138f265b58a8d1d14c08"
+    },
+    "Mathlib.Tactic.NoncommRing": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/NoncommRing.olean",
+      "oldSHA256": "1f235ae441d65c11cbf17428ca12454928c9741afc0a80f5dc0fd34adb9e6d47",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/NoncommRing.olean",
+      "stepSHA256": "1f235ae441d65c11cbf17428ca12454928c9741afc0a80f5dc0fd34adb9e6d47"
+    },
+    "Mathlib.Tactic.NormNum": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/NormNum.olean",
+      "oldSHA256": "54e0a5e892e05629d6b26fe7b0fcc4277a7b0f47e15d237013292829b78aee0d",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/NormNum.olean",
+      "stepSHA256": "54e0a5e892e05629d6b26fe7b0fcc4277a7b0f47e15d237013292829b78aee0d"
+    },
+    "Mathlib.Tactic.Positivity": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/Positivity.olean",
+      "oldSHA256": "2cc0157fed7329f829258ec4d02d8a507b75db2dbe35836992c0781ab860f91c",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/Positivity.olean",
+      "stepSHA256": "2cc0157fed7329f829258ec4d02d8a507b75db2dbe35836992c0781ab860f91c"
+    },
+    "Mathlib.Tactic.Ring": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean",
+      "oldSHA256": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean",
+      "stepSHA256": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4"
+    },
+    "Mathlib.Topology.Instances.Matrix": {
+      "oldObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Topology/Instances/Matrix.olean",
+      "oldSHA256": "23c4beccf40de6851907e8648c581925ff13356b0164328e56c74363096888cf",
+      "stepObject": "../../mathlib/.lake/build/lib/lean/Mathlib/Topology/Instances/Matrix.olean",
+      "stepSHA256": "23c4beccf40de6851907e8648c581925ff13356b0164328e56c74363096888cf"
+    },
+    "OriginalActualCenteredCellDigitCore851": {
+      "imports": [
+        "OriginalActualNativeCenteredSiteCore851"
+      ],
+      "oldObject": "../../author-lane/OriginalActualCenteredCellDigitCore851.olean",
+      "oldSHA256": "3f7bd3580e27c7d01e0decc329d611a61a339e1d546044d590a4c3c7f8951b23",
+      "source": "../../author-lane/OriginalActualCenteredCellDigitCore851.lean",
+      "sourceSHA256": "82cf5a5cdb01cb5d83f8169b86bcc4882a6c620c6af924ecbfa008df0b257ca3",
+      "stepObject": "../../author-lane/OriginalActualCenteredCellDigitCore851.olean",
+      "stepSHA256": "3f7bd3580e27c7d01e0decc329d611a61a339e1d546044d590a4c3c7f8951b23"
+    },
+    "OriginalActualCompletePathMatrix948": {
+      "imports": [
+        "OriginalActualRectangularThreeListContraction948",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Algebra.BigOperators.Ring.Finset"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualCompletePathMatrix948.olean",
+      "oldSHA256": "23e1818bcbd4d50a796c52aa4341fd091b81569cda6207ba05c6f359bb5f50b3",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualCompletePathMatrix948.lean",
+      "sourceSHA256": "a333d9eb9159f5befd300c649916b5eb2203cb2a6942589e1193d28a1a8b9039",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualCompletePathMatrix948.olean",
+      "stepSHA256": "23e1818bcbd4d50a796c52aa4341fd091b81569cda6207ba05c6f359bb5f50b3"
+    },
+    "OriginalActualNativeAdditiveAxialCurl851": {
+      "imports": [
+        "XuGap.ActualFiniteSU2OverlapU01",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativeAdditiveAxialCurl851.olean",
+      "oldSHA256": "75b04c95c07d39b8829c4f6b9ad86b4ee815eb475554427508ae63af8c4bc7f2",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeAdditiveAxialCurl851.lean",
+      "sourceSHA256": "ee21433d50521524cc0bc75d9ac22abc80be1bab27b110ce5de12d3ebbad7fcf",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeAdditiveAxialCurl851.olean",
+      "stepSHA256": "75b04c95c07d39b8829c4f6b9ad86b4ee815eb475554427508ae63af8c4bc7f2"
+    },
+    "OriginalActualNativeAdjointPathLipschitz851": {
+      "imports": [
+        "OriginalActualNativeCurvatureChord851",
+        "Mathlib.Tactic"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativeAdjointPathLipschitz851.olean",
+      "oldSHA256": "b4ce996796bc564b350dc2a0d2719084859f1b19681e13537297f3707fa2dfbb",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeAdjointPathLipschitz851.lean",
+      "sourceSHA256": "b77cd2ac7bdbfaa816d695bbdfb8764c45d17658dc4e2859e56a7be9fa672a6a",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeAdjointPathLipschitz851.olean",
+      "stepSHA256": "b4ce996796bc564b350dc2a0d2719084859f1b19681e13537297f3707fa2dfbb"
+    },
+    "OriginalActualNativeCanonicalLiftPath851": {
+      "imports": [
+        "OriginalActualNativePermPath948",
+        "Mathlib.Tactic"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativeCanonicalLiftPath851.olean",
+      "oldSHA256": "0443e2e6d22acfe85559562f11918e2930693fe56a8ecd44ca2a3340fd0f884c",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeCanonicalLiftPath851.lean",
+      "sourceSHA256": "8585014dca4970f81a36e12a3f8123a5d0ba04e885d4322d9f1233ffc0929c59",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeCanonicalLiftPath851.olean",
+      "stepSHA256": "0443e2e6d22acfe85559562f11918e2930693fe56a8ecd44ca2a3340fd0f884c"
+    },
+    "OriginalActualNativeCenteredSiteCore851": {
+      "imports": [
+        "XuGap.ActualFiniteSU2OverlapU01",
+        "OriginalActualNativeCanonicalLiftPath851",
+        "Mathlib.Tactic"
+      ],
+      "oldObject": "../../author-lane/OriginalActualNativeCenteredSiteCore851.olean",
+      "oldSHA256": "8d4bda75f8708dd470e263ca3bbf50ca4e5e3ac364f92bdd74132698492e3dca",
+      "source": "../../author-lane/OriginalActualNativeCenteredSiteCore851.lean",
+      "sourceSHA256": "f6d8cfaed8a07911ba88abad1a661950952d8ead1e21ef86925f4b9135be3e31",
+      "stepObject": "../../author-lane/OriginalActualNativeCenteredSiteCore851.olean",
+      "stepSHA256": "8d4bda75f8708dd470e263ca3bbf50ca4e5e3ac364f92bdd74132698492e3dca"
+    },
+    "OriginalActualNativeCurvatureChord851": {
+      "imports": [
+        "XuGap.ActualU1AdjointAlgebraU01",
+        "XuGap.ActualU1GaugeAdmissionU01",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt"
+      ],
+      "oldObject": "../../author-lane/OriginalActualNativeCurvatureChord851.olean",
+      "oldSHA256": "98101c7a86fc454237e46936b5a3c499880a68a20834cc8d90bc67d559dffb07",
+      "source": "../../author-lane/OriginalActualNativeCurvatureChord851.lean",
+      "sourceSHA256": "dbf41b5334e7330a1c5766a3e209a876990d4e9e4b50fc59b86ccc4f3a201068",
+      "stepObject": "../../author-lane/OriginalActualNativeCurvatureChord851.olean",
+      "stepSHA256": "98101c7a86fc454237e46936b5a3c499880a68a20834cc8d90bc67d559dffb07"
+    },
+    "OriginalActualNativeFrobStokesPrimitive432": {
+      "imports": [
+        "OriginalActualNativeAdditiveAxialCurl851",
+        "Mathlib.Analysis.Matrix.Normed",
+        "Mathlib.LinearAlgebra.Matrix.Trace"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativeFrobStokesPrimitive432.olean",
+      "oldSHA256": "85d118aa767faa0cdcbde8b29b66844aff6cdf63cbcff17bf23f6530f8e617c7",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeFrobStokesPrimitive432.lean",
+      "sourceSHA256": "5762f3103166c1cb616c950ac4691e9e06c5590be0a477b6beaff81eeab98363",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeFrobStokesPrimitive432.olean",
+      "stepSHA256": "85d118aa767faa0cdcbde8b29b66844aff6cdf63cbcff17bf23f6530f8e617c7"
+    },
+    "OriginalActualNativeGroupedPathPrice851": {
+      "imports": [
+        "OriginalActualNativeSameLiftSeam851",
+        "OriginalActualNativeAdjointPathLipschitz851",
+        "OriginalActualCompletePathMatrix948",
+        "Mathlib.Tactic"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativeGroupedPathPrice851.olean",
+      "oldSHA256": "ff39bb80bb5ab32b00bd48123f0fc1a14425320972b379569c3564d37d04b1e0",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeGroupedPathPrice851.lean",
+      "sourceSHA256": "4026b7ac77bb70ec11a5eb815fe301e78ddaf615b39b9d341e323fdc2fdd98a7",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeGroupedPathPrice851.olean",
+      "stepSHA256": "ff39bb80bb5ab32b00bd48123f0fc1a14425320972b379569c3564d37d04b1e0"
+    },
+    "OriginalActualNativePathEdit948": {
+      "imports": [
+        "OriginalActualNativeSignedPathStokes948"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativePathEdit948.olean",
+      "oldSHA256": "013a642c110cfab534a60dc7f5b11676d1f1bc9d24a70c63cb15da5b2d4c2b5e",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativePathEdit948.lean",
+      "sourceSHA256": "5aab137a759e8a745b8f51e4b36414cd6a98895e7c365f8ede79d5911a772b57",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativePathEdit948.olean",
+      "stepSHA256": "013a642c110cfab534a60dc7f5b11676d1f1bc9d24a70c63cb15da5b2d4c2b5e"
+    },
+    "OriginalActualNativePathSeam948": {
+      "imports": [
+        "OriginalActualNativeAdditiveAxialCurl851"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativePathSeam948.olean",
+      "oldSHA256": "aa815bd75eef0b9b876c9b94239f97e82674009ab34d4ad54dfc63ee69560eca",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativePathSeam948.lean",
+      "sourceSHA256": "33ff01647d9ff75e66a033dc1f14c748da510ed778b39a7e6cd2e7069332ab4b",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativePathSeam948.olean",
+      "stepSHA256": "aa815bd75eef0b9b876c9b94239f97e82674009ab34d4ad54dfc63ee69560eca"
+    },
+    "OriginalActualNativePermPath948": {
+      "imports": [
+        "OriginalActualNativePathEdit948",
+        "Mathlib.Data.List.Perm.Basic"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativePermPath948.olean",
+      "oldSHA256": "f02eeb8b3e5f6104743f4f67294df2038b467fe7f69bb3025842ad79ade93188",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativePermPath948.lean",
+      "sourceSHA256": "fa11147071faca8b21ffa3a7725b7a4bf90ba84a2b8832110086fcdd453e0e84",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativePermPath948.olean",
+      "stepSHA256": "f02eeb8b3e5f6104743f4f67294df2038b467fe7f69bb3025842ad79ade93188"
+    },
+    "OriginalActualNativeSameLiftSeam851": {
+      "imports": [
+        "OriginalActualNativePermPath948",
+        "OriginalActualNativeSignedPathSeam948"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativeSameLiftSeam851.olean",
+      "oldSHA256": "ae8d36e0bc854d6864242dc599002cae6c2cbc4f464ba0438bad407a2a65c4af",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeSameLiftSeam851.lean",
+      "sourceSHA256": "a24237a6d546aab0f21b6d60cca8cf2201739089b8a9bec61ae64817646cd20b",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeSameLiftSeam851.olean",
+      "stepSHA256": "ae8d36e0bc854d6864242dc599002cae6c2cbc4f464ba0438bad407a2a65c4af"
+    },
+    "OriginalActualNativeSignedPathSeam948": {
+      "imports": [
+        "OriginalActualNativePathSeam948",
+        "OriginalActualNativeSignedPathStokes948"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativeSignedPathSeam948.olean",
+      "oldSHA256": "8eaa67f11d94de3950afc7e81069b55cf5ed579d4e09775fd8b3b97a7263ca0f",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeSignedPathSeam948.lean",
+      "sourceSHA256": "3a171cba1ff5ab87f7836dc7e1fedba8fe9f5b75cc3a3cfa686c79216535d28f",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeSignedPathSeam948.olean",
+      "stepSHA256": "8eaa67f11d94de3950afc7e81069b55cf5ed579d4e09775fd8b3b97a7263ca0f"
+    },
+    "OriginalActualNativeSignedPathStokes948": {
+      "imports": [
+        "OriginalActualNativeFrobStokesPrimitive432",
+        "OriginalActualNativeSignedRootedPredictor851"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativeSignedPathStokes948.olean",
+      "oldSHA256": "d94083242358b4e925d60eb44d98ada0f2fe177054f29b72a0d453caa0514c01",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeSignedPathStokes948.lean",
+      "sourceSHA256": "6a18b1034463a7c4d1dc68ee89f42b9387b7202510ed89b1b3a0990a2ece3aa0",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeSignedPathStokes948.olean",
+      "stepSHA256": "d94083242358b4e925d60eb44d98ada0f2fe177054f29b72a0d453caa0514c01"
+    },
+    "OriginalActualNativeSignedRootedPredictor851": {
+      "imports": [
+        "OriginalActualNativeAdditiveAxialCurl851"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualNativeSignedRootedPredictor851.olean",
+      "oldSHA256": "d6ffe0f2690ab9cefef3cedd088ff013877b809ddd86a51026ebd511c4dca3ef",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeSignedRootedPredictor851.lean",
+      "sourceSHA256": "8721e932b071cdafd5212a87718e6fc93627fe3c1cce21930e2faf770cf1f42e",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualNativeSignedRootedPredictor851.olean",
+      "stepSHA256": "d6ffe0f2690ab9cefef3cedd088ff013877b809ddd86a51026ebd511c4dca3ef"
+    },
+    "OriginalActualRectangularThreeListContraction948": {
+      "imports": [
+        "OriginalOffcapInheritedThreeListPair948"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalActualRectangularThreeListContraction948.olean",
+      "oldSHA256": "7768a57ab02921798af3b947836de65d8892e8a1db221c562325afc951093bbc",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualRectangularThreeListContraction948.lean",
+      "sourceSHA256": "c7cd42e26dde00fcef421ea021df96c1c88f76a8726cfe071ebc58aa386cce71",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalActualRectangularThreeListContraction948.olean",
+      "stepSHA256": "7768a57ab02921798af3b947836de65d8892e8a1db221c562325afc951093bbc"
+    },
+    "OriginalOffcapInheritedThreeListPair948": {
+      "imports": [
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.Data.Matrix.Basic",
+        "Mathlib.Analysis.Real.Sqrt",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Abel"
+      ],
+      "oldObject": "../../cold2-lane/imports/OriginalOffcapInheritedThreeListPair948.olean",
+      "oldSHA256": "ad9ebe25cd7fb45341a2cc70b1c93b0b92ae038dcacc7aec697bfe616af3bb15",
+      "source": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalOffcapInheritedThreeListPair948.lean",
+      "sourceSHA256": "8c198e290b079e6241a6e97d17c7a279a06a146fd68d2107f4df37db2142b9c9",
+      "stepObject": "../../packet22-CanonicalCopiedAAndWeakDQ-clean/OriginalOffcapInheritedThreeListPair948.olean",
+      "stepSHA256": "ad9ebe25cd7fb45341a2cc70b1c93b0b92ae038dcacc7aec697bfe616af3bb15"
+    },
+    "XuGap.ActualFiniteSU2OverlapU01": {
+      "imports": [
+        "XuGap.ActualSU2HaarU01",
+        "Mathlib.LinearAlgebra.UnitaryGroup",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Complex",
+        "Mathlib.MeasureTheory.Measure.Haar.Basic",
+        "Mathlib.Logic.Equiv.Fin.Basic",
+        "Mathlib.GroupTheory.Perm.Sign",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "oldObject": "../../author-lane/XuGap/ActualFiniteSU2OverlapU01.olean",
+      "oldSHA256": "15a5a30ec372abae04bb4afab07bbd47c67bc0e8890d8c63779b97ef243d7f12",
+      "source": "../../author-lane/XuGap/ActualFiniteSU2OverlapU01.lean",
+      "sourceSHA256": "545fee8f3c05e5e6afa24d576624ed92a92d0d57e4bc66e92ec02bee4ef10bb4",
+      "stepObject": "../../author-lane/XuGap/ActualFiniteSU2OverlapU01.olean",
+      "stepSHA256": "15a5a30ec372abae04bb4afab07bbd47c67bc0e8890d8c63779b97ef243d7f12"
+    },
+    "XuGap.ActualSU2HaarU01": {
+      "imports": [
+        "Mathlib.LinearAlgebra.UnitaryGroup",
+        "Mathlib.Topology.Instances.Matrix",
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.MeasureTheory.Measure.Haar.Basic",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Complex",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "oldObject": "../../author-lane/XuGap/ActualSU2HaarU01.olean",
+      "oldSHA256": "cbad4ff59ebe8402725bb692764b92025f6a0c0f91b2c2c1faa9e999df69f3b6",
+      "source": "../../author-lane/XuGap/ActualSU2HaarU01.lean",
+      "sourceSHA256": "62450a417d9a2c7a658c69990a811a5b9ed77546f6e448b90306463274f098b0",
+      "stepObject": "../../author-lane/XuGap/ActualSU2HaarU01.olean",
+      "stepSHA256": "cbad4ff59ebe8402725bb692764b92025f6a0c0f91b2c2c1faa9e999df69f3b6"
+    },
+    "XuGap.ActualU1AdjointAlgebraU01": {
+      "imports": [
+        "XuGap.ActualU1GaugeAdmissionU01",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.NoncommRing",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "oldObject": "../../author-lane/XuGap/ActualU1AdjointAlgebraU01.olean",
+      "oldSHA256": "0928430afae4ce7861f43da9160a289df21ef2fc61b600adf1e8dc87bbb6efdf",
+      "source": "../../author-lane/XuGap/ActualU1AdjointAlgebraU01.lean",
+      "sourceSHA256": "61e4e11b6b9d3c6862e9d7d5658d1db4d00aa17fec1da5b31679e6a66861e84e",
+      "stepObject": "../../author-lane/XuGap/ActualU1AdjointAlgebraU01.olean",
+      "stepSHA256": "0928430afae4ce7861f43da9160a289df21ef2fc61b600adf1e8dc87bbb6efdf"
+    },
+    "XuGap.ActualU1GaugeAdmissionU01": {
+      "imports": [
+        "XuGap.ActualFiniteSU2OverlapU01",
+        "Mathlib.Analysis.CStarAlgebra.Matrix",
+        "Mathlib.LinearAlgebra.Matrix.Adjugate",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NoncommRing"
+      ],
+      "oldObject": "../../author-lane/XuGap/ActualU1GaugeAdmissionU01.olean",
+      "oldSHA256": "33789e93e801ebcccf2237f36e1d09979ba79a25ef7413d61f9e57297ccb0cf8",
+      "source": "../../author-lane/XuGap/ActualU1GaugeAdmissionU01.lean",
+      "sourceSHA256": "de02ba1008c69f5e1f2ec493d205ff55e66cffe33f8d15f3aabd5d9ae602eb16",
+      "stepObject": "../../author-lane/XuGap/ActualU1GaugeAdmissionU01.olean",
+      "stepSHA256": "33789e93e801ebcccf2237f36e1d09979ba79a25ef7413d61f9e57297ccb0cf8"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Actual physical period limits, T0 coherent sources and fixed-stage scalar estimates
+
+Step05 original actual pinned lifted root sum and before-period weighted ell coefficient cover, actual physical A0 periodized cell read and pointwise thermodynamic limit, actual original polarized E finite/expanding-period tensor and genuine local rooted noise/trace-deficit germ. Each retains its original admitted geometry and actual local read conditions. These are not the normalized interacting physical-to-auxiliary whole-word limit.
+
+Author seven exact coherent reentries of original literal T0 geometry and source (same actual raw law, prior ancestry manifest), actual successful normalized raw predictor read equality, and actual one-hot full directional DQ derivative/off-flat price. No global signed predictor fallback equality or full actual Taylor reserve. B1 exact actual ordered G/E support, fixed scalar half E/G bounds, noncircular growing-radius reserve and rare n+1 series, with stated finite physical capacities and same trace labels. No score credit.
