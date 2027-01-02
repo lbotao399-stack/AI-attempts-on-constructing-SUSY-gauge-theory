@@ -1,0 +1,14 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeSignedFlagIncidenceOwn432": "92cdab22c6e313907fa05e07a3982c43ee57eb8170ab1320ed7db9fa620a56ce",
+    "ActualOldNativeSignedPhysicalBoxCore432": "f6f1262106f7997395cc3f53b9b618addffcf83e48b4203e591aceb52e5bfef1",
+    "OriginalActualFlagCoverFromBox851": "9a76cd03c33e52ecc089f5a86a5849fbcbfac35b632878e1275b59b9b6b71082"
+  },
+  "exit": 0,
+  "logSHA256": "468126e706edb755bfba4470464feaae87e2a3a7a3dba22f836cb028fd310005",
+  "module": "ActualOldNativeSignedFlagWitnessCaps432",
+  "objectSHA256": "77b277ba23b17a1c1cd263e3f8870e3643d6522e03e359b167bb224b2f013e7c",
+  "sourceSHA256": "72a1a85d17e5a954bd48d48334563707c1d97a20b4540adc99477463c1313401",
+  "wallSeconds": 16.202480494990596
+}

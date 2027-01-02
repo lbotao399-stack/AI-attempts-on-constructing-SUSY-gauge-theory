@@ -1,0 +1,23 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeCanonicalSignedMixedRowsSupport432": "b56cf97e66aa47995ac15d548c6890ae403ac215cbcbdf296fa382ecfc63fef6",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13",
+    "ActualOldNativeSignedParentMetric432": "096e1cfc7d61f3378df02ce69c896f9dd33425a8c07448dc0e1539ba020cc385",
+    "ActualOldNativeStrongFineAtInner432": "1a2578b08a3a9ab51575ca6b769be2e17359071a2b6d867d62780d8054d69382",
+    "ActualOldNativeStrongNoiseAtInner432": "f2ba062e4cd9cf46eec2a239c41acd6513ce75dce16ab3859667b5a0b0625bcc",
+    "ActualOldNativeWeakCutSupport432": "53837ca1ad28eadf4afed2135001c6be8ac7c8539b384b361ed37bcd7d3b425f",
+    "OriginalActualAffectedNativeFineSource851": "a64a27c28cdec613ab2ac48d58297c251eb1d6112acccc0219dfbdbb604a6587",
+    "OriginalActualAffectedNativeNoiseBound851": "e9f18abe59d10bd2b352a603cc29706cc0464d6baf4542c247c794c499bbe66b",
+    "OriginalActualCompleteFineReserve851": "b32a198b30435f72cb8825e1df21450bf801c8848368d8b951d1db59e3f467d4",
+    "OriginalActualNativeSelectorCut851": "d2562499fe096d3bca43bc340ac8a52c5d201c1bc43954685d4da82db215d63f"
+  },
+  "exit": 0,
+  "logSHA256": "befa83a5e7f2180a09c748dc1aee7fdb22471bc68adda8248cdc67533f47a647",
+  "module": "ActualOldNativeOwnerSignedAffectedInputPaths432",
+  "objectSHA256": "031c8b60c760364759fea8c63178065c611fff25c42bcc1e0f8f727043189639",
+  "sourceSHA256": "7024d92e829b12282406b7d311ff9c6c08eeea79c9e00c8145259a10d5577e52",
+  "wallSeconds": 43.78746410799795
+}

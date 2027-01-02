@@ -1,0 +1,38 @@
+ActualOldOrdinaryOriginalFreeEndLift432.lean:55:49: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵O̵r̵i̵g̵i̵n̵a̵l̵F̵r̵e̵e̵L̵i̵f̵t̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵,̵m̵u̵l̵_̵a̵d̵d̵,̵m̵u̵l̵_̵s̵u̵b̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲O̲r̲i̲g̲i̲n̲a̲l̲F̲r̲e̲e̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲n̲e̲g̲_̲a̲p̲p̲l̲y̲,̲ ̲m̲u̲l̲_̲a̲d̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲u̲l̲_̲s̲u̲b̲]̲ at hh ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryOriginalFreeEndLift432.lean:58:49: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵O̵r̵i̵g̵i̵n̵a̵l̵F̵r̵e̵e̵L̵i̵f̵t̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵i̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲O̲r̲i̲g̲i̲n̲a̲l̲F̲r̲e̲e̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲h̲i̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲P̲i̲.̲n̲e̲g̲_̲a̲p̲p̲l̲y̲]̲ at hh ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryOriginalFreeEndLift432.lean:68:103: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldOrdinaryOriginalFreeEndLift432.lean:81:19: warning: This simp argument is unused:
+  Pi.sub_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldOrdinaryOriginalFreeLift432, ̲actualOldOrdinaryActualEndDisplacement432,
+        Pi.add_apply, ̲Pi.s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵neg_apply, ̲mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalFreeLiftAtSite432' does not depend on any axioms
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalFreeLiftShift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalFreeLiftForward432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalFreeLiftCommon432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalFreeLiftCommonShift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

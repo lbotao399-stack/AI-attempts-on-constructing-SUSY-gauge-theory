@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualOldNativeSignedFlagIncidentCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedFineBoxPreimageCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedNoiseBoxPreimageCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedFineFlagWitnessCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedNoiseFlagWitnessCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

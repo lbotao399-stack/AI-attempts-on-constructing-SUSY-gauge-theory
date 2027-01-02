@@ -1,0 +1,13 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-box-linear-threshold/ActualOldNativeBoxLinearThreshold432.lean:57:51: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-box-linear-threshold/ActualOldNativeBoxLinearThreshold432.lean:57:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-box-linear-threshold/ActualOldNativeBoxLinearThreshold432.lean:80:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldT0BoxSize432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldT0BoxRowsColsLinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

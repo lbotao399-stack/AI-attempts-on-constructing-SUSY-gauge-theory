@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.ContDiff.Deriv": "cd1d025b01aa196994630e98337945734ad61c946400f9d10731e08301ae56ec",
+    "Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries": "cc80b93211f723554d813927a86830871522928445a9c75ad70ec4de72522c32",
+    "Mathlib.Analysis.Calculus.Deriv.Comp": "cb7cc9fb1268277b1bf6371433b6122c8c9c01b515454651946ec4d54824aaef",
+    "Mathlib.Analysis.Calculus.Deriv.Mul": "84b06e0d4ca0d1931ebab4a28fe00546fe0a605fc1a236a0e178915db5c91717"
+  },
+  "exit": 0,
+  "logSHA256": "007e04e2430847f11c8956ea3d8fd1a19f4d4b36d787d26f97992c9510e5d4d7",
+  "module": "ActualOldNativeVectorLineDerivativePrice432",
+  "objectSHA256": "1ba636cf68c94a60a9de5a5b48a3a9dffb35ec7684545c7a0297ca6b3ff41fab",
+  "sourceSHA256": "3dd292f114506e206a678d3ba2444debdbe4c34307ea7513071afde56ec79acc",
+  "wallSeconds": 8.361217915007728
+}

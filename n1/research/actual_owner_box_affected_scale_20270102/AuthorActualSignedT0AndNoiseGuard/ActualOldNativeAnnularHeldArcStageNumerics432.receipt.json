@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Mathlib.Data.Real.Sqrt": "0c72a965bfd4b367440eca1754167bcc9350d195547e6a76d6a03bb2f8c2c97b",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "logSHA256": "358b037d0d0440234e514fbf760ae7b903196026da0883f0c60b06d002086b21",
+  "module": "ActualOldNativeAnnularHeldArcStageNumerics432",
+  "objectSHA256": "339cdbc4afbd2d890078769f046dc995495831988efba03f19d23dafaf3f5007",
+  "sourceSHA256": "1ae917757adcaac2a3876e5f6b497998bd943636106232404897101c13382cd7",
+  "wallSeconds": 15.34118401100568
+}

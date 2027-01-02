@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedT0Connector432": "1cb28b4c2c79fd4f6597e113df285d134676a37d8b364281977d21c1d0e051dc",
+    "OriginalActualPredictorTrueMean851": "addcfeecd835084eb5fbd29c1b432a69b8d4f538a30de0c1d1eefc42e2bf8a1d",
+    "OriginalActualRepairPathCompatibility851": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de"
+  },
+  "exit": 0,
+  "logSHA256": "33f786befa010a3b3d870a6dc24f6992aa1bdf4bae7975a24c4aba64e5f68869",
+  "module": "ActualOldNativeAffineSignedT0BondCost432",
+  "objectSHA256": "fe857c5a339d057199b22b3d0712fe62cfb1538070811867f022807b3b4a1bdd",
+  "sourceSHA256": "e2e727778adaee9220f44cfc6330fb50d32209480818d2957709ca00664251a7",
+  "wallSeconds": 14.762600264002685
+}

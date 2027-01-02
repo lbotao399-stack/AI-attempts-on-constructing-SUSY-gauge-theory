@@ -1,0 +1,19 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllOrdersBasedChordFromLocalGauge432": "765226e9ef5c7f4403663607106bcfcfe1e3b3effd8c0ca138f5b448e1abf282",
+    "ActualOldNativeAnnularPhysicalInsertionChord432": "ff35f51f2123750e8c0927f717fc0d9f817fc1c08cb3fccd86117d3f282a73fc",
+    "ActualOldNativeAnnularRawStrictWeakArcFromBaseReads432": "f9ab52d1863decb1864080661e003fd02f20f306807a802ff53109600f77f6b6",
+    "ActualOldNativeAnyNoiseBondSharpParentBall432": "1ae58df809431917dfe57d5b750808c7a582898a4e71f41fb4b6c7ec0eab8540",
+    "ActualOldNativeCommonFrameHeldCopyWeakBall432": "b95cfcbe77e9686c724fc70903f9b0ec9118783cd3d9818fba10803ffe32abb8",
+    "ActualOldNativeRawBondPassFromPathChord432": "f4d422079b6d9935c20531f9a4a90cc54be1114ed4a2783b1950ed6713e1eed4",
+    "ActualOldNativeRawGoodBondReadRoster432": "a4ba6b29f949fb5969864e34343f2994f7fa2182630f63e9d89d958386650cb8",
+    "ActualOldNativeRawSelectedStrictWeakFromPathChord432": "0dd08cefe99351238c6cc9a1bffcaf522ad613fc22bffb78fe279a1679d2c713",
+    "ActualOldNativeRelativeCopyWeakBridge432": "7269400301e264964d4a38590c42a40d521660950cc68ab00eff1b1092eac3fb"
+  },
+  "exit": 0,
+  "logSHA256": "fb3c5c2c277f694fb03ab7ffd959e984dd28499cada02b44f6ced62e3b24eee1",
+  "module": "ActualOldNativeAnnularRawStrictWeakFromRelativeReads432",
+  "objectSHA256": "e5cb06d258117afffa7c12c3bb3c98083edb57849ada46e295b7c37fff2f8421",
+  "sourceSHA256": "0986b649056ce21a51d0d6b21b0e8e95288a22675f2028c2d37fcbabff8e662e",
+  "wallSeconds": 13.10246535600163
+}

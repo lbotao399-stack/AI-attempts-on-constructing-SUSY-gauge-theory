@@ -1,0 +1,13 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeRawFrameBoxBound432": "1e74fd29dea44bea6d08616255b977f1843f0fce2545b6c2afc70478e41c6cc2",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "logSHA256": "779dfb5b667c6f64ec3121eac01fe66b640b6c9cdd9607bff9d7478e40070c66",
+  "module": "ActualOldNativeBoxLinearThreshold432",
+  "objectSHA256": "0657c36b8f263fe9f0e3f4fed057fb5bcde48d9be992bbe021bf5576ca0f0001",
+  "sourceSHA256": "16d4ba43df97f92e663ba5ee1b94c66f6a68978cf17b2a0a348f91865a33e3c4",
+  "wallSeconds": 11.233673522001482
+}

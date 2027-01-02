@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedT0Frame432": "e046452088319ba29e5dfce6f94fa23ad09d8647062d101efe96cab5aaebfdc6"
+  },
+  "exit": 0,
+  "logSHA256": "eef0af8090b6ebfa6a33440d64394a7a4a9cb543c5a0105b7c89b6b395757545",
+  "module": "ActualOldNativeAffineSignedT0Connector432",
+  "objectSHA256": "1cb28b4c2c79fd4f6597e113df285d134676a37d8b364281977d21c1d0e051dc",
+  "sourceSHA256": "d0b142cf2dd46b985b4e795a624111631a6239d674bd250352804f4d078908e2",
+  "wallSeconds": 15.954589998000301
+}
