@@ -26,8 +26,7 @@ theorem actualMandatoryRawSiteReadCrosswalkJan02(y:Site m):
     actualOldNativeRawFullAxialReads432,actualOldNativeRawFullEdgeReads432,
     actualOldNativeRawFullFaceReads432,rawFacePhysicalReads432,
     actualOldNativeRawFaceStoredReads432,Finset.mem_union,Finset.mem_biUnion,
-    Finset.mem_univ,true_and,Prod.exists]
-  tauto
+    Finset.mem_univ,true_and,Prod.exists] <;> tauto
 
 theorem actualMandatoryRawBondReadCrosswalkJan02(e:Link m):
     rawBondCompleteReads432 G e=actualOldNativeRawFullBondReads432 G e:=by

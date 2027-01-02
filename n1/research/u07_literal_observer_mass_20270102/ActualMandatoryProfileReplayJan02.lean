@@ -5,7 +5,7 @@ normalizing a zero branch; actual selected Sf/Sn, covered and active
 are fixed by the same original class. Source-only. -/
 namespace Step17Source.Occupied.Marked
 open Step17Source.Occupied.HardTwo
-open XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualPhysicalRowPriceBinding851
+open XuGap XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualPhysicalRowPriceBinding851
 open scoped BigOperators
 noncomputable section
 variable {n m:ℕ}[NeZero n][NeZero m]{F B C K:Type}
