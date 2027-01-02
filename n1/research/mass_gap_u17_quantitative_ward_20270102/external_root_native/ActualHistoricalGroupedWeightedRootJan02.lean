@@ -1,7 +1,9 @@
 import ActualHistoricalGroupedPriorCapJan02
 
-/-! Exact original previous grouped coefficientwise root norm
-receiver. The complete actual E support and actual old degree
+/-! Exact previous grouped coefficientwise HIT norm receiver.
+For regular E the original measured norm uses its chosen anchor,
+not every x in support; use the separate EAnchor receiver unless
+a spare-cover placement argument has already supplied a hit bound. The complete actual E support and actual old degree
 weights are fixed BEFORE the current physical assignment. No
 individual q triangle replaces the previous emitted norm. -/
 namespace Step17Source.Occupied.Marked
@@ -26,9 +28,10 @@ variable (oldCapNonneg:∀e I A,0≤oldCap e I A)
 variable (oldCapValid:∀U e I A,actualHistoricalPriorDomainJan02 Bad X D e U→
   actualHistoricalPointGroupedPriceJan02 P U e I A≤oldCap e I A)
 
-/-- Original anchored norm at a fixed physical old root. labels
-are the actual structural E roster, not current numerical survival;
-for K use only its separate original owner-labelled roster. ncover
+/-- Actual support-hit norm at a fixed physical old root. For K use
+its original separate owner-labelled roster. Applying this to E
+requires a proved E hit bound (stronger than its chosen-anchor norm),
+not merely the previous measured anchor receipt. labels are structural. ncover
 and far are the literal prior physical support cover and farthest
 slot metric, not fresh distances on a different fitted family.
 Mark labels are held fixed; true unmarked use I=empty. -/
