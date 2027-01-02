@@ -87,16 +87,54 @@ $$
 |S|\le4rN^3\left(3|u|(16+8192(511/512)^k)+6\log 2\right).
 $$
 
+## Reflection of the actual half factors
+
+[TraceMirror](TraceMirror.lean) implements reflection through fine time zero.
+On the odd fine sites $2x+1$ it induces $x_3\mapsto-1-x_3$.
+A time link is inverted at its reflected endpoint. On the two-hop path
+this reverses both orientations and the order of the two matrices.
+For the original hopping convention the antiperiodic sign starts at the
+cut. [TraceHop](TraceHop.lean) gives $c'_3=-2-c_3$, $c'_i=c_i$ for
+$i\ne3$. Reflection takes the time hop to its adjoint.
+
+[TraceSpin](TraceSpin.lean) swaps spin indices $0,2$ and $1,3$ and
+uses the signs $(1,1,-1,-1)$ of the two chiral pairs. Write $p$ for
+the combined site and spin permutation, $s_i$ for the sign, $R$ for
+the link reflection and $H$ for the Hermitian Wilson matrix. Then
+
+$$
+s_i s_j H_{c'}(RU)_{p(i)p(j)}=-H_c(U)_{ij}.
+$$
+
+[TraceEven](TraceEven.lean) proves equivariance of the local polynomial
+under this transformation. Its dependence on $H^2$ removes the overall
+minus sign. The two endpoint signs cancel on diagonal entries.
+[TraceCut](TraceCut.lean) moves the seam back by the site signs of the
+port. This proves independence of the local site trace from *all* four
+cut coordinates. Neither step requires a lower spectral bound.
+
+For even $N$, [TraceSwap](TraceSwap.lean) proves $L_-(U)=L_+(RU)$
+and $S(RU)=S(U)$ at any polynomial order and any cut. Let
+$h(U)=\exp(-L_+(U))$. [TraceLaw](TraceLaw.lean) constructs the finite
+measure with density $e^S$ relative to the input law. Its null events are exactly those of the input law.
+In particular, strict positivity of the finite vacuum integral is preserved.
+The same file proves the
+following identity for the actual heat schedule, with $F_u$ the
+perturbed unnormalized reading of an arbitrary insertion.
+
+$$
+\int e^{L-L_k} F_u\, d(e^S\mu)
+=\int h(U)\,h(RU)\,e^L F_u\,d\mu.
+$$
+
 ## Physical identifications still needed
 
-To use the paired kernel, derive its mixed channels and endcaps with
-the physical seam, spin frame and ordered reflection on the doubled
-lattice. Identify the two interior factors under that reflection.
-With those identifications, taking the common gauge measure to be
-$e^S W_\beta dU$ in the heat comparison would leave the two interior
-factors in the endcaps. The [vacuum estimate](MassBounds.md) must
-then hold for this precise law. The physical law uses $W_\beta dU$.
-A further estimate of the effect of the strip on normalized marked
-observables is essential. Its shrinking fraction of the volume leaves
-an extensive bound in the three tangential directions. No implication
-from locality alone is used.
+Derive the mixed channels and endcaps of the paired evolution with the
+physical spin frame, seam and ordered gluino insertions. For
+$\mu=W_\beta dU$ the half factors can enter the corresponding two
+endcaps. The [vacuum estimate](MassBounds.md) must hold for the
+specific common law $e^S W_\beta dU$. The physical law uses
+$W_\beta dU$. A further estimate of the effect of the strip on
+normalized marked observables is essential. Its shrinking fraction
+of the volume leaves an extensive bound in the three tangential
+directions. No implication from locality alone is used.

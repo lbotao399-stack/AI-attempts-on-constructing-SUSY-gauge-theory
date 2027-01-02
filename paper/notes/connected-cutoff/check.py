@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -116,7 +116,21 @@ AUDIT = {
        traceInterior_fine traceStrip_factor traceStrip_abs cone_exp cone_exp_shift
        cone_exp_limit gramGenerator_apply gram_exp_nonneg pairGenerator_apply
        sampleBlock_apply sampleBlock_left sampleBlock_right sampleBlock_generator
-       sampleBlock_exp paired_sample paired_integral gram_integral_nonneg""",
+       sampleBlock_exp paired_sample paired_integral gram_integral_nonneg
+       localTraceMatrix_square localTraceMatrix_neg localTraceMatrix_signed_perm_pos
+       localTraceMatrix_signed_perm traceSite_signed_perm traceSite_signed_perm_pos
+       coarseMirror_twice fineMirror_twice coarseMirror_step_time coarseMirror_step_space
+       fineMirror_step_time fineMirror_step_space mirrorLinks_twice mirrorFineLinks_twice
+       coarseMirror_val fineSite_coarseMirror fermionLinks_mirror mem_traceInterior_mirror
+       mem_traceStrip_mirror traceInterior_mirror_sum traceInterior_mirror traceStrip_mirror
+       timeSign_sq timeSign_star timeSpin_matrix timeComponent_apply signedPull_apply
+       signedPull_star timePull_apply timePull_star timePull_gamma timePull_gammaFive
+       timePull_hopping timePull_wilson timePull_hermitianWilson time_wilson cutPull_apply
+       cutPull_star cutPull_spin cutPull_hopping cutPull_hermitianWilson cut_wilson
+       mirror_hopping traceSite_cut traceSite_reflect traceInterior_swap
+       traceStrip_invariant traceStrip_reflected_factor traceSum_continuous
+       stripWeight_continuous halfWeight_continuous stripLaw_regular stripLaw_ae
+       stripLaw_vacuum_pos stripLaw_integral heat_strip_formula""",
     "Paper.OrderedCumulants": """norm_sign connected_eq expand expansion_bound tendsto_iff
        scalar_sum retained_limit all_moments subword_univ subword_expand subword_bound
        lattice_expand lattice_expansion_bound lattice_limit""",
