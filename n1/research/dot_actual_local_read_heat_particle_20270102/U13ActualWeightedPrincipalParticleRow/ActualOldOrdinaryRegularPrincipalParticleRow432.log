@@ -1,0 +1,12 @@
+ActualOldOrdinaryRegularPrincipalParticleRow432.lean:46:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryRegularPrincipalParticleRow432.lean:46:22: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryWeightedPrincipalProjectedParticleRowRealizes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryWeightedPrincipalProjectedParticleRowAnalytic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
