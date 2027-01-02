@@ -86,5 +86,24 @@ def actualRegionOwnerGuardReadsJan02 [LinearOrder Y][LinearOrder (Link M.val)]
     (actualOwnerBoundaryQueryJan02
       (actualPotentialFullOwnerAdjJan02 sites r) C)
 
+/-- Fresh split of the original region membership query. The
+Bad face numerical values are raw V, not repaired Us. Keep the
+same physical candidate site geometry here and register the
+actualRegionQueryHeldJan02 separately in the direct held packet.
+The old unsplit function is retained for legacy replay. -/
+def actualRegionQuerySiteReadsJan02 [LinearOrder Y](Q:Finset RawSeed):List Read:=
+  ((actualRegionQuerySupportJan02 X L Q).sort (·≤·)).map
+    (fun y=>.coarseSite (fromNativeSite y))
+
+def actualRegionStoredPadQuerySiteReadsJan02 [LinearOrder Y]
+    (e:ActualMidStoredLink432 N):List Read:=
+  actualRegionQuerySiteReadsJan02 X L
+    (actualCorrectedPadSeedQueryJan02 X L cutN b (id:Y→Y) e)
+
+def actualRegionOwnerGuardSiteReadsJan02 [LinearOrder Y]
+    (r:ℝ)(C:Finset RawSeed)(originalB:List Read):List Read:=
+  originalB++actualRegionQuerySiteReadsJan02 X L
+    (actualOwnerBoundaryQueryJan02 (actualPotentialFullOwnerAdjJan02 sites r) C)
+
 end
 end Step17Source.Occupied.Marked

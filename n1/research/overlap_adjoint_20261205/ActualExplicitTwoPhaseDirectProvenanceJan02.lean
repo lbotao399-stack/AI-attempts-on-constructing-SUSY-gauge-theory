@@ -8,6 +8,9 @@ import ActualIntrinsicStaticNativeCarrierJan02
 import ActualIntrinsicStaticLeafDecodeJan02
 import ActualIntrinsicTraceEncodeJan02
 import ActualIntrinsicRegionStoredQueryRosterJan02
+import ActualIntrinsicOptionalNearQueryJan02
+import ActualIntrinsicMandatoryHaloHitJan02
+import ActualExplicitFreshPredictorPotentialJan02
 import ActualIntrinsicOriginalRegionStaticInclusionJan02
 import ActualAssignedFixedRegionWordReplayJan02
 import ActualAssignedMeasuredGraphTriangleJan02
@@ -1762,12 +1765,12 @@ def actualIntrinsicRawOwnerOfRegionJan02(r0:Region):Finset RawSeedKey:=
 -- before the stage fit (not a sort of numeric values).
 variable [LinearOrder (NativeSite M.val)] [LinearOrder (Link M.val)]
 def actualExplicitMasterFreshRegionGuardJan02(j:Fin q):List Read:=
-  actualRegionOwnerGuardReadsJan02 Xseed C.gaugeStep.L r
+  actualRegionOwnerGuardSiteReadsJan02 Xseed C.gaugeStep.L r
     (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j))
     (globalReads (globalRegionKey (regionNames j)))
 
 def actualExplicitMasterFreshRegionQueryBaseJan02(e:ActualMidStoredLink432 N):List Read:=
-  actualRegionStoredPadQueryReadsJan02 Xseed C.gaugeStep.L regionCutF bRegion e
+  actualRegionStoredPadQuerySiteReadsJan02 Xseed C.gaugeStep.L regionCutF bRegion e
 
 -- Every current key already fixes its actual numerical source.
 -- In particular E/K here is the GROUPED prior coefficient P
@@ -2387,6 +2390,29 @@ theorem actualExplicitMasterOptionalBaseZSubJan02(q:Optional):
   | some p=>exact Finset.subset_union_left
 
 local notation "RawSeedLabel"=>RegisteredFace N.val⊕(RegisteredBond M.val⊕NativeSite M.val)
+-- Insert in direct master immediately after MasterOptionalWithC.
+-- Existing actual OG, globalTicket, O, S, sites, r, C.
+-- Typed membership query metadata does NOT change actual optional
+-- numerical product, masked Used and original stage branch.
+def actualExplicitMasterOptionalNearSitesJan02(q:Optional):Finset (NativeSite M.val):=by
+  classical
+  exact if h:q∈O then
+    match globalTicket.val ⟨q,h⟩ with
+    | .default p=>actualIntrinsicDefaultNearSitesJan02 (M:=M) r OG p.val
+    | .rawShort p=>actualIntrinsicRawShortNearSitesJan02 (M:=M) r OG p.val
+    | .meanShort p=>actualIntrinsicMeanShortNearSitesJan02 (M:=M) r OG p.val
+    | .determinant p=>actualIntrinsicDetNearSitesJan02 (N:=N)(M:=M) C.gaugeStep.L r p.val
+    | .haar p=>actualIntrinsicHaarNearSitesJan02 (N:=N)(M:=M) C.gaugeStep.L r p.val
+    | _=>∅
+  else ∅
+
+def actualExplicitMasterOptionalNearSeedsJan02(q:Optional):Finset RawSeedLabel:=
+  actualCReverseSeedLabels Xseed C.gaugeStep.L id (actualExplicitMasterOptionalNearSitesJan02 q)
+
+def actualExplicitMasterOptionalNearHeldJan02(q:Optional):Finset (Link M.val):=
+  (actualExplicitMasterOptionalNearSitesJan02 q).biUnion
+    (fun y=>actualOldIncomingFlagCompleteReads432 (fromNativeSite y))
+
 def actualExplicitMasterCReverseLabelsJan02(p:CKey):Finset RawSeedLabel:=
   actualCReverseSeedLabels Xseed C.gaugeStep.L id (Cqueries p∪CclassQueries p)
 def actualExplicitMasterCReverseSitesJan02(p:CKey):Finset (NativeSite M.val):=
@@ -3211,6 +3237,28 @@ local notation "actualPostDelayLegal"=>
   2*cchart*v.t≤postOuterRadius ∧ 12*postLiftRadius*v.tc≤postOuterRadius ∧
   2*postOuterRadius<1/2
 
+/-- Fresh complete base of the newly generated structural registry.
+All literal paths, raw/held inputs, selected/deleted coordinates,
+physical tags, complete own windows, prior guards and owner hulls
+are attached by the actual role replay before graph. No unrelated
+extra field or numerical supplement is created here. -/
+def actualExplicitFreshReadBaseJan02:ActualOrdinaryDecoratedRead N.val M.val:=
+  {base:=∅,paths:=[],slots:=∅,comparisonDeletedSlots:=∅,positiveTests:=∅,
+   negativeTests:=∅,priorityReads:=∅,repairReads:=∅,tagLawReads:=∅,
+   windowReads:=∅,frozenReads:=∅,outputSupport:=∅}
+
+/-- This is the exact fresh-source residual binding, NOT an
+equality with arbitrary previously supplied base data. The
+nonempty original mandatory/current/prior/post/region and
+whole-site read packets remain unchanged. Predictor mismatch
+support is the actual structural all-color M_n cut, not empty. -/
+local notation "FreshResidualBaseExact" =>
+  (readBase=fun _=>actualExplicitFreshReadBaseJan02) ∧
+  (correctedSupport=fun _=>∅) ∧ (globalReads=fun _=>[]) ∧
+  (globalRaw=fun _=>∅) ∧ (globalCoarseBase=fun _=>∅) ∧
+  (mandatoryExtra=fun _=>{}) ∧ (extra=fun _=>{}) ∧ (globalRatioExtra=fun _=>{}) ∧
+  (pot=fun _ q=>actualExplicitFreshPredictorPotentialJan02 C.gaugeStep cut q)
+
 local notation "actualStageLegality"=>
   actualGaugeScheduleLegal ∧ 0<κmin ∧ actualPostDelayLegal ∧
   RepairStageReceipt ∧
@@ -3244,7 +3292,8 @@ local notation "actualStageLegality"=>
   (∀s∈(Finset.univ:Finset Seed),∀e∈declaredStencil s,
     actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF e⊆
       originalFullSeedHalo851 sites (bRegion:ℝ) s) ∧
-  Nonempty (ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+  Nonempty (ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y)) ∧
+  FreshResidualBaseExact
 -- The original physical U raw arguments (not additional graph/outer
 -- measure metadata); complete prior emitted reads and chosen tensor
 -- geometric Wick argument lists are decoded below.
@@ -3530,10 +3579,65 @@ local notation "MasterPriorMaskPacket" l I cs j a b d bs k=>
 local notation "MasterPriorMaskSupport" l I cs j a b d bs k=>
   (let Q:=MasterPriorMaskQuery l I cs j a b d bs k
    actualIntrinsicPriorQuerySupportJan02 C.gaugeStep Xseed Q.1 Q.2)
+/-- Direct raw V region predicate packet. The original selected
+word and closed regional I path are traversed only for their true
+query operands. The query's numerical Bad face links are held
+RAW links; never pass these as repaired coarse-role path tokens. -/
+def actualExplicitMasterRegionOrdinalsAtJan02(j:Fin LwM.count)(k:Key):List (ℕ×ℕ):=
+  let ords:=(actualExplicitOriginalOrdinalAtJan02 () regionsM j).1
+  (List.finRange regionsM.reverse.length).filterMap (fun i=>
+    if globalRegionKey (regionsM.reverse.get i).1=k then
+      (ords[i.val]?).map (fun n=>(i.val,n)) else none)
+
+def actualExplicitMasterRegionOperandSeedsJan02(k:Key)(ords:List (ℕ×ℕ)):Finset RawSeedKey:=by
+  classical
+  let word:List (ActualMidStoredLink432 N):=
+    ords.flatMap (fun t=>
+      if h:t.1<regionsM.reverse.length then
+        let j:Fin q:=⟨q-1-t.1,by
+          have hh:t.1<q:=by simpa using h
+          omega⟩
+        if hi:t.2<(regionSelections j).choices.length then
+          actualIntrinsicRegionWordStoredQueriesJan02 regionCutF m prior FcM VscM regionOf
+            rFc rVsc query j (regionSelections j) ⟨t.2,hi⟩
+        else []
+      else [])
+  let scalar:List (ActualMidStoredLink432 N):=match postKey k with
+    | some (.inr p)=>match p.2 with
+      | .inl _=>[]
+      | .inr rp=>
+        let i:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.1
+        actualIntrinsicRegionalScalarStoredQueriesJan02 regionCutF Rin keepRi keepJi C.a C.gaugeHs
+          priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf i i rp
+    | _=>[]
+  exact actualIntrinsicRegionStoredSeedQueriesJan02 regionCutF Xseed C.gaugeStep.L bRegion
+    (word++scalar)
+
+def actualExplicitMasterRegionOwnerBoundaryAtJan02(ords:List (ℕ×ℕ)):Finset RawSeedKey:=by
+  classical
+  exact ords.toFinset.biUnion (fun t=>
+    if h:t.1<regionsM.reverse.length then
+      let j:Fin q:=⟨q-1-t.1,by
+        have hh:t.1<q:=by simpa using h
+        omega⟩
+      XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualOwnerBoundaryQueryJan02
+        (XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualPotentialFullOwnerAdjJan02
+          (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id) r)
+        (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j))
+    else ∅)
+
+def actualExplicitMasterRegionRawHeldPacketJan02(k:Key)(ords:List (ℕ×ℕ)):Packet:=
+  {held:=actualRegionQueryHeldJan02
+    (actualExplicitMasterRegionOperandSeedsJan02 k ords∪
+      actualExplicitMasterRegionOwnerBoundaryAtJan02 seedIso regionNameIso ords)}
+
 local notation "MasterPriorWithOrbit" l I cs j a b d bs choices=>fun k:Key=>
   let P0:=actualOldCurrentReadPacketUnion432 (MasterPrior l I cs j a b d bs choices k)
     {z:=globalBaseZSource k}
-  let P:=actualOldCurrentReadPacketUnion432 P0 (MasterPriorMaskPacket l I cs j a b d bs k)
+  let P1:=actualOldCurrentReadPacketUnion432 P0 (MasterPriorMaskPacket l I cs j a b d bs k)
+  let P:=actualOldCurrentReadPacketUnion432 P1
+    (actualExplicitMasterRegionRawHeldPacketJan02 seedIso regionNameIso k
+      (actualExplicitMasterRegionOrdinalsAtJan02 j k))
   match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
   | some (.inl e)=>actualOldCurrentReadPacketUnion432 P
       (actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r
@@ -3687,10 +3791,7 @@ def actualExplicitGlobalOwnerTraceJan02(p:GB)(k:Key):Trace:=by
   let bs:=List.ofFn p.1.2.1.2.2.2.2
   let choices:=p.2
   let prior:=actualExplicitMasterPriorFirstRecordsJan02 cs bs k
-  let ords:=(actualExplicitOriginalOrdinalAtJan02 () regionsM j).1
-  let regions:List (ℕ×ℕ):=(List.finRange regionsM.reverse.length).filterMap (fun i=>
-    if globalRegionKey (regionsM.reverse.get i).1=k then
-      (ords[i.val]?).map (fun n=>(i.val,n)) else none)
+  let regions:=actualExplicitMasterRegionOrdinalsAtJan02 j k
   let assignment:=actualExplicitMasterOwnedAbsoluteLabelsJan02 j a b d bs k
   let Evariant:Option (Bool×Option ℕ):=match actualOldComponentInheritedRole432 DMn.shape SLMn.shape
     mult Bset Kset O k with
@@ -4948,7 +5049,7 @@ theorem actualExplicitMasterRegionOrdinalValidJan02(p:GB)(k:Key)(v:ℕ×ℕ)
     (hv:v∈(actualExplicitGlobalOwnerTraceJan02 p k).regions):
     v.1<regionsM.reverse.length:=by
   classical
-  unfold actualExplicitGlobalOwnerTraceJan02 at hv
+  unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitMasterRegionOrdinalsAtJan02 at hv
   dsimp only at hv
   obtain ⟨i,_,hi⟩:=List.mem_filterMap.mp hv
   split at hi
@@ -4987,39 +5088,23 @@ def actualExplicitMasterNonRegionSeedQueriesJan02(p:GB)(k:Key):Finset RawSeedKey
     (actualExplicitGlobalOwnerTraceJan02 p k).maskQuery.1
   let window:=actualEmittedWindowMaskSeedsJan02 T cut wMaster Xseed r
     ((SkeletonOf p).keyRaw k) ((SkeletonOf p).keyZ k)
-  exact owner∪currentC∪post∪prior∪window
+  let near:=match k.val with
+    | .inr (.inr (.inl q))=>actualExplicitMasterOptionalNearSeedsJan02 q
+    | _=>∅
+  exact owner∪currentC∪post∪prior∪window∪near
 
 /-- Exact original region-word and regional closed scalar query
 operands. This is a metadata-only re-read of the genuine picked
 degree/path at both endpoint hybrid fields. No inverse of repair
 raw paths or final coarse support is used. -/
-def actualExplicitMasterRegionSeedQueriesJan02(p:GB)(k:Key):Finset RawSeedKey:=by
-  classical
-  let word:List (ActualMidStoredLink432 N):=
-    (actualExplicitGlobalOwnerTraceJan02 p k).regions.flatMap (fun t=>
-      if h:t.1<regionsM.reverse.length then
-        let j:Fin q:=⟨q-1-t.1,by
-          have hh:t.1<q:=by simpa using h
-          omega⟩
-        if hi:t.2<(regionSelections j).choices.length then
-          actualIntrinsicRegionWordStoredQueriesJan02 regionCutF m prior FcM VscM regionOf
-            rFc rVsc query j (regionSelections j) ⟨t.2,hi⟩
-        else []
-      else [])
-  let scalar:List (ActualMidStoredLink432 N):=match postKey k with
-    | some (.inr p)=>match p.2 with
-      | .inl _=>[]
-      | .inr rp=>
-        let i:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.1
-        actualIntrinsicRegionalScalarStoredQueriesJan02 regionCutF Rin keepRi keepJi C.a C.gaugeHs
-          priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf i i rp
-    | _=>[]
-  exact actualIntrinsicRegionStoredSeedQueriesJan02 regionCutF Xseed C.gaugeStep.L bRegion
-    (word++scalar)
+def actualExplicitMasterRegionSeedQueriesJan02(p:GB)(k:Key):Finset RawSeedKey:=
+  actualExplicitMasterRegionOperandSeedsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k).regions
 
 def actualExplicitMasterLocalSeedQueriesJan02(p:GB)(σ:Signature):Finset RawSeedKey:=
-  σ.members.biUnion (fun k=>actualExplicitMasterNonRegionSeedQueriesJan02 p k∪
-    actualExplicitMasterRegionSeedQueriesJan02 p k)
+  (σ.members.biUnion (fun k=>actualExplicitMasterNonRegionSeedQueriesJan02 p k∪
+    actualExplicitMasterRegionSeedQueriesJan02 p k))∪
+  XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualIntrinsicMandatoryHaloHitQueryJan02
+    (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id) r σ.support
 
 -- Numerical raw/coarse/Z registries are the literal selected
 -- original component fields, with no additional independent choice.
@@ -9652,15 +9737,17 @@ def actualExplicitMasterTracePriorPacketJan02(k:Key)(tr:Trace):Packet:=
           actualOldOccupiedIncomingGoodReads432 flags∪hard)
     | .none=>{}
   actualOldCurrentReadPacketUnion432
-    (actualOldCurrentReadPacketUnion432 P {z:=globalBaseZSource k})
-    (actualIntrinsicPriorQueryPacketJan02 (I:=Act) C.gaugeStep tr.maskQuery.1 tr.maskQuery.2)
+    (actualOldCurrentReadPacketUnion432
+      (actualOldCurrentReadPacketUnion432 P {z:=globalBaseZSource k})
+      (actualIntrinsicPriorQueryPacketJan02 (I:=Act) C.gaugeStep tr.maskQuery.1 tr.maskQuery.2))
+    (actualExplicitMasterRegionRawHeldPacketJan02 seedIso regionNameIso k tr.regions)
 
 /-- Reordered packet union is literal fieldwise Finset union.
 The own prior numerical guard is unchanged; orbit dependency
 support and per-key explicit Z are attached once before graph. -/
 theorem actualExplicitMasterTracePriorPacketEqJan02(p:GB)(k:Key):
     MasterPriorOrbitOf p k=
-      actualExplicitMasterTracePriorPacketJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
+      actualExplicitMasterTracePriorPacketJan02 seedIso regionNameIso k (actualExplicitGlobalOwnerTraceJan02 p k):=by
   classical
   unfold actualExplicitMasterTracePriorPacketJan02 actualExplicitGlobalOwnerTraceJan02
     actualExplicitGlobalGuardTraceJan02 actualExplicitGlobalPriorGuardPacketJan02
