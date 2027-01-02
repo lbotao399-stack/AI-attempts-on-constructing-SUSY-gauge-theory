@@ -11646,6 +11646,55 @@ def actualExplicitMasterLocalPhysicalPostJan02(anchor:Key)(σ:Signature)
     (actualExplicitMasterClassPostGraphJan02 anchor σ) (actualExplicitMasterClassPostScalarJan02 anchor σ)
     mult Bset Kset O globalOrder σ.members z
 
+/-- Original regional no-hit is a true physical coefficient zero
+for every fill of the same actual class. It is not enough to
+observe the inert master value: use the literal complete R/J
+old/new stored query and the real class Fc/Vstar pair. -/
+theorem actualExplicitMasterClassRegionalPostNoHitZeroJan02
+    (anchor:Key)(σ:Signature)(z:(Aσ anchor σ).used→ℝ)(i:NS)
+    (rp:(ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarBank
+      Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf).Path
+      (actualOldNativeAuthorCoarseSlot432 M C.cutC i)
+      (actualOldNativeAuthorCoarseSlot432 M C.cutC i))
+    (k:Key)(hkey:postKey k=some (.inr ⟨i,.inr rp⟩))
+    (hNo:¬actualExplicitMasterRegionalPostHitJan02 k):
+    (actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z i i (.inr rp)=0:=by
+  let a:=actualOldNativeAuthorCoarseSlot432 M C.cutC i
+  have h:¬actualRegionalScalarStructuralHitJan02 regionCutF Rin keepRi keepJi C.a C.gaugeHs
+      priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf a a rp:=by
+    intro h0
+    apply hNo
+    simpa [actualExplicitMasterRegionalPostHitJan02,hkey,a] using h0
+  unfold actualExplicitMasterClassPostScalarJan02 actualExplicitMasterClassPostScalarGradedJan02
+  simp only [dif_pos rfl,cast_eq,actualExplicitMasterPostRegularCandidateRoleJan02,if_true]
+  unfold actualExplicitMasterClassPostScalarRawJan02 actualExplicitMasterClassPhysicalScalarJan02
+    actualOldNativeCoarseHeldPath432
+  change (SLregionσ anchor σ z).coef a a rp=0
+  exact actualRegionalScalarMasterNoHitActualZeroJan02 regionCutF Rin keepRi keepJi C.a C.gaugeHs
+    priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf (Fcσ anchor σ z) (Vscσ anchor σ z) a a rp h
+
+/-- The actual original selected post product is zero if even one
+of its literal selected regional copies has no changed query hit.
+This is an algebraic exact exclusion, including signed CAR and
+zero-leg roles, and does not use source legality of the old branch. -/
+theorem actualExplicitMasterLocalRegionalNoHitPostZeroJan02
+    (anchor:Key)(σ:Signature)(z:(Aσ anchor σ).used→ℝ)(i:NS)
+    (rp:(ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarBank
+      Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf).Path
+      (actualOldNativeAuthorCoarseSlot432 M C.cutC i)
+      (actualOldNativeAuthorCoarseSlot432 M C.cutC i))
+    (k:Key)(hk:k∈σ.members)(hkey:postKey k=some (.inr ⟨i,.inr rp⟩))
+    (hNo:¬actualExplicitMasterRegionalPostHitJan02 k):
+    actualExplicitMasterLocalPhysicalPostJan02 anchor σ z=0:=by
+  classical
+  have hz:=actualExplicitMasterClassRegionalPostNoHitZeroJan02 anchor σ z i rp k hkey hNo
+  unfold actualExplicitMasterLocalPhysicalPostJan02 actualExplicitProjectedPostProductJan02
+  apply List.prod_eq_zero
+  apply List.mem_map.mpr
+  refine ⟨some (.inr ⟨i,.inr rp⟩),?_,?_⟩
+  · exact List.mem_map.mpr ⟨k,List.mem_filter.mpr ⟨hAll k,by simpa using hk⟩,hkey⟩
+  · simp [actualOldSelectedPostRoleValue432,actualClosedScalarOccurrence,hz]
+
 def actualExplicitMasterFullPostGraphGradedJan02(ζ:ℂ):
     ActualHeldPathFamily (Aintact.used→ℝ) NS NS:=
   ⟨DMn.shape,fun z i j p=>
@@ -12206,6 +12255,31 @@ def actualExplicitMasterLocalAssignedAtJan02(anchor:Key)(σ:Signature)
       (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p) d
       (actualExplicitMasterLocalBasisChainJan02 anchor σ p) ()
 
+
+/-- The complete original ordered assigned/Wick read (including
+all first marked prior factors and original divisor) vanishes
+when its actual selected post product vanishes. No sign estimate
+or numerical-zero selection is used in this identity. -/
+theorem actualExplicitMasterLocalAssignedPostZeroJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)
+    (χhard χint:Link N.val→ℝ→ℝ)
+    (margin:∀e z,(actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp).remote e=true→
+      actualOldOccupiedIntProduct432 (Aσ anchor σ) χint
+        ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp).Eint e) z≠0→
+      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
+        ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp).ESupport e)=true∧
+      actualOldOccupiedHardProduct432 (Aσ anchor σ) χhard
+        ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp).Ehard e) z=1)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))
+    (d:ActualOldLaterInheritedWickAssignment432 WMaster
+      (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
+      (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p))
+    (z:(Aσ anchor σ).used→ℝ)
+    (hPost:actualExplicitMasterLocalPhysicalPostJan02 anchor σ z=0):
+    actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χhard χint margin odd out d z=0:=by
+  unfold actualExplicitMasterLocalAssignedAtJan02 actualOldLaterProvenanceAssignedRead432
+  rw [hPost]
+  simp
 
 -- Exact admitted global physical sender/input owner and local
 -- absolute-labeled fiber. Every numerical witness comes from
