@@ -1,0 +1,70 @@
+/- Insert in the exact original master namespace/context AFTER
+actualExplicitMasterFirstTraceMemJan02 (c56a357f534667ff041d03ffdd3becbdcb708e59).
+Imports ActualChronologicalConnectedFullBank432 and
+ActualOldFinalOutputFlagPredicateRead432 are required. SOURCE ONLY.
+
+The label still contains the actual component signature and local distinct
+trace; it is not quotiented by its coefficient or the union of marks.
+Integrability, pairwise disjoint first subsets and complete local population
+are the actual original receipts, not arbitrary assignments. -/
+
+def actualExplicitMasterLocalResolvedIntegralJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS)):ℂ:=
+  let A:=Aσ anchor σ
+  ∫ z:A.used→ℝ,
+    actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z *
+      actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) β z
+
+def actualExplicitMasterResolvedFirstMarksJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):List (Finset Mark):=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2)).filter
+    (fun I=>decide I.Nonempty)
+
+def actualExplicitMasterResolvedActivityJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (odd:Mark→Bool)
+    (hdis:(actualExplicitMasterResolvedFirstMarksJan02 anchor σ ls).Pairwise Disjoint):
+    ActualIntegratedFullActivity (Site:=NativeSite M.val)(ExtLabel:=Mark)(Out:=SignedSlot NS):=by
+  classical
+  refine ⟨σ.support,BadSelected∩σ.support,
+    actualExplicitMasterResolvedFirstMarksJan02 anchor σ ls,?_,hdis,?_⟩
+  · intro I hi
+    have h:= (List.mem_filter.mp hi).2
+    exact of_decide_eq_true h
+  · exact ∑ out:Finset (SignedSlot NS),
+      actualExplicitMasterLocalResolvedIntegralJan02 anchor σ ls odd out • actualOutputBasis out
+
+/-- For each fixed output basis this is the previous grouped sum.
+Use the actual per-trace integrability (joint marginal), not a
+new density or probability. -/
+theorem actualExplicitMasterResolvedIntegral_sumJan02(anchor:Key)(σ:Signature)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))
+    (hint:∀ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ,
+      Integrable (fun z:(Aσ anchor σ).used→ℝ=>
+        actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+          (allClassMargins anchor σ ls) odd out z *
+          actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w
+            (Aσ anchor σ).rows (Aσ anchor σ).used y) β z)):
+    (∑ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ,
+      actualExplicitMasterLocalResolvedIntegralJan02 anchor σ ls odd out)=
+      actualExplicitMasterLocalIntegratedJan02 anchor σ odd out:=by
+  classical
+  unfold actualExplicitMasterLocalIntegratedJan02 actualExplicitMasterLocalResolvedIntegralJan02
+    actualExplicitMasterLocalWeightedSumJan02
+  simp only [Finset.sum_mul]
+  rw [integral_finset_sum Finset.univ (fun ls _=>hint ls)]
+
+/- The exact next step at the ORIGINAL fixed output field R (same native
+output side, true complete face roster):
+  Γ l := actualOldFinalOutputFlagGuard432 R
+    (actualExplicitMasterResolvedActivityJan02 l.anchor l.signature l.trace odd l.markDisjoint)
+Do NOT enlarge l.signature.support by actualOldFinalFlagOnlyReads432.
+Build original regular tuples from Γ; their value already includes each
+final predicate. Carry the chronological list of tests (X,D) into
+ActualOldEmittedFinalFlagHistory432. For a restored owner, include F leaves
+and each of the m_r actual negative connected-tuple copies, each with its
+full test list. No second factor of a flag predicate.
+-/
