@@ -1,0 +1,61 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T08:32:43+08:00
+Input commit bd35cd2904e5c203db2b02353c24cc2472da3088
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1488 upstream sources and verified object files, all direct dependency lists checked
+36 new modules, 1 import and query file, two separate output directories
+56 theorems and 37 definitions
+93 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 5433d06f21f9faeb0eb500f865449d20d554dbb567008202a2392d162f8ac849
+5653c33d1108a41b54d7bacfca2a54ad81449dae67cf1e53f645809463f444f0 MODULES.sha256
+f26eac1b53be3ba1746aa2edbad4b6949ac59685c1ba2669a549511a18381fcd declarations.tsv
+9e3853a894b5d0ae4817fd0cf790c0f26c5930ab1efc2f64a7663c6d11a231d7 upstream.tsv
+41de7deacc6ee9d15ddb3d2a8974b4e6bf0819d001e0a2c19a17addc50e91cb2 outputs.sha256
+39d808d6000a541bfb36bdd5963f7d6318216d1a6373e96a8ccb740c477edeb5 upstream-objects.sha256
+e125e124ef320b250f04f8590521fd5ff9851b9a7e55d53c680395926b5a35c2 axioms.json
+7bd0bea3a9ed13ee6a45cf1516d2babfccba6c975d016448ebb5dcedbb3833fd verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinVolume/Blend 2027-01-02T08:32:48+08:00
+ok TargetThinVolume/Half 2027-01-02T08:32:51+08:00
+ok TargetThinVolume/Allocation 2027-01-02T08:32:55+08:00
+ok TargetThinVolume/Degrees 2027-01-02T08:32:58+08:00
+ok TargetThinVolume/Two 2027-01-02T08:33:02+08:00
+ok TargetThinVolume/Four 2027-01-02T08:33:05+08:00
+ok TargetThinVolume/Owners 2027-01-02T08:33:08+08:00
+ok TargetThinVolume/Product 2027-01-02T08:33:12+08:00
+ok TargetThinVolume/Cover 2027-01-02T08:33:15+08:00
+ok TargetThinVolume/Term 2027-01-02T08:33:19+08:00
+ok TargetThinVolume/Majorant 2027-01-02T08:33:22+08:00
+ok TargetThinVolume/Vacuum 2027-01-02T08:33:26+08:00
+ok TargetThinVolume/Expansion 2027-01-02T08:33:29+08:00
+ok TargetThinVolume/Pair 2027-01-02T08:33:33+08:00
+ok TargetThinVolume/Double 2027-01-02T08:33:36+08:00
+ok TargetThinVolume/Chessboard 2027-01-02T08:33:40+08:00
+ok TargetThinVolume/Limit 2027-01-02T08:33:43+08:00
+ok TargetThinVolume/Torus 2027-01-02T08:33:47+08:00
+ok TargetThinVolume/Extraction 2027-01-02T08:33:50+08:00
+ok TargetThinVolume/Positions 2027-01-02T08:33:54+08:00
+ok TargetThinVolume/Numerator 2027-01-02T08:33:58+08:00
+ok TargetThinVolume/SumLimit 2027-01-02T08:34:02+08:00
+ok TargetThinVolume/Form 2027-01-02T08:34:06+08:00
+ok TargetThinVolume/Native 2027-01-02T08:34:10+08:00
+ok TargetThinVolume/Placed 2027-01-02T08:34:14+08:00
+ok TargetThinVolume/Reading 2027-01-02T08:34:17+08:00
+ok TargetThinVolume/Spectator 2027-01-02T08:34:21+08:00
+ok TargetThinVolume/Correction 2027-01-02T08:34:25+08:00
+ok TargetThinVolume/Subwords 2027-01-02T08:34:29+08:00
+ok TargetThinVolume/Cell 2027-01-02T08:34:32+08:00
+ok TargetThinVolume/Radii 2027-01-02T08:34:36+08:00
+ok TargetThinVolume/Scale 2027-01-02T08:34:40+08:00
+ok TargetThinVolume/Uniform 2027-01-02T08:34:43+08:00
+ok TargetThinVolume/Rooted 2027-01-02T08:34:47+08:00
+ok TargetThinVolume/Expanded 2027-01-02T08:34:50+08:00
+ok TargetThinVolume/Root 2027-01-02T08:34:54+08:00
+ok CheckThinVolume 2027-01-02T08:34:57+08:00
+byte-exact
+Cold verification finished 2027-01-02T08:34:59+08:00
+Independent process, leanchecker -v --fresh CheckThinVolume
+replaying CheckThinVolume with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:56.47
+Maximum resident set size (kbytes): 8924236
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T08:55:10+08:00
