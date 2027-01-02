@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularSameBorelRootedRecord432": "990a6a3fa51856dda9b1540a30651f95eb6ce870a8d7901381c9920a3c67c9e0",
+    "ActualOldNativeRawSineNoiseLocal432": "4cddc175c572e6a1b2f1472d863bc3e739e4cc86d2f046f173a0ec6afab3f230"
+  },
+  "exit": 0,
+  "logSHA256": "f0c20a828b8297c88f7a6781e31fb46854fbaf5b93ce4dd1ce0fe1e0b65e2904",
+  "module": "ActualOldNativeAnnularRawSineEndpoint432",
+  "objectSHA256": "29c8da0989d4fb7a8e97db5495b872392c6c21af1b2e0bb20fb8db8d4e7b0dd4",
+  "planSHA256": "ff59a04fb0d212618673d7089bbde5c8214e12a45e7666046e4cfff81015021f",
+  "sourceSHA256": "b950080b4715123a0b3372a456f970966309cecdadd7972223d3e8c6d0ba658c",
+  "wallSeconds": 14.276299410004867
+}

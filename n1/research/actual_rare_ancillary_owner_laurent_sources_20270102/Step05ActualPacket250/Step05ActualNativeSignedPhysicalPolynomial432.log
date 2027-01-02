@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.rawTopNativeSignedFineP3Polynomial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeSignedFineP4Polynomial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeSignedPriorC3LeadingPolynomial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeSignedPriorC3QuarticPolynomial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeSignedPriorC4LeadingPolynomial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

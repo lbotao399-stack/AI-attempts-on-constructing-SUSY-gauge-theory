@@ -1,0 +1,1 @@
+Strict native exact original Buffered.Mark initial declaration slice, same original Fine, withinM finite basis, creation/removal and Bochner support preservation through literal original Fine subgroup. Original source retained; narrow imports, no full Buffered.Mark claimed. All parities.

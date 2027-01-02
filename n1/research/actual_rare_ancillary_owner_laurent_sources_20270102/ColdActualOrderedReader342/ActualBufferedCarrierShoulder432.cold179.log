@@ -1,0 +1,2 @@
+'Paper.actualBufferedSeaRead432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualBufferedOriginalScaleRead432' depends on axioms: [propext, Classical.choice, Quot.sound]

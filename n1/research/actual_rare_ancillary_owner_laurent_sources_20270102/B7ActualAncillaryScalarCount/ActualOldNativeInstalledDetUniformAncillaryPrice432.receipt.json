@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeInstalledDetLocalLog432": "d17390d91ff204a0f1c78dbf2c424129d554a36e94d52ca9f32a042997c3a291",
+    "ActualOldNativeSameWindowUniformResolventPrice432": "56e7f13d9be943fddfaeb7cb5a54a5cfe9f9db6edc0147a3a7d67b18a9ccf853"
+  },
+  "exit": 0,
+  "logSHA256": "03010822f315a3e10ce566baa8b4e6dbaa5e0e7abfe3972cd63eea6f2b0d558c",
+  "module": "ActualOldNativeInstalledDetUniformAncillaryPrice432",
+  "objectSHA256": "ff447801c86e2a31ef188af62e5dcba133e15efd02864b54ea9f80c0692c142f",
+  "sourceSHA256": "99f42ddc8a863c31ce902a0a4e60e2b17ce639b30c5a73afb543417acb9a1a42",
+  "wallSeconds": 10.950705998009653
+}

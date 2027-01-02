@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Data.Real.Basic": "8097d6032476af4520f0c0a08f69eb04c7adbdedb5fc0e719af580878d817d6e",
+    "Mathlib.Tactic.Linarith": "bbe0c9d1f3d5471ae115ccd10d9ef2f6dc5ec645bad49ee5a04830c178e42091",
+    "Mathlib.Tactic.Positivity": "2cc0157fed7329f829258ec4d02d8a507b75db2dbe35836992c0781ab860f91c",
+    "Mathlib.Tactic.Ring": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4"
+  },
+  "exit": 0,
+  "logSHA256": "b6f8e464f631d5000dba33c2c0193095bf94902f1fcc4a54725417a34bd6e3fb",
+  "module": "ActualOldNativeAnnularNoiseSineActualScale432",
+  "objectSHA256": "60e22f8ad98824ab5969651fc4182cf89a590c003537edc12fc9080c437db73a",
+  "planSHA256": "ff59a04fb0d212618673d7089bbde5c8214e12a45e7666046e4cfff81015021f",
+  "sourceSHA256": "c99b03eefae9c5d247d37dcf39b78b79d14d7ccddd522f1b899a7e3b80dc107a",
+  "wallSeconds": 8.001851430002716
+}

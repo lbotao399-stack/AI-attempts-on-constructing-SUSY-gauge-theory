@@ -1,0 +1,17 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Algebra.BigOperators.Ring.Finset": "c7e5f04a69633a14b57a58099c82285c8250b738c4cd38ac256fcae7e26c7bbb",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset": "d9a3dc782f7ce4927980e3fefc658e5d789b0f2ffb431b8bfe690593ff2d7d5a",
+    "Mathlib.Data.Real.Basic": "8097d6032476af4520f0c0a08f69eb04c7adbdedb5fc0e719af580878d817d6e",
+    "Mathlib.Tactic.Linarith": "bbe0c9d1f3d5471ae115ccd10d9ef2f6dc5ec645bad49ee5a04830c178e42091",
+    "Mathlib.Tactic.Ring": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4"
+  },
+  "exit": 0,
+  "logSHA256": "aeb4cd8bf4bec29a95226fe88ba033f98bcfcbd07ff6348b99b9e8c9d1d645ea",
+  "module": "ActualOldNativeAnnularNoiseSineTaylorFold432",
+  "objectSHA256": "b9a8aa71909b118ca0219387e7ac5efe762e9f3c3a47cda92915731a7f205424",
+  "planSHA256": "ff59a04fb0d212618673d7089bbde5c8214e12a45e7666046e4cfff81015021f",
+  "sourceSHA256": "98b5ecf45f03389a7d4428b84a3b0ee54b5b6b5eff2b62a7c96660dd244efe7f",
+  "wallSeconds": 15.893378021995886
+}

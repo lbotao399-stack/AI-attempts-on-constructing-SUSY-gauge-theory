@@ -1,0 +1,1 @@
+Strict native Lean4.32 trust0. Actual PRE strength local polynomial lies in odd exterior word span; literal bilinear in even span (no extra -6), fixed same-parity Z linear combinations stay in exact corresponding parity span. Actual full mixed word phase still separate.

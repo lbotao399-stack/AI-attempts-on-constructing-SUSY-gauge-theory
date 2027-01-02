@@ -1,0 +1,29 @@
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-ancillary-coherent-v3/ActualOldNativeSameWindowUniformResolventPrice432.lean:64:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeTwoSidedSchurBilinear432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-ancillary-coherent-v3/ActualOldNativeSameWindowUniformResolventPrice432.lean:64:69: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'Step17Source.Occupied.Marked.actualOldNativeFloorInvColumnSq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFloorInvRowSq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeTwoSidedSchurBilinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeUniformResolventIntegralPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

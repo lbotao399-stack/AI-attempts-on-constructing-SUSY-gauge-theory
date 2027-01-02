@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualStationaryC3C4CoupledLaurentTensor432": "5a8a9b29422f4eea73bd57b24107bcba819af0cccee215696364c1fcf98de594",
+    "Step05ActualNativeLaurentExteriorLiftWeighted432": "bd4076dbbba376adc8ce984b9290fffc5cfa428406541a11f63604815b5ed50d"
+  },
+  "exit": 0,
+  "logSHA256": "dcf99a2fc9196722d99713077bfe069f1e577b95a7682ce258e074ce04a4dafd",
+  "module": "Step05ActualNativeLaurentTensorLiftWeighted432",
+  "objectSHA256": "05dcceb5b12416e826d58b04ef112e0003487a5e5b8099d6a473ebf357eb8a98",
+  "planSHA256": "e923a1374641ee5761e9e71a7ce1453ddcfbec5b3ffc58be4acea4f3bf8b38f5",
+  "sourceSHA256": "24c090275e3497126d9fb19014d41e0125e5f54e6f81a13d69b581898f9cc8a2",
+  "wallSeconds": 5.499288977996912
+}

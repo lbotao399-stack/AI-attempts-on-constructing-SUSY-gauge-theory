@@ -1,0 +1,1 @@
+Strict exact original denZ fixed-geometry primitive envelope. Original finite tank continuous in actual spar and ribbon board; actual U-dependent relV, betaL, spar/board envelopes imply exact original full denZ envelope. Ward/Grasp/Roof primitive suppliers remain explicit. No independent ket or fitted rate.

@@ -1,0 +1,15 @@
+ActualOldOrdinaryOriginalCorrectorZeroPositiveMass432.lean:21:10: warning: Variable name `lo` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalCorrectorZeroPositiveMass432.lean:50:45: warning: This simp argument is unused:
+  Fintype.card_fin
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵s̵u̵m̵_̵f̵i̵n̵t̵y̵p̵e̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵c̵o̵n̵s̵t̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲t̲s̲u̲m̲_̲f̲i̲n̲t̲y̲p̲e̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲c̲o̲n̲s̲t̲,̲ ̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalCorrectorZeroPositiveMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

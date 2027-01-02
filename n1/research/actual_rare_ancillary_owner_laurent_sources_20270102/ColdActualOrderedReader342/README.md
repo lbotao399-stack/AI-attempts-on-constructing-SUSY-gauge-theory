@@ -1,0 +1,1 @@
+Strict exact same original scaleZ reference bra (shoulderL) by direct actual Sea one-dimensional line projection and commuting invertible actual exp(plankP). Original normalization skyGlow exact nonzero, no Haro/large Sault dependency or arbitrary phase. This replaces only the relevant original Bloom.Flux reference read using a different native proof. No fitted transfer.

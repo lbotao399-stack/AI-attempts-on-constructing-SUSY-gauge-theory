@@ -1,0 +1,17 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedCenteredParent432": "6e2d67d6b748cdd6bafdc4b8d9a1b961332145c05d602a0fbb2928e090fca7b7",
+    "ActualOldNativeAnnularSecondaryReadSet432": "f1ab458d89fd13b5f94585e81bbca032c78080e499af1140e243c1d1d374026f",
+    "ActualOldNativeAnnularSignedReadRestriction432": "6282463fba873fc4dfa3cac7d9c45188c5c274f702bbbdb41600fc8d7204928b",
+    "ActualOldNativeSignedStoredPredecessorRadiusCore432": "88ae0e612603e4f771e6d418faab557534e2e781f13a19fc0b3835c3b7d447ca",
+    "ActualOldNativeWeakPhysicalGeometry432": "a6a2bbd980846b6d49182fc6d42a67776037a6e21b48f1ec4aa2765683235ab8"
+  },
+  "exit": 0,
+  "logSHA256": "395910b69906b2813edfe89c581b3439f241bc0819b5501eca09b272ed2858cf",
+  "module": "ActualOldNativeAnnularSignedSecondaryReadRadius432",
+  "objectSHA256": "feebe52666ffadef20917918f598044f30d9636d82904aaf9a0df5f2fc2a5e73",
+  "planSHA256": "96a29411d6b3f6a150e23f40fe25ab31fa971043cbb12bde1a0567253380d199",
+  "sourceSHA256": "8e257ae31b49c10d6f925443f9dd881e033bf64bdd7d71dbe4e164b374c32109",
+  "wallSeconds": 7.9553278959938325
+}

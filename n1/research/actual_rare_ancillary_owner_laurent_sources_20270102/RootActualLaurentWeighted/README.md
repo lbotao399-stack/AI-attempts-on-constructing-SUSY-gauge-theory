@@ -1,0 +1,1 @@
+Exact original weighted Laurent absolute summability: cover pushforward, canonical exponent lengths, true division, partial roster, lift, tensor, dependent involutive swap, shift, contraction, exact reset evaluation and literal coupled C3/C4 order. Eleven strict native receipts, independently peer accepted; final prior-bank actual wrapper pending, no Ward or physical limit.

@@ -1,0 +1,6 @@
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-ancillary-coherent-v8/ActualOldOwnerAncillaryCountDelay432.lean:45:33: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'XuGap.actualOldOwnerPhysicalAuxAbsorb432' depends on axioms: [propext, Classical.choice, Quot.sound]

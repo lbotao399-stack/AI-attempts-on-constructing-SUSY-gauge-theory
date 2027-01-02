@@ -1,0 +1,5 @@
+'YM.CF.Buffered.Advance.tickF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.sub_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.sub_take' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.sub_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.sub_cont' depends on axioms: [propext, Classical.choice, Quot.sound]

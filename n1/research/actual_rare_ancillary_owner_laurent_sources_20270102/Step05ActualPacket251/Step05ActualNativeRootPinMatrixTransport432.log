@@ -1,0 +1,13 @@
+Step05ActualNativeRootPinMatrixTransport432.lean:68:76: warning: This simp argument is unused:
+  hW
+
+Hint: Omit it from the simp argument list.
+  simp_all ̵[̵h̵W̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeRootPinMatrixTransport432.lean:41:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.rawTopNativeRootPinMatrixTransport432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

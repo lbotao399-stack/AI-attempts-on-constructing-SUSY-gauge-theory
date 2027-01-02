@@ -1,0 +1,1 @@
+'YM.CF.Buffered.Aliases.finite_brix' depends on axioms: [propext, Classical.choice, Quot.sound]

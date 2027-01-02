@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldDirectReferenceDQCore432": "d7aab6a53e794c77d8ecd8fe34a79815dae1f4b4bf4042936c7d73eaf11f5dd8",
+    "ActualOldFramePathMatrixGauge432": "0b9b8bf01aef8430249738848c3c86b872afafdf426575df7d00878ca3027622",
+    "ActualOldNativeAdjointEntryAbsCore432": "b7b8009df34cff1068d4219e34bed96fa0305eca91816c47dfc81e7a752e92d9",
+    "ActualOldNativeRootedLinearMapsRebound432": "fd40c236e312791e010a81aa37f3bd398100c9269fb58ddd2a2a0460c975ff9b"
+  },
+  "exit": 0,
+  "logSHA256": "b468c90927ad67f87ff69ee2fc0aac2ec4f6c895749b94a7de71ecc2fcbe7565",
+  "module": "ActualOldNativeAnnularGaugeFlatDirection432",
+  "objectSHA256": "9293079cec19e34084d5b2238bd7fe1ced89fbdfad146c12405990954824d996",
+  "planSHA256": "ff59a04fb0d212618673d7089bbde5c8214e12a45e7666046e4cfff81015021f",
+  "sourceSHA256": "31066dea08feecd5cc6c138a191435f448cd59eae58fdd1b7d76c79b37599af2",
+  "wallSeconds": 36.70995365300041
+}
