@@ -1,0 +1,46 @@
+b1-resume/ActualOldNativeRawFullTagReadLocal432.lean:16:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSelectedFrameTagLocal432`:
+  [NeZero m]
+  [Nonempty Order]
+  [Fintype TagA]
+  [Nonempty TagA]
+  [Fintype TagB]
+  [Nonempty TagB]
+  [Fintype Box]
+  [Nonempty Box]
+  [Fintype Edge]
+  [Fintype Face]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  m] [Nonempty
+  Order] [Fintype
+  TagA] [Nonempty
+  TagA] [Fintype TagB] [Nonempty TagB] [Fintype Box] [Nonempty Box] [Fintype Edge] [Fintype Face] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+b1-resume/ActualOldNativeRawFullTagReadLocal432.lean:63:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteLikelihoodTagLocal432`:
+  [Nonempty Order]
+  [Nonempty TagA]
+  [Nonempty TagB]
+  [Nonempty Box]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Order] [Nonempty TagA] [Nonempty TagB] [Nonempty Box] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawPredictorTagLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawBondLikelihoodTagLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteLikelihoodTagLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullPredictorAndTagLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullBondLikelihoodAndTagLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawFullSiteLikelihoodAndTagLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
