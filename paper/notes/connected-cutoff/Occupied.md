@@ -422,3 +422,62 @@ The indicator may have a boundary of positive Haar measure. This is
 setwise convergence of the retained marginal, with a fixed test as the
 cutoff varies. The argument gives no uniformity in the period, in the
 observing level or over a changing family of tests.
+
+## 14. Integrable operators on the tagged Fock space
+
+Fix the period and observing level. For the vacuum trajectory $v_i$ write
+$w_i=(\int z_i)^{-1}v_i$, including all the auxiliary labels. Suppose
+$\|w_i\|\le d_i$ almost everywhere for every sufficiently deep cutoff.
+The starting depth and $d_i$ may depend on the period and level.
+[OrbitDual.lean](OrbitDual.lean) proves
+
+$$
+\left|\int \langle\mathrm{mateK},F(u)w_i(u)\rangle\,d\mathrm{city}_i(u)\right|
+\le d_i\int\|F(u)\|\,d\mathrm{city}_i(u).
+$$
+
+The left side is the modulus of the original quotient.
+[OrbitSeparable.lean](OrbitSeparable.lean) proves separability in this
+$L^1$ norm, including the finite sweep labels. By compactness of the
+product of weak-star balls, [MeshOperator.lean](MeshOperator.lean)
+selects a single further subsequence for **every** such operator at all
+the countably indexed periods and levels. Denote the resulting complex
+linear functional by $\psi_i$. [MeshAgreement.lean](MeshAgreement.lean)
+identifies its restriction to bounded measurable gauge functions,
+
+$$
+\psi_i((f\circ\mathrm{readLinks})1)=\int f\,d\mu_i,
+\qquad \psi_i(1)=1,\qquad 1\le\|\psi_i\|\le d_i .
+$$
+
+Positivity here concerns the scalar gauge restriction. General Fock
+insertions can be complex. [OrbitMoving.lean](OrbitMoving.lean)
+also permits a cutoff-dependent test $F_n$ tending to $F$ in $L^1$.
+The additional finite-cutoff error is at most $d_i\|F_n-F\|_1$.
+
+## 15. The unseparated joint test
+
+[JointSource.lean](JointSource.lean) inserts the exact sum
+$\sum_x a^{4r} f((a x_j)_j)\,\mathrm{column}(x,l,Z)$ into the sharp
+expectation. No distinctness condition on the sites is used.
+Let $W_{n,i}$ be its descent through the actual steps to level $i$ at
+cutoff $n$. [MeshResidual.lean](MeshResidual.lean) gives the following
+sufficient estimate for a tolerance $\varepsilon$,
+
+$$
+D\big(W_{n,i}-\mathrm{acts}(F_n)v_{n,i}\big)
+\le \varepsilon\,\big|\int z_{n,i}\big|.
+$$
+
+Here $D$ integrates the absolute value of the vacuum projection **after**
+summing the ordered insertions. [MeshRecovery.lean](MeshRecovery.lean)
+proves convergence of the sharp lattice correlation if for each positive
+tolerance one can choose a level and an $L^1$-convergent family of
+operators satisfying this estimate eventually on the selected sequence.
+The mixing matrix and spacing may change with the cutoff.
+
+The remaining work is to produce these approximations for the physical
+renormalized fields, verify the uniform vacuum bound on the chosen fitted
+histories, and control the centered difference to the fixed smooth
+regulator in [RetunedLimit.lean](Paper/RetunedLimit.lean). The finite
+error inequality alone does not establish any of these three assertions.

@@ -23,6 +23,13 @@ gauge test under an eventual bound on the coupling times the penalty at
 each retained level. The limit marginal and gauge Haar measure have
 the same null sets at that level.
 
+[MeshOperator.lean](MeshOperator.lean) and
+[MeshAgreement.lean](MeshAgreement.lean) extend the same subsequence
+to integrable Fock operators under a uniform normalized vector bound.
+[MeshRecovery.lean](MeshRecovery.lean) gives the residual estimate
+still required to reconstruct the local fields. See
+[Occupied, §§14–15](Occupied.md#14-integrable-operators-on-the-tagged-fock-space).
+
 ## A heat comparison with the local action retained
 
 For regular links the Hermitian Wilson kernel $H$ obeys $H^2\ge 1/2$.
@@ -161,6 +168,7 @@ lake build YM.CF.Fock.Salary YM.CF.Sedge.Craft YM.CF.Sedge.Pause YM.CF.Lattice.R
 lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake build YM.CF.Spire.City YM.CF.Tap.Gamin YM.CF.Skye.Snap YM.RG.Block
 lake build YM.CF.Scree.Locus YM.CF.Skye.Pine YM.RG.Masks
+lake build Mathlib.MeasureTheory.Measure.SeparableMeasure Mathlib.Analysis.Normed.Module.WeakDual Mathlib.Topology.MetricSpace.Cauchy
 lake build Mathlib.MeasureTheory.Function.ContinuousMapDense Mathlib.MeasureTheory.Measure.Prokhorov Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 lake build YM.CF.Vale.Basil YM.CF.Girt.Bridge YM.CF.Girt.Quay YM.CF.Skye.Bent YM.Push.SECTOR_MEASURE.Decompose YM.CF.Vale.Spur
 lake env python3 -I -B "$note/check.py" "$PWD"

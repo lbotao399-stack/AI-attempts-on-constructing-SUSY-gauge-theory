@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -126,10 +126,20 @@ AUDIT = {
        normalizedPenalty_bounds noise_bounds density_bounds_chosen density_bounds
        density_bounds_of_kernel su_density_bounds mesh_density_bounds mesh_path_pull
        mesh_path_read mesh_haar_upper mesh_haar_lower mesh_measurable_limit mesh_limit_haar
-       meshReading_eq mesh_limit_event mesh_common_limit signedPair_eq signedPair_sum
-       signedPair_pow sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites
-       sigmaMoment_site_growth massCoeff_of_sites mass_ratio_site_growth
-       sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
+       meshReading_eq mesh_limit_event mesh_common_limit common_subseq_dual common_subseq
+       orbit_countablyGenerated city_separable orbit_L1_secondCountable orbit_L1_separable
+       retainedRatio_normalized retainedFunctional_norm_le retainedFunctional_apply
+       retainedFunctional_toL1 orbit_operator_subsequence jointSource_tame jointSource_sharp
+       retained_integrable_of_vector_bound orbit_projected_error_integrable
+       orbit_projected_error_L1 orbit_level_normalized_bound
+       orbit_expectation_retained_integrable orbit_expectation_retained_L1
+       retainedRatio_dist_le orbit_operator_varying approx_cauchySeq approx_limit
+       approx_limit_error mesh_operator_limit gauge_operator_integrable
+       mesh_operator_agreement mesh_operator_unital mesh_operator_norm_lower mesh_threshold
+       mesh_joint_error mesh_joint_limit signedPair_eq signedPair_sum signedPair_pow
+       sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites sigmaMoment_site_growth
+       massCoeff_of_sites mass_ratio_site_growth sharpLaw_sigmaMoment_sites
+       sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
