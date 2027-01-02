@@ -1182,6 +1182,29 @@ def actualExplicitGlobalPriorFullRawJan02(l:PhysicalSource)
       (MasterGeometryReads l I cs j a b d bs) (fun _=>(globalRecipe l j a b d bs).ESupport e)
       (globalIntrinsicURaw l))
 local notation "globalFullRaw" l I cs j a b d bs=>actualExplicitGlobalPriorFullRawJan02 l I cs j a b d bs
+-- Physical orbit saturation for structural dependency registration
+-- ONLY. Original globalFullRaw still decides the actual numerical
+-- branch; the common P_* and exact original profile/seed difference
+-- must be evaluated separately on this enlarged same-law chart.
+local notation "MasterOrbitGeometryReads" l I cs j a b d bs=>fun k:Key=>
+  match globalGeometry l I cs j a b d bs with
+  | none=>[]
+  | some P=>(actualExplicitGeometryOrbitArgumentReadsJan02
+    (actualOldLaterInheritedThreeListKey432 a b)
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d P k).toList
+
+def actualExplicitGlobalPriorOrbitFullRawJan02(l:PhysicalSource)
+    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs))(e:Copy):Finset (Link N.val):=by
+  classical
+  exact (globalOrder.toFinset.filter (fun k=>actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))).biUnion
+    (actualExplicitPriorOwnerFullRawJan02 RF C.forest (MasterPriorArguments cs bs)
+      (fun k=>MasterGeometryReads l I cs j a b d bs k++MasterOrbitGeometryReads l I cs j a b d bs k)
+      (fun _=>(globalRecipe l j a b d bs).ESupport e)
+      (globalIntrinsicURaw l))
+local notation "OrbitFullRaw" l I cs j a b d bs=>actualExplicitGlobalPriorOrbitFullRawJan02 l I cs j a b d bs
+
 local notation "GlobalE"=> (GlobalRoles.filterMap (fun role=>match role with
   | .inl e=>some e
   | _=>none)).toFinset
@@ -1231,6 +1254,26 @@ local notation "MasterPriorSupport" l I cs j a b d bs=>
   actualExplicitGlobalPriorRemoteSupportJan02 DMn.shape SLMn.shape mult S sites r Kset O
     (globalRemote l j a b d bs) (globalFullRaw l I cs j a b d bs) KPacking.original
 
+-- Full common orbit pregraph read registration, no extra factor.
+-- The original actual own variant/hard/int argument list is
+-- unchanged; common-correction numeric evaluation follows only
+-- after this actual complete selected graph and Used exist.
+local notation "MasterPriorWithOrbit" l I cs j a b d bs choices=>fun k:Key=>
+  let P:=MasterPrior l I cs j a b d bs choices k
+  match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
+  | some (.inl e)=>actualOldCurrentReadPacketUnion432 P
+      (actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r
+        (actualOldWholeSiteActualRegularInputs432 C.gaugeStep.L sites r Tree
+          (OrbitFullRaw l I cs j a b d bs) e)
+        (OrbitFullRaw l I cs j a b d bs e))
+  | _=>P
+local notation "MasterPriorWithOrbitSupport" l I cs j a b d bs=>fun k:Key=>
+  let B:=MasterPriorSupport l I cs j a b d bs k
+  match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
+  | some (.inl e)=>B∪explicitWholeSiteCompleteRemoteSupportJan02 (fun e:E=>mult (.inl e))
+      C.gaugeStep.L r Tree (globalRemote l j a b d bs) (OrbitFullRaw l I cs j a b d bs) e
+  | _=>B
+
 local notation "globalAdmitted" l I cs j a b d bs choices=>
   ActualExplicitProvenanceChainFiberJan02.valid I cs ∧
   actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf ∧
@@ -1245,7 +1288,7 @@ local notation "globalAdmitted" l I cs j a b d bs choices=>
 global branch before graph, even for owner with zero legs.
 No inference from numerical coordinate coefficient. -/
 local notation "MasterWholeSiteReads" l I cs j a b d bs=>
-  MasterGeometryReads l I cs j a b d bs
+  (fun k=>MasterGeometryReads l I cs j a b d bs k++MasterOrbitGeometryReads l I cs j a b d bs k)
 local notation "MasterComparisonRead"=>fun (j:Fin LwM.count)(r:Region)=>
   actualOldSelectedComparisonRegionReads432 () regionsM j r ()
 
@@ -1255,7 +1298,7 @@ def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
     (choices:actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs):=
   actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM regionKey MasterMandatory MasterOptional
-    (MasterPrior l I cs j a b d bs choices) (MasterPriorSupport l I cs j a b d bs) wMaster
+    (MasterPriorWithOrbit l I cs j a b d bs choices) (MasterPriorWithOrbitSupport l I cs j a b d bs) wMaster
     rGraphMaster rScalarMaster (fun k=>globalReads k++MasterWholeSiteReads l I cs j a b d bs k)
     globalRaw globalCoarse priorRead MasterComparisonRead
     RF RC C.forest xiF xiC cF cC (fun _ _ _ _ _ _ _=>globalAdmitted l I cs j a b d bs choices) I cs j a b d bs
@@ -1278,6 +1321,7 @@ local notation "GlobalTable"=>fun p:GB=>
     (List.ofFn p.1.2.1.2.2.2.2) p.2
 local notation "Trace"=>ActualExplicitOwnerSelectionTraceJan02 Key Bs Mark
   (ActualSlots (Slot N.val)) (SignedSlot (Slot M.val))
+  (ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val))
   (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
   IndependentSource
 /-- Full local original key source identity, expressed without
@@ -1326,7 +1370,18 @@ def actualExplicitGlobalOwnerTraceJan02(p:GB)(k:Key):Trace:=by
     mult Bset Kset O k with
     | some (.inr (.inl q))=>if hq:q∈GlobalRareDefault then some (choices.2 ⟨q,hq⟩).val else none
     | _=>none
-  exact ⟨⟨k,l k⟩,prior,regions,assignment,Evariant,DefaultRep⟩
+  let P:=WholeRecipe l IGlobal cs j a b d bs choices
+  let guard:ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val):=
+    match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
+    | some (.inl e)=>.E (P.ESupport e) (P.Ehard e) (P.Eint e)
+      (P.remote e) (P.variant e) (globalFullRaw l IGlobal cs j a b d bs e)
+      (OrbitFullRaw l IGlobal cs j a b d bs e)
+      (actualOldWholeSiteActualRegularInputs432 C.gaugeStep.L sites r Tree
+        (OrbitFullRaw l IGlobal cs j a b d bs) e)
+      (globalCompanionArgs l j a b d bs e)
+    | some (.inr (.inr q))=>.K (P.KSupport q) (P.KFlags q) (P.Khard q)
+    | _=>.none
+  exact ⟨⟨k,l k⟩,prior,regions,assignment,Evariant,DefaultRep,guard⟩
 
 local notation "Signature"=>ActualExplicitComponentSignatureJan02 DMn SLMn mult sites r Kset O
 variable (baseGlobalZ:Signature→Finset Act)
@@ -1418,6 +1473,95 @@ theorem actualExplicitMasterLocalRatioOptMemJan02(anchor:Key)(σ:Signature)
   rw [actualExplicitMasterReboundMembersJan02 anchor σ ls]
   exact actualExplicitGlobalMasterLocalRatioKeyMemJan02 σ g
 
+local notation "LocalTicket" σ=>ExplicitGaugeOptionalTicket
+  (actualOldOptionalDefaultRoster432 OG) Rraw Rmean Dkeep Rhaar
+  (H×F×QF) (H×Cc×QC) K2 K3 K4 (actualExplicitGlobalMasterLocalRatiosJan02 σ)
+local notation "LocalOpt" anchor σ ls=>actualOldGammaCurrentOptional432 sites r mult Kset O
+  C.gaugeStep.L C.cutF
+  (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).table.decorated
+  (actualExplicitMasterReboundComponentJan02 anchor σ ls)
+
+-- The actual local optional decoder is a restriction of the exact
+-- stage candidate and leaves every nonratio constructor unchanged.
+-- It does not recreate or reevaluate any independently chosen ticket.
+def actualExplicitMasterLocalTicketForgetJan02(σ:Signature):LocalTicket σ→GlobalTicket
+  | .default p=>.default p
+  | .rawShort p=>.rawShort p
+  | .meanShort p=>.meanShort p
+  | .determinant p=>.determinant p
+  | .haar p=>.haar p
+  | .fineTail p=>.fineTail p
+  | .coarseTail p=>.coarseTail p
+  | .loopC2 p t=>.loopC2 p t
+  | .classicalC3 p t=>.classicalC3 p t
+  | .classicalC4 p t=>.classicalC4 p t
+  | .ratio g=>.ratio g.val
+
+def actualExplicitMasterLocalOptionalKeyJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:LocalOpt anchor σ ls):O:=
+  ⟨q.val, (Finset.filter_subset _ _ q.property)⟩
+
+def actualExplicitMasterLocalTicketValueJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:LocalOpt anchor σ ls):LocalTicket σ:=by
+  classical
+  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
+  exact match h:globalTicket.val qG with
+    | .default p=>.default p
+    | .rawShort p=>.rawShort p
+    | .meanShort p=>.meanShort p
+    | .determinant p=>.determinant p
+    | .haar p=>.haar p
+    | .fineTail p=>.fineTail p
+    | .coarseTail p=>.coarseTail p
+    | .loopC2 p t=>.loopC2 p t
+    | .classicalC3 p t=>.classicalC3 p t
+    | .classicalC4 p t=>.classicalC4 p t
+    | .ratio g=>.ratio ⟨g,by
+      have hq:=actualExplicitGlobalRatioTicketUniqueJan02 qG g h
+      have hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qG∈σ.members:=by
+        rw [←actualExplicitMasterReboundMembersJan02 anchor σ ls]
+        exact (actualOldGammaCurrentOptionalMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ qG).mp q.property
+      apply Finset.mem_filter.mpr
+      exact ⟨Finset.mem_univ _,hq ▸ hk⟩⟩
+
+theorem actualExplicitMasterLocalTicketForgetEqJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:LocalOpt anchor σ ls):
+    actualExplicitMasterLocalTicketForgetJan02 σ
+      (actualExplicitMasterLocalTicketValueJan02 anchor σ ls q)=
+      globalTicket.val (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q):=by
+  unfold actualExplicitMasterLocalTicketValueJan02
+  split <;> rfl
+
+def actualExplicitMasterLocalTicketInjectionJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):
+    (LocalOpt anchor σ ls)↪LocalTicket σ:=
+  ⟨actualExplicitMasterLocalTicketValueJan02 anchor σ ls,fun q q' h=>by
+    have hf:=congrArg (actualExplicitMasterLocalTicketForgetJan02 σ) h
+    rw [actualExplicitMasterLocalTicketForgetEqJan02,
+      actualExplicitMasterLocalTicketForgetEqJan02] at hf
+    exact Subtype.ext (congrArg Subtype.val (globalTicket.val.injective hf))⟩
+
+theorem actualExplicitMasterLocalTicketForgetInjectiveJan02(σ:Signature):
+    Function.Injective (actualExplicitMasterLocalTicketForgetJan02 σ):=by
+  intro x y h
+  cases x <;> cases y <;> simp [actualExplicitMasterLocalTicketForgetJan02] at h ⊢
+  all_goals aesop
+
+theorem actualExplicitMasterLocalRatioTicketJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (g:actualExplicitGlobalMasterLocalRatiosJan02 σ):
+    actualExplicitMasterLocalTicketInjectionJan02 anchor σ ls
+      ⟨actualExplicitGlobalMasterLocalRatioKeyJan02 σ g,
+        actualExplicitMasterLocalRatioOptMemJan02 anchor σ ls g⟩=.ratio g:=by
+  apply actualExplicitMasterLocalTicketForgetInjectiveJan02 σ
+  change actualExplicitMasterLocalTicketForgetJan02 σ
+    (actualExplicitMasterLocalTicketValueJan02 anchor σ ls _) = .ratio g.val
+  rw [actualExplicitMasterLocalTicketForgetEqJan02]
+  exact globalTicket.property g.val
+
 /-- For each true local ratio occurrence, all original explicit
 endpoints are in the very same class population even when they
 are not raw links. No local copy of a global determinant or
@@ -1480,6 +1624,27 @@ def actualExplicitGlobalMasterPhysicalChartJan02(anchor:Key)(σ:Signature):=
   actualExplicitGaugeChartWithCopyQJan02 S.template V T v cut sites r UF dchart cfrozen χfrozen
     (actualExplicitGlobalMasterClassRawJan02 anchor σ)
     (actualExplicitGlobalMasterClassZJan02 anchor σ) unused y hy Qcopy
+
+/-- The actual chart uses the same raw class support and explicit
+coordinate population. The literal original Z membership lemma
+binds the endpoint proof required by the original local ratio
+Mayer evaluator, without an additional global ratio evaluation. -/
+theorem actualExplicitMasterLocalRatioUsedJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (g:actualExplicitGlobalMasterLocalRatiosJan02 σ)(i:Act)
+    (hi:i∈ratioEndpoints (actualExplicitGlobalMasterLocalRatioLabJan02 σ g)):
+    i∈(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used:=by
+  change i∈actualOldComponentCoordinates432 wMaster
+    (actualExplicitGlobalMasterClassRawJan02 anchor σ) (actualExplicitGlobalMasterClassZJan02 anchor σ)
+  apply actualOldComponent_Z_mem432
+  exact actualExplicitMasterLocalRatioEndsJan02 anchor σ ls g (List.mem_toFinset.mpr hi)
+
+def actualExplicitMasterLocalRatioMayerJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):=
+  actualOldOneUsedRatioMayer432 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+    C.gaugeStep.L r (actualExplicitGlobalMasterLocalRatioLabJan02 σ)
+    (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls) β
+
 
 end ActualGlobalMaster
 /-- Explicit original outer guard and tracked actual complete
