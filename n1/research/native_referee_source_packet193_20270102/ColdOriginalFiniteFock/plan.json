@@ -1,0 +1,436 @@
+{
+  "targets": [
+    "YM.CF.Support.Sale",
+    "YM.CF.Sedge.Plume"
+  ],
+  "graph": {
+    "YM.Space.Index": {
+      "path": "YM/Space/Index.lean",
+      "sha256": "0e0ad67824acacfe72cf5684fad2893866d1bfc73954561e096870a19668b8c3",
+      "origin": "author-project/YM/Space/Index.lean",
+      "deps": []
+    },
+    "YM.Lattice.Site": {
+      "path": "YM/Lattice/Site.lean",
+      "sha256": "9b127e7f2449e3f89daa10b7be6fe0e4312f2903518c52b4987182def385d259",
+      "origin": "author-project/YM/Lattice/Site.lean",
+      "deps": [
+        "YM.Space.Index"
+      ]
+    },
+    "YM.Lattice.Path": {
+      "path": "YM/Lattice/Path.lean",
+      "sha256": "4142fc146a2849c0ca1f8e460ef373dec1730bb6acfc905cee51d5d86eac1d34",
+      "origin": "author-project/YM/Lattice/Path.lean",
+      "deps": [
+        "YM.Lattice.Site"
+      ]
+    },
+    "YM.CF.Operator.Basic": {
+      "path": "YM/CF/Operator/Basic.lean",
+      "sha256": "b4a0c9a3c4b5069cf17d16368846dbb24b852db23273ff8a32a74b44fb4d4c0e",
+      "origin": "author-project/YM/CF/Operator/Basic.lean",
+      "deps": []
+    },
+    "YM.CF.Operator.Blocks": {
+      "path": "YM/CF/Operator/Blocks.lean",
+      "sha256": "ae036cc1985142c5720b1912856263e2c3fd38d65988ba6f3d3a5a437f443afb",
+      "origin": "author-project/YM/CF/Operator/Blocks.lean",
+      "deps": [
+        "YM.CF.Operator.Basic"
+      ]
+    },
+    "YM.CF.Lattice.Cliff": {
+      "path": "YM/CF/Lattice/Cliff.lean",
+      "sha256": "ad109e1a00a03e7b0a600bb9caa7661e9a07092d114c2c17b8cf7eb7f6edc46e",
+      "origin": "author-project/YM/CF/Lattice/Cliff.lean",
+      "deps": [
+        "YM.CF.Operator.Blocks"
+      ]
+    },
+    "YM.CF.Operator.Gap": {
+      "path": "YM/CF/Operator/Gap.lean",
+      "sha256": "397fe604231ed98f14f6488d466c8da8873d7b785066deab1ac07119af6d48e2",
+      "origin": "author-project/YM/CF/Operator/Gap.lean",
+      "deps": [
+        "YM.CF.Operator.Basic"
+      ]
+    },
+    "YM.CF.Operator.SignScalar": {
+      "path": "YM/CF/Operator/SignScalar.lean",
+      "sha256": "72c378d88afa48f40973e002f956a52f24049a4bf68a877434af2b906f8fc7c7",
+      "origin": "author-project/YM/CF/Operator/SignScalar.lean",
+      "deps": []
+    },
+    "YM.CF.Operator.Spectral": {
+      "path": "YM/CF/Operator/Spectral.lean",
+      "sha256": "3ed81b3b42be24a6c5e92b8946f8033ac6a77e82088c469ec9adc10f681df4a9",
+      "origin": "author-project/YM/CF/Operator/Spectral.lean",
+      "deps": [
+        "YM.CF.Operator.Basic"
+      ]
+    },
+    "YM.CF.Operator.Series": {
+      "path": "YM/CF/Operator/Series.lean",
+      "sha256": "06f25891747d0a9b30de8b0bb73bb784c199347e32d870ec3ba0e4ba626f2703",
+      "origin": "author-project/YM/CF/Operator/Series.lean",
+      "deps": [
+        "YM.CF.Operator.SignScalar",
+        "YM.CF.Operator.Spectral"
+      ]
+    },
+    "YM.CF.Operator.Commute": {
+      "path": "YM/CF/Operator/Commute.lean",
+      "sha256": "bdc4b331fb97839cd8ad1880b3f5bcef63997e74f54ea3861d560f2177526bdc",
+      "origin": "author-project/YM/CF/Operator/Commute.lean",
+      "deps": [
+        "YM.CF.Operator.Series"
+      ]
+    },
+    "YM.CF.Lattice.Frame": {
+      "path": "YM/CF/Lattice/Frame.lean",
+      "sha256": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3",
+      "origin": "author-project/YM/CF/Lattice/Frame.lean",
+      "deps": [
+        "YM.Lattice.Path",
+        "YM.CF.Lattice.Cliff",
+        "YM.CF.Operator.Gap",
+        "YM.CF.Operator.Commute"
+      ]
+    },
+    "YM.Lattice.Faces": {
+      "path": "YM/Lattice/Faces.lean",
+      "sha256": "d4aecfebb20059aff568f693d224c504e70312777eb2850b4d5f6dc9cf8b60d3",
+      "origin": "author-project/YM/Lattice/Faces.lean",
+      "deps": [
+        "YM.Lattice.Path"
+      ]
+    },
+    "YM.Lattice.Box": {
+      "path": "YM/Lattice/Box.lean",
+      "sha256": "e515c378d5f869c139be69e7acf0f09b11b04b2a34526be6a78e653c0c0f2c81",
+      "origin": "author-project/YM/Lattice/Box.lean",
+      "deps": [
+        "YM.Lattice.Faces"
+      ]
+    },
+    "YM.Lattice.Support": {
+      "path": "YM/Lattice/Support.lean",
+      "sha256": "12f0736cb5c4c00167b26130d4fced40e3c2ddc1b75be4c0c4833b1776566c32",
+      "origin": "author-project/YM/Lattice/Support.lean",
+      "deps": [
+        "YM.Lattice.Box"
+      ]
+    },
+    "YM.CF.Lattice.Local": {
+      "path": "YM/CF/Lattice/Local.lean",
+      "sha256": "7050adb86a658310df704987e2aa0476ea6c191d9e194f4d2880bd4a2d7d7ce2",
+      "origin": "author-project/YM/CF/Lattice/Local.lean",
+      "deps": [
+        "YM.CF.Lattice.Frame",
+        "YM.Lattice.Support"
+      ]
+    },
+    "YM.CF.Fock.Ket": {
+      "path": "YM/CF/Fock/Ket.lean",
+      "sha256": "ca15ce5d2c4fa29c8eb937ef5c43b3fdae053a7ee3c0b1da134bda3e9692c455",
+      "origin": "author-project/YM/CF/Fock/Ket.lean",
+      "deps": [
+        "YM.CF.Operator.Spectral",
+        "YM.CF.Operator.Blocks"
+      ]
+    },
+    "YM.CF.Fock.Coord": {
+      "path": "YM/CF/Fock/Coord.lean",
+      "sha256": "bae8a109e7f438e0de325dc8224223429c1f61de9323598f36a8cc21d531bff4",
+      "origin": "author-project/YM/CF/Fock/Coord.lean",
+      "deps": [
+        "YM.CF.Fock.Ket"
+      ]
+    },
+    "YM.CF.Fock.CAR": {
+      "path": "YM/CF/Fock/CAR.lean",
+      "sha256": "6f095ae7b26319ec43b6cc6fea93d9027e6b777f16501d5459b6a9fef1925790",
+      "origin": "author-project/YM/CF/Fock/CAR.lean",
+      "deps": [
+        "YM.CF.Fock.Coord"
+      ]
+    },
+    "YM.CF.Fock.Quant": {
+      "path": "YM/CF/Fock/Quant.lean",
+      "sha256": "ed8bfce17a2c4f5c12f86dde07a2a3cad3a28755fa2b249a943a7b498e7dd459",
+      "origin": "author-project/YM/CF/Fock/Quant.lean",
+      "deps": [
+        "YM.CF.Fock.CAR"
+      ]
+    },
+    "YM.CF.Fock.Grade": {
+      "path": "YM/CF/Fock/Grade.lean",
+      "sha256": "13258f583a6e04f82efd0eb448df72bdb959f2331572229125110df862ef972b",
+      "origin": "author-project/YM/CF/Fock/Grade.lean",
+      "deps": [
+        "YM.CF.Fock.Quant"
+      ]
+    },
+    "YM.CF.Fock.Line": {
+      "path": "YM/CF/Fock/Line.lean",
+      "sha256": "58ee1da7233907e5b0d1fc57a831778b33c330f5dad9d2fce2e6d8f6dbcee58a",
+      "origin": "author-project/YM/CF/Fock/Line.lean",
+      "deps": [
+        "YM.CF.Fock.Grade"
+      ]
+    },
+    "YM.CF.Fock.Rows": {
+      "path": "YM/CF/Fock/Rows.lean",
+      "sha256": "7690fcb376679ee89801b4bd4dd0022287374b6a34ea800db7233e772754b540",
+      "origin": "author-project/YM/CF/Fock/Rows.lean",
+      "deps": [
+        "YM.CF.Fock.Line"
+      ]
+    },
+    "YM.CF.Fock.Pairs": {
+      "path": "YM/CF/Fock/Pairs.lean",
+      "sha256": "71bd4cf8df418f83f5362f0bba4e255ddfd4f7a6b93fd89d5e11d036b5b3321b",
+      "origin": "author-project/YM/CF/Fock/Pairs.lean",
+      "deps": [
+        "YM.CF.Fock.Rows"
+      ]
+    },
+    "YM.CF.Fock.InjectC": {
+      "path": "YM/CF/Fock/InjectC.lean",
+      "sha256": "737db4f2bbff68153f42b6c12ca8fab4d1da1d43546b15cd8cb82be501755489",
+      "origin": "author-project/YM/CF/Fock/InjectC.lean",
+      "deps": [
+        "YM.CF.Operator.Commute",
+        "YM.CF.Fock.Pairs"
+      ]
+    },
+    "YM.CF.Fock.Compressed": {
+      "path": "YM/CF/Fock/Compressed.lean",
+      "sha256": "883faf72338f334d739d11b35118860189c2a414be6fa737b5ff75a6e7b3e636",
+      "origin": "author-project/YM/CF/Fock/Compressed.lean",
+      "deps": [
+        "YM.CF.Fock.InjectC"
+      ]
+    },
+    "YM.CF.Fock.Volume": {
+      "path": "YM/CF/Fock/Volume.lean",
+      "sha256": "a24560905eacc90ddccbcbdb095907c5b66612ec0a91df1db5fd4a3fdd1bbef9",
+      "origin": "author-project/YM/CF/Fock/Volume.lean",
+      "deps": [
+        "YM.CF.Fock.Compressed"
+      ]
+    },
+    "YM.CF.Fock.Laplace": {
+      "path": "YM/CF/Fock/Laplace.lean",
+      "sha256": "dde498d9d596708e07ec1f509cbe259eb9cdba29835f74c091a260b29c2dcbfa",
+      "origin": "author-project/YM/CF/Fock/Laplace.lean",
+      "deps": [
+        "YM.CF.Fock.Volume"
+      ]
+    },
+    "YM.CF.Fock.PfMinor": {
+      "path": "YM/CF/Fock/PfMinor.lean",
+      "sha256": "1b22a8c81ab61f179a2a6612ff17740ec063ed461ea3583dbc2716c5aa9fe94f",
+      "origin": "author-project/YM/CF/Fock/PfMinor.lean",
+      "deps": [
+        "YM.CF.Fock.Laplace"
+      ]
+    },
+    "YM.CF.Fock.Switchboard": {
+      "path": "YM/CF/Fock/Switchboard.lean",
+      "sha256": "cc88c672cd33aba9204247e0fc2d6a466aa18e2267faccc586d380c99b2d61c4",
+      "origin": "author-project/YM/CF/Fock/Switchboard.lean",
+      "deps": [
+        "YM.CF.Fock.PfMinor"
+      ]
+    },
+    "YM.CF.Fock.Ratio": {
+      "path": "YM/CF/Fock/Ratio.lean",
+      "sha256": "1e73d48d307852a03fba7321e720311e7f201a397571d653f8bed98839d354e0",
+      "origin": "author-project/YM/CF/Fock/Ratio.lean",
+      "deps": [
+        "YM.CF.Fock.Switchboard"
+      ]
+    },
+    "YM.CF.Fock.Snow": {
+      "path": "YM/CF/Fock/Snow.lean",
+      "sha256": "5405ad265d250c238aa3efc7e7456124a75f0a1192b7c0ae8489a549fb03b56b",
+      "origin": "author-project/YM/CF/Fock/Snow.lean",
+      "deps": [
+        "YM.CF.Fock.Rows"
+      ]
+    },
+    "YM.CF.Fock.Affine": {
+      "path": "YM/CF/Fock/Affine.lean",
+      "sha256": "dd2038f3f6954240afc6edfa6523733479a071f1ca1c36bccb50dcccbbbf335b",
+      "origin": "author-project/YM/CF/Fock/Affine.lean",
+      "deps": [
+        "YM.CF.Fock.Ratio",
+        "YM.CF.Fock.Snow"
+      ]
+    },
+    "YM.CF.Fock.Dyad": {
+      "path": "YM/CF/Fock/Dyad.lean",
+      "sha256": "84271bdbfb99cd35eb115522a48b0d655d2e9b4d322eb768be36ff9a17166808",
+      "origin": "author-project/YM/CF/Fock/Dyad.lean",
+      "deps": [
+        "YM.CF.Fock.Affine"
+      ]
+    },
+    "YM.CF.Fock.Glacier": {
+      "path": "YM/CF/Fock/Glacier.lean",
+      "sha256": "60b6ef8a83eee56b5ee40d40732ee6bf6fe45133c852ac74dbbbd31dda682cba",
+      "origin": "author-project/YM/CF/Fock/Glacier.lean",
+      "deps": [
+        "YM.CF.Fock.Dyad"
+      ]
+    },
+    "YM.CF.Fock.Complement": {
+      "path": "YM/CF/Fock/Complement.lean",
+      "sha256": "a91ce8b3c4b3ffa8211e7ca69e459e65c9f206821d080bb634a7f2afc1f510ca",
+      "origin": "author-project/YM/CF/Fock/Complement.lean",
+      "deps": [
+        "YM.CF.Fock.Glacier"
+      ]
+    },
+    "YM.CF.Fock.Invoice": {
+      "path": "YM/CF/Fock/Invoice.lean",
+      "sha256": "7a4abf0c54778854bd39e20a20c506529170e2d668ffcba88171081c49fd72c1",
+      "origin": "author-project/YM/CF/Fock/Invoice.lean",
+      "deps": [
+        "YM.CF.Fock.Ratio"
+      ]
+    },
+    "YM.CF.Fock.Track": {
+      "path": "YM/CF/Fock/Track.lean",
+      "sha256": "a7f6e84b84b2b2165d5008c80f5f16a34898e25fcce39b08fa97c9fa424078cd",
+      "origin": "author-project/YM/CF/Fock/Track.lean",
+      "deps": [
+        "YM.CF.Fock.Invoice"
+      ]
+    },
+    "YM.CF.Fock.Salary": {
+      "path": "YM/CF/Fock/Salary.lean",
+      "sha256": "81fdcd129c572282b1becd0559d02827a9ee7b82c603b9691f6f2c4e10f02244",
+      "origin": "author-project/YM/CF/Fock/Salary.lean",
+      "deps": [
+        "YM.CF.Fock.Complement",
+        "YM.CF.Fock.Track"
+      ]
+    },
+    "YM.CF.Support.Grove": {
+      "path": "YM/CF/Support/Grove.lean",
+      "sha256": "bb67a9081a41479d726923dbe225984f6d66566b1ca7812cb6101566c54e7c90",
+      "origin": "author-project/YM/CF/Support/Grove.lean",
+      "deps": [
+        "YM.CF.Lattice.Local",
+        "YM.CF.Fock.Salary"
+      ]
+    },
+    "YM.CF.Support.Toll": {
+      "path": "YM/CF/Support/Toll.lean",
+      "sha256": "86d11a9f617d673bafb80224a38fb63936e44d4a0e7c3634346fd2275ed3c762",
+      "origin": "author-project/YM/CF/Support/Toll.lean",
+      "deps": [
+        "YM.CF.Support.Grove"
+      ]
+    },
+    "YM.CF.Support.Sale": {
+      "path": "YM/CF/Support/Sale.lean",
+      "sha256": "dd19845d9756764e0e3527e7b60fcbcbc0262262a31fba095f214bd2c596bdef",
+      "origin": "author-project/YM/CF/Support/Sale.lean",
+      "deps": [
+        "YM.CF.Support.Toll"
+      ]
+    },
+    "YM.CF.Fock.Dom": {
+      "path": "YM/CF/Fock/Dom.lean",
+      "sha256": "38c41a58d2ae66c9d6092f87fee1723c78f1052c5d9ff5766ef0f473f546a76e",
+      "origin": "author-project/YM/CF/Fock/Dom.lean",
+      "deps": [
+        "YM.CF.Fock.Complement"
+      ]
+    },
+    "YM.CF.Fock.Sphere": {
+      "path": "YM/CF/Fock/Sphere.lean",
+      "sha256": "5327a3b26a09f24e91bbcafa9fb874d5822f15e76229e9d31043dc50bef5120c",
+      "origin": "author-project/YM/CF/Fock/Sphere.lean",
+      "deps": [
+        "YM.CF.Fock.Dom"
+      ]
+    },
+    "YM.CF.Fock.Semig": {
+      "path": "YM/CF/Fock/Semig.lean",
+      "sha256": "a46278067ba11c46544f67a8ffcf008e5cf4215d27736335ca9feca51d7fa2f8",
+      "origin": "author-project/YM/CF/Fock/Semig.lean",
+      "deps": [
+        "YM.CF.Fock.Sphere"
+      ]
+    },
+    "YM.CF.Sedge.Aurum": {
+      "path": "YM/CF/Sedge/Aurum.lean",
+      "sha256": "a1d4864977e4df62566eff85ac89eb61729c50d49c5268969f367cdb588c77b3",
+      "origin": "author-project/YM/CF/Sedge/Aurum.lean",
+      "deps": [
+        "YM.CF.Fock.Semig"
+      ]
+    },
+    "YM.CF.Sedge.Path": {
+      "path": "YM/CF/Sedge/Path.lean",
+      "sha256": "23cc301df318697398e9fc016733d5cda7d181de67f78b9469171fbe49cd0eb1",
+      "origin": "author-project/YM/CF/Sedge/Path.lean",
+      "deps": [
+        "YM.CF.Sedge.Aurum"
+      ]
+    },
+    "YM.CF.Sedge.Revel": {
+      "path": "YM/CF/Sedge/Revel.lean",
+      "sha256": "85ad2bc163560050965fa0fcbe08d54ab03b8be05084479b8e3e614414312e8f",
+      "origin": "author-project/YM/CF/Sedge/Revel.lean",
+      "deps": [
+        "YM.CF.Sedge.Path"
+      ]
+    },
+    "YM.CF.Sedge.Flake": {
+      "path": "YM/CF/Sedge/Flake.lean",
+      "sha256": "8da212440bb0f0f92ab9108ed6829cf18538dc890c1f21d2be49eb171d7febc5",
+      "origin": "author-project/YM/CF/Sedge/Flake.lean",
+      "deps": [
+        "YM.CF.Sedge.Revel"
+      ]
+    },
+    "YM.CF.Sedge.Fleet": {
+      "path": "YM/CF/Sedge/Fleet.lean",
+      "sha256": "bf513884d292fa0edbe95788dadd1f62e4c0c8b5b2719bfe2288a0b421e9fff8",
+      "origin": "author-project/YM/CF/Sedge/Fleet.lean",
+      "deps": [
+        "YM.CF.Sedge.Flake"
+      ]
+    },
+    "YM.CF.Sedge.Grail": {
+      "path": "YM/CF/Sedge/Grail.lean",
+      "sha256": "52c25b4fc1c28e31823e42199cafd8642fa9e885959eb7772b007279b4a52f29",
+      "origin": "author-project/YM/CF/Sedge/Grail.lean",
+      "deps": [
+        "YM.CF.Sedge.Fleet"
+      ]
+    },
+    "YM.CF.Sedge.Craft": {
+      "path": "YM/CF/Sedge/Craft.lean",
+      "sha256": "e4e920c9290dccff859e81d049de739a5fa33dec54d80926fe99241fc809e413",
+      "origin": "author-project/YM/CF/Sedge/Craft.lean",
+      "deps": [
+        "YM.CF.Sedge.Grail"
+      ]
+    },
+    "YM.CF.Sedge.Plume": {
+      "path": "YM/CF/Sedge/Plume.lean",
+      "sha256": "92d245f661054ff65c59f8ca1a7ba4aa88b34d915c127458b152bf28ba9b68c8",
+      "origin": "author-project/YM/CF/Sedge/Plume.lean",
+      "deps": [
+        "YM.CF.Sedge.Craft"
+      ]
+    }
+  }
+}

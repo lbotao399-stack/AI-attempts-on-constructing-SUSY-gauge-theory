@@ -1,0 +1,54 @@
+PASS 1 YM.Space.Index reuse
+PASS 2 YM.CF.Operator.Basic reuse
+PASS 3 YM.Lattice.Site reuse
+PASS 4 YM.CF.Operator.Blocks reuse
+PASS 5 YM.Lattice.Path reuse
+PASS 6 YM.CF.Operator.Gap reuse
+PASS 7 YM.CF.Operator.SignScalar reuse
+PASS 8 YM.CF.Operator.Spectral reuse
+PASS 9 YM.CF.Operator.Series reuse
+PASS 10 YM.CF.Operator.Commute reuse
+PASS 11 YM.CF.Lattice.Cliff reuse
+PASS 12 YM.Lattice.Faces reuse
+PASS 13 YM.Lattice.Box reuse
+PASS 14 YM.Lattice.Support reuse
+PASS 15 YM.CF.Fock.Ket reuse
+PASS 16 YM.CF.Fock.Coord reuse
+PASS 17 YM.CF.Fock.CAR reuse
+PASS 18 YM.CF.Fock.Quant reuse
+PASS 19 YM.CF.Fock.Grade reuse
+PASS 20 YM.CF.Lattice.Frame reuse
+PASS 21 YM.CF.Fock.Line reuse
+PASS 22 YM.CF.Lattice.Local reuse
+PASS 23 YM.CF.Fock.Rows reuse
+PASS 24 YM.CF.Fock.Snow reuse
+PASS 25 YM.CF.Fock.Pairs reuse
+PASS 26 YM.CF.Fock.InjectC reuse
+PASS 27 YM.CF.Fock.Compressed reuse
+PASS 28 YM.CF.Fock.Volume reuse
+PASS 29 YM.CF.Fock.Laplace reuse
+PASS 30 YM.CF.Fock.PfMinor reuse
+PASS 31 YM.CF.Fock.Switchboard reuse
+PASS 32 YM.CF.Fock.Ratio reuse
+PASS 33 YM.CF.Fock.Invoice reuse
+PASS 34 YM.CF.Fock.Affine reuse
+PASS 35 YM.CF.Fock.Dyad reuse
+PASS 36 YM.CF.Fock.Track reuse
+PASS 37 YM.CF.Fock.Glacier reuse
+PASS 38 YM.CF.Fock.Complement reuse
+PASS 39 YM.CF.Fock.Salary reuse
+PASS 40 YM.CF.Support.Grove reuse
+PASS 41 YM.CF.Support.Toll reuse
+PASS 42 YM.CF.Support.Sale reuse
+PASS 43 YM.CF.Fock.Dom 8.6s 004fca9a
+PASS 44 YM.CF.Fock.Sphere 9.1s 07412bd7
+PASS 45 YM.CF.Fock.Semig 9.6s 5e4e5374
+PASS 46 YM.CF.Sedge.Aurum 13.7s 49589a37
+PASS 47 YM.CF.Sedge.Path 8.7s 9b04fe7e
+PASS 48 YM.CF.Sedge.Revel 9.2s c093a025
+PASS 49 YM.CF.Sedge.Flake 22.0s 445bf3ac
+PASS 50 YM.CF.Sedge.Fleet 23.5s 949b7fa7
+PASS 51 YM.CF.Sedge.Grail 30.9s a1984da8
+PASS 52 YM.CF.Sedge.Craft 7.4s 930254d8
+PASS 53 YM.CF.Sedge.Plume 6.0s 9d48e29a
+COMPLETE 53 FAILED 0 BLOCKED 0
