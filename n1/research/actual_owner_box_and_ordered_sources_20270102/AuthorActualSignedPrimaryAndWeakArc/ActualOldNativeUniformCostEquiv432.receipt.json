@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeRawTagWeightCore432": "20fc41edb16677373674bc7a13a0614b4075a8fb5c558182f1a9aec60eeee35e",
+    "OriginalActualFrameRowMinimizer851": "1ed8f40547ee7322377e58044a34aafc1432667489af6d08a9b25b53a05044ca"
+  },
+  "exit": 0,
+  "logSHA256": "7d2b43bc15b1d59434c16438be248bb1e8266ccd1d572c5bec4f1985d0b0d832",
+  "module": "ActualOldNativeUniformCostEquiv432",
+  "objectSHA256": "20a25786136df00fe5678c4e7c24ce45f4e403c52a41005caa1991b563fbd70a",
+  "sourceSHA256": "1860049fca74935df4794041da84d1d6a125fd7f39f08c8b14f1689f8b1df07b",
+  "wallSeconds": 5.74531900700822
+}

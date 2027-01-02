@@ -1,0 +1,13 @@
+b1-resume/ActualOldNativeRatioFullOrderedExponent432.lean:16:39: warning: Variable name `i` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+b1-resume/ActualOldNativeRatioFullOrderedExponent432.lean:16:41: warning: Variable name `k` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeRatioFullOrderedExponent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

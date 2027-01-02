@@ -1,0 +1,1 @@
+Exact same literal target physical PRE affine kernel scalar uses p244 actual C D0/time and weight equalities, composed via small generic block congruence and scalar multiplication associativity. Inferred proof-valued physical def standard3, avoids earlier giant explicit-header OOM. No full packed read composition until separate client. Strict EXIT0 3 std3.

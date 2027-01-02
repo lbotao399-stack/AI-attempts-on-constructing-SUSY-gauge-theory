@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeUniformCostEquiv432": "20a25786136df00fe5678c4e7c24ce45f4e403c52a41005caa1991b563fbd70a"
+  },
+  "exit": 0,
+  "logSHA256": "2a07ca71308ff989a5a88f6f705403258d931e748d6086aa1da4789658fa8549",
+  "module": "ActualOldNativeRootedCostEquivMin432",
+  "objectSHA256": "182fdc5e979931b44aaa3ddfd3bbf977f06c24b505ef04142ae45c96f97e7eef",
+  "sourceSHA256": "69ba14317b9ad55411cdc10c682e93d538ba68c1e96521be51d25eb2e413ceb4",
+  "wallSeconds": 5.338049316997058
+}

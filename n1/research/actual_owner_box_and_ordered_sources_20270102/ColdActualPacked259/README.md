@@ -1,0 +1,1 @@
+Exact generic same packed projection/reference all-rank marked PRE affine mass read. Arbitrary physical-polynomial mark, actual determinant-one centered shear, original filled P J and same native reader. No per-fibre inverse, physical target law separate. Strict EXIT0 std3.

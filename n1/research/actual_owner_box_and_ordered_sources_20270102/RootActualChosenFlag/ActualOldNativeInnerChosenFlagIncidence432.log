@@ -1,0 +1,6 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-chosen-flag-v2/ActualOldNativeInnerChosenFlagIncidence432.lean:53:4: warning: 'change x ∈ generatedSeedSites Xbar step.L id Sf Sn Bad s0' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeInnerChosenFlagIncidence432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

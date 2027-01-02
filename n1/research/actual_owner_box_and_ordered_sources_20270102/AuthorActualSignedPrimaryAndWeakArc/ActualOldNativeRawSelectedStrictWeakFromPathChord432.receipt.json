@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllOrdersBasedChordFromLocalGauge432": "765226e9ef5c7f4403663607106bcfcfe1e3b3effd8c0ca138f5b448e1abf282",
+    "ActualOldNativeRawBondPassFromPathChord432": "f4d422079b6d9935c20531f9a4a90cc54be1114ed4a2783b1950ed6713e1eed4"
+  },
+  "exit": 0,
+  "logSHA256": "1b4c4514751c5d312011a7c503af1a7326aad3fee5259ad7a6ee43473d2c68f9",
+  "module": "ActualOldNativeRawSelectedStrictWeakFromPathChord432",
+  "objectSHA256": "0dd08cefe99351238c6cc9a1bffcaf522ad613fc22bffb78fe279a1679d2c713",
+  "sourceSHA256": "7332816f6dc99c224760d757bca13ed1da79e797870f11b3b792b08bde4947cb",
+  "wallSeconds": 10.651278724995791
+}

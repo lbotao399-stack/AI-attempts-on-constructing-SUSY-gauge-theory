@@ -1,0 +1,1 @@
+One literal negative-J packed X ordered word maps under the SAME common native Fock i-phase to (-i)^length times the positive-J packed word. Preserves every order, repetition, and degree. No independent word normalization or physical comparison. Strict EXIT0 std3.

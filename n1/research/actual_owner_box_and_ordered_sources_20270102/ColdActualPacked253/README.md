@@ -1,0 +1,1 @@
+Actual exterior degree above finite dimension vanishes: ιMulti span and linear dependence by finrank; the literal quadratic form lies in degree2, its kth power degree2k. Consequently form^k=0 when card n<2k for arbitrary coefficients. This is exact finite nilpotence, not yet analytic reader exponential. Strict EXIT0 two std3.

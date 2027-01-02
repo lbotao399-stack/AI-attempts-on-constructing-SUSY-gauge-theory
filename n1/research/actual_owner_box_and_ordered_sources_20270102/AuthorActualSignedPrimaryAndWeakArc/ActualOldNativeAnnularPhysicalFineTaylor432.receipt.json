@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularFineArcJet432": "028e73849f3f321b857b22e446cac0958320d567718a95c29874acfd46373e1e",
+    "OriginalActualNativeSignedPathStokes948": "d94083242358b4e925d60eb44d98ada0f2fe177054f29b72a0d453caa0514c01",
+    "OriginalActualPhysicalRowsBuild851": "7c551d872b3ada721d93a592e27656432201a6caad95c4428e79cadc0f940abe"
+  },
+  "exit": 0,
+  "logSHA256": "91895fb4a49e2f9a07f313a1737c347da980107373801a77d2bd0e500caf034f",
+  "module": "ActualOldNativeAnnularPhysicalFineTaylor432",
+  "objectSHA256": "dc0c5054828301b9a638545212700fb47056a3db611c8ce70c0aa5a61a320ad0",
+  "sourceSHA256": "a76ea933ba4967e79bb4b6e45f1ce64651133a705cd06225d850be1a7c73097d",
+  "wallSeconds": 101.68151076800132
+}

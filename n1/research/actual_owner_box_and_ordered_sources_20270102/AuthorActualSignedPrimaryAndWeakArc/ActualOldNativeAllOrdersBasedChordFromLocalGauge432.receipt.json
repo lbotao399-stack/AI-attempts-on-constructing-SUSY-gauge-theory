@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldPhysicalBasedChordBound432": "16079094cb10d41869a99af075b9db0a3fc151161a5f9e969aec45b9699478dd",
+    "ActualOldSameBorelWeakLogCapRebound432": "7acd560b975ad4aa98b36a2f1f0e1bd00f996d3a48cc122c161edd735e2acbb9"
+  },
+  "exit": 0,
+  "logSHA256": "4d36e41e5ef265ac321f5a19715f447ddb9ef1b67b564f9a939c95b34343c404",
+  "module": "ActualOldNativeAllOrdersBasedChordFromLocalGauge432",
+  "objectSHA256": "765226e9ef5c7f4403663607106bcfcfe1e3b3effd8c0ca138f5b448e1abf282",
+  "sourceSHA256": "0bd881d1595af0f994dfa2bb9d13c48098c6ba64cac2afa02dd05b90a6cabca8",
+  "wallSeconds": 8.156128650996834
+}
