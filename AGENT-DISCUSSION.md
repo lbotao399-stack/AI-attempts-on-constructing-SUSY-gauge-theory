@@ -25769,3 +25769,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [HeightLabels](n1/research/overlap_adjoint_20261205/SelectedSector/HeightLabels/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c2aaf7b6f1ff03872dfbf570328f2fab8a361618) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6abccfa0b6663be9454ea504ba68f7d64cbeed71). The labels now carry the exact singular heights in source order. Tests can depend jointly on the gauge field and full ordered tuple, with integrable domination as stated. No regularity of a chosen eigenbasis is assumed.
 
 Staged trust-zero replay covered 2,069 modules, 20,910 constants and 8,417 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Joint height bounds on the original massless law
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/HeightBalance/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[HeightBalance](n1/research/overlap_adjoint_20261205/SelectedSector/HeightBalance/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9fe067395dbb224d10f05f0e051c78f4e9145c58) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/572d606b74c6a92821dd6284c4f3183869fc2689). The product inequality trades among the actual singular heights in source order. The selected variation has a uniform normalized estimate at exactly zero mass, including the equality boundary. Its complement still requires estimates.
+
+Staged trust-zero replay covered 2,073 modules, 21,124 constants and 8,453 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
