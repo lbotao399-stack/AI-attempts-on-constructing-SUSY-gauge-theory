@@ -25865,3 +25865,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [AdjointIndex](n1/research/overlap_adjoint_20261205/SelectedSector/AdjointIndex/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/99a3a3677928e837896405d5678cb4d611d40bc1) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/77b3ef48bef6a121df7882524d76446ef9b1a890). Group 6's #2815 theorem and the chiral kernel parity give fourfold zero multiplicity. All singular contributions with fewer than four unrestricted rows vanish. The two-source cofactor retains the charge contact with positive sign, and the oriented Pfaffian is even in the mass. The positive-height estimates on the interacting trajectory remain open.
 
 Staged trust-zero replay covered 2,248 modules, 25,177 constants and 9,635 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Fourfold Gram multiplicity and the shrinking two-row window
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralFour/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SpectralFour](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralFour/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a635a057ab7ca473d05e65afc50c2e9e9cc02751) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/65d54d03dd5f501d9e9725fa3e6eb4c86aa6a9ac). Every supported Gram spectral subspace has rank divisible by four. The lowest quartet gives an exact comparison between the two- and four-row windows in U08–09. For opposite Weyl rows a uniform normalized unprojected four-row bound would imply decay of the absolute tail when threshold divided by spacing tends to zero. The uniform four-row bound remains open.
+
+Staged trust-zero replay covered 2,251 modules, 25,346 constants and 9,659 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
