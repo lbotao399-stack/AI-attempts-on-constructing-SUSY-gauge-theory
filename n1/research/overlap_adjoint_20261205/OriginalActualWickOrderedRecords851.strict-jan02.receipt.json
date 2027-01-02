@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualWickOrderedRecords851.lean",
+  "tracked_source_git_blob": "0ad1bde19691bfb6c90c55bd9a0b1219690b33e9",
+  "original_U04_git_blob": "e9d20db98ae41573bad4d99db898122f2754722f",
+  "scope": "Exact tracked import-minimal variant; body identical to U04 original after imports. Original finite record recursion only; downstream actual full native chain not yet replayed.",
+  "source_sha256": "082079f057b0ed0e1b5d0aa033b01791d82ccadcc21f37e9ec23beeec5abaab5",
+  "log_sha256": "8e0fffde32b4dbd0834279d6f488f8068860657e075296f8994a68c4efb384aa",
+  "axiom_reports": 11,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
