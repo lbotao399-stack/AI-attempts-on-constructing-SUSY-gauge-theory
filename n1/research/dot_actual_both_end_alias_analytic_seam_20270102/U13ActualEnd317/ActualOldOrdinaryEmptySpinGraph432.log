@@ -1,0 +1,17 @@
+ActualOldOrdinaryEmptySpinGraph432.lean:27:49: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵S̵p̵i̵n̵F̵i̵l̵t̵e̵r̵L̵i̵t̵e̵r̵a̵l̵4̵3̵2̵,̵h̵r̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲S̲p̲i̲n̲F̲i̲l̲t̲e̲r̲L̲i̲t̲e̲r̲a̲l̲4̲3̲2̲,̲ ̲h̲r̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲f̲i̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryEmptySpinGraph432.lean:27:66: warning: This simp argument is unused:
+  Fintype.card_fin
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵S̵p̵i̵n̵F̵i̵l̵t̵e̵r̵L̵i̵t̵e̵r̵a̵l̵4̵3̵2̵,̵h̵r̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲S̲p̲i̲n̲F̲i̲l̲t̲e̲r̲L̲i̲t̲e̲r̲a̲l̲4̲3̲2̲,̲ ̲h̲r̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲f̲u̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryEmptySpinGraph432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
