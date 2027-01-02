@@ -449,3 +449,32 @@ use mixed tray_in or an artificial factor2. Candidate
 `ActualSameTagFlatRead.lean` implements the exact all-slot reading;
 the original norm_entry receiver is as in Peak.pearl_S. These
 source candidates have not been compiled; no T/score credit.
+
+### Exact charged flat producer on native Youth and Lunar
+
+The new ActualSameTagBeam.lean, ActualSameTagMagi.lean and
+ActualSameTagLunar.lean retain the original short branch, actual
+actionZ at 1, original host and owners. The two tags use their complete
+wavySame and their physical taxiSame only once: a flat charge row is
+not a second independent primitive. Equal-tag roots use the precise
+Zone_A just established, so the actual Youth/ref_A/ref_B/ref_Q
+receiver and forge nonzero filter need no new geometric estimate.
+The full mixed+both charged flat action is the sum of the original
+gasp and the two sameGate_read identities. At the flat point the
+physical taxi is identity and the exact complete skew raw read
+extracts each charged coefficient with the original norm price.
+
+For the actual Lunar fixed-ticket extraction (not a new parameter
+fit), the same-tag seedling evaluates only the original regular
+coefficient at one: with the exact actionZ branch, mileT is
+literally portB of this unchanged coefficient. Both fyL arms,
+owner choice and fixed original relative tag price are the same
+in birth as they are in the neutral source. Therefore the exact
+same-type birth and subtraction/scaling identities are complex
+linear, with no conjugation of the coefficient itself. sunSame
+retains the original ordered half wedge and appropriate taxi,
+not mixed gateY. These are uncompiled native source candidates.
+The next necessary step is the actual original Medal price of
+the selected flat bank, full rematching of charged reanchor
+and its exact subtraction in the noncash ledger. The source here
+alone gives no fit, no T gate, no score.
