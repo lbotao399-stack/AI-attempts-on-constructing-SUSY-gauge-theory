@@ -1,0 +1,1 @@
+Exact actual original physical centered mass analytic native Fock exponential in the same Sheen/Single/helix charge coordinates. Literal physical-to-original sigma map plus p254 termination; scalar conjugation exact. Independent packed negative-J phase remains separate. Strict EXIT0 std3.

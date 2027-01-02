@@ -1,0 +1,9 @@
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasPhaseComplexFactor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasComplexDiagonalCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasComplexParseval432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

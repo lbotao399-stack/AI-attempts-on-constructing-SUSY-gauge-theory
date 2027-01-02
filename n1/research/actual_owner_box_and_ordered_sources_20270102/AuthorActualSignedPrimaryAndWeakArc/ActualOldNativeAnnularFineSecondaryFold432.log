@@ -1,0 +1,13 @@
+ActualOldNativeAnnularFineSecondaryFold432.lean:18:31: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeAnnularFineSecondaryFold432.lean:18:39: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAnnularFineSecondaryFold432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

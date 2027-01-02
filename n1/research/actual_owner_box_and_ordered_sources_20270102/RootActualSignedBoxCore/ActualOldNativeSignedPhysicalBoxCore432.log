@@ -1,0 +1,21 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-signed-box-split/ActualOldNativeSignedPhysicalBoxCore432.lean:50:82: warning: This simp argument is unused:
+  actualOwnerPullbackMem432
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵i̵n̵e̵B̵o̵x̵C̵o̵e̵f̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵F̵i̵n̵e̵B̵o̵x̵C̵o̵e̵f̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵S̵i̵g̵n̵e̵d̵F̵i̵n̵e̵B̵o̵x̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵w̵n̵e̵r̵P̵u̵l̵l̵b̵a̵c̵k̵M̵e̵m̵4̵3̵2̵]̵[̲f̲i̲n̲e̲B̲o̲x̲C̲o̲e̲f̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲F̲i̲n̲e̲B̲o̲x̲C̲o̲e̲f̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲S̲i̲g̲n̲e̲d̲F̲i̲n̲e̲B̲o̲x̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-signed-box-split/ActualOldNativeSignedPhysicalBoxCore432.lean:57:85: warning: This simp argument is unused:
+  actualOwnerPullbackMem432
+
+Hint: Omit it from the simp argument list.
+  simp [̵n̵o̵i̵s̵e̵B̵o̵x̵C̵o̵e̵f̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵N̵o̵i̵s̵e̵B̵o̵x̵C̵o̵e̵f̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵S̵i̵g̵n̵e̵d̵N̵o̵i̵s̵e̵B̵o̵x̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵w̵n̵e̵r̵P̵u̵l̵l̵b̵a̵c̵k̵M̵e̵m̵4̵3̵2̵]̵[̲n̲o̲i̲s̲e̲B̲o̲x̲C̲o̲e̲f̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲N̲o̲i̲s̲e̲B̲o̲x̲C̲o̲e̲f̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲S̲i̲g̲n̲e̲d̲N̲o̲i̲s̲e̲B̲o̲x̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOwnerPullbackMem432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedFineBoxCoef432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedNoiseBoxCoef432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

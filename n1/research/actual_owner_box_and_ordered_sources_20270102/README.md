@@ -1,0 +1,7 @@
+# Same physical owner eligibility, signed Box mass, and original ordered complex exponent
+
+Original registered physical geometry independent of the held field and predictor values. The actual failed-site local eligibility derives from the same nonzero installed owner, chosen profile, and true likelihood, not global goodness. Signed Box support is exactly pulled back through face/stored-bond equivalences; signed row and column masses are preserved, actual relative noise and fine face chord sums transported without predictor recomputation. Typed chosen flag uses the original literal Bad roster. These are inputs to the actual local Box inequality, not the full reserve.
+
+Original actual signed primary curvature Taylor and registered ell row variation, complete rooted raw T0 cost uniqueness and local weak arc; full signed noise and secondary/local read still separate. B1 original physical complex exponent and same real precision, exact full signed ordered sum and generic finite grouped Mayer limit (not absolute per-label convergence). U13 true physical alias Parseval and complex deformation and nonprincipal-axis denominator for original startup. Cold actual common phase, finite exterior nilpotence, exact analytic Gaussian mass generator, identical physical negative-J/centered PRE projection, not physical fixed-t Compared. Step05 numbered complete tensor concatenation, repeated slots retained.
+
+Exact native receipts and constituent manifests retained. No score change or complete physical target proof.

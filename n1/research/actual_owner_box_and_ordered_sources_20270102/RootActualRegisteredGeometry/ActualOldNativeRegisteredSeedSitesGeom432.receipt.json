@@ -1,0 +1,13 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAllChannelCanonicalSelectedRows432": "3152211de8cfc4dfa703027eded8e86c72c5defa66a6896790c515abb70de790",
+    "OriginalActualGeneratedSeedGeometry851": "aad305bfeea5574043911b30a75fbebe96e81e82016afcacc36b146c8f2e819e"
+  },
+  "exit": 0,
+  "logSHA256": "ed1a653244d8482f9a85ca67c6c2d32984f63d6e8387dba30b3f023a39fd6ddf",
+  "module": "ActualOldNativeRegisteredSeedSitesGeom432",
+  "objectSHA256": "db5ef2556143fc2b0f147418cc1ecbadc325fc6013ddef71fb0ea69ecd624426",
+  "sourceSHA256": "39affaaeee6e06eba75a4467f172457d346d7751f9996a159c24533a1e9d5b6d",
+  "wallSeconds": 6.596056087000761
+}

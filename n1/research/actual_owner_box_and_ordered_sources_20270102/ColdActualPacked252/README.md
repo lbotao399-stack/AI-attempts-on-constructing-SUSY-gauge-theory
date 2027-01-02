@@ -1,0 +1,1 @@
+Exact inverse of the same native Fourier and packed X columns: positive Fourier=-J X and J²=-I give X=J Fourier, all original explicit cut support. Arbitrary ordered polynomial conversion may use this fixed coefficient substitution; no fitted physical comparison. Strict EXIT0 std3.

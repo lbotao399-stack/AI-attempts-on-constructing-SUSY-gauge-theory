@@ -1,0 +1,14 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic": "b0168a86e6b80de8b640e4e4110a5fe9525e3ab4664764c611a742cbab5fa50f",
+    "Mathlib.Algebra.Order.Ring.Abs": "cefa9751be8a23b5171f5b23e07e13c69065c734d94b99bf1640f77d93727e06",
+    "Mathlib.Data.Real.Basic": "8097d6032476af4520f0c0a08f69eb04c7adbdedb5fc0e719af580878d817d6e"
+  },
+  "exit": 0,
+  "logSHA256": "a635078737209f782bd62f336dc575c1a502e901e7edb1fe9534ac47080a97ae",
+  "module": "ActualOldNativeSignedFiniteMass432",
+  "objectSHA256": "45ab7f98184b391b1f5f7d3f433130f0c8d0e98e1574ffa6123bd6358ac9fae1",
+  "sourceSHA256": "98516a8e3fdc7106389008d1b3ec80df3b358959fbf1fb5130b79b0dc4e1fcfc",
+  "wallSeconds": 4.311097765996237
+}

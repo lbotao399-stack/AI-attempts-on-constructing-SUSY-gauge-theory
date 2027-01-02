@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelCopiedAffineRows432": "bc65255715e805d5a2d92e544c1148f0fbf164a6a1cb74d283148ff223e5bc42",
+    "ActualOldNativeAnnularPhysicalFineTaylor432": "dc0c5054828301b9a638545212700fb47056a3db611c8ce70c0aa5a61a320ad0",
+    "ActualOldNativeSignedCopiedInputNorm432": "5ecff15ed5c971c517751f3f1720801c62838dd2129baa421e7d1e185f4c0f0d",
+    "ActualOldNativeSignedFullDirectionalDQ432": "d1fdcd607eb1fc69eaa795b2ed24270015d37d893702086550fb071f147a1965"
+  },
+  "exit": 0,
+  "logSHA256": "58564407c35dfae12d79267a59019d3d50fbacce4a22771d77d5eeb2a2c9bd4d",
+  "module": "ActualOldNativeAnnularSignedFineTaylor432",
+  "objectSHA256": "ce675f626b75f449175d1499de9ee9e301fda58acd9bab56fdd02556485180e4",
+  "sourceSHA256": "ec9e591461a26979d78f803e2111028bf0e9145a71da3d7cd6380391e3e0af11",
+  "wallSeconds": 10.150410578004085
+}

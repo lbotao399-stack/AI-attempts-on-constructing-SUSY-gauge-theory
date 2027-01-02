@@ -1,0 +1,24 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeH200NearSeedInner432": "5c001b82e394e8bc4b2bd5c2060f67c4ae2f5bf878cb7cc52c92a90ea235271e",
+    "ActualOldNativeInstalledOwnerLikelihood432": "4397930d7dbb2d67e8eb4da2cc6e587ed6f7caa31dd152ab2703cedcbc8adb7e",
+    "ActualOldNativeInstalledOwnerLikelihoodPhysical432": "2c7d29d83a3945f2338a55d41a6f11ff2b853ebe45864d2ac011b56abbaa1737",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeLocalEligibleFromProfilesSameSites432": "2b71db54da6eb17512e0f99c75d02f2130cac949024cea8c483c654e69ab3af4",
+    "ActualOldNativeLocalH1OwnSite432": "9bb25255ce109813d36adb80992382625d266a296d56f098a75fd53f67fc903a",
+    "ActualOldNativeOwnerLikelihoodNonzero432": "7f72ccf5eebbaea31b21cb2e9c0da55129e783e0a37ef70da653b9b4ea39402e",
+    "ActualOldNativeOwnerLocalFineProfileNonzero432": "bfe361c6a8187f07395138c1173c356adc1736dc5429ba5ce2865b3474cda600",
+    "ActualOldNativeRawFailedSiteChosenNearFromLocalProfiles432": "bcb0cb49617269ab59a15613157d54cee508c14b59ddde87fb5f096d674594fd",
+    "ActualOldNativeRawReverseLikelihoodKeys432": "886eb35bb8bfb8b8fae42c1bdae93107eb9b9db78974b1a01b9c5fd9b47b5402",
+    "ActualOldNativeRegisteredSeedSitesGeom432": "db5ef2556143fc2b0f147418cc1ecbadc325fc6013ddef71fb0ea69ecd624426",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13"
+  },
+  "exit": 0,
+  "logSHA256": "2d4e53578d2b54117f52ae2b91da10c039ec2f9c50b811f4e897298b477aa248",
+  "module": "ActualOldNativeFailedSiteOwnerLocalEligibility432",
+  "objectSHA256": "5e686d757d5640dae353737d69b012aa424cddb6e3271287a9caa6b263e80468",
+  "sourceSHA256": "de617246ed4dd57a110dc4c30fea59c95c5266a5a06b6746f87cb5b28ef6f36b",
+  "wallSeconds": 43.34425365799689
+}

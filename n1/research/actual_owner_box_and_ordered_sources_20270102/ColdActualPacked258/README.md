@@ -1,0 +1,1 @@
+Exact actual original negative-J packed mass generator under common i phase equals actual same original Sheen/Single centered mass generator: real skew unitary postC, true cut commute, J²=-I and charge invariance. This identifies the named physical quadratic, independently of analytic exponential receiver p255; no fitted comparison. Strict EXIT0 std3.
