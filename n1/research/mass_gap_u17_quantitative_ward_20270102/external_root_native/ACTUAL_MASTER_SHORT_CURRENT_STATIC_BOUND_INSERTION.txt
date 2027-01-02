@@ -1,0 +1,63 @@
+-- Insert inside existing current/master section after RawShortClassMayer,
+-- actualExplicitMasterRawShortCoreActiveColsJan02 donor imported.
+-- Import ActualCorrectedShortCurrentStaticBoundJan02.
+-- This proof uses the exact same physical Aσ and fixed fAN.
+
+theorem actualExplicitMasterRawShortCurrentStaticBoundJan02(anchor:Key)(σ:Signature)
+    (p:Rraw)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:(Aσ anchor σ).used→ℝ)(a0:InputRow F B)
+    (ha:match p.val.2 with
+      | .inl f=>∃i c,a0=.inl (f,i,c)
+      | .inr (.inl b)=>∃c,a0=.inr (b,c)
+      | _=>False)
+    (hs:OG.selected p.val.1 a0=true)
+    (hR:0<actualCOuterRadius CL dout r v)(hcut:∀x,4≤x→χout x=0):
+    let A:=Aσ anchor σ
+    let P:=actualExplicitMasterRawShortProfileBaseJan02 p
+    let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+    let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+    let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w
+      (actualExplicitMasterRawShortDirectRowsJan02 p) Fargs
+    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+    let Ran:=actualCorrectedShortAffineRowsJan02 A Dcopy OG.selected localRows
+    actualCorrectedShortAffineProfileJan02 A Dcopy OG.selected localRows V
+      (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p))
+      χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z≠0→
+    |actualCorrectedShortAffineCurrentJan02 A Dcopy OG.selected localRows z p.val.1 a0|
+      ≤ |Ran.f (p.val.1,a0)|+(2*actualCOuterRadius CL dout r v)*∑q,|Ran.L (p.val.1,a0) q|:=by
+  intro A P Fargs Cargs localRows Dcopy Ran hout
+  apply actualShortAffineCurrentOuterBoundJan02 A Dcopy OG.selected localRows V
+    (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p))
+    χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z p.val.1 a0 hR hcut hout
+  intro q hL hloc
+  have hpot:q.1∈actualOldAffinePotentialPhysical432 T cut (p.val.1,a0):=by
+    by_contra hc
+    exact hL (actualExplicitSelectedLQOutsideJan02 S.template V T v cut Qcopy
+      sites r UF dchart cfrozen χfrozen (p.val.1,a0) q hc)
+  obtain ⟨i,hi⟩:=hloc
+  -- A.w is definitionally the original actual native wMaster;
+  -- i is the genuine regular active Col coordinate (not generic index).
+  have hact:activeMaster q.1=true:=by
+    rw [←hi]
+    simpa [actualOldOrdinaryNativeWindows432,actualOldOrdinaryActiveCols432] using i.property
+  have hz:i∈(actualExplicitMasterRawShortCoreJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot) p).z:=
+    actualExplicitMasterRawShortCoreActiveColsJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot) p a0 ha hs i (by simpa [hi] using hpot)
+  have hzP:i∈P.z:=by
+    change i∈(actualExplicitMasterShortProfileBaseJan02 (actualExplicitMasterNumericPacketJan02 (.rawShort p))).z
+    rw [actualExplicitMasterShortProfileBaseZEqJan02]
+    exact hz
+  refine ⟨Finset.mem_toList.mpr ?_,hact⟩
+  unfold Fargs actualCorrectedProfileFineArgsJan02
+  exact Finset.mem_union_right _ (Finset.mem_image.mpr ⟨i,hzP,congrArg Prod.fst hi⟩)
+
+-- The ready-made full profile theorem controls |cur| on the true
+-- actual nonzero outer support. Multiply the actual raw-unit six-row
+-- compact bound by |w_h|, add each selected direct half-square from
+-- this theorem. Do not assert L=0 on frozen columns; use actual
+-- coordinate outside-image zero and retain the native frozen fAN.

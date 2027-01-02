@@ -88,17 +88,14 @@ unchanged by the one-shot read-only mean extension).
 actualCorrectedProfileFineArgs includes both original raw active
 reads and actual .z images, with all three colors. For this
 inference require true native L support in that original full row
-packet and actual active identity completion: inactive raw
-columns are zero in selected L (see literal original
-S L_raw P=L_raw P and actual copied Q geometry). Mere compactness
+packet and actual window coordinate support: a column outside the image of the actual active w.loc has actualHeldCoordinate exactly zero. **The raw selected L itself can be nonzero on inactive/frozen columns.** The frozen contribution has already been carried in fAN (not an extra stochastic current); do not discard it. See actualExplicitSelectedRowsQ and actualHeldCoordinate, actualExplicitSelectedLQOutsideJan02. Mere compactness
 of Uan is NOT enough to bound the affine Lie-algebra square.
 In particular omitting a nonzero active L column from Fargs
 would allow exp(+beta cur^2/2) to grow unbounded even at fixed
 compact Uan. The same exact Ran fixed fAN and L of this A_sigma
 give the uniform current bound
   A_i = |fAN_i| + 2 Rout sum_{q in actual active columns} |L_iq|.
-This sum may equivalently be over all columns because inactive
-L columns vanish. It is a fixed literal selected-row quantity;
+This sum may be enlarged to all columns for a positive upper bound, but not by asserting inactive L itself vanishes. The current product L·a vanishes there because the actual coordinate is zero; a frozen value is already in fAN. It is a fixed literal selected-row quantity;
 no Gaussian inverse estimate or separate completion probability.
 
 If B_raw(p) denotes the appropriate six-row value bound above,
@@ -186,3 +183,36 @@ literal selected stage and actual source, not independently
 maximized incompatible raw fields. This factory supplies the mathematical all-fill finite hCurrent receiver conditional on those literal physical support and based-value receipts, but not the
 small actual full rooted cap, owner hNum, actual all-history
 selected fit, or canonical proof replay.
+
+## 4. Exact actual support donor now identified
+
+ActualMandatoryAffineReplayJan02 on the construction branch proves
+actualExplicitSelectedLQOutsideJan02 for the genuine full copied
+raw derivative, by actual dF/ell reached-face and dQ physical
+table support; no global Qcopy hnz. Fundamental crucial nuance:
+inactive physical columns can have nonzero raw L. In a current
+their actualHeldCoordinate is zero outside the original active
+w.loc embedding; frozen values were already carried in fAN.
+
+The current construction source ActualExplicitGaugeMasterReadsJan02
+proves actualExplicitMasterRawShortCoreActiveColsJan02, literally
+every active loc in the exact geometric potential of any selected
+direct fine/noise negative-affine row appears in the true RawShort
+CoreReads.z. Its actualExplicitMasterOptionalNumericPacketJan02
+keeps exactly that core .z, and current
+actualExplicitMasterShortProfileBaseZEqJan02 preserves it under
+one-shot read-only window extension. The actual fine profile
+therefore contains each nonzero-L active physical argument as
+image(w.loc). The explicit call-site candidate
+ACTUAL_MASTER_SHORT_CURRENT_STATIC_BOUND_INSERTION.txt binds
+those exact actual sources to the native source candidate
+ActualCorrectedShortCurrentStaticBoundJan02.lean. Its
+actualShortAffineCurrentOuterBoundJan02 uses nonzero profile
+product, actualSmallProfileUpper on each true argument and
+actual physical coordinate component <= whole color radius.
+The proof splits L=0 outside genuine geometric potential
+versus actual a=0 outside genuine active window embedding.
+The true current bound follows by absolute sum and no mean
+or Gaussian probabilistic estimate. This removes the previously
+explicit numerical support condition mathematically on the
+current actual source; native source replay remains pending.
