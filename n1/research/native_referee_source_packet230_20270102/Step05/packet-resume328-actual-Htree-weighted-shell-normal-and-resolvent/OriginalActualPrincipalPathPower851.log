@@ -1,0 +1,7 @@
+'XuGap.ActualPrincipalPathPower851.actualWeightedMultiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPrincipalPathPower851.actualPositivePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPrincipalPathPower851.actualWeightedPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPrincipalPathPower851.actualPositiveRowPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPrincipalPathPower851.actualEntryWeightedPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPrincipalPathPower851.actualOpEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPrincipalPathPower851.actualSameSignedPowerBoth' depends on axioms: [propext, Classical.choice, Quot.sound]

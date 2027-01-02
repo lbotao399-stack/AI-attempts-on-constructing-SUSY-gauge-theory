@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstXiNativeScheduledReferenceJointBorel432",
+  "sourceSHA256": "cc94386e2d4d4a4e6e97190ff04f59b67c873fd11b13984e97d0e0d75463bae2",
+  "logSHA256": "4e9d9ea048e21d92ff3b902e68ddef7c0f59e9fb5c6d9d326340f2da2e9b4d56",
+  "objectSHA256": "8f79a34d1d058ca0d3bf86131aba29873cf9d79fc9b0fabcc20cd2f0b3e6239b",
+  "exit": 0,
+  "wallSeconds": 44.706882431997656,
+  "directImports": {
+    "ActualFirstXiNativeScheduledReference432": "860bdf6b54ed619e1812ce4232ed7a489afae2fb54792e847d1c863660da25d3",
+    "ActualFirstNativeGraphAlignedFineBorel432": "4d57270a31a5a980e8db9a1f4b6bfad022611a9cb55f257690ecd96f30501780"
+  }
+}

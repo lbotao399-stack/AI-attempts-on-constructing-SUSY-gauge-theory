@@ -1,0 +1,14 @@
+{
+  "module": "ActualOldNativeLocalGaugedPairReadChord432",
+  "sourceSHA256": "0a64ab5243845a12ac225ba4558cbcccd2e3aeb934bfd58ff9c097d2da0c0750",
+  "logSHA256": "2d13bdb0cf2f384731d50e3b9d40327e1c42113146a2d80b33d0165702cf4eb4",
+  "objectSHA256": "eff84715daa44f5aad830cd8d560c5eb7e645300ebe2ab9eba284075ddd4fc08",
+  "directImportObjects": {
+    "ActualOldNativeLocalPrimitiveChart432": "1a02dbf55e893f1985b2252866935dbca7fd367e651e43ca67275e88b54d117d",
+    "ActualOldNativeFirstW1CommonPureGaugeCap432": "5c84b8803426b5b76745752dcb2c3ba254cb4d4b04dce26d25b9a96f4338a618",
+    "ActualOldNativeFirstW1SmoothPurePointPrice432": "e405e29dd5d15ad66b13535d9138ec1aec79c3563d885307f0cdc98a9b356b1e",
+    "ActualOldNativeFirstRawProductGaugeShape432": "a52e32992aa1cf3f13b8a8cf2a3715243b06072dc0aee33f70468a404fd2fcf1"
+  },
+  "exit": 0,
+  "wallSeconds": 21.40796187199885
+}
