@@ -36,7 +36,7 @@ PINS = {
     HERE / "region_client.py": "1c2f60280c449468b86406f9b3c2a78fd21ac6fbd320a1bcc98efda733d653cf",
     HERE / "regions.py": "7e110cfe95be7cb7fe2e07b63ffb96713eccf3f62ed2dc0f78cfc793babec7b9",
     HERE / "replay.py": "a0311b3e8aa1c2c28ac08659eef8e07cec4c4dafce00b5d228ec58dc17495d2a",
-    FIELDS / "verify_fields.py": "f1cc28735725c109b1ffb28cd98b6c5395e7d0d741149b35cb7d995e6e27e1b3",
+    FIELDS / "verify_fields.py": "3140a241158011f3061901a8160af46d1a6d907044ce885475bc82c5baec976b",
 }
 
 

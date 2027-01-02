@@ -19,12 +19,42 @@ The pilot is motivated by [the compact-lattice cubic Ward kernel](../n1/quartic_
 - Accept no placeholders or custom axioms. Record `#print axioms` for the stated result and review the listed dependencies.
 - Distinguish planned, formalized but unchecked, and kernel-checked statements. A successful Lean run certifies the formal statement, not its interpretation or an entire milestone.
 
+## One project for the foundations and XuGap
+
+The [XuGap toolchain](../n1/research/mass_gap_formal_20261227/lean-toolchain) selects
+Lean 4.19.0 for both source directories. The [Lake project](../n1/research/mass_gap_formal_20261227/lakefile.toml)
+imports `MassGapBootstrap` and `ChiralRootDescent` from here.
+From the repository root, run the foundations alone with
+
+```sh
+python3 -I -B lean/verify_lean_suite.py
+```
+
+The joint check also needs the pinned Mathlib packages and XuGap objects.
+In a fresh checkout with Elan installed, run
+
+```sh
+(cd n1/research/mass_gap_formal_20261227 && lake exe cache get && lake build XuGap)
+python3 -I -B lean/verify_lean_suite.py --joint
+```
+
+The runner builds all 21 foundation modules at trust level zero in a private
+directory and checks the requested axiom reports. In joint mode it checks
+the XuGap evidence inputs and module blobs, then imports the foundations
+and `XuGap` together on the Lake search path. The two axiom reports from this
+import cover `WardTruncation.centered_error_bound` and the conditional
+`XuGap.MultipletChart.gap_from_continuum`. This tests compatibility with an
+existing XuGap build. Use the [XuGap verifier](../n1/research/mass_gap_formal_20261227/verify.py)
+for a fresh proof replay. The [4.32 port](../formal/README.md) has its own
+upstream assembly and a separate compiler receipt.
+
 ## Reproduce the pilot
 
-With Elan installed, run:
+For individual commands below, select the shared Elan toolchain in the shell.
 
 ```sh
 cd lean
+export ELAN_TOOLCHAIN="$(cat ../n1/research/mass_gap_formal_20261227/lean-toolchain)"
 lean --version
 lean WardTruncation.lean
 ```
@@ -142,7 +172,7 @@ yet Lean theorems.
 
 ## Independent replay of the extended finite algebra suite (#267)
 
-This intake retains all 19 added source, note and harness blobs at bea6f63d84aca9af0c4e23452247c6111a29a958, with the original research authorship and references recorded in [PR #267](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/267). The eight existing foundation modules match that pinned suite byte for byte. A fresh isolated cloud replay used official Lean 4.19.0, commit 6caaee842e94: **17 modules, 257 checked declarations, zero sorry or custom axioms**. Run `python3 -I -B lean/verify_lean_suite.py` on a scratch checkout with the pinned compiler; the verifier removes its generated .olean files.
+This intake retains all 19 added source, note and harness blobs at bea6f63d84aca9af0c4e23452247c6111a29a958, with the original research authorship and references recorded in [PR #267](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/267). The eight existing foundation modules match that pinned suite byte for byte. A fresh isolated cloud replay used official Lean 4.19.0, commit 6caaee842e94: **17 modules, 257 checked declarations, zero sorry or custom axioms**. The current verifier keeps its generated objects in a temporary directory.
 
 These are finite and conditional interfaces. In particular, the Clifford/Ginsparg–Wilson variation theorem assumes that CD is skew separately: Ginsparg–Wilson and gamma5-hermiticity do not supply that hypothesis. A separate exact audit tested 6,144 Gaussian-unit monomial fixtures; of 160 satisfying the two latter conditions, only 12 also satisfied Majorana skew, and all 12 satisfied the claimed conditional variation symmetry. The quaternion module checks finite group averages, not continuum Haar estimates. The shooting, Schur, sources and Ward modules take their analytic and physical inputs as assumptions. This does not establish an interacting overlap or Wilson continuum limit, a physical Ward root, or additional score credit.
 

@@ -2,11 +2,12 @@
 """Deterministic zero-float compiler and axiom gate for the `lean/` foundation suite.
 
 Compiles every `.lean` module in `lean/` in topological dependency order using the
-pinned toolchain from `lean/lean-toolchain` (`leanprover/lean4:v4.19.0`) with
+XuGap project toolchain (`leanprover/lean4:v4.19.0`) with
 `--trust=0`, scans code tokens with a lexical state machine for forbidden keywords,
 verifies every `#print axioms` output uses only `{propext, Quot.sound, Classical.choice}`,
 enforces 100% public-theorem `#print axioms` coverage on new foundation modules,
-and cleans all `.olean` artifacts before exiting.
+and writes objects only to a private temporary directory. With --joint, import all
+foundation modules and the built XuGap library into one environment.
 """
 
 import os
@@ -14,9 +15,11 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 LEAN_DIR = Path(__file__).resolve().parent
+PROJECT = LEAN_DIR.parent / "n1/research/mass_gap_formal_20261227"
 
 MODULES = [
     "WardTruncation.lean",
@@ -147,11 +150,54 @@ def find_lean_binary() -> str:
     raise RuntimeError("Could not find `lean` binary on PATH or ~/.elan/bin/lean")
 
 
+def check_joint(lean_bin, out, env):
+    """Check import compatibility with the library built by the XuGap project."""
+    import runpy
+
+    gate = runpy.run_path(str(PROJECT / "verify.py"))
+    _, data = gate["read_inputs"]()
+    build = PROJECT / ".lake/build/lib/lean"
+    for name, expected in data["modules"].items():
+        root = PROJECT if name.startswith("XuGap.") else LEAN_DIR
+        rel = Path(*name.split("."))
+        gate["blob"](root / rel.with_suffix(".lean"), expected)
+        if not (build / rel.with_suffix(".olean")).is_file():
+            raise RuntimeError(f"Missing {name}. Run lake build XuGap in {PROJECT}")
+    if not (build / "XuGap.olean").is_file():
+        raise RuntimeError(f"Run lake build XuGap in {PROJECT}")
+    libs = gate["run"]("lake", "env", "printenv", "LEAN_PATH", env=env)
+    paths = [Path(p) for p in libs.split(os.pathsep) if p]
+    paths = [(PROJECT / p).resolve() for p in paths if (PROJECT / p).resolve() != out]
+    if build.resolve() not in paths:
+        raise RuntimeError("XuGap project library missing from Lake search path")
+    header = "".join(f"import {Path(m).stem}\n" for m in MODULES) + "import XuGap\n"
+    names = {"WardTruncation.centered_error_bound", "XuGap.MultipletChart.gap_from_continuum"}
+    src = header + "".join(f"#print axioms {name}\n" for name in sorted(names))
+    joint = dict(env, LEAN_PATH=os.pathsep.join(map(str, [out, *paths])))
+    msg = gate["run"](lean_bin, "-j1", "--trust=0", "--stdin", env=joint, input=src)
+    seen = set()
+    for line in re.sub(r"\n[ \t]+", " ", msg).splitlines():
+        match = gate["AUDIT"].fullmatch(line)
+        if not match or match[1] in seen:
+            raise RuntimeError(f"Unexpected joint report: {line}")
+        if match[2] and not set(match[2].split(", ")) <= ALLOWED_AXIOMS:
+            raise RuntimeError(f"Unexpected axiom: {line}")
+        seen.add(match[1])
+    if seen != names:
+        raise RuntimeError(f"Missing joint reports: {names - seen}")
+    print(msg)
+    print(f"JOINT IMPORT PASSED: {len(MODULES)} foundation modules and XuGap")
+
+
 def main() -> int:
+    if sys.argv[1:] not in ([], ["--joint"]):
+        raise SystemExit("usage: python3 -I lean/verify_lean_suite.py [--joint]")
     lean_bin = find_lean_binary()
-    toolchain = (LEAN_DIR / "lean-toolchain").read_text(encoding="utf-8").strip()
-    ver = subprocess.check_output([lean_bin, "--version"], cwd=LEAN_DIR, text=True).strip()
-    if "4.19.0" not in ver:
+    toolchain = (PROJECT / "lean-toolchain").read_text(encoding="utf-8").strip()
+    if toolchain != "leanprover/lean4:v4.19.0":
+        raise RuntimeError(f"Unexpected XuGap toolchain: {toolchain}")
+    ver = subprocess.check_output([lean_bin, "--version"], cwd=PROJECT, text=True).strip()
+    if "version 4.19.0," not in ver or "6caaee842e94" not in ver:
         raise RuntimeError(f"Expected pinned toolchain {toolchain} (4.19.0), got: {ver}")
 
     disk_lean = sorted(p.name for p in LEAN_DIR.glob("*.lean"))
@@ -160,10 +206,11 @@ def main() -> int:
             f"Module list mismatch: MODULES={sorted(MODULES)} vs disk={disk_lean}"
         )
 
-    env = dict(os.environ, LEAN_PATH=str(LEAN_DIR))
     total_checked_axioms = 0
-
-    try:
+    with tempfile.TemporaryDirectory(prefix="xu-foundations-") as scratch:
+        out = Path(scratch).resolve()
+        env = {k: v for k, v in os.environ.items() if not k.startswith("LEAN")}
+        env.update(LEAN_PATH=str(out), LEAN_NUM_THREADS="1")
         for mod in MODULES:
             src_path = LEAN_DIR / mod
             raw = src_path.read_text(encoding="utf-8")
@@ -172,10 +219,10 @@ def main() -> int:
             if bad:
                 raise RuntimeError(f"{mod}: forbidden token(s) in source: {bad}")
 
-            olean = LEAN_DIR / (src_path.stem + ".olean")
+            olean = out / (src_path.stem + ".olean")
             res = subprocess.run(
-                [lean_bin, "-t", "0", "-o", str(olean), str(src_path)],
-                cwd=LEAN_DIR,
+                [lean_bin, "-j1", "--trust=0", "-R", str(LEAN_DIR), "-o", str(olean), str(src_path)],
+                cwd=PROJECT,
                 env=env,
                 capture_output=True,
                 text=True,
@@ -228,9 +275,8 @@ def main() -> int:
 
             total_checked_axioms += mod_axioms
             print(f"  [PASS] {mod}: {mod_axioms} audited declarations (0 sorry, 0 custom axioms)")
-    finally:
-        for ol in LEAN_DIR.glob("*.olean"):
-            ol.unlink()
+        if sys.argv[1:] == ["--joint"]:
+            check_joint(lean_bin, out, env)
 
     print(
         f"LEAN SUITE VERIFIED: {len(MODULES)} modules, "
