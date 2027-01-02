@@ -1,0 +1,1 @@
+PASS 580 exact full-matrix changed-mask scalar receiver identities (stronger all-state equality).
