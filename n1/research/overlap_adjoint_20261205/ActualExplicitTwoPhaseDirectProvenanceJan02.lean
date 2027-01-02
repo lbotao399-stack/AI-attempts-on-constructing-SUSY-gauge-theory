@@ -10363,6 +10363,66 @@ theorem actualExplicitMasterBranchKeyPartitionJan02(p:GB):
     exact Option.some.inj ((Finset.mem_filter.mp a.property).2.symm.trans
       (heA.trans (heB.symm.trans (Finset.mem_filter.mp b.property).2)))
 
+/-- The unique actual output allocation, determined by the
+physical coarse site of every signed output slot, not by a
+nonzero coefficient or a chosen exterior basis split. -/
+def actualExplicitMasterBranchOutputFiberJan02(p:GB)
+    (out:Finset (SignedSlot NS))(a:actualExplicitMasterAnchorRosterJan02 p):Finset (SignedSlot NS):=
+  out.filter (fun x=>toNativeSite (actualOldComparisonUnderlyingCoord432 x).1∈
+    (actualExplicitMasterAnchorSignatureJan02 p a.val).support)
+
+theorem actualExplicitMasterBranchOutputFiberDisjointJan02(p:GB)
+    (out:Finset (SignedSlot NS))(a b:actualExplicitMasterAnchorRosterJan02 p)(hne:a≠b):
+    Disjoint (actualExplicitMasterBranchOutputFiberJan02 p out a)
+      (actualExplicitMasterBranchOutputFiberJan02 p out b):=by
+  apply Finset.disjoint_left.mpr
+  intro x ha hb
+  exact Finset.disjoint_left.mp (actualExplicitMasterAnchorSupportDisjointJan02 p a b hne)
+    (Finset.mem_filter.mp ha).2 (Finset.mem_filter.mp hb).2
+
+theorem actualExplicitMasterBranchOutputFiberUnionJan02(p:GB)
+    (out:Finset (SignedSlot NS)):
+    (Finset.univ:Finset (actualExplicitMasterAnchorRosterJan02 p)).biUnion
+      (actualExplicitMasterBranchOutputFiberJan02 p out)=
+      out.filter (fun x=>∃a:actualExplicitMasterAnchorRosterJan02 p,
+        toNativeSite (actualOldComparisonUnderlyingCoord432 x).1∈
+          (actualExplicitMasterAnchorSignatureJan02 p a.val).support):=by
+  classical
+  ext x
+  simp [actualExplicitMasterBranchOutputFiberJan02,Finset.mem_biUnion,and_left_comm,
+    and_comm,exists_and_left]
+
+/-- A true selected component order for the final exterior
+shuffle. This uses the original global key list (not the
+order of coefficients or a new scalar sorting). -/
+def actualExplicitMasterBranchAnchorOrderJan02(p:GB):List (actualExplicitMasterAnchorRosterJan02 p):=
+  globalOrder.filterMap (fun k=>if hk:k∈actualExplicitMasterAnchorRosterJan02 p
+    then some ⟨k,hk⟩ else none)
+
+def actualExplicitMasterBranchOutputShuffleJan02(p:GB)
+    (out:Finset (SignedSlot NS)):ℂ:=
+  actualOutputCoefficient out
+    (((actualExplicitMasterBranchAnchorOrderJan02 p).map (fun a=>
+      actualOutputBasis (actualExplicitMasterBranchOutputFiberJan02 p out a))).prod)
+
+/-- The original external split sign over the true ordered
+component mark sets. The bank multiplication convention is
+the same literal actualExternalProductSign, including even
+external marks and all numbered empty components. -/
+def actualExplicitMasterExternalShuffleListJan02(odd:Mark→Bool):
+    List (Finset Mark)→ℂ
+  | []=>1
+  | I::l=>actualExternalProductSign odd I
+      (ActualExplicitProvenanceChainFiberJan02.basisUnion l)*
+      actualExplicitMasterExternalShuffleListJan02 odd l
+
+def actualExplicitMasterBranchExternalShuffleJan02(p:GB)(odd:Mark→Bool):ℂ:=
+  actualExplicitMasterExternalShuffleListJan02 odd
+    ((actualExplicitMasterBranchAnchorOrderJan02 p).map (fun a=>
+      ActualExplicitProvenanceChainFiberJan02.basisUnion
+        ((actualExplicitMasterLocalFirstTraceJan02 a.val
+          (actualExplicitMasterAnchorSignatureJan02 p a.val) p).map (fun t=>t.2.2))))
+
 /-- Exact product of CENTRAL numerical occurrences over these
 actual numbered original key fibers. For odd exterior factors
 the separate actual selected sign ledger is required. -/
@@ -13335,6 +13395,45 @@ theorem actualExplicitMasterPostQueryProjectedJan02(anchor:Key)(σ:Signature)
     ((GlobalTable p).keyCoarse k) C.gaugeStep.L (fromNativeSite x)
     (actualExplicitMasterPostQueryReadInCompleteJan02 p k hp hNames x hx)
   simpa using h
+
+/-- Original selected OPEN output target is a literal coarse
+site read of that input's actual owner. No nonzero coefficient
+assumption, including a path of zero link length. -/
+theorem actualExplicitMasterOpenOutputProjectedJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
+    (i:Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      ((ga p).sort (·≤·)) ((gc p).sort (·≤·))).length)(k:Key)
+    (hi:gown p hp (gkey p i)=some k)
+    (u:OpenOccurrence (gkey p) (actualOldResolvedOpen432 N M WMaster).bank i)
+    (hu:gd p i=.inl u):
+    toNativeSite (actualOldComparisonUnderlyingCoord432 u.1).1∈
+      projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+        (actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF
+          (GlobalTable p).table.decorated k):=by
+  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    have ha:=hp
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at ha
+    split at ha
+    · exact ha.2
+    · exact False.elim ha
+  have hslot:(.coarseSite (actualOldComparisonUnderlyingCoord432 u.1).1:Read)∈
+      actualExplicitMasterTraceInputSitesJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
+    rw [←actualExplicitMasterTraceInputSitesOfValidJan02 p hv k]
+    exact actualExplicitOpenOwnerOutputMemJan02 (gkey p)
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+      (actualExplicitMasterSlotOwnOfValidJan02 p hv) (gd p) i k hi u hu
+  have hread:(.coarseSite (actualOldComparisonUnderlyingCoord432 u.1).1:Read)∈
+      (GlobalTable p).keyRead k:=by
+    rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames]
+    unfold actualExplicitMasterTraceCompleteReadJan02
+    simp [hslot]
+  rw [actualExplicitReboundReadExactJan02 DMn SLMn mult sites r Kset O C.cutF globalOrder
+    (GlobalTable p) hp,actualOldOrdinaryProjectedGraphAdapter_support432,
+    (GlobalTable p).decoratedExact hp k]
+  exact actualOldOrdinaryDecorateOwnerCoarseSite432
+    ((GlobalTable p).keyBase k) ((GlobalTable p).keyRead k) ((GlobalTable p).keyRaw k)
+    ((GlobalTable p).keyCoarse k) C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 u.1).1 hread
 
 /-- Both actual original D exterior endpoints are in the full
 projected key support, independently of the selected coefficient

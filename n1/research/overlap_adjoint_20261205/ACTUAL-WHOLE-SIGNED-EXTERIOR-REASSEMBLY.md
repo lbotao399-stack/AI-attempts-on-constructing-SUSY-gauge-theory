@@ -48,3 +48,16 @@ the endpoint projection through the existing complete read and decorated
 graph path. Thus exterior support of a selected D word is owned by its
 original component without a numerical nonzero filter. This is a fresh
 source repair before fitting, not a claim of unchanged earlier fitted law.
+
+The exact original selected open target is likewise in the projected
+owner support by its pre-existing absolute input/target incidence
+(`actualExplicitMasterOpenOutputProjectedJan02`). The actual unique
+output allocation now has explicit source
+`actualExplicitMasterBranchOutputFiberJan02` and pairwise disjoint /
+union statements. The actual canonical final output shuffle uses the
+filtered original global anchor order and the original exterior
+basis coefficient, not an invented sign or coefficient priority.
+The external shuffle is computed from the original actual first-mark
+trace on each selected component, by the literal original external
+split sign against its remaining ordered component mark union.
+No extra parity convention is introduced.
