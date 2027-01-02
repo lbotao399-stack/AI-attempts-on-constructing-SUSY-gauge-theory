@@ -43,7 +43,7 @@ local instance : DecidableEq (ActualPostGraphKey DP):=Classical.decEq _
 local instance : DecidableEq (ActualClosedScalarKey SP):=Classical.decEq _
 local notation "ExpKey"=>ActualStageExponentKey DP SP E
 variable (mult:ExpKey→ℕ)
-local notation "Role"=>ActualOldComponentInheritedRole432 DP SP mult
+local notation "Role"=>ActualOldComponentInheritedRole432 (K:=K) (Optional:=Optional) DP SP mult
 local notation "PostRole"=>ActualOldSelectedPostRole432 D SLog
 variable (W0:ActualOldResolvedWick432 N M Read)
 local notation "Prior"=>ActualOldChronologicalInheritedBank432
@@ -66,7 +66,7 @@ structure ActualIntrinsicLocalAssignedTraceJan02 where
   assignment:ActualOldLaterInheritedWickAssignment432 W0
     (ActualExplicitProvenanceChainFiberJan02.basisUnion firstBasis) comparison
 
-variable (q:ActualIntrinsicLocalAssignedTraceJan02 D SLog mult W0)
+variable (q:ActualIntrinsicLocalAssignedTraceJan02 (K:=K) (Optional:=Optional) (Mark:=Mark) D SLog mult W0)
 
 /-- Exact first exponent divisor on the actual local list.
 One original exponent label's repeated copies stay in the

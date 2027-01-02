@@ -45,7 +45,7 @@ variable (margin:∀c z,R.remote c=true→
 variable (P:Config N.val→ActualOldEmittedPhysicalRoleSource432 (N:=N)
   (Q:=Q)(E:=E)(K:=K)(Mark:=Mark)(Read:=PriorRead))
 variable (W0:ActualOldResolvedWick432 N M Read)
-variable (q:ActualIntrinsicLocalAssignedTraceJan02 D SLog mult W0)
+variable (q:ActualIntrinsicLocalAssignedTraceJan02 (K:=K) (Optional:=Optional) (Mark:=Mark) D SLog mult W0)
 variable (words:List (ActualOldPricedNumberedWord432 (Slot N.val) Read Chart))(z0:Chart)
 variable (W:Chart→ActualOldResolvedWick432 N M Read)
 variable (agree:Chart→Read→Prop)
