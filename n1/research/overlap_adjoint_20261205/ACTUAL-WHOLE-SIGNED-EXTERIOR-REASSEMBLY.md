@@ -36,11 +36,15 @@ This source proof relies on the actual admitted-branch structural replay, the al
 
 The fresh master now adds both actual D output endpoint sites to the post
 structural stencil and query support **independently** of the length test,
-including the long/pathless structural case. The original selected D
-path read need not itself contain both sites, especially a zero-length
-identity path. This site-only registration is before the genuine
-component graph and changes no numerical hard/profile factors, no
-physical coefficient, no additional Gaussian coordinate. For regular
+including the long/pathless structural case. The literal kernel path can have no links (zero-length identity
+path). A later source audit confirmed rGraphMaster ALREADY appends both
+coarseSite endpoints to the original graph-path read. Thus the new
+endpoint union makes the same site incidence explicit in this current
+post stencil/query source; it is a redundant site closure, NOT a
+demonstrated original missing graph edge. This site-only registration
+is before the genuine component graph and changes no numerical
+hard/profile factors, no physical coefficient, no additional Gaussian
+coordinate. For regular
 long labels the true output-good stencil now includes both endpoints;
 for short labels the same genuine rectangle test applies. The exact
 actual `actualExplicitMasterPostExteriorProjectedJan02` theorem derives

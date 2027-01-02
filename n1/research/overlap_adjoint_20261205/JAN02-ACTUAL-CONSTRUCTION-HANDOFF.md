@@ -253,3 +253,49 @@ Remaining: exact native final signed assembly composition; genuine
 complete all-Config potential local presence/physical registry,
 previous emitted q locality and inductive physical uniform rooted
 graded cap and same fit. No score credit.
+
+## 16:41 UTC update
+
+Verified actual historical cover / separate E anchor and K hit
+root reentry head 0b5650bc6cb95af8dfe6c28d148f17829f7ad4cc
+tree 7020fa86da6b360c441c927a486edce9e8495b23
+master 0e4da34f9958fee706a4fd32f178729339a0c009 (1341084 bytes).
+Native exact original WickCoefficientRead851 EXIT0 report2:
+commit029e0a3a607cc340f95ee950fa2e91635b08690e
+source47de3abf3cf5b8eb8c009bd3cc7311cad0f6a787
+log3239d905e9f13ac74812963bde8d2fa8dd5a6239
+receipt76a90d78e466ce438e40638ba46733c89c80ad54.
+Cumulative actual original 16 modules/102 standard reports.
+Sole CPU6 46851 OriginalActualGeneratedPathRow851 launched16:33,
+next OriginalActualRecordPathAssignments851, OriginalActualSignedWickAssignmentRead851,
+OriginalActualWickGeneratedBase851. Preserve singleton.
+
+Explicit actual direct prior static cap with exact original E/K
+support and true missing assigned q flag zero, deterministic
+complete prior mask trace and H assembled exact geometry all
+adopted. Actual ordinary historical reference threshold receipt
+before fresh stage legality, same y=x+11 log L/(3π²), previous
+tc=current t, true adjacent b. Actual prior grouped pointwise
+price is signed coefficient norm, min exact. Root receiver
+computes original connected native ball cover minimum and actual
+stored-anchor farthest slot distance, actual prior present labels
+from q image, separate E own anchor and K hit but stored K anchor.
+Original intrinsic K anchor getter copied exact. True preceding
+measured cap w_prev/1000 then same-reference variable-L delay
+gives <=16w_current. Still requires actual preceding measured
+value+E-through-six cap and exact previous emitter binding.
+
+See ACTUAL-HISTORICAL-COVER-ANCHOR-HIT.md for literal actual cover
+diameter and E anchor→hit spare exponent, shell uniform bound,
+stored-anchor→hit-relative metric second spare. No direct E hit
+assumption. Original picked raw CAR stable component split and
+record component sign source, actual unique basis support, full
+Aintact marginal and signed assembly algebra mathematical proof.
+D endpoint clarification: rGraphMaster already appended both
+output sites, so explicit query/stencil addition is redundant
+site closure, not demonstrated original missing graph edge.
+
+Remaining actual local-only canonical physical registry across
+all Config and complete emitted q source, native whole compiler,
+genuine all-role sharp rooted positive weighted cap and same
+fit, not inferred from partial leaves. No score increase.
