@@ -174,6 +174,29 @@ theorem actualExplicitGlobalPriorSupportInBaseJan02(k:Key)(rs:List Read):
     actualOldRHSDecorateOwnerRead432 actualOldOrdinaryDecorateOwnerRead432
   rcases h:k.val with o|⟨j|⟨p|v⟩⟩ <;> simp [h,hx]
 
+/-- All genuine raw-held endpoints of the prior packet remain
+within the actual registered output support. In particular
+the direct region boundary Bad reads do not disappear for
+an original comparison word of degree zero. -/
+theorem actualExplicitGlobalPriorHeldInBaseJan02(k:Key)(rs:List Read):
+    (actualOldPhysicalLinkEndpoints432 (priorPacket k).held).image toNativeSite⊆
+      (actualExplicitGlobalBranchDecoratedBaseJan02 D SLog mult sites r Kset O
+        L cutN read0 mandatoryPacket optionalPacket priorPacket priorSupport w
+        globalRaw globalCoarse RF RC forest xiF xiC cF cC k rs).outputSupport:=by
+  classical
+  intro x hx
+  obtain ⟨y,hy,hyx⟩:=Finset.mem_image.mp hx
+  obtain ⟨e,he,hy0⟩:=Finset.mem_biUnion.mp hy
+  have eh:e∈(CPacket k).held:=Finset.mem_union_left _ he
+  have hh:y∈actualOldPhysicalLinkEndpoints432 (CPacket k).held:=
+    Finset.mem_biUnion.mpr ⟨e,eh,hy0⟩
+  unfold actualExplicitGlobalBranchDecoratedBaseJan02 actualRHSDecorateOwnerWithMargin
+    actualOldRHSDecorateOwnerRead432 actualOldOrdinaryDecorateOwnerRead432
+  have hx0:x∈((actualOldPhysicalLinkEndpoints432 (CPacket k).held∪
+      (CPacket k).siteTags∪actualOldPhysicalLinkEndpoints432 (CPacket k).bondTags).image toNativeSite):=
+    Finset.mem_image.mpr ⟨y,Finset.mem_union_left _ (Finset.mem_union_left _ hh),hyx⟩
+  rcases h:k.val with o|⟨j|⟨p|v⟩⟩ <;> simp [h,hx0]
+
 local notation "Table"=>ActualOldLaterRegisteredBranchTable432 (N:=N)(M:=M) DP SP mult Bset Kset O
 
 /-- Exact original whole-site tensor term, label and geometric

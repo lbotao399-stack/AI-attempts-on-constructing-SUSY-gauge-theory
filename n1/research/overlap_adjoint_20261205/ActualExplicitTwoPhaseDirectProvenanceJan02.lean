@@ -1776,6 +1776,47 @@ theorem actualExplicitMasterDeclaredRegionKeyOwnerJan02(r0:Region):
       (originalFullSeedOwner851 sites r
         (actualCorrectedDeclaredSeedJan02 (Finset.univ:Finset Seed) declaredStencil (regionRepresentative r0))):=rfl
 
+/-- Every original B owner has a genuine padded update and
+therefore occurs in the actual generated region-name roster.
+The two primitive geometric receipts are nonempty pad and
+nonempty physical adjacency anchor, not an arbitrary
+owner-to-region surjection. -/
+theorem actualExplicitMasterEveryOwnerRegionJan02
+    (hrb:r=(bRegion:ℝ))(hNames:regionNames=generatedRegionNames)
+    (hPad:∀s:Seed,(declaredStencil s).Nonempty)
+    (hAnchor:∀e:ActualMidStoredLink432 N,
+      (actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF e).Nonempty)
+    (hCover:∀s∈(Finset.univ:Finset Seed),∀e∈declaredStencil s,
+      actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF e⊆
+        originalFullSeedHalo851 sites (bRegion:ℝ) s)
+    (o:Owner)(ho:o∈Bset):
+    ∃j:Fin q,(globalRegionKey (regionNames j)).val=.inl o:=by
+  classical
+  obtain ⟨s,_,hs⟩:=Finset.mem_image.mp ho
+  obtain ⟨e,he⟩:=hPad s
+  let d:Declared:=⟨e,Finset.mem_biUnion.mpr ⟨s,Finset.mem_univ _,he⟩⟩
+  let reg:OwnerRegions:=⟨actualCorrectedDeclaredOwnerJan02 sites bRegion
+      (Finset.univ:Finset Seed) declaredStencil d,Finset.mem_image.mpr ⟨d,Finset.mem_univ _,rfl⟩⟩
+  let j:Fin q:=Fin.cast hRegionCount.symm (regionOrder reg)
+  refine ⟨j,?_⟩
+  have hreg:regionNameIso (regionNames j)=reg:=by
+    rw [hNames]
+    simp [j,actualCorrectedOwnerRegionNamesJan02]
+  rw [actualExplicitMasterDeclaredRegionKeyOwnerJan02]
+  apply congrArg Sum.inl
+  have hChosen:actualCorrectedDeclaredOwnerJan02 sites bRegion (Finset.univ:Finset Seed)
+      declaredStencil d=originalFullSeedOwner851 sites (bRegion:ℝ) s:=
+    actualCorrectedDeclaredOwnerSameJan02 C.gaugeStep.L regionCutF sites bRegion
+      (Finset.univ:Finset Seed) declaredStencil hCover d s (Finset.mem_univ _) he (hAnchor e)
+  have hRep:=actualExplicitMasterDeclaredRepresentativeOwnerJan02 regionNameIso (regionNames j)
+  rw [hreg] at hRep
+  change originalFullSeedOwner851 sites (bRegion:ℝ)
+      (actualCorrectedDeclaredSeedJan02 (Finset.univ:Finset Seed) declaredStencil
+        (regionRepresentative (regionNames j)))=
+      actualCorrectedDeclaredOwnerJan02 sites bRegion (Finset.univ:Finset Seed) declaredStencil d at hRep
+  rw [hrb] at hs ⊢
+  exact hRep.trans (hChosen.trans hs)
+
 /-- Cross-primary physical raw owner key in the FIXED full
 seed universe, not a selected quotient type. The same component
 under a different outer seed completion has exactly this raw set
@@ -12929,6 +12970,188 @@ theorem actualExplicitMasterRegionAtWitnessBoundJan02(p:GB)(i:Fin Rcount):
   exact (List.forall₂_iff_get.mp h).2 i.val
     (by simpa [actualExplicitOriginalOrdinalAtCountJan02] using i.isLt)
     (by simpa using i.isLt)
+
+/-- Every actual mandatory owner with a genuine declared
+region has its complete boundary query in the literally
+picked original reverse ordinal. Empty numerical region
+words still have one such original picked ordinal. -/
+theorem actualExplicitMasterPickedOwnerBoundaryQueryJan02(p:GB)(o:{o:Owner//o∈Bset})
+    (hRegion:∃j:Fin q,(globalRegionKey (regionNames j)).val=.inl o.val):
+    XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualOwnerBoundaryQueryJan02
+      (XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id) r)
+      (actualIntrinsicRawOwnerJan02 seedIso o.val)⊆
+      actualExplicitMasterRegionOwnerBoundaryAtJan02 seedIso regionNameIso
+        (actualExplicitGlobalOwnerTraceJan02 p
+          (actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o)).regions:=by
+  classical
+  obtain ⟨j,hj⟩:=hRegion
+  let k:=actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o
+  let i:Fin Rcount:=⟨q-1-j.val,by
+    have hq:Rcount=q:=by simp
+    rw [hq]
+    omega⟩
+  have hrev:revRegion i=j:=by
+    apply Fin.ext
+    simp only [actualExplicitMasterReverseRegionIndexJan02,i]
+    omega
+  have hrow:rOwner i=k:=by
+    rw [actualExplicitMasterReverseRegionRowJan02,hrev]
+    exact Subtype.ext hj
+  let n:ℕ:=(actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1.get
+      (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)).symm i)
+  have hm:(i.val,n)∈(actualExplicitGlobalOwnerTraceJan02 p k).regions:=by
+    rw [←hrow]
+    exact (actualExplicitMasterRegionAtWitnessJan02 p i n).mpr rfl
+  have ho:actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)=
+      actualIntrinsicRawOwnerJan02 seedIso o.val:=by
+    unfold actualIntrinsicRawOwnerOfRegionJan02
+    have h:=actualExplicitMasterDeclaredRegionKeyOwnerJan02 regionNameIso (regionNames j)
+    rw [hj] at h
+    rw [Sum.inl.inj h]
+  intro a ha
+  unfold actualExplicitMasterRegionOwnerBoundaryAtJan02
+  refine Finset.mem_biUnion.mpr ⟨(i.val,n),List.mem_toFinset.mpr hm,?_⟩
+  simp only [i.isLt,dif_pos]
+  change a∈XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualOwnerBoundaryQueryJan02
+      (XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id) r)
+      (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames (revRegion i)))
+  rw [hrev,ho]
+  exact ha
+
+/-- The physical original complete identity footprint of a B
+key is contained in the ACTUAL globally registered B key
+support, including its boundary negative seed site/Bad-link
+packet even when its picked word is identity. The nonregion
+mandatory core H500 containment is the explicit scheduled
+physical radius theorem, not a graph or value assumption. -/
+theorem actualExplicitMasterIdentityFootprintRegisteredJan02(p:GB)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (o:{o:Owner//o∈Bset})
+    (hCore:actualExplicitMasterIdentityMandatoryCoreSupportJan02 o.val⊆
+      actualOldGlobalFullOwnerHull432 sites r o.val)
+    (hRegion:∃j:Fin q,(globalRegionKey (regionNames j)).val=.inl o.val):
+    actualExplicitMasterIdentityMandatoryFootprintJan02 o.val⊆
+      projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+        (actualOldOrdinaryProjectedGraphAdapter432 C.cutF ((GlobalTable p).table.decorated
+          (actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o))):=by
+  classical
+  let k:=actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o
+  let tr:=actualExplicitGlobalOwnerTraceJan02 p k
+  let Q:=XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualOwnerBoundaryQueryJan02
+      (XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id) r)
+      (actualIntrinsicRawOwnerJan02 seedIso o.val)
+  let Qat:=actualExplicitMasterRegionOwnerBoundaryAtJan02 seedIso regionNameIso tr.regions
+  have hQ:Q⊆Qat:=actualExplicitMasterPickedOwnerBoundaryQueryJan02 p o hRegion
+  intro x hx
+  unfold actualExplicitMasterIdentityMandatoryFootprintJan02 at hx
+  rw [if_pos hRegion] at hx
+  rcases Finset.mem_union.mp hx with hcore|hb
+  · have hh:=hCore hcore
+    have ho:= (GlobalTable p).ownerHullRead ha k o.val rfl hh
+    rw [actualOldOrdinaryProjectedGraphAdapter_support432]
+    exact Finset.mem_union_right _ ho
+  · unfold actualIntrinsicRegionBoundaryFootprintJan02 at hb
+    rcases Finset.mem_union.mp hb with hsite|hheld
+    · have hQsite:x∈actualRegionQuerySupportJan02 Xseed C.gaugeStep.L
+          (actualExplicitMasterAssignmentOperandSeedsJan02 k tr.regions tr.assignment∪
+           actualExplicitMasterRegionOperandSeedsJan02 k tr.regions∪Qat):=by
+        obtain ⟨s,hs,hx⟩:=Finset.mem_biUnion.mp hsite
+        exact Finset.mem_biUnion.mpr ⟨s,Finset.mem_union_right _ (hQ hs),hx⟩
+      have hbase:x∈((GlobalTable p).keyBase k).outputSupport:=by
+        unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
+        rw [dif_pos hv]
+        apply actualExplicitGlobalPriorSupportInBaseJan02
+        simp [k,actualOldGlobalFullOwnerGasKey432,hQsite]
+      rw [actualOldOrdinaryProjectedGraphAdapter_support432,(GlobalTable p).decoratedExact ha k]
+      exact Finset.mem_union_right _ (Finset.mem_union_left _ hbase)
+    · obtain ⟨y,hy,hyx⟩:=Finset.mem_image.mp hheld
+      obtain ⟨e,he,hy0⟩:=Finset.mem_biUnion.mp hy
+      have hlink:e∈actualRegionQueryHeldJan02
+          (actualExplicitMasterRegionOperandSeedsJan02 k tr.regions∪Qat):=by
+        obtain ⟨z,hz,hez⟩:=Finset.mem_biUnion.mp he
+        refine Finset.mem_biUnion.mpr ⟨z,?_,hez⟩
+        unfold actualRegionQueriedBadSitesJan02 at hz ⊢
+        exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,
+          Finset.mem_union_right _ (hQ (Finset.mem_filter.mp hz).2)⟩
+      have hprior:e∈(FinalPriorOf p k).held:=by
+        unfold actualOldCurrentReadPacketUnion432
+        simp [actualExplicitMasterRegionRawHeldPacketJan02,hlink,tr]
+      have hbase:x∈((GlobalTable p).keyBase k).outputSupport:=by
+        unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
+        rw [dif_pos hv]
+        apply actualExplicitGlobalPriorHeldInBaseJan02
+        exact Finset.mem_image.mpr ⟨y,Finset.mem_biUnion.mpr ⟨e,hprior,hy0⟩,hyx⟩
+      rw [actualOldOrdinaryProjectedGraphAdapter_support432,(GlobalTable p).decoratedExact ha k]
+      exact Finset.mem_union_right _ (Finset.mem_union_left _ hbase)
+
+/-- Real actual component has no outside identity footprint
+hit. This includes all positive and negative boundary bits,
+not just a H500 halo disjointness check. -/
+theorem actualExplicitMasterOutsideHitSelectedOwnedJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (hCore:∀o∈Bset,actualExplicitMasterIdentityMandatoryCoreSupportJan02 o⊆
+      actualOldGlobalFullOwnerHull432 sites r o)
+    (hRegion:∀o∈Bset,∃j:Fin q,(globalRegionKey (regionNames j)).val=.inl o)
+    (s:Seed)
+    (hs:(seedIso s).val∈actualExplicitMasterLocalOutsideObserverQueriesJan02
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor)):
+    (seedIso s).val∈actualExplicitMasterLocalOwnerSeedUnionJan02
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor):=by
+  classical
+  let σ:=actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor
+  let o:{o:Owner//o∈Bset}:=⟨originalFullSeedOwner851 sites r s,
+    Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩
+  obtain ⟨x,hfoot,hx⟩:=(actualIntrinsicMandatoryIdentityHitQueryMemJan02 Xseed C.gaugeStep.L r
+    σ.support (seedIso s).val).mp hs
+  have hown:(seedIso s).val∈actualIntrinsicRawOwnerJan02 seedIso o.val:=
+    Finset.mem_image.mpr ⟨s,Finset.mem_filter.mpr ⟨Finset.mem_univ _,rfl⟩,rfl⟩
+  have hf:x∈actualExplicitMasterIdentityMandatoryFootprintJan02 o.val:=by
+    rw [actualExplicitMasterIdentityMandatoryFootprintExactJan02 seedIso regionNameIso o.val hSites
+      (hCore _ o.property) (hRegion _ o.property)]
+    exact Finset.mem_biUnion.mpr ⟨_,hown,hfoot⟩
+  apply (actualExplicitMasterLocalOwnerSeedMemJan02 σ s).mpr
+  exact actualExplicitMasterOwnerHitJoinJan02 p anchor ha o x hx
+    (actualExplicitMasterIdentityFootprintRegisteredJan02 p ha hv o
+      (hCore _ o.property) (hRegion _ o.property) hf)
+
+/-- Exact selected-sector restriction on identity footprint,
+with the other direction from the same actual B raw owners. -/
+theorem actualExplicitMasterGlobalOutsideHitBitsExactJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (hCore:∀o∈Bset,actualExplicitMasterIdentityMandatoryCoreSupportJan02 o⊆
+      actualOldGlobalFullOwnerHull432 sites r o)
+    (hRegion:∀o∈Bset,∃j:Fin q,(globalRegionKey (regionNames j)).val=.inl o):
+    let σ:=actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor
+    actualChosenSeeds Sf Sn BadSelected∩actualExplicitMasterLocalOutsideObserverQueriesJan02 σ=
+      actualExplicitMasterLocalOwnerSeedUnionJan02 σ∩actualExplicitMasterLocalOutsideObserverQueriesJan02 σ:=by
+  classical
+  dsimp only
+  ext a
+  simp only [Finset.mem_inter]
+  constructor
+  · rintro ⟨ha0,hq⟩
+    let s:=seedIso.symm ⟨a,ha0⟩
+    have hs:(seedIso s).val=a:=by simp [s]
+    refine ⟨?_,hq⟩
+    rw [←hs]
+    exact actualExplicitMasterOutsideHitSelectedOwnedJan02 p anchor ha hv hSites hCore hRegion s (hs.symm ▸ hq)
+  · rintro ⟨ha0,hq⟩
+    exact ⟨actualExplicitMasterLocalOwnerSeedChosenJan02 _ ha0,hq⟩
 
 /-- Recover X directly from actual local key witnesses. The
 numbered role/basis/mark and region ordinal inputs are not
