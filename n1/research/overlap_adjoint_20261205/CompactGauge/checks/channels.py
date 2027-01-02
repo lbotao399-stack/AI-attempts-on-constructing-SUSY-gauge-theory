@@ -1,10 +1,10 @@
-"""Finite signed-permutation spin intertwiners, including order four."""
+"""Finite signed-permutation spin intertwiners, including central, mixed and order-two sectors."""
 from fractions import Fraction as Q
 from itertools import combinations, combinations_with_replacement, permutations, product
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from matrix import ident, kron, mul, scale, tr
+from matrix import ident, kron, mul, scale, tr, parity
 
 axes=tuple(range(4))
 planes=tuple(combinations(axes,2))
@@ -81,9 +81,9 @@ def ranks(shape):
             columns.append(list(map(sum,zip(*vecs))))
         n=rank(columns)
         dims.append(n)
-        for order in (4,6,8,10):
+        for order in (2,4,6,8,10):
             reduced=rank([[x for x,a in zip(col,charges) if a%order] for col in columns])
-            if order==4:
+            if order in (2,4):
                 assert not reduced
             if order==6:
                 dims.append(n-reduced)
@@ -108,6 +108,39 @@ def ranks(shape):
     return (nplane,njet,*dims,rank(relations))
 
 
+def central(shape):
+    group=[p for p in permutations(axes) if tuple(shape[i] for i in p)==shape]
+    derivatives=[]
+    for degree in range(4):
+        entries=list(combinations_with_replacement(axes,degree))
+        cols=[]
+        for indices in entries:
+            v=[0]*len(entries)
+            for p in group:
+                image=[p[i] for i in indices]
+                v[entries.index(tuple(sorted(image)))]+=parity(image)
+            cols.append(v)
+        derivatives.append(rank(cols))
+    # The identical simple fields occupy i and j. The central field is k.
+    mixed=[]
+    action=lambda x:[permute(p,x) for p in group]
+    for elems in orbit([v for l in (0,3,4) for v in combinations(axes,l)],action):
+        gs=[(mul(c,blade(e)),blade(e)) for e in elems]
+        col=[]
+        signs=[]
+        for i,j,k,u in product(axes,repeat=4):
+            val=sum(b[i][j]*g[u][k] for b,g in gs)
+            assert not val.imag and int(val.real)==val.real
+            col.append(int(val.real))
+            signs.append((spin[i]+spin[j],spin[k]+spin[u]))
+        mixed.append(col)
+    # The independent central circle forbids a nonzero second charge.
+    for order in (2,4,6,8):
+        reduced=rank([[x for x,(a,b) in zip(col,signs) if a%order or b] for col in mixed])
+        assert reduced==2
+    return tuple(derivatives),rank(mixed),rank(mixed)-reduced
+
+
 def check():
     blades=[blade(v) for n in range(5) for v in combinations(axes,n)]
     assert mul(*gamma)==chir
@@ -127,6 +160,16 @@ def check():
         actual=ranks(tuple(shape))
         assert actual==expected
         print(shape,actual)
+    for shape,quotient,rel,dc,pre,post in [
+        ('1234',16,6,(1,4,10,20),6,4),
+        ('1123',8,4,(1,3,6,11),5,3),
+        ('1122',4,3,(1,2,3,6),4,2),
+        ('1112',2,2,(1,2,3,5),4,2),
+        ('1111',0,1,(1,1,1,2),3,1)]:
+        pp,jets1,bracket,_,_,_,relations=ranks(tuple(shape))
+        assert (jets1+bracket-relations,pp)==(quotient,rel)
+        assert central(tuple(shape))==(dc,pre,post)
+        print(shape,'order two',quotient,rel,'central jets',dc,'mixed',pre,post)
 
 
 if __name__=='__main__':

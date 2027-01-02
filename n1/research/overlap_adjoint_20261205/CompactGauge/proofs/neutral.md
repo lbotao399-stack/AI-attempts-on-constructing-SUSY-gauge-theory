@@ -6,9 +6,9 @@ Keep the [physical component sum](index.md) and condition only on
 a component connection and an allowed class of central correction.
 On the Lie algebra of the connected center the spin action depends
 on the component connection alone. Consequently the toral gauge law
-is exactly bosonic here. We use the Haar pushforward of
+is exactly bosonic here. The Haar pushforward is derived below and in [the sheet calculation](toral.md). Compare
 [the torus calculation, §1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a77ff35846616ae7c7b52d796c7dac6aab4981ad/n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/component_torus.md)
-but require different estimates at logarithmic coupling.
+for the finite Jacobian. The estimates here use logarithmic coupling.
 
 Write $g$ for the torus coupling, $g^{-2}=K\alpha$ with the common
 positive bounds on $K$, and use equal even sides $N$. In a parallel

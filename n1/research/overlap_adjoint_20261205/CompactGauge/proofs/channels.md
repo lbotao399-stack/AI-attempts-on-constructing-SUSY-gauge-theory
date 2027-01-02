@@ -198,3 +198,97 @@ position. The $f$ cubic vanishes in this invariant space even at
 order four. The $d$ tensor survives the spin projection and must be
 exhibited before applying any further symmetry. The vanishing of a
 class in this quotient alone does not prove a quantum Ward identity.
+
+## Order two and neutral constituents
+
+In an order-two physical sum (for example with the index-two
+flux of $PSU(3)$), every odd input has the required parity.
+In the bracket column each nonzero entry already has charge
+divisible by four. The two derivative columns flip chirality,
+so no new entry occurs there. A relevant plane now has
+allowed character. Its derivative with vector position $j$
+and the required gamma is exactly $A_{j,p}+B_{j,p}$.
+It contributes no new marginal relation. The dimensions for
+the bracket and metric sector are therefore as follows.
+The relevant and marginal columns are separate.
+
+| Shape | Marginal quotient at order two | Additional planes | Central one-slot ranks at derivative orders 0,1,2,3 | Mixed cubic before axial tests | Mixed cubic with independent central circle |
+|---|---:|---:|---|---:|---:|
+| $1+1+1+1$ | 16 | 6 | 1,4,10,20 | 6 | 4 |
+| $2+1+1$ | 8 | 4 | 1,3,6,11 | 5 | 3 |
+| $2+2$ | 4 | 3 | 1,2,3,6 | 4 | 2 |
+| $3+1$ | 2 | 2 | 1,2,3,5 | 4 | 2 |
+| $4$ | 0 | 1 | 1,1,1,2 | 3 | 1 |
+
+The one-slot entries are per free color before the axial and
+component projections. Order the commuting derivative positions
+increasingly with repetitions and use the same gamma word.
+For a permutation, sorting its image has sign equal to the parity
+of the strict inversions. Different sorted monomials are independent
+by their momentum polynomials. Each orbit contributes one if
+its stabilizer preserves sign and zero otherwise. This gives
+the indicated ranks by orbit addition. With an independent
+central circle only odd derivative orders flip chirality.
+The ranks of the subspaces from the free Dirac equation at
+orders $1,2,3$ are the preceding unprojected ranks at $0,1,2$
+before charge restriction. Right multiplication by the
+Dirac symbol is injective on polynomials by squaring it,
+and equivariance permits averaging the preimage. Every
+positive-order term is also an ordinary divergence by
+factoring out a derivative before averaging. The order-zero
+term must still pass the actual parity and charge tests.
+
+For the mixed cubic take the two simple colors contracted with
+their metric and one fixed central input. Place the two
+identical simple slots first. Antisymmetry keeps exactly
+$CG$ alternating, so $G$ has length $0,3,4$. The tensors
+$(CG)_{ij}G_{uk}$ are independent before coordinate projection
+by orthogonality on the first pair. A blade changes sign
+twice on sorting the two copies. Thus lengths zero and four
+give one each and the triples give the number of distinct
+extent classes by their omitted axis. This calculation is per
+chosen central slot and simple metric. For central output
+the independent central circle requires
+$\epsilon_k+\epsilon_u=0$, hence just the triples. Their
+simple pair has opposite chiralities, so all simple axial
+orders pass. Simple output with a single unmatched central
+field fails the separate central sign. In the balanced
+mixed sector the gauge equation for the simple color has
+a simple adjoint slot, not a central one. It supplies no
+relation on this mixed invariant. The central gauge equation
+has no commutator source. The free and simple Dirac equations
+introduce no derivative-free cubic at this weight.
+
+For a purely central cubic, group the three color labels
+as equal, two equal, or all distinct in an orthonormal
+basis. For a fixed multiset the corresponding spin
+construction is respectively the alternating column of
+the first table, the mixed construction above, or the full
+sixteen blades before the axis projection. With all labels
+distinct, the color order resolves every permutation
+without imposing another spin relation. These statements
+describe the space before the remaining flavor symmetries.
+For a central vector input with a central curvature, use
+the metric-free tensor product of the corresponding color
+spaces, then impose the actual linear symmetries. In the
+derivative sector take the same three relation families
+with right side zero in the third. In particular independent
+central slots cannot be discarded by using the simple
+bracket equation. For any prescribed finite component
+action take the nullspace of its generator differences
+on these columns and on the relations. For continuous
+orthogonal flavor changes commuting with the represented
+group also impose the infinitesimal generator equations
+and a representative of each component. Equivalently
+average over this compact symmetry group. Averaging commutes
+with taking the quotient because a lift of an invariant
+class averages to a lift of that class. Use the same operation
+on the spurions when a mass is present. For $d=0$ every
+spinor column is empty.
+
+[The exact rank test](../checks/channels.py) includes the
+order-two character test, the signed central jet projection
+and both mixed ranks for all five shapes. No assumption of
+a continuous chiral symmetry on an interacting simple
+factor entered these counts.
+

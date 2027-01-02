@@ -105,3 +105,90 @@ If its coupling tends to zero faster, the same averaged bound with
 the two **canonical** clovers follows by the bounded second moments
 of the free-sector comparison on the chosen physical family. No
 analogous claim is made here for unbounded collar forces.
+
+## Fast central coupling with arbitrary bounded gauge tests
+
+Apply exactly the same finite-patch differential expression
+**at the given links**, on the equal-sided trajectory at fixed
+physical side, before integrating a spectator. The unconverted
+pointwise error bound alone does not imply a converted uniform
+supremum over all fields at the faster coupling.
+For a positive real orbit let $U_x$ be the sum of the norms of
+the finitely many canonical clovers used there, with plane
+coefficients bounded by one, and let $\mathbb P_m$ be the
+full normalized gauge marginal including the physical Pfaffian.
+In this section allow any $\beta_i\le C(1+\log N)$ on the
+simple factors and the specified fast coupling on the center.
+Use the separate proof in
+[Canonical center contact](ward.md). In particular for all
+sufficiently large $N$ at fixed side,
+
+$$
+ \sup_{x,y}\int U_x U_y\,d\mathbb P_m
+ \le \sup_x\int U_x^2\,d\mathbb P_m
+ \le
+ \begin{cases}
+ C,&\text{center},\\
+ C(1+\log N),&\text{simple orbit}.
+ \end{cases}
+$$
+
+In the first inequality use Cauchy–Schwarz after taking the
+full probability. Zero modes in the low term have not been
+multiplied by an inverse. In the second inequality use
+the lifted identity correction for the lower bound, the
+conditional toral Gaussian bound and the suppressed nonzero
+class estimate. No limiting statement about the interacting
+dynamics is needed.
+
+For a pointwise envelope the row error on the canonical
+kernel at $(x,y)$ after compression is at most
+$C U_x U_y N^{-10}$. The Taylor remainder can be taken
+on the original full kernel with its exact decay,
+giving $C U_x U_y e^{-\alpha|r|_1}a^5 |r|_1^5$ times the
+test norm. In replacing its polynomial terms use
+$a|r|_1\le 2\ell$. Thus before gauge averaging the
+absolute remainder is bounded on this entire domain by
+
+$$
+ C_{f,h,\ell}\, a
+ \sum_{\substack{x,y\\\mathrm{sites}}}
+ U_x U_y\left(N^{-10}+a^5(1+|r|_1)^5 e^{-\alpha|r|_1}\right).
+$$
+
+This is $O(a^2(1+\log N)^2)$ uniformly where $U_x\le
+1+\log N$ at every site. On a toral zero sheet the probability
+of its complement is bounded by
+$C N^4\exp[-c(1+\log N)^2]+C\exp(CV-c/\sqrt{g_0})$
+by the one-face Gaussian bounds with a union over sites.
+For the **whole** measure the normalized integral of the
+absolute envelope is bounded by $C_{f,h,\ell} a^2$ on
+the torus block and by $C_{f,h,\ell}a^2(1+\log N)$ on a
+simple block. Integrate each product using the displayed
+second-moment bound, with $N^4$ choices for the first site,
+$N^4$ for the second in the first term and a constant sum
+in the second term. The identical argument gives an integrated
+variation bound $C_\ell a$ on the highest canonical coefficient
+on a torus block and $C_\ell a(1+\log N)$ on a simple block,
+including the density spreading. In particular the error is
+small in the supremum over **all** gauge multipliers bounded
+by one, even cutoff-dependent ones. The coefficient formula
+has used no gauge average, cutoff on the observable, or
+sector normalization. The low-energy coefficient remains
+exact for every gauge argument.
+
+
+One can also check the **unnormalized**, locally weighted
+pointwise statement used in taking a conditional integral.
+Remove the Wilson constant and divide each positive collar
+by its identity value. Keep half the action. In the other
+half, for the two indicated clovers assign each face one
+share per occurrence in their at most eight loops. Each
+canonical chord $u/g_0$ against its share satisfies
+$(u/g_0)\exp[-u^2/(16g_0^2)]\le\sqrt{8/e}$.
+The collar ratios are at most one. Thus after this local
+weight the pointwise error is at most $C a^2$ even on the
+exceptional set with no conditioning. The separate
+probability calculation above avoids any loss from dividing
+this estimate by a small partition function.
+

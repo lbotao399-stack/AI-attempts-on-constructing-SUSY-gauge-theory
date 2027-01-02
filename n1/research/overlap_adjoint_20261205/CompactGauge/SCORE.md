@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**23.5/100** · 21/103 obligations · 缺乏交叉检验
+**31.5/100** · 27/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -11,7 +11,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | B | 3.5 | 12 | 4/21 |
 | C | 8 | 32 | 8/19 |
 | D | 0 | 16 | 0/20 |
-| E | 0 | 20 | 0/24 |
+| E | 8 | 20 | 6/24 |
 | F | 0 | 8 | 0/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
@@ -85,12 +85,12 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | D10.2 | 1.2 | Open | 缺乏交叉检验 |
 | D11 | 2 | Open | 缺乏交叉检验 |
 | D12 | 1 | Open | 缺乏交叉检验 |
-| E01 | 3 | Open | 缺乏交叉检验 |
-| E02 | 1 | Open | 缺乏交叉检验 |
-| E03 | 1 | Open | 缺乏交叉检验 |
-| E04 | 1 | Open | 缺乏交叉检验 |
-| E05 | 1 | Open | 缺乏交叉检验 |
-| E06 | 1 | Open | 缺乏交叉检验 |
+| E01 | 3 | Accepted in [channels.md](proofs/channels.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
+| E02 | 1 | Accepted in [ward.md](proofs/ward.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
+| E03 | 1 | Accepted in [ward.md](proofs/ward.md), [toral.md](proofs/toral.md), [count.md](proofs/count.md) | 缺乏交叉检验 |
+| E04 | 1 | Accepted in [ward.md](proofs/ward.md) | 缺乏交叉检验 |
+| E05 | 1 | Accepted in [subtraction.md](proofs/subtraction.md) | 缺乏交叉检验 |
+| E06 | 1 | Accepted in [ward.md](proofs/ward.md) | 缺乏交叉检验 |
 | E07.1 | 0.2 | Open | 缺乏交叉检验 |
 | E07.2 | 1.8 | Open | 缺乏交叉检验 |
 | E08.1 | 0.4 | Open | 缺乏交叉检验 |

@@ -208,6 +208,10 @@ $$
 
 with $l_{\max}$ the largest representation dimension. Use the
 unprojected entry count when applying a color projection.
+Here the fourth-order term bounds the structured reading
+$H_{pq}(\Pi(\mathrm dL(X)^3),Y)$ and its recovered two-color
+form by the preceding polarization estimate. It does not bound
+an arbitrary unstructured fourth-order vertex from those readings.
 A finite common norm bound $D_*$ for the representatives is obtained
 by taking their actual support sums on a single root neighborhood,
 including the derivatives through $k$ on the closed small chart.

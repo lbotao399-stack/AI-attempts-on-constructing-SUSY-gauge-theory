@@ -303,3 +303,100 @@ divided by $g_0^2$, with $g_0^{-2}=\beta/(2l)$, retaining
 $WE_\mu/g_0^2=\mathcal X_\mu W/2$. The opposite force terms cancel
 before this limit in the separated identity. The explicit cubic
 and the other defects above have not been set to zero.
+
+## A moving neutral row
+
+Here is the signed test in the purely toral case, before gauge
+integration. Take the $2^4$ identity field and the same waves
+and spins as in First link derivative on a single central color.
+Choose a smooth real local coordinate $h$ vanishing at identity
+with unit chosen link derivative. For instance use the component
+of the logarithm of a corrected incident plaquette in the chosen
+direction times a smooth cutoff supported in its chart, taking
+the forward link first. Take rows $h\,u^TM_*$ and $v^TM_*$.
+All spin matrices are independent of the continuous links
+there. Using **ordered** fields, the row test gives
+
+$$
+ P_2(1)=0,\qquad
+ \frac{\dot P_2(1)}{\operatorname{Pf} M_*}
+ =-u^TM_* M_*^{-1} M_*^T v
+ =u^TM_*v
+ =\frac{-1-i}{4\sqrt{13}}\ne0 .
+$$
+
+Indeed at $p=(\pi/2)^4$ the matrix is
+$C(3\,1+X/\sqrt{13})/4$, whose indicated entry is
+$i(i-1)/(4\sqrt{13})$. The two-left-tag coefficient has
+the opposite sign. These tests are coordinate readings of
+the full covariant tensor prior to the physical projection.
+For the simple test with both rows **fixed**, differentiating
+the inverse gives the opposite matrix sign $-u^T\dot M v$.
+Translation removes all phases on the equal-momentum pair
+so one link gives $1/16$ of the direction sum. In
+[the minor test](../checks/derivative.py) the block joining
+opposite momenta and its negative transpose are integrated
+as one skew matrix. Both derivatives are obtained directly
+from differentiated minors over the integer ring with $i$
+and $\sqrt{13}$. All other modes cancel in these zero-entry
+tests. For a finite group the link manifold has no tangent
+directions, the empty matrix has Pfaffian one and no
+two-source slot exists.
+
+## Canonical center contact on the fast line
+
+Use [the sheet calculation](toral.md) at the specified fast toral
+coupling and $0\le m\le1$. Hold the entire component and correction data
+before splitting the covering integral. The projected
+toral clover in canonical units has norm at most
+$C$ times the sum of the four logarithm norms divided by
+$g_0$, by the unitary chord bound. On the zero sheet the
+Gaussian comparison on $\|X\|\le g_0^{3/4}$ costs at most
+two in density in Gaussian units. Every single face
+projection of $X/g_0$ has covariance at most the identity.
+On the tails even the deterministic cost $C/g_0^2$ for
+two clovers is absorbed by
+$\exp(CV-c/\sqrt{g_0})$. The zero-class second moment
+divided by its own boson integral is therefore at most a
+constant uniformly in all twists. The spin multiplier
+is constant on these toral fibers. This argument uses
+no estimate for the inverse moments of the Pfaffian.
+
+For the nonzero torus classes use the **undivided** bound.
+For explicit control even without the fixed-period transfer,
+the simple numerators on these fibers are at most
+$\exp(6V\sum_i\beta_i)$, with the sum over simple copies
+and their physical bare coefficients. Indeed the collars
+and Pfaffians are bounded by one. The identity-ball argument
+of [the explicit mass comparison](regulator.md), applied
+only to the untwisted simple block product, bounds the
+ratio to its empty integral by
+$\exp[C V(1+\log n+\sum_i\beta_i)]$. This follows directly
+by keeping the lower numerator integral there. In this
+application the blocks are simply connected and the kernel
+factor and component factor of that estimate are absent.
+The reference toral denominator costs only the determinant
+ratio and the covolume already included in
+[the toral bound](toral.md). For any simple inputs $\beta_i\le C(1+\log n)$ at fixed side,
+
+$$
+ C g_0^{-2} n^C
+ \exp\{C n^4(1+\log n)-c/g_0^2\}\longrightarrow0 .
+$$
+
+The finite counting coefficients and physical lower bound
+are those of [the actual sum](count.md). A vanishing
+spin factor gives zero on this vacuum term, even on the
+positive-residual comparison by continuity at zero.
+The identity and all estimates apply to a diagonal
+quotient with correlated correction classes, since the
+sum over classes is **after** the products within each
+class. With a bounded gauge spectator use its supremum
+before the product bound. Consequently the converted
+vacuum contact has bounded norm and the $s=6$ aliasing
+remainder above is bounded by $C_\Phi a^2$ in each
+central block, at fixed physical side and all sufficiently
+small cutoffs. For simple blocks use $C_\Phi a^2(1+\log n)$.
+This estimate concerns the diagonal subtraction of the
+vacuum, leaving the unsummed operator contact unchanged.
+
