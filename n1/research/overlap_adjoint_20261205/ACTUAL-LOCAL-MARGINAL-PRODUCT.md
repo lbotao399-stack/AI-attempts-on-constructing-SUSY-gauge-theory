@@ -163,3 +163,26 @@ pointwise local numerical comparison must still be verified. The corrected
 per-key explicit operands and actual same-law Gaussian factorization are
 structural prerequisites, not an all-depth normalized source cap or score
 increase.
+
+## 5. Direct selected-branch receiver (January 2)
+
+The direct compiler now contains the explicit physical-window support
+theorem `actualExplicitMasterClassWindowSupportJan02`, with the raw-coordinate
+and explicit-color-saturation cases witnessed by actual selected class
+completions. The original complete graph supplies distinct canonical
+anchors and disjoint component supports. The union of class Used sets
+therefore has a unique physical owner for each coordinate, even when
+a component has empty Used. The source-only receiver
+`actualExplicitMasterBranchDensityFiberProductJan02` specializes the
+original tracked `ActualLemma11UsedComponentGaussian432` finite
+`actualComplexDensityFiberProduct` to the principal covariance of this
+literal union and the actual same physical row matrix. Its hypotheses
+include the genuine positive full covariance and positive real coupling.
+The component blocks are indexed by the exact owner fibers, whose
+membership equals the previously selected class Used sets; they are
+not arbitrary component precision choices. This is the precise
+finite normalized density algebra of the selected branch. Fubini of
+the signed integrand still needs actual integrability and the genuine
+compatible local population and numeric product. No all-depth
+population, physical cap or native replay of the direct compiler
+is claimed here.
