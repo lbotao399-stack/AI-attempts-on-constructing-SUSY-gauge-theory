@@ -1,0 +1,18 @@
+{
+  "module": "ActualOldNativeFirstPhysicalFlatScalarEndpoint432",
+  "sourceSHA256": "352af5f4e4c4e3682fdec6bd52b74b6dbea79546ee561e0ffe9e0c6fa2f4e8b0",
+  "logSHA256": "a2f0c6ac5d20918d0a62d09a0e12c21277ceaf7712a43b5a4f74c81133be3ea7",
+  "objectSHA256": "64f390e3dae03ecf96feade2868ea8e2b61b929e4bf6e0959b59341378cacfaa",
+  "directImportObjects": {
+    "ActualFirstNativePhysicalProductRead432": "ca7c45d4ed53891af688209cacf5b380b0f307425c62db4f76301f2c0f84a975",
+    "ActualOldNativePurePhysicalSmoothCorrector432": "f334ea5fe247d2ff5f55ceb627eb09d4fc6bde5bcbd4ffd5bb9ce64cebba8dc2",
+    "ActualOldNativeBareProjectionPureExactShape432": "059e0ba3c08c4efd40358ac6246a794e8f63add062191803246d767b622fe6a2",
+    "ActualOldNativeBandProjectionPureScalar432": "ad0b3c957a92611f82fb3edc82906481ad3af403bd0fd35ab1f76e9225174f75",
+    "ActualOldNativeProjectionEndpoints432": "28b716525010c058312f08ae9017f8d84e62c54bd69b358155a05c6b8a4804a5",
+    "ActualOldNativeCompressionProductEndpoint432": "5c1aff1ed6aae0020ac3eb82ccae2bc8c78bec27bfa4cd13c9d1685f5f18ba9d",
+    "ActualOldNativeCompressionPureResidualZero432": "34ef328fecb7b64ef6958f94b80fb2f2aba44c5b917b4ba15aca815433bc5744",
+    "ActualOldNativePureScalarShape432": "28e74c0f8c1ee4b7fc235f90fe3f8862a6ef49448656ea564491d6ca097e6201"
+  },
+  "exit": 0,
+  "wallSeconds": 95.51988596999945
+}

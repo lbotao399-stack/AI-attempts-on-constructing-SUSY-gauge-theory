@@ -1,0 +1,14 @@
+{
+  "module": "ActualNativePhysicalLeafEnvelopeRate432",
+  "sourceSHA256": "e834d4637de9a3383c9097a157c71e0b042b6b7f0c9f961b80a90684804959f6",
+  "logSHA256": "90a53e56aa5bc626278fcd961ca3984fbde1743f0a0a350f635f68703adead48",
+  "objectSHA256": "1ac78bca13b3e8f84205e711a9877489280b1e828e7db9d717b673436d08291c",
+  "directImportObjects": {
+    "ActualOldNativeBandCommonJetAdapter432": "85d04a1b776fb3f916c4085aee23cb091ea16e10d6405b4824e326fc2c46ec40",
+    "ActualOldNativeBareFixedRadiusBudget432": "eeef7e0e5be5ae5be09fe3f2298caeb978f6e498395db44e654412d76fc46550",
+    "ActualOldNativeSmoothCorrectorCommonJetBudget432": "925fe1efc7efc7324f1b35cdd95bb03e4e06600a64b7c68618e38e7ffe815ff6",
+    "ActualNativeStructuralZeroMask432": "4ea59ba48535b64d52d4fa0ef9f1ad49452f3b3214e75a05db8ba1ade736dbb2"
+  },
+  "exit": 0,
+  "wallSeconds": 477.515130517997
+}

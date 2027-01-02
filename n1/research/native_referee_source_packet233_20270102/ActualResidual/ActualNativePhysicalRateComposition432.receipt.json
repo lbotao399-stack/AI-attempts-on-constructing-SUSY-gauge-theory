@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalRateComposition432",
+  "sourceSHA256": "76428ddd44965bd1ca9c7bee526dca220c7376dd8abb27e562f05d821a78a107",
+  "logSHA256": "c654e0b6701058bbf27c9c678ea3a341e6ce9e5864425f1cf7ec79730b3ddb71",
+  "objectSHA256": "d9f4da6ba334c934512e3b357926ade182989444db89c46beb247e45c897b2ed",
+  "directImportObjects": {
+    "ActualNativeStrengthenedWeightAlgebra432": "8c8fe7b61b9f08fdaa5b9a19f947b8dace7ef8d074412ef847272f80fda2c478",
+    "ActualNativePhysicalCompressionProductReach432": "456a92bbafc1354642ea1c8c296ee83995345f9e77faa9103c8357d6a6654c3e"
+  },
+  "exit": 0,
+  "wallSeconds": 524.195144764999
+}
