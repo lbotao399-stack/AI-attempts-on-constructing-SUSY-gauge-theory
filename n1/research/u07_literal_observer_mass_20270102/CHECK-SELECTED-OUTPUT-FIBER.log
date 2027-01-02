@@ -1,0 +1,5 @@
+PASS 10000 exact supported/uncovered output allocation cases (5000 covered,5000 uncovered)
+PASS 15690 shared physical coarse-site/different signed-key inter-owner joins
+PASS 4286 collision-free and 714 repeated-signed-key exterior words handled
+PASS literal D post-output endpoints included before graph, SLog/none scalar only
+Scope: structural finite diagnostic on complete selected graph site tokens; no native replay or RG claim.
