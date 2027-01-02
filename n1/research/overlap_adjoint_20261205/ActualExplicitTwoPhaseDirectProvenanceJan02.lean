@@ -2061,7 +2061,7 @@ def actualExplicitMasterPostDirectTokensJan02(u:PostRole):List Read:=
 local notation "postDirectTokens"=>actualExplicitMasterPostDirectTokensJan02
 
 variable (postCut postRect:ℝ)
-def actualExplicitMasterPostConnectedLengthRoleJan02(u:PostRole):ℕ:=
+def actualExplicitMasterPostDirectOccurrenceLengthRoleJan02(u:PostRole):ℕ:=
   ((postDirectTokens (u)).map fun t=>match t with
     | .raw _=>1
     | .column _=>1
@@ -2069,10 +2069,6 @@ def actualExplicitMasterPostConnectedLengthRoleJan02(u:PostRole):ℕ:=
     | .coarse _=>C.gaugeStep.L
     | .fineSite _=>0
     | .coarseSite _=>0).sum
-
-def actualExplicitMasterPostLengthEligibleRoleJan02(u:PostRole):Bool:=
-  actualExplicitMasterPostRegularCandidateRoleJan02 u &&
-    decide ((actualExplicitMasterPostConnectedLengthRoleJan02 u:ℝ)≤postCut*r)
 
 def actualExplicitMasterPostRectangleRoleJan02(u:PostRole):Finset (NativeSite M.val):=by
   classical
@@ -2086,6 +2082,32 @@ def actualExplicitMasterPostExteriorSitesRoleJan02(u:PostRole):Finset (Site M.va
 def actualExplicitMasterPostHullRoleJan02(u:PostRole):ActualOldOccupiedShortAxialHull432 N M:=
   actualCorrectedPostFreshHullJan02 C.gaugeStep.L (fromNativeSite (actualExplicitMasterPostRootRoleJan02 u))
     (postDirectTokens (u))
+
+/-- Fresh protected length uses the maximum of the actual
+root-to-numerical-argument/endpoint route lengths, not their
+sum. Disconnected structural labels cannot obtain a spurious
+short rectangle from small read-token cardinality. The
+genuine live connected original path still has to supply
+the stated linear length comparison for its long price. -/
+def actualExplicitMasterPostConnectedLengthRoleJan02(u:PostRole):ℕ:=
+  actualCorrectedPostEnlargedLengthJan02 C.gaugeStep.L
+    (actualExplicitMasterPostDirectOccurrenceLengthRoleJan02 u)
+    (actualExplicitMasterPostHullRoleJan02 u)
+    (actualExplicitMasterPostExteriorSitesRoleJan02 u)
+
+def actualExplicitMasterPostLengthEligibleRoleJan02(u:PostRole):Bool:=
+  actualExplicitMasterPostRegularCandidateRoleJan02 u &&
+    decide ((actualExplicitMasterPostConnectedLengthRoleJan02 u:ℝ)≤postCut*r)
+
+theorem actualExplicitMasterPostRootRouteBoundJan02(u:PostRole)(x:Site M.val)
+    (hx:x∈actualCorrectedPostExtraAxialSitesJan02 C.gaugeStep.L
+      (actualExplicitMasterPostHullRoleJan02 u)
+      (actualExplicitMasterPostExteriorSitesRoleJan02 u)):
+    C.gaugeStep.L*((actualExplicitMasterPostHullRoleJan02 u).route x).length≤
+      actualExplicitMasterPostConnectedLengthRoleJan02 u:=by
+  unfold actualExplicitMasterPostConnectedLengthRoleJan02 actualCorrectedPostEnlargedLengthJan02
+  apply le_trans (Nat.mul_le_mul_left _ (Finset.le_sup hx))
+  exact Nat.le_add_left _ _
 
 /-- Actual native affine full-window row data at the same
 protected physical fine arguments. One original padded column
@@ -3113,6 +3135,26 @@ def actualExplicitGlobalMasterPhysicalChartJan02(anchor:Key)(σ:Signature):=
     (actualExplicitGlobalMasterClassRawJan02 anchor σ)
     (actualExplicitGlobalMasterClassZJan02 anchor σ) unused y hy Qcopy
 
+/-- The full physical pre-default sector chart. This is the same
+gauge rows, V, UF, tags, and copied predictor as every class.
+Every regular coordinate is retained so the section (11.1)
+partitions are genuinely evaluated before any default is
+selected. This full chart is only for the exact reentry
+identity, not a second normalization in a class integral. -/
+def actualExplicitFullIntactChartJan02:=
+  actualExplicitGaugeChartWithCopyQJan02 S.template V T v cut sites r UF dchart cfrozen χfrozen
+    Finset.univ Finset.univ unused y hy Qcopy
+
+local notation "Aintact"=>actualExplicitFullIntactChartJan02
+
+theorem actualExplicitFullIntactUsedJan02(i:Act):i∈Aintact.used:=by
+  change i∈actualOldComponentCoordinates432 wMaster Finset.univ Finset.univ
+  exact actualOldComponent_Z_mem432 _ _ _ (Finset.mem_univ i)
+
+def actualExplicitFullIntactRestrictJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ):(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ:=
+  fun i=>z ⟨i.val,actualExplicitFullIntactUsedJan02 i.val⟩
+
 /-- Actual selected C raw guard support is contained in the
 same class's raw union, including all original negative flag
 queries. This is the genuine normalized Used chart, not the
@@ -3781,6 +3823,37 @@ def actualExplicitMasterLocalOwnerValuesJan02(anchor:Key)(σ:Signature):=
     C.gaugeStep.J (fun (_:Unit)=>rawSiteOK432 G)
     (fun (_:Unit)=>rawSiteEligible432 G) (fun (_:Unit)=>rawBondOK432 G)
     decode (fun _=>()) a b
+
+/-- Explicit original pre-default profile factors. Includes chosen
+fine/noise partition factors, q coverage outside actual K,
+broad charts and original retained regular Haar ratio. This
+is a necessary literal sector multiplier, not a later selected
+owner product or an assertion that raw fields satisfy all
+profiles after expansion. -/
+def actualExplicitFullIntactOwnerValuesJan02:=
+  let movingI:=actualOldReverseHeldTaggedMovingInput432 G Aintact a b hδ C.gaugeHs C.gaugeStep
+    C.row v V C.cutC cut
+  actualOldReverseHeldWeightedOwnerValues432 Aintact movingI j0 β
+    (actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen)
+    C.gaugeStep.L r χowner rho δ W cchart Sf Sn covered
+    (fun z x=>actualOldIncomingFlagBad432 (Aintact.rawNative z) v.t x)
+    (actualActiveLink sites C.gaugeStep.L r Tree)
+    (actualOldOccupiedHeldPhysicalRadius432 Aintact)
+    C.gaugeStep.J (fun (_:Unit)=>rawSiteOK432 G)
+    (fun (_:Unit)=>rawSiteEligible432 G) (fun (_:Unit)=>rawBondOK432 G)
+    decode (fun _=>()) a b
+
+def actualExplicitFullIntactProfileProductJan02(z:Aintact.used→ℝ):ℂ:=
+  ∏p:ActualOldOwnerProfileKey432 F B N.val,actualExplicitFullIntactOwnerValuesJan02.profile z p
+
+theorem actualExplicitFullIntactProfileNonzeroJan02(z:Aintact.used→ℝ)
+    (hz:actualExplicitFullIntactProfileProductJan02 z≠0)
+    (p:ActualOldOwnerProfileKey432 F B N.val):
+    actualExplicitFullIntactOwnerValuesJan02.profile z p≠0:=by
+  intro hp
+  apply hz
+  unfold actualExplicitFullIntactProfileProductJan02
+  exact Finset.prod_eq_zero (Finset.mem_univ p) hp
 
 def actualExplicitMasterLocalOwnersJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset Owner:=
@@ -5299,6 +5372,34 @@ theorem actualExplicitMasterPostSectorProductJan02(anchor:Key)(σ:Signature)
       rw [actualExplicitMasterPostGraphIntactJan02 anchor σ intact R z hz]
     · simp only [actualOldSelectedPostRoleValue432,actualClosedScalarOccurrence]
       rw [actualExplicitMasterPostScalarIntactJan02 anchor σ intact R z hz]
+
+/-- Fix the genuine full pre-default physical sample once. Use
+the original full profile product at that sample, and restrict
+its coordinates to the actual class. The single-point function
+is a proof device for applying the earlier exact product
+identity; it is never an integration factor or local numerical
+role. The actual intact endpoint/outer/hard receipts are
+still source-specific obligations at this physical sample. -/
+def actualExplicitFullIntactAtClassJan02(anchor:Key)(σ:Signature)(z:Aintact.used→ℝ)
+    (x:(Aσ anchor σ).used→ℝ):ℂ:=by
+  classical
+  exact if x=actualExplicitFullIntactRestrictJan02 anchor σ z then
+    actualExplicitFullIntactProfileProductJan02 z else 0
+
+theorem actualExplicitMasterPostFullSectorProductJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ)
+    (R:ActualExplicitMasterPostIntactReceiptJan02 anchor σ
+      (actualExplicitFullIntactAtClassJan02 anchor σ z)):
+    let x:=actualExplicitFullIntactRestrictJan02 anchor σ z
+    actualExplicitFullIntactProfileProductJan02 z • actualExplicitMasterLocalPhysicalPostJan02 anchor σ x=
+      actualExplicitFullIntactProfileProductJan02 z • actualExplicitProjectedPostProductJan02
+        (actualExplicitMasterClassPostGraphRawJan02 anchor σ)
+        (actualExplicitMasterClassPostScalarRawJan02 anchor σ)
+        mult Bset Kset O globalOrder σ.members x:=by
+  simpa [actualExplicitFullIntactAtClassJan02] using
+    actualExplicitMasterPostSectorProductJan02 anchor σ
+      (actualExplicitFullIntactAtClassJan02 anchor σ z) R
+      (actualExplicitFullIntactRestrictJan02 anchor σ z)
 
 /-- Literal selected current post grade price. Protected
 short parts are kept separate before absolute; nonprotected

@@ -1,4 +1,5 @@
 import ActualExplicitOutputRawUnitSclJan02
+import B7ActualOldOutputRawUnitSclNumericalReadAgreement432
 import B7ActualOldOutputSclUnmaskedSelectedPath432
 
 /-! Same gauge-only Scl selected key and physical root, actual
@@ -57,10 +58,16 @@ def actualCorrectedSclDirectNumericLinksJan02:K→List (Link M.val)
         (actualRouteReads p.1 (actualOldNativeEllColumnPath432 q'))++
         (actualOldNativeEllFaceRead432 (actualOldNativeEllColumnTarget432 p q')).toList).map
           (actualOldOrdinarySignedNativeStored432 C.cutC h)
-  | .inr (.inl k)=>(actualClassicalC3ReadList (actualExplicitOutputSclC3RecordJan02 S meshes k)).map
-      (fun e=>((siteEquiv M C.cutC).symm e.1,e.2))
-  | .inr (.inr k)=>(actualClassicalC4ReadList (actualExplicitOutputSclC4RecordJan02 S meshes k)).map
-      (fun e=>((siteEquiv M C.cutC).symm e.1,e.2))
+  | .inr (.inl k)=>
+      let R:=actualExplicitOutputSclC3RecordJan02 S meshes k
+      ((List.ofFn (fun j:Fin 3=>actualStationaryBasedReads R.root
+        (actualFirstHardFineTopBased432 (R.route j) (R.plane j)))).flatten).map
+        (fun e=>((siteEquiv M C.cutC).symm e.1,e.2))
+  | .inr (.inr k)=>
+      let R:=actualExplicitOutputSclC4RecordJan02 S meshes k
+      ((List.ofFn (fun j:Fin 4=>actualStationaryBasedReads R.root
+        (actualFirstHardFineTopBased432 (R.route j) (R.plane j)))).flatten).map
+        (fun e=>((siteEquiv M C.cutC).symm e.1,e.2))
 
 variable (X3:(ActualClassicalC3CoverKey432 M×ActualStationaryHChannel)→Finset (Paper.Lattice M))
 variable (X4:(ActualClassicalC4CoverKey432 M×ActualStationaryHChannel)→Finset (Paper.Lattice M))
