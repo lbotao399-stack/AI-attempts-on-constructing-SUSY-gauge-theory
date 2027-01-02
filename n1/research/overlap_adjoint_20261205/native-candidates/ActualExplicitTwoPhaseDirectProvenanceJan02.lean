@@ -14,7 +14,7 @@ import ActualExplicitMasterRegionProductJan02
 import ActualExplicitGlobalComponentSignatureJan02
 import ActualExplicitGaugeMasterReadsJan02
 import ActualExplicitGlobalGuardPacketsJan02
-import ActualExplicitOriginalPackingCompatibilityJan02
+import ActualExplicitRareRoleVariantsJan02
 import ActualExplicitNativeProvenanceFiberBridgeJan02
 import ActualExplicitMasterNumericReentryJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
@@ -779,20 +779,22 @@ local notation "RareDefault"=>actualOldConcreteRareDefaultKeysRHSDirectSymComple
 the Used witness. The numeric witness afterwards reads exactly these
 arguments and original plateau identities. -/
 variable (defaultArgs:RareDefault→List (Link N.val))
-variable (Rdefault:ActualOldRareSelectedRead432 A (O:=RareDefault))
-variable (hDefaultArgs:∀q,Rdefault.args q=defaultArgs q)
+variable (defaultRep:∀q:RareDefault,Fin (defaultArgs q).length)
 variable (χrare:Link N.val→ℝ→ℝ)
-variable (hDefaultZero:∀z q:RareDefault,actualOldRareJointProfile432 A Rdefault χrare z q≠0→hOriginal q.val z=0)
+variable (hDefaultZero:∀z q:RareDefault,actualExplicitRareJointJan02 A χrare (defaultArgs q) z≠0→hOriginal q.val z=0)
 theorem actualOldDefaultRefinementComplementRHSDirectSymCompleteSclRead432(z:Used→ℝ)(q:RareDefault):
-    ((1-actualOldRareJointProfile432 A Rdefault χrare z q:ℝ):ℂ)*hOriginal q.val z=hOriginal q.val z:=
-  actualOldRareScalarComplementIdentity432 A Rdefault χrare z q (hOriginal q.val z) (hDefaultZero z q)
-local notation "current"=>fun q z=>if h:q∈RareDefault then
-  (actualOldRareChosenVariant432 A Rdefault χrare z ⟨q,h⟩:ℂ)*hOriginal q z
+    ((1-actualExplicitRareJointJan02 A χrare (defaultArgs q) z:ℝ):ℂ)*hOriginal q.val z=hOriginal q.val z:=by
+  by_cases h:actualExplicitRareJointJan02 A χrare (defaultArgs q) z=0
+  · simp [h]
+  · simp [hDefaultZero z q h]
+local notation "currentWith" rep=>fun q z=>if h:q∈RareDefault then
+  (actualExplicitRareValueJan02 A χrare (defaultArgs ⟨q,h⟩) (rep ⟨q,h⟩) z:ℂ)*hOriginal q z
   else hOriginal q z
+local notation "current"=>currentWith defaultRep
 
-
-local notation "Base" => actualOldGammaNonRatioBase432 sites r mult Kset O C.gaugeStep.L
-  C.cutF read0 c ratioKey current (fun _=>1)
+local notation "BaseWith" rep => actualOldGammaNonRatioBase432 sites r mult Kset O C.gaugeStep.L
+  C.cutF read0 c ratioKey (currentWith rep) (fun _=>1)
+local notation "Base"=>BaseWith defaultRep
 
 /-- Both existing ratio labels and actual numerical current
 optional values are bound to the exact selected key.
@@ -992,8 +994,13 @@ local notation "Recipe" => fun j a b d bs =>
   explicitWholeSiteRecipeJan02 (fun e:E=>mult (.inl e))
     (bindK (baseRecipe j a b d bs)) C.gaugeStep.L sites r Tree
     (remoteRoster j a b d bs) (chooseCompanion j a b d bs) (priorFullRaw j a b d bs)
-variable (rareCopiesStructural:∀j:Fin Lw.count,∀a b:Bs,
-  ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Finset Copy)
+local notation "selE" => (Roles.filterMap (fun role=>match role with
+  | .inl e=>some e
+  | _=>none)).toFinset
+-- Exactly all genuine selected companions. Raw/principal do not
+-- receive a rare factor; no companion omitted by caller subset.
+local notation "rareCopiesStructural" j a b d bs=>
+  selE.filter (fun e=>(Recipe j a b d bs).variant e=.companion)
 variable (rareArgs:∀j a b d bs,rareCopiesStructural j a b d bs→List (Link N.val))
 /-- Actual numbered inherited E/K guard and rare profile reads
 are attached to their exact physical selected role BEFORE its
@@ -1044,6 +1051,7 @@ local notation "table"=>fun I cs j a b d bs=>
     priorRead comparisonRead RF RC C.forest xiF xiC cF cC
     (fun I cs j a b d bs=>actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf ∧
       admitted I cs j a b d bs ∧
+      (∀e:rareCopiesStructural j a b d bs,0<(rareArgs j a b d bs e).length) ∧
       ∀k∈c.val,∀e,actualOldComponentInheritedRole432 Dn.shape SLn.shape mult Bset Kset O k=some (.inl e)→
         explicitWholeSiteChoiceAllowedJan02 (fun e:E=>mult (.inl e)) (bindK (baseRecipe j a b d bs))
           C.gaugeStep.L sites r Tree (remoteRoster j a b d bs) (chooseCompanion j a b d bs)
@@ -1090,9 +1098,10 @@ local notation "wMaster"=>actualOldOrdinaryNativeWindows432 N M C.gaugeStep.L si
 variable (globalRecipe:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→GlobalRecipe)
 variable (globalRemote:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→
   ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)))
-variable (globalCompanion:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Copy→Bool)
-variable (globalRareCopies:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Finset Copy)
-variable (globalRareArgs:∀l j a b d bs,globalRareCopies l j a b d bs→List (Link N.val))
+-- Complete ordered physical argument list for each actual E
+-- source, independent of the representative choice. Keep repeated
+-- positions; original strict zero-region is a separate numeric receipt.
+variable (globalCompanionArgs:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Copy→List (Link N.val))
 -- Genuine pre-role master gauge/matter metadata; actual raw Scl
 -- and both regional scalar root endpoints retained as before.
 local notation "masterPreReads" k=>globalReads k++
@@ -1157,34 +1166,59 @@ def actualExplicitGlobalPriorFullRawJan02(l:PhysicalSource)
       (MasterGeometryReads l I cs j a b d bs) (fun _=>(globalRecipe l j a b d bs).ESupport e)
       (globalIntrinsicURaw l))
 local notation "globalFullRaw" l I cs j a b d bs=>actualExplicitGlobalPriorFullRawJan02 l I cs j a b d bs
-local notation "WholeRecipe" l I cs j a b d bs=>explicitWholeSiteRecipeJan02
+local notation "GlobalE"=> (GlobalRoles.filterMap (fun role=>match role with
+  | .inl e=>some e
+  | _=>none)).toFinset
+local notation "remoteComplete" l I cs j a b d bs e=>
+  actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree
+    (explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+      (globalRemote l j a b d bs) (globalFullRaw l I cs j a b d bs)) e
+/-- EXACT genuine per-role alternatives on this fixed structural
+branch. Each remote E has principal or one actual list-position
+companion representative; nonremote sole raw. Default directly
+Fin list.length. No unused roles or extra source geometry choices. -/
+def actualExplicitGlobalRareSelectionsJan02(l:PhysicalSource)
+    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs)):Type:=
+  (∀e:GlobalE,ActualExplicitEAlternativeJan02 (remoteComplete l I cs j a b d bs e.val)
+    (globalCompanionArgs l j a b d bs e.val).length) ×
+  (∀q:GlobalRareDefault,Fin (globalDefaultArgs q).length)
+local instance actualExplicitGlobalRareSelectionsFiniteJan02(l:PhysicalSource)
+    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs)):
+    Fintype (actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs):=by
+  unfold actualExplicitGlobalRareSelectionsJan02
+  infer_instance
+local notation "globalCompanion" l I cs j a b d bs choices=>fun e:Copy=>
+  if he:e∈GlobalE then actualExplicitEAlternativeCompanionJan02
+    (remoteComplete l I cs j a b d bs e) (globalCompanionArgs l j a b d bs e).length
+    (choices.1 ⟨e,he⟩) else false
+local notation "globalRareCopies" l I cs j a b d bs choices=>
+  GlobalE.filter (fun e=>globalCompanion l I cs j a b d bs choices e=true)
+local notation "WholeRecipe" l I cs j a b d bs choices=>explicitWholeSiteRecipeJan02
   (fun e:E=>mult (.inl e)) (bindK (globalRecipe l j a b d bs)) C.gaugeStep.L sites r Tree
-  (globalRemote l j a b d bs) (globalCompanion l j a b d bs) (globalFullRaw l I cs j a b d bs)
-local notation "globalWholeSite" l I cs j a b d bs=>
+  (globalRemote l j a b d bs) (globalCompanion l I cs j a b d bs choices) (globalFullRaw l I cs j a b d bs)
+local notation "globalWholeSite" l I cs j a b d bs choices=>
   (globalGeometry l I cs j a b d bs).map (fun P=>
     actualExplicitRebindGeometryEligibilityJan02 (actualOldLaterInheritedThreeListKey432 a b)
       (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
       (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d P
-      (globalOwnerEligible l j a b d bs (WholeRecipe l I cs j a b d bs))
+      (globalOwnerEligible l j a b d bs (WholeRecipe l I cs j a b d bs choices))
       (globalOther l I cs j a b d bs))
 -- An unresolved/malformed original coordinate assignment has none,
 -- not a request to invent a geometric resolution.
-local notation "MasterPrior" l I cs j a b d bs=>
+local notation "MasterPrior" l I cs j a b d bs choices=>
   actualExplicitGlobalPriorGuardPacketJan02 DMn.shape SLMn.shape mult S V T v cut sites r Kset O
-    (bindK (globalRecipe l j a b d bs)) (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
-    (globalFullRaw l I cs j a b d bs) (globalRareCopies l j a b d bs) (globalRareArgs l j a b d bs)
+    (bindK (globalRecipe l j a b d bs)) (globalRemote l j a b d bs) (globalCompanion l I cs j a b d bs choices)
+    (globalFullRaw l I cs j a b d bs) (globalRareCopies l I cs j a b d bs choices) (fun e=>globalCompanionArgs l j a b d bs e.val)
 local notation "MasterPriorSupport" l I cs j a b d bs=>
   actualExplicitGlobalPriorRemoteSupportJan02 DMn.shape SLMn.shape mult S sites r Kset O
     (globalRemote l j a b d bs) (globalFullRaw l I cs j a b d bs) KPacking.original
 
-local notation "globalAdmitted" l=>fun I cs j a b d bs=>
+local notation "globalAdmitted" l I cs j a b d bs choices=>
   ActualExplicitProvenanceChainFiberJan02.valid I cs ∧
   actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf ∧
-  (∀k∈globalOrder,∀e,actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e)→
-    explicitWholeSiteChoiceAllowedJan02 (fun e:E=>mult (.inl e)) (bindK (globalRecipe l j a b d bs))
-      C.gaugeStep.L sites r Tree (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
-      (globalFullRaw l I cs j a b d bs) e) ∧
-  match globalWholeSite l I cs j a b d bs with
+  match globalWholeSite l I cs j a b d bs choices with
   | none=>False
   | some P=>actualExplicitWholeSiteAdmissionJan02
     (actualOldLaterInheritedThreeListKey432 a b)
@@ -1201,26 +1235,31 @@ local notation "MasterComparisonRead"=>fun (j:Fin LwM.count)(r:Region)=>
 
 def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
     (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
-    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs)):=
+    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs))
+    (choices:actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs):=
   actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM regionKey MasterMandatory MasterOptional
-    (MasterPrior l I cs j a b d bs) (MasterPriorSupport l I cs j a b d bs) wMaster
+    (MasterPrior l I cs j a b d bs choices) (MasterPriorSupport l I cs j a b d bs) wMaster
     rGraphMaster rScalarMaster (fun k=>globalReads k++MasterWholeSiteReads l I cs j a b d bs k)
     globalRaw globalCoarse priorRead MasterComparisonRead
-    RF RC C.forest xiF xiC cF cC (globalAdmitted l) I cs j a b d bs
+    RF RC C.forest xiF xiC cF cC (fun _ _ _ _ _ _ _=>globalAdmitted l I cs j a b d bs choices) I cs j a b d bs
 
-local notation "GB"=>PhysicalSource × (ActualExplicitBranchKeyJan02 WMaster LwM.count GlobalRoles.length ×
+local notation "BaseGB"=>PhysicalSource × (ActualExplicitBranchKeyJan02 WMaster LwM.count GlobalRoles.length ×
   (Fin GlobalRoles.length→Finset Mark×Finset Mark))
+variable (IGlobal:Finset Mark)
+local notation "Choice" p=>actualExplicitGlobalRareSelectionsJan02 p.1 IGlobal (List.ofFn p.2.2)
+    p.2.1.1 p.2.1.2.1 p.2.1.2.2.1 p.2.1.2.2.2.1 (List.ofFn p.2.1.2.2.2.2)
+local notation "GB"=>Σp:BaseGB,Choice p
 def actualExplicitGlobalMasterBranchesJan02:Finset GB:=by
   classical
   letI:=actualExplicitBranchFintypeJan02 WMaster LwM.count GlobalRoles.length
   exact Finset.univ
 
-variable (IGlobal:Finset Mark)
-local notation "allGlobal"=>actualExplicitGlobalMasterBranchesJan02
+local notation "allGlobal"=>actualExplicitGlobalMasterBranchesJan02 IGlobal
 local notation "GlobalTable"=>fun p:GB=>
-  actualExplicitTrueGlobalMasterRecordJan02 p.1 IGlobal (List.ofFn p.2.2)
-    p.2.1.1 p.2.1.2.1 p.2.1.2.2.1 p.2.1.2.2.2.1 (List.ofFn p.2.1.2.2.2.2)
+  actualExplicitTrueGlobalMasterRecordJan02 p.1.1 IGlobal (List.ofFn p.1.2.2)
+    p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1
+    (List.ofFn p.1.2.1.2.2.2.2) p.2
 local notation "Signature"=>ActualExplicitComponentSignatureJan02 DMn SLMn mult sites r Kset O
 variable (baseGlobalZ:Signature→Finset Act)
 
@@ -1289,9 +1328,6 @@ complete Used support and all actual source prices remain. -/
 variable (I0:Finset Mark)(cs0:List (Finset Mark×Finset Mark))(odd:Mark→Bool)
 /-- Actual numbered roles in this selected component only. No
 globally unselected metadata is changed by private numerical guards. -/
-local notation "selE" => (Roles.filterMap (fun role=>match role with
-  | .inl e=>some e
-  | _=>none)).toFinset
 local notation "selK" => (Roles.filterMap (fun role=>match role with
   | .inr (.inr q)=>some q
   | _=>none)).toFinset
@@ -1391,29 +1427,76 @@ local notation "Prior0"=>fun j a b d bs z=>actualOldOccupiedPhysicalGuardedPrior
 branch. Numeric witness is populated only after Used union and
 uses exactly that structural argument list. Rejected branch
 private numeric representative roster is empty. -/
-variable (hRareSelected:∀j a b d bs,pAllowed I0 cs0 j a b d bs=true→
-  rareCopiesStructural j a b d bs⊆selE)
 local notation "rareCopies" => fun j a b d bs =>
   if pAllowed I0 cs0 j a b d bs then rareCopiesStructural j a b d bs else ∅
-variable (Rcopy:∀j a b d bs,ActualOldRareSelectedRead432 A (O:=rareCopies j a b d bs))
-variable (hRareArgs:∀j a b d bs (h:pAllowed I0 cs0 j a b d bs=true)
-  (q:rareCopies j a b d bs),
-    (Rcopy j a b d bs).args q=
-      rareArgs j a b d bs ⟨q.val,by simpa [h] using q.property⟩)
-variable (hCompanion:∀j a b d bs e,e∈rareCopies j a b d bs→
-  (PG j a b d bs).variant e=.companion)
+local notation "chosenArgs" j a b d bs e=>rareArgs j a b d bs
+  ⟨e.val,by
+    have he:=e.property
+    by_cases h:pAllowed I0 cs0 j a b d bs=true
+    · simpa [h] using he
+    · simp [h] at he⟩
+variable (rareRep:∀j a b d bs (q:rareCopies j a b d bs),Fin (chosenArgs j a b d bs q).length)
 variable (hCompanionZero:∀j a b d bs z (e:rareCopies j a b d bs) J,
-  actualOldRareJointProfile432 A (Rcopy j a b d bs) χrare z e≠0→
+  actualExplicitRareJointJan02 A χrare (chosenArgs j a b d bs e) z≠0→
     (Prior0 j a b d bs z).oldE e.val J=0)
 theorem actualOldCompanionRefinementComplementRHSDirectSymCompleteSclRead432
     (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
     (bs:List(Bs×Bs))(z:Used→ℝ)(e:rareCopies j a b d bs)(J:Finset Mark):
-    ((1-actualOldRareJointProfile432 A (Rcopy j a b d bs) χrare z e:ℝ):ℂ) •
-      (Prior0 j a b d bs z).oldE e.val J=(Prior0 j a b d bs z).oldE e.val J:=
-  actualOldRareExteriorComplementIdentity432 A χrare (rareCopies j a b d bs) (Rcopy j a b d bs)
-    z e _ (hCompanionZero j a b d bs z e J)
-local notation "PriorRare"=>fun j a b d bs z=>actualOldPriorRareSelected432 A χrare
-  (rareCopies j a b d bs) (Rcopy j a b d bs) (Prior0 j a b d bs z) z
+    ((1-actualExplicitRareJointJan02 A χrare (chosenArgs j a b d bs e) z:ℝ):ℂ) •
+      (Prior0 j a b d bs z).oldE e.val J=(Prior0 j a b d bs z).oldE e.val J:=by
+  by_cases h:actualExplicitRareJointJan02 A χrare (chosenArgs j a b d bs e) z=0
+  · simp [h]
+  · simp [hCompanionZero j a b d bs z e J h]
+local notation "PriorRare"=>fun j a b d bs z=>
+  let P0:=Prior0 j a b d bs z
+  {P0 with oldE:=fun e J=>if he:e∈rareCopies j a b d bs then
+      (actualExplicitRareValueJan02 A χrare (chosenArgs j a b d bs ⟨e,he⟩)
+        (rareRep j a b d bs ⟨e,he⟩) z:ℂ) • P0.oldE e J
+    else P0.oldE e J}
+
+/-- Genuine rare choices of ONE actual local coordinate branch,
+not a product of arbitrary choices on every unrelated branch.
+Defaults are only the actual selected optional roster. E variants
+are the actual selected recipe variants of this component. -/
+def actualExplicitLocalRareSelectionsJan02 (j:Fin Lw.count)(a b:Bs)
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):Type:=
+  (∀e:rareCopies j a b d bs,Fin (chosenArgs j a b d bs e).length) ×
+    (∀q:RareDefault,Fin (defaultArgs q).length)
+local instance actualExplicitLocalRareSelectionsFiniteJan02 (j:Fin Lw.count)(a b:Bs)
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):
+    Fintype (actualExplicitLocalRareSelectionsJan02 j a b d bs):=by
+  unfold actualExplicitLocalRareSelectionsJan02
+  infer_instance
+local notation "PriorWith" j a b d bs rep z=>
+  let P0:=Prior0 j a b d bs z
+  {P0 with oldE:=fun e J=>if he:e∈rareCopies j a b d bs then
+    (actualExplicitRareValueJan02 A χrare (chosenArgs j a b d bs ⟨e,he⟩)
+      (rep ⟨e,he⟩) z:ℂ) • P0.oldE e J else P0.oldE e J}
+/-- Literal assigned term (the original signed scalar, physical
+O/C, graph and divisor) with one exact set of local representatives.
+Same physical owner and current optional scalar product. This is a
+single fixed-source integrand, not a global outer completion. -/
+def actualExplicitLocalRareAssignedWeightedJan02 (out:Finset (SignedSlot NS))
+    (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
+    (bs:List(Bs×Bs))(choice:actualExplicitLocalRareSelectionsJan02 j a b d bs)
+    (z:Used→ℝ):ℂ:=
+  if (actualOldLaterProvenancePreMask432 W0 Lw) I0 cs0 j a b d && pAllowed I0 cs0 j a b d bs then
+    actualOldLaterProvenanceAssignedRead432 Dn.shape SLn.shape mult Roles W0 Wz agree
+      (fun z=>(RW z).physicalOpen) (fun z=>(RW z).physicalPair) Lw
+      (fun _ _ _ _ _ z=>PriorWith j a b d bs choice.1 z)
+      odd 1 Div Vg I0 cs0 out j a b d bs z*
+    actualOldReverseLocalOwnerScalarWeight432 OG OV OwnersΓ β Ratio (BaseWith choice.2) (fun _=>1) z
+  else 0
+/-- Sum each local coordinate/representative term once. In
+particular do not sum rareRep as a function on ALL other branches,
+which would count outside/unused choices repeatedly. This formula
+is on the fixed actual selected E recipe variant; complete master
+class projection of physical E choices remains the essential join. -/
+def actualExplicitLocalRareWeightedSumJan02 (out:Finset (SignedSlot NS))(z:Used→ℝ):ℂ:=
+  ∑p∈actualStructuralBranchKeepJan02,
+    ∑choice:actualExplicitLocalRareSelectionsJan02 p.1 p.2.1 p.2.2.1 p.2.2.2.1 (List.ofFn p.2.2.2.2),
+      actualExplicitLocalRareAssignedWeightedJan02 out p.1 p.2.1 p.2.2.1 p.2.2.2.1
+        (List.ofFn p.2.2.2.2) choice z
 
 /-- Actual whole read closure on every accepted original
 provenance assignment. Raw physical negatives and repair closure
@@ -1472,7 +1555,7 @@ theorem actualOptPacketFromPopulationJan02 (q:Optional)(hq:q∈OptΓ):
   · rw [hPopulation.2]
     exact actualOptionalZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w q hq
 
-include hDefaultArgs hRareSelected hRareArgs hPriorMetric hForest hRegion hRegionComplete hDefaultZero hCompanion hCompanionZero
+include hPriorMetric hForest hRegion hRegionComplete hDefaultZero hCompanionZero
   hPopulation in
 def actualExplicitTwoPhaseChronologicalOneUsedRawGroupJan02
     (out:Finset (SignedSlot NS)):ℂ:=
