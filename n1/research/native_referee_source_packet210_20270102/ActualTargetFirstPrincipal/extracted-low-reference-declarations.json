@@ -1,0 +1,500 @@
+[
+  {
+    "source": "restore-native/author-project/Paper/Target.lean",
+    "source_sha256": "8f8d61b905d8a7671355fa6671b92d49b22a892fbf3e8b328190b4be9c08483d",
+    "name": "Field",
+    "decl_sha256": "fd5343435ca9d4b247dbc5a54c6d2382cfb5d456b976810e7353db05ff626b38"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Statements/BareLabels.lean",
+    "source_sha256": "08220afb743796ace69c2b69a1b8ccc02ed7150de23e7e4dd69680e8e4704eda",
+    "name": "Gluinos",
+    "decl_sha256": "902527006697e832e1e40a60c2b7459f88efc058a6a8d65cff829a56dea20c17"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Statements/BareLabels.lean",
+    "source_sha256": "08220afb743796ace69c2b69a1b8ccc02ed7150de23e7e4dd69680e8e4704eda",
+    "name": "bareGluino",
+    "decl_sha256": "640fabab6e8280bf731076b1d91dfc18af8796c5eccaddfbc0beec471a1b8cf1"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Statements/BareLabels.lean",
+    "source_sha256": "08220afb743796ace69c2b69a1b8ccc02ed7150de23e7e4dd69680e8e4704eda",
+    "name": "letters",
+    "decl_sha256": "032cd267930c59f566ffca536474b1093b6e9b479861fe1597274e86f5b81a7e"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Statements/BareLabels.lean",
+    "source_sha256": "08220afb743796ace69c2b69a1b8ccc02ed7150de23e7e4dd69680e8e4704eda",
+    "name": "Bare",
+    "decl_sha256": "9c45c11a4acd79821ce5d817d56e45453e2b9b7ebc9c16dc02840585a7b31b8d"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Statements/Root.lean",
+    "source_sha256": "096bd241a824cfb5578374575e8e4dca415c0994426728c3bf5ed8519a7094b5",
+    "name": "unit",
+    "decl_sha256": "b660c12c0e47fcabb63ea11cb35b300fd8d3518d8b68b5cbe798be3712b2d600"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Bare/Turned.lean",
+    "source_sha256": "7c0e5db8a4ec6e5452d5cda228401b4cf26306d97f30f8f7c0495ac173f3133a",
+    "name": "entry",
+    "decl_sha256": "fd671d296818f5af3beeab9c69a13be0338f1141aa86fcc0c53134a37006968b"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Bare/Turned.lean",
+    "source_sha256": "7c0e5db8a4ec6e5452d5cda228401b4cf26306d97f30f8f7c0495ac173f3133a",
+    "name": "entry_mem",
+    "decl_sha256": "2b1aae44bcfb44dc33018ef0e25b7fdaaec51bd3eca801c387f3de3935a7243d"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Bare/Turned.lean",
+    "source_sha256": "7c0e5db8a4ec6e5452d5cda228401b4cf26306d97f30f8f7c0495ac173f3133a",
+    "name": "inv_entry_mem",
+    "decl_sha256": "34cc8ec54cd91085871a375fce0be6b33203f6c3c128f2aa7df2791949f6ded7"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Components.lean",
+    "source_sha256": "c17bd34c7f698ad38aa8245f88a3829a50b5e4ba4f0b29f70fbbbafb24454cab",
+    "name": "oriented",
+    "decl_sha256": "04e3b3a79c727a71627f31f59875fee329597dc6cf7babd2e8876feae64d4d18"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Components.lean",
+    "source_sha256": "c17bd34c7f698ad38aa8245f88a3829a50b5e4ba4f0b29f70fbbbafb24454cab",
+    "name": "DecidablePred oriented",
+    "decl_sha256": "beb1b23ca4aebb9c02a59170f85ef4197dd0cb2aa4ecd66014a31cbb3911451e"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Components.lean",
+    "source_sha256": "c17bd34c7f698ad38aa8245f88a3829a50b5e4ba4f0b29f70fbbbafb24454cab",
+    "name": "count",
+    "decl_sha256": "7d8fdf38b0bb00fba0326e36a958cebe5672968e8d19920e10fe8fa2de0bbae1"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Skew.lean",
+    "source_sha256": "2a0c72c68c41f5bcb03111ad0a8dd89a06141fc5a29d620a6cd6f970cbed1887",
+    "name": "symmetric",
+    "decl_sha256": "9c20d9efb03b70ac8c124387a48bf985b8d3a0c91a914f0a1c26f567a1872c31"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Basis.lean",
+    "source_sha256": "e3e6e9880a912de8943e5337c0a7908cfe1512310fb50d7302acaa411948eb50",
+    "name": "Index",
+    "decl_sha256": "2ba36536005b138ecda78807ebe5b76e2da7ff85c4e9534a8f03ce3407f250e5"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Basis.lean",
+    "source_sha256": "e3e6e9880a912de8943e5337c0a7908cfe1512310fb50d7302acaa411948eb50",
+    "name": "expand",
+    "decl_sha256": "6a00593e4c8feafc622d382e67ebf5cff66fb91d3ee88f6a567b4a2ac5e64f63"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Basis.lean",
+    "source_sha256": "e3e6e9880a912de8943e5337c0a7908cfe1512310fb50d7302acaa411948eb50",
+    "name": "reduce",
+    "decl_sha256": "bff5615c4c53c3e63962e258849993dbe8e876575ce9e31a41649ef893ccaef2"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Basis.lean",
+    "source_sha256": "e3e6e9880a912de8943e5337c0a7908cfe1512310fb50d7302acaa411948eb50",
+    "name": "at_index",
+    "decl_sha256": "308300c438628008b7e8a1c1327aa6dc8fead9942c1bbebb5b43cdafc63c3dd8"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Basis.lean",
+    "source_sha256": "e3e6e9880a912de8943e5337c0a7908cfe1512310fb50d7302acaa411948eb50",
+    "name": "outside",
+    "decl_sha256": "8961f2b01f2eeadf434bbfd36261f7ec5b54acce97b2e441d33505c1f5e17c8c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Basis.lean",
+    "source_sha256": "e3e6e9880a912de8943e5337c0a7908cfe1512310fb50d7302acaa411948eb50",
+    "name": "exchange",
+    "decl_sha256": "45f0fa8a7ea9e2f39e3e1ff860ae9362c21d409847beaf59b52d8a1bc146f97a"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_motion_20270101/TargetLabelMotion/Basis.lean",
+    "source_sha256": "e3e6e9880a912de8943e5337c0a7908cfe1512310fb50d7302acaa411948eb50",
+    "name": "remainder",
+    "decl_sha256": "20617e3177b7b37e5a79e020e18c502ba66986de36892eb9d8793b46e920b42a"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_free_20270101/TargetFree/Planes.lean",
+    "source_sha256": "32eb3c53de43f93ff2241306d3a9d17176929a4f325bcb1d9714b46aecf24693",
+    "name": "Axis",
+    "decl_sha256": "d87563b3a49dba8d2cd924a837da60480706d006240904f16be6079f1f11d0a1"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_free_20270101/TargetFree/Planes.lean",
+    "source_sha256": "32eb3c53de43f93ff2241306d3a9d17176929a4f325bcb1d9714b46aecf24693",
+    "name": "Plane",
+    "decl_sha256": "5fcb89b9d7514df5b5ea5fb4235550f2ec6b2aea3571392de65fa9fb61ae2927"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_free_20270101/TargetFree/SpinPairs.lean",
+    "source_sha256": "5795f5001b95d6cb5c1f84b3879e59bd2cefd2951c24c4aee24fe8e3257d8a65",
+    "name": "letter",
+    "decl_sha256": "fbc65360e7c65328b6fad5280047bf109a53ea159db6f189f6a49eba84558d33"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_free_20270101/TargetFree/SpinPairs.lean",
+    "source_sha256": "5795f5001b95d6cb5c1f84b3879e59bd2cefd2951c24c4aee24fe8e3257d8a65",
+    "name": "spinPair",
+    "decl_sha256": "5d17915d69751fbfe62f601b50b6986c78115931f7ec72cc007fe2188d467c46"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_free_20270101/TargetFree/Embedding.lean",
+    "source_sha256": "0b2a78ccbdbf68e2e528ef21bc2f79d818e6e982991c4970a64d50d12504ca74",
+    "name": "chirality",
+    "decl_sha256": "ffb3dcf36c99a101f0025f94189b953609d96f01e87541841281610590b005d2"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coordinate.lean",
+    "source_sha256": "b0610d6cef1568c86ac31df4e980b2db0e78c3ddf1082b9b5df011b0d4e28b64",
+    "name": "polynomial",
+    "decl_sha256": "3bd2a24db04b501c1f23e098dc7d194d53bb556a0fc72b045da8f9c153705f0f"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coordinate.lean",
+    "source_sha256": "b0610d6cef1568c86ac31df4e980b2db0e78c3ddf1082b9b5df011b0d4e28b64",
+    "name": "constant",
+    "decl_sha256": "2e76b51de1b4947b38e13382dafba74a90afef0110db42739b1b243096b810bc"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coordinate.lean",
+    "source_sha256": "b0610d6cef1568c86ac31df4e980b2db0e78c3ddf1082b9b5df011b0d4e28b64",
+    "name": "times",
+    "decl_sha256": "b098bf003964a672718e4408404790050101dac3975a8f784179674f4f1c2979"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coordinate.lean",
+    "source_sha256": "b0610d6cef1568c86ac31df4e980b2db0e78c3ddf1082b9b5df011b0d4e28b64",
+    "name": "total",
+    "decl_sha256": "6df6234037080a62535ae717f89190824ec8dce215e5312b06aca6cb81b3a7ab"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coordinate.lean",
+    "source_sha256": "b0610d6cef1568c86ac31df4e980b2db0e78c3ddf1082b9b5df011b0d4e28b64",
+    "name": "coordinates",
+    "decl_sha256": "7ce9cc032b00bc284196bc632d262e32791de864d7d92c290f9037c2722cfe04"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coordinate.lean",
+    "source_sha256": "b0610d6cef1568c86ac31df4e980b2db0e78c3ddf1082b9b5df011b0d4e28b64",
+    "name": "product",
+    "decl_sha256": "9a9ad3e6310263627fd3c7af4283636a4b1e3478a808422c843bf5fea885e5cf"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coordinate.lean",
+    "source_sha256": "b0610d6cef1568c86ac31df4e980b2db0e78c3ddf1082b9b5df011b0d4e28b64",
+    "name": "observes",
+    "decl_sha256": "35f49f58cd1c0f4a42384dcf0144e9fa5b7c018adf573708f4389cf9acd7e737"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Observable.lean",
+    "source_sha256": "ecd207b8785a6e72fc192f95d3b6fdddba3986d42e64e92c30c3ff6b54d20722",
+    "name": "edged",
+    "decl_sha256": "5379576dfc3b02ef7e2c5ae1b164ea42abe2ef9a9b086a1e62264430993e5024"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Observable.lean",
+    "source_sha256": "ecd207b8785a6e72fc192f95d3b6fdddba3986d42e64e92c30c3ff6b54d20722",
+    "name": "reversed",
+    "decl_sha256": "cc4ca5ca40b2454cd7e313c4b4bb068e6456699908e8273293b70e323f5227c2"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Observable.lean",
+    "source_sha256": "ecd207b8785a6e72fc192f95d3b6fdddba3986d42e64e92c30c3ff6b54d20722",
+    "name": "coordinates_face",
+    "decl_sha256": "f216255dbe7e22094ba8ce5e1db68769c9bddf883daa7713d225ab3e4da040bd"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Observable.lean",
+    "source_sha256": "ecd207b8785a6e72fc192f95d3b6fdddba3986d42e64e92c30c3ff6b54d20722",
+    "name": "faceScalar",
+    "decl_sha256": "3ee2de064a9cc0d23ba77987be1c2d9fa2266a3a2e6f741182c846a84c981e5a"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Observable.lean",
+    "source_sha256": "ecd207b8785a6e72fc192f95d3b6fdddba3986d42e64e92c30c3ff6b54d20722",
+    "name": "faceScalar_apply",
+    "decl_sha256": "d90b4d5673021dd7dd2423085e7e87d3ec84654ee5b2e7f434c4bf198066b97b"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Clover.lean",
+    "source_sha256": "3a52effd4b02ebf9561c54bbac363d36ec9bb1e44e4f4ec8f0b5f71ad3286678",
+    "name": "clover_poly",
+    "decl_sha256": "96c39dfb9edfb3c0b530feef96509ad1baa3a804e92c22eb406aaf8761441a5c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Strength.lean",
+    "source_sha256": "62c9a439a8caa79ce9c9d5fe013838fc04fec4156f2dda299bb95febb4cf2837",
+    "name": "evaluate",
+    "decl_sha256": "04d32a6b4b966fe9a43130674919d9e79abd1231463c4b737c9b4fd58d8c959c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Strength.lean",
+    "source_sha256": "62c9a439a8caa79ce9c9d5fe013838fc04fec4156f2dda299bb95febb4cf2837",
+    "name": "read_letter",
+    "decl_sha256": "dcf8735f9d7f0f2d3bda0b43b35c4084ca75ca40b24f748f2acccab09f228495"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Strength.lean",
+    "source_sha256": "62c9a439a8caa79ce9c9d5fe013838fc04fec4156f2dda299bb95febb4cf2837",
+    "name": "rooted",
+    "decl_sha256": "c2af978fc7608fbfd252c75a74a7359458cd37adb692b3ec2b81a43be481414d"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Strength.lean",
+    "source_sha256": "62c9a439a8caa79ce9c9d5fe013838fc04fec4156f2dda299bb95febb4cf2837",
+    "name": "strength",
+    "decl_sha256": "45de262b1641914a2d671da507fd92860fc3b7526b14c18a3feaff5bccc7ab90"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Strength.lean",
+    "source_sha256": "62c9a439a8caa79ce9c9d5fe013838fc04fec4156f2dda299bb95febb4cf2837",
+    "name": "read_rooted",
+    "decl_sha256": "6a5256e674491fd1a5a38b2f05e2f64cea876bee006788c46a551193704a5fbf"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Strength.lean",
+    "source_sha256": "62c9a439a8caa79ce9c9d5fe013838fc04fec4156f2dda299bb95febb4cf2837",
+    "name": "read_strength",
+    "decl_sha256": "af807a75196e5045a6f36c0c5b98a73e51be3f4368052e800652d04aa213d4a2"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Strength.lean",
+    "source_sha256": "62c9a439a8caa79ce9c9d5fe013838fc04fec4156f2dda299bb95febb4cf2837",
+    "name": "ext_read",
+    "decl_sha256": "a5bcc43b925b503a4468b40f4012ffb06c43f7e2fe45174c888c59cb88d14de2"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Strength.lean",
+    "source_sha256": "62c9a439a8caa79ce9c9d5fe013838fc04fec4156f2dda299bb95febb4cf2837",
+    "name": "strength_swap",
+    "decl_sha256": "1b57980fcd7bb862fd680577d0029dc6c2c3850f972f4fc0c403758b968bad5d"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Strength.lean",
+    "source_sha256": "62c9a439a8caa79ce9c9d5fe013838fc04fec4156f2dda299bb95febb4cf2837",
+    "name": "strength_average",
+    "decl_sha256": "ac82614612ebd4ef31b15c3d444c1fbb8694672e1db1d71f47a59d5c742b2af1"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Wedge.lean",
+    "source_sha256": "d6a39443108be059439db76ab6c7c5142d97571c3ebb4926c9fcbfba14ba7594",
+    "name": "psi",
+    "decl_sha256": "f5eaea4779c65a751ce5d691a288b0404dcf71eb7ae73e29c04589b75ffd5641"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Wedge.lean",
+    "source_sha256": "d6a39443108be059439db76ab6c7c5142d97571c3ebb4926c9fcbfba14ba7594",
+    "name": "wedge",
+    "decl_sha256": "43d25c8606610df5e1ebc07224d2aaa4e2005b253278baa88f7ea0a443edef40"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Wedge.lean",
+    "source_sha256": "d6a39443108be059439db76ab6c7c5142d97571c3ebb4926c9fcbfba14ba7594",
+    "name": "read_wedge",
+    "decl_sha256": "7d6b77381d216acfe0ba4b2eb89b0ad821230d84af807d0d532a95212ff58ec9"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Bilinear.lean",
+    "source_sha256": "138405ff2e5a2a128c9e2d390aca6523b4abbe59315cffd3ea3bec16f3d42e8b",
+    "name": "bilinear",
+    "decl_sha256": "b9ea2d8f5379a29d4295b2de7c61c8e93ab089326c95ce23c5a702a2299eb875"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Bilinear.lean",
+    "source_sha256": "138405ff2e5a2a128c9e2d390aca6523b4abbe59315cffd3ea3bec16f3d42e8b",
+    "name": "read_bilinear",
+    "decl_sha256": "152f9bb1bb0272302688bd4d254c8280f3deca971d06a7794426802d565d3b52"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Reference.lean",
+    "source_sha256": "22a0d5429a8ff30cdf772ba33a3c50f65d3632fe25ea8c45afd841457bc5f6e1",
+    "name": "centered",
+    "decl_sha256": "0487f90165cb1859f107a28b3033d877ee2fe15af2a8f37f11fb8d8e1801bedd"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Reference.lean",
+    "source_sha256": "22a0d5429a8ff30cdf772ba33a3c50f65d3632fe25ea8c45afd841457bc5f6e1",
+    "name": "reference",
+    "decl_sha256": "567309b11e2f05fb8060127ed932215e33a7847b181fb80f0ff2e54aef29337e"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Reference.lean",
+    "source_sha256": "22a0d5429a8ff30cdf772ba33a3c50f65d3632fe25ea8c45afd841457bc5f6e1",
+    "name": "reference_apply",
+    "decl_sha256": "54f452c46762c177b696353880ac4b74d8aa2d619303791e45ea566db20e70e2"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Reference.lean",
+    "source_sha256": "22a0d5429a8ff30cdf772ba33a3c50f65d3632fe25ea8c45afd841457bc5f6e1",
+    "name": "reference_single",
+    "decl_sha256": "a1fc8f55ffecf0b292c060d22d9830b5eee1d8907ac573e0430b6f7e429cd2c5"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Kernel.lean",
+    "source_sha256": "f67ea9cfe68f2a029c3871d091d585c9902f7097552e0dd61fef7b5cf2145989",
+    "name": "exchange",
+    "decl_sha256": "4ef7d22350b9170a820d945251b986c783c129f96e01a2cf608895f4c8c80e01"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Kernel.lean",
+    "source_sha256": "f67ea9cfe68f2a029c3871d091d585c9902f7097552e0dd61fef7b5cf2145989",
+    "name": "neg_fixed",
+    "decl_sha256": "c065a515c849621cc165bddc422abd010c5b287b1b238553b615577e127a8501"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Kernel.lean",
+    "source_sha256": "f67ea9cfe68f2a029c3871d091d585c9902f7097552e0dd61fef7b5cf2145989",
+    "name": "cancel_total",
+    "decl_sha256": "fcc90712df7c6d5c1be1e695e59ad812be599128ee7b0341fa0ff4817f6b79af"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Kernel.lean",
+    "source_sha256": "f67ea9cfe68f2a029c3871d091d585c9902f7097552e0dd61fef7b5cf2145989",
+    "name": "cancel",
+    "decl_sha256": "bee060894e6fbeb2d22f8d3284b58883d0a180baa6dfc1026c871e51bfb1bdd4"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Kernel.lean",
+    "source_sha256": "f67ea9cfe68f2a029c3871d091d585c9902f7097552e0dd61fef7b5cf2145989",
+    "name": "via_basis",
+    "decl_sha256": "245a6d54e05e4fe5c46b87a87662a6b11ebb5b92897cdafc92c15f704d31006a"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "Modes",
+    "decl_sha256": "0b617f75ed0e68bfbfd172ef9456a6ea0db22ad9684d05ade385c03bbfc3c271"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "augment",
+    "decl_sha256": "8adaf9d2a70768a51c2e3843bb30f5ae0fb0774221666f02b42383f4ef78c21a"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "cut",
+    "decl_sha256": "3b2a34ae88ba7d9d2dfe64ae1bc41cd2eb49ac9278b4ee3c47afdbfb4e5a1afc"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "cut_one",
+    "decl_sha256": "973d8a6cf8ddf4348e3ed2dbb4879b9c2081dc9c7e12f15b3fb232af98e75b61"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "augment_psi",
+    "decl_sha256": "1ef7319b4de3063eabea5664bd962c561e7aa66bda8ba66afafe563259302416"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "cut_psi",
+    "decl_sha256": "89dcdf1cc46cfde9cb1895efbddcf7fa83d7d078dfc1af655accc36845380b50"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "cut_product",
+    "decl_sha256": "b4ad982c9f947caff4db5c50b1786f8c1ef61cd5bc479bc41444c1d382fbd47c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "first",
+    "decl_sha256": "487fe0c112da7170690e3ed4a5332c1f0a4a04660ca7bbe348aa0d24f9b109d7"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "second",
+    "decl_sha256": "b4f91ec2d3630657731833fc1709381bd4fd4a066ae8c3cfe5a1af9271c0934b"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "first_psi",
+    "decl_sha256": "06a68238eb1241ef556cba0745b331b2bb4aeab3da402f58765a4bfde6d0d9be"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Coefficients.lean",
+    "source_sha256": "11aa152b781c27e4729c5c1232762dc8886d8dfd7d5a905bef2f9ebb01ee8d2d",
+    "name": "first_product",
+    "decl_sha256": "76e069b6e6f9752385c32b57ee65e052798cfe205c54b202a976efe545456f34"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "first_one",
+    "decl_sha256": "5a6377dd48d0924cd60659aa0fa595f526e57cbcceba168e24c0d2ba0be2be8f"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "second_psi",
+    "decl_sha256": "3bb7edb44805ac7179f298ed2e47fdab391bebd1fc41546b5741d14e623a78d6"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "second_one",
+    "decl_sha256": "c76c8b037900f1488d90fba1d2506ede9866b5ece0dd9ebf127de5cc711d2542"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "second_product",
+    "decl_sha256": "480816799154bc21c970e5595328797a4e16a094e48cc07995ccaf28b46856c6"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "first_bilinear",
+    "decl_sha256": "00d4c3d20bb9153f193017ff165b16a742d9c8f83129f5be795cefd2bf91edde"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "as_psi",
+    "decl_sha256": "dcfc4351362ef75f3fe0cd4b54438f71a5cf415c3dd30491777aa4e626bc6f59"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "first_strength",
+    "decl_sha256": "fbbca7fdbc6eba501d6da38f9bc5d303529a6f1bbd00b55149781c776278b029"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "second_strength",
+    "decl_sha256": "609bfc3c331fbf9b4f505db8ca3e415477c8f68b8e451dbe85bc89bf765c8f74"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "chiral",
+    "decl_sha256": "2cca7a649844645cb118c69349732f42f5650e0c184261aa11094b272c9eb06c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Tests.lean",
+    "source_sha256": "7356ddd8276b6b7db41febf115d56f46c69115b1d0e0fdaa5e75b2877b6b20b8",
+    "name": "chiral_bilinear",
+    "decl_sha256": "7584372d5ff5dcf966d265d115edd11cdddd42cfc2d25d046d2af5606b79b70d"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Selective.lean",
+    "source_sha256": "1efe2ec6cdeb495b4837b9f29883ccf6a53fdf38201fb1e14c3ab2518ffc38a1",
+    "name": "test_strength",
+    "decl_sha256": "c9d2ff723e0da91fd3e72479f99946b6387dbe1a34eada4d00dc6401e18b4f1a"
+  }
+]

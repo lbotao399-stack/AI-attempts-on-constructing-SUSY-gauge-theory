@@ -1,0 +1,3 @@
+'Step17Source.Occupied.Marked.actualFirstCenteredHardAffinePhysical432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
