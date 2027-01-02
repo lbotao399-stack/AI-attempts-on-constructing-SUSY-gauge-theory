@@ -420,5 +420,14 @@ def actualIntrinsicCurrentSelectedTypedQueriesJan02:Finset RawSeed:=
 def actualIntrinsicCurrentSelectedRootReadsJan02:List (ActualOldPhysicalRead432 N.val M.val):=
   actualIntrinsicCurrentScalarRootReadJan02 S V T v cut Qcopy q r KPacking Klocal ratioKeep stages data.native
 
+/-- True default rare ordinal range on the actual original
+complete distinct raw argument list. Nondefault has no
+default list; a missing selected default representative
+is structural absence, not an identity factor. -/
+def actualIntrinsicCurrentSelectedDefaultArgsJan02:Option (List (Link N.val)):=
+  match data.native with
+  | .default a=>some (DefaultArgs a.val)
+  | _=>none
+
 end
 end Step17Source.Occupied.Marked
