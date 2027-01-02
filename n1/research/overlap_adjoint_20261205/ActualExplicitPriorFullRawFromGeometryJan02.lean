@@ -104,6 +104,61 @@ theorem actualExplicitGeometryRebindReadsJan02(k:Owner)(eligible:Owner→Prop)(o
 
 end
 
+section OriginalReboundAdmission
+variable {N M:ℕ+}{G E Seed K Optional Read:Type}
+  [Fintype G][DecidableEq G][Fintype E][DecidableEq E]
+  [DecidableEq Seed][DecidableEq K][DecidableEq Optional]
+local instance : NeZero N.val:=⟨N.ne_zero⟩
+local instance : NeZero M.val:=⟨M.ne_zero⟩
+variable [Fintype (Slot N.val)][Fintype (Slot M.val)]
+variable (D SLog:PathMatrix G G)
+local instance : Fintype (ActualPostGraphKey D):=by
+  letI:∀i j:G,Fintype (D.Path i j):=D.finite i j
+  infer_instance
+local instance : Fintype (ActualClosedScalarKey SLog):=by
+  letI:∀i:G,Fintype (SLog.Path i i):=fun i=>SLog.finite i i
+  infer_instance
+local instance : DecidableEq (ActualPostGraphKey D):=Classical.decEq _
+local instance : DecidableEq (ActualClosedScalarKey SLog):=Classical.decEq _
+variable (mult:ActualStageExponentKey D SLog E→ℕ)
+variable (Bset:Finset Seed)(Kset:Finset K)(O:Finset Optional)
+local notation "Key"=>ActualSelectedGasKey (actualOccupiedSelectedBank mult Bset Kset O)
+variable (keys:List Key)
+variable {n:ℕ}(key:Fin n↪ActualSlots (Slot N.val))
+variable (OP:PathMatrix (ActualSlots (Slot N.val)) (SignedSlot (Slot M.val)))
+variable (CP:PathMatrix (ActualSlots (Slot N.val)) (ActualSlots (Slot N.val)))
+variable (o:ActualPathReadRegistry432 OP Read)(p:ActualPathReadRegistry432 CP Read)
+variable (d:ActualPhysicalAssignment key OP CP)
+variable (P:ActualExplicitWholeSiteAdmissionPacketJan02 (Owner:=Key) key OP CP o p d)
+local instance : Fintype P.Leg:=P.finiteLeg
+local instance : DecidableEq P.Leg:=P.decLeg
+
+/-- Exact old physical admission after eligibility rebind.
+The list of actual coordinate owners is sufficient because
+the original tensor leg resolution is a bijection; every
+zero-leg E/K is tested by the separate immutable prior roster.
+No complete source legality is inferred from a nonzero term. -/
+theorem actualExplicitReboundAdmissionIffJan02(eligible:Key→Prop)(other:Prop):
+    actualExplicitWholeSiteAdmissionJan02 key OP CP o p d D SLog mult Bset Kset O keys
+      (actualExplicitRebindGeometryEligibilityJan02 key OP CP o p d P eligible other)↔
+      P.tensor.jointMatching ∧
+      (∀i:Fin n,eligible (P.tensor.owner (P.resolution.leg i))) ∧
+      (∀k∈actualOldPregraphPriorGuardOwnerRoster432 D SLog mult Bset Kset O keys,eligible k) ∧ other:=by
+  unfold actualExplicitWholeSiteAdmissionJan02 actualOldFixedWholeSiteBranchAdmitted432
+    actualOldPregraphWholeSiteAllPriorOwners432 ActualOldWholeSiteAllPriorOwners432.admitted
+    ActualOldWholeSiteTensorRecord432.admitted
+  change ((P.tensor.jointMatching∧(∀i:P.Leg,eligible (P.tensor.owner i)))∧
+      (∀k∈actualOldPregraphPriorGuardOwnerRoster432 D SLog mult Bset Kset O keys,eligible k))∧other↔_
+  constructor
+  · intro h
+    exact ⟨h.1.1.1,fun i=>h.1.1.2 (P.resolution.leg i),h.1.2,h.2⟩
+  · rintro ⟨hj,hl,hp,ho⟩
+    refine ⟨⟨⟨hj,?_⟩,hp⟩,ho⟩
+    intro i
+    simpa using hl (P.resolution.leg.symm i)
+
+end OriginalReboundAdmission
+
 section ActualRaw
 variable {N M:ℕ+}{Owner:Type}
 local instance : NeZero N.val:=⟨N.ne_zero⟩

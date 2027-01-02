@@ -5,6 +5,7 @@ import ActualExplicitClassicalGaugeCarrierJan02
 import ActualExplicitOutputRawUnitSclJan02
 import ActualExplicitGaugeOwnerOptionalJan02
 import ActualExplicitGaugeSixNestedReadsJan02
+import ActualOldNativeOutputBadClearance432
 import ActualExplicitMeasuredSymmetricReadJan02
 import ActualExplicitSelectedScalarRootRebindJan02
 import ActualExplicitFixedSymmetricRegionJan02
@@ -43,6 +44,9 @@ import ActualCProtectedOuterHeldJan02
 import ActualCPhysicalForestTagQueriesJan02
 import ActualCorrectedCurrentProfileReadsJan02
 import ActualCorrectedShortAffineTouchingRowsJan02
+import ActualCorrectedCurrentDirectRowsJan02
+import ActualCorrectedCurrentNonratioJan02
+import ActualCorrectedDefaultRareArgsJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
@@ -1137,6 +1141,49 @@ variable (BadSelected:Finset (NativeSite M.val))
 variable (seedIso:Seed≃actualChosenSeeds Sf Sn BadSelected)
 local notation "Xseed"=>explicitCopiedInput S V v Qcopy cut actualFirstIdentityChannel432
 local notation "seedSitesActual"=>generatedSeedSites Xseed C.gaugeStep.L id Sf Sn BadSelected
+/-- Original strict output Bad set, on the very same registered
+identity-channel coarse raw field used by generatedSeedSites.
+All four original positive face corners are present and
+threshold equality stays good. No repaired Us or numerical
+source cutoff enters this predicate. -/
+def actualExplicitMasterRawBadSitesJan02:Finset (NativeSite M.val):=by
+  classical
+  exact (Finset.univ.filter (fun q:RegisteredFace M.val=>v.tc<chord (Xseed.coarseGroup q))).biUnion
+    (fun q=>{toNativeSite (Xseed.cx q),toNativeSite (advance (Xseed.cx q) (Xseed.cμ q)),
+      toNativeSite (advance (Xseed.cx q) (Xseed.cν q)),
+      toNativeSite (advance (advance (Xseed.cx q) (Xseed.cμ q)) (Xseed.cν q))})
+
+/-- Every strictly failed actual coarse face supplies an
+existing typed output seed, via the same identity-channel
+registered geometry and actual seed equivalence. -/
+theorem actualExplicitMasterRawBadSeedJan02
+    (hBad:BadSelected=actualExplicitMasterRawBadSitesJan02)
+    (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
+    (q:RegisteredFace M.val)(hq:v.tc<chord (Xseed.coarseGroup q)):
+    ∃s:Seed,toNativeSite (Xseed.cx q)∈sites s:=by
+  classical
+  let x:=toNativeSite (Xseed.cx q)
+  have hx:x∈BadSelected:=by
+    rw [hBad]
+    exact Finset.mem_biUnion.mpr ⟨q,Finset.mem_filter.mpr ⟨Finset.mem_univ _,hq⟩,by simp [x]⟩
+  let s0:actualChosenSeeds Sf Sn BadSelected:=⟨Sum.inr (Sum.inr x),by simp [actualChosenSeeds,hx]⟩
+  let s:=seedIso.symm s0
+  refine ⟨s,?_⟩
+  rw [hSites s]
+  simp [generatedSeedSites,s,s0,x]
+
+theorem actualExplicitMasterRawBadClearanceJan02
+    (hBad:BadSelected=actualExplicitMasterRawBadSitesJan02)
+    (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
+    (H:Finset (NativeSite M.val))
+    (hSeed:Disjoint H (actualOldWholeSiteActualSeedSites432 sites))
+    (q:RegisteredFace M.val)(hq:toNativeSite (Xseed.cx q)∈H):
+    chord (Xseed.coarseGroup q)≤v.tc:=by
+  by_contra! hb
+  obtain ⟨s,hs⟩:=actualExplicitMasterRawBadSeedJan02 hBad hSites q hb
+  exact Finset.disjoint_left.mp hSeed hq
+    (Finset.mem_biUnion.mpr ⟨s,Finset.mem_univ _,hs⟩)
+
 /-- Literal declared padded union on the actual selected seed type.
 The original seed-site reindex receipt is required below. -/
 def actualExplicitMasterDeclaredStencilJan02(s0:Seed):Finset (ActualMidStoredLink432 N):=
@@ -1322,6 +1369,59 @@ def actualExplicitMasterRawShortProfilePacketJan02(p:Rraw):Packet:=
     (actualCorrectedProfileExtraJan02 wMaster activeMaster C.gaugeStep
       (actualExplicitMasterRawShortRootJan02 p) P)
 
+/-- The common physical MeanShort block keeps all three
+actual selected row labels in their original finite roster.
+Each chosen label still contributes its own Mayer; only its
+physical profile/affine read closure is common. -/
+def actualExplicitMasterMeanDirectRowsJan02(p:Rmean):
+    Finset (ActualOldAllChannelInputRow432 N M):=
+  actualCorrectedMeanShortDirectRowsJan02 p.val.1 p.val.2
+def actualExplicitMasterMeanNumericPacketJan02(p:Rmean):Packet:=
+  ((Finset.univ:Finset Rmean).filter
+    (fun q=>q.val∈actualExplicitMasterMeanDirectRowsJan02 p)).toList.foldl
+      (fun acc q=>actualOldCurrentReadPacketUnion432 acc
+        (actualExplicitMasterNumericPacketJan02 (.meanShort q))) {}
+def actualExplicitMasterMeanRootJan02(p:Rmean):Site M.val:=
+  fromNativeSite (physicalAffineAnchor (OG.fine p.val.1) (OG.noise p.val.1) p.val.2)
+def actualExplicitMasterMeanProfileBaseJan02(p:Rmean):Packet:=
+  actualExplicitMasterShortProfileBaseJan02 (actualExplicitMasterMeanNumericPacketJan02 p)
+def actualExplicitMasterMeanProfilePacketJan02(p:Rmean):Packet:=
+  let P:=actualExplicitMasterMeanProfileBaseJan02 p
+  actualOldCurrentReadPacketUnion432 P
+    (actualCorrectedProfileExtraJan02 wMaster activeMaster C.gaugeStep
+      (actualExplicitMasterMeanRootJan02 p) P)
+
+-- LocalPair determinant and Haar original short profiles have
+-- their own actual physical positive stored anchor, not a
+-- long determinant label or arbitrary new root.
+def actualExplicitMasterLinkProfileBaseJan02(p:GlobalTicket):Packet:=
+  actualExplicitMasterShortProfileBaseJan02 (actualExplicitMasterNumericPacketJan02 p)
+def actualExplicitMasterLinkProfilePacketJan02(p:GlobalTicket)(e:Link N.val):Packet:=
+  let P:=actualExplicitMasterLinkProfileBaseJan02 p
+  actualOldCurrentReadPacketUnion432 P
+    (actualCorrectedProfileExtraJan02 wMaster activeMaster C.gaugeStep
+      (actualCorrectedCurrentLinkRootJan02 S e) P)
+
+-- Complete actual original regular U hard-argument registry.
+-- It is a physical source list (not a numerical callback);
+-- original test-only U inputs belong here, but repair/column
+-- metadata is not silently made into another hard profile.
+def actualExplicitMasterDefaultHardRawJan02(q:actualOldOptionalDefaultRoster432 OG):
+    Finset (Link N.val):=
+  actualOldCurrentDefaultRawReads432 G
+    (actualExplicitCopiedInputQJan02 S.template V v cut Qcopy actualFirstIdentityChannel432) q.val
+def actualExplicitMasterFineTailHardRawJan02(q:H×F×QF):Finset (Link N.val):=
+  (actualOldNativeEllPairRead432 v.t v.rsel q.2.1 q.2.2.val.1 q.2.2.val.2).image
+    (actualOldOrdinarySignedNativeStored432 C.cutF q.1)
+def actualExplicitMasterHardPacketJan02(p:GlobalTicket):Packet:=
+  let E:=match p with
+    | .default q=>actualExplicitMasterDefaultHardRawJan02 q
+    | .fineTail q=>actualExplicitMasterFineTailHardRawJan02 q
+    | _=>∅
+  actualExplicitMasterShortProfileBaseJan02
+    {raw:=E,columns:=E.product Finset.univ,
+      z:=actualOldCurrentPhysicalCoordinateUsed432 wMaster E}
+
 open Step17Source.Occupied.ExplicitRawC234Jan02
 local notation "CKey"=>(K2⊕(K3⊕K4))
 local instance : DecidableEq CKey := Classical.decEq _
@@ -1435,7 +1535,17 @@ local notation "globalTicket"=> (⟨explicitOptionalTicketFromBaseJan02 globalBa
 local notation "GlobalRareDefault"=>actualExplicitMasterGlobalDefaultKeysJan02
   (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
   (anchorsTag:=anchorsTag)(covered:=covered)(O:=O) globalTicket.val
-variable (globalDefaultArgs:GlobalRareDefault→List (Link N.val))
+/-- True actual default profile's zero-region argument list.
+Only active literal raw/test links, or the broad singleton.
+The chosen list is fixed before rare representative selection. -/
+def actualExplicitMasterDefaultArgsJan02(q:GlobalRareDefault):List (Link N.val):=by
+  classical
+  let q0:O:=⟨q.val,(Finset.mem_filter.mp q.property).1⟩
+  exact match globalTicket.val q0 with
+  | .default p=>(actualCorrectedDefaultRareArgsJan02 (m:=M.val) activeMaster
+      (fun _=>actualExplicitMasterDefaultHardRawJan02 p) p.val).toList
+  | _=>[]
+local notation "globalDefaultArgs"=>actualExplicitMasterDefaultArgsJan02
 local notation "MasterOptionalBase"=>actualExplicitMasterGlobalOptionalPacketJan02
   (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
   (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
@@ -1463,6 +1573,18 @@ def actualExplicitMasterOptionalWithCJan02(q:Optional):Packet:=
       match globalTicket.val ⟨q,h⟩ with
       | .rawShort p=>actualOldCurrentReadPacketUnion432 (MasterOptionalBase q)
           (actualExplicitMasterRawShortProfilePacketJan02 p)
+      | .meanShort p=>actualOldCurrentReadPacketUnion432 (MasterOptionalBase q)
+          (actualExplicitMasterMeanProfilePacketJan02 p)
+      | .determinant p=>match p.val with
+          | .localPair e=>actualOldCurrentReadPacketUnion432 (MasterOptionalBase q)
+              (actualExplicitMasterLinkProfilePacketJan02 (.determinant p) e)
+          | _=>MasterOptionalBase q
+      | .haar p=>actualOldCurrentReadPacketUnion432 (MasterOptionalBase q)
+          (actualExplicitMasterLinkProfilePacketJan02 (.haar p) p.val)
+      | .default p=>actualOldCurrentReadPacketUnion432 (MasterOptionalBase q)
+          (actualExplicitMasterHardPacketJan02 (.default p))
+      | .fineTail p=>actualOldCurrentReadPacketUnion432 (MasterOptionalBase q)
+          (actualExplicitMasterHardPacketJan02 (.fineTail p))
       | _=>MasterOptionalBase q
     else MasterOptionalBase q
   | some p=>actualOldCurrentReadPacketUnion432 (MasterOptionalBase q)
@@ -1476,7 +1598,8 @@ theorem actualExplicitMasterOptionalBaseZSubJan02(q:Optional):
   cases CkeyOfOptional q with
   | none=>
     split
-    · split <;> first | exact Finset.Subset.rfl | exact Finset.subset_union_left
+    · split <;> first | exact Finset.Subset.rfl | exact Finset.subset_union_left |
+        (split <;> first | exact Finset.Subset.rfl | exact Finset.subset_union_left)
     · exact Finset.Subset.rfl
   | some p=>exact Finset.subset_union_left
 
@@ -1543,8 +1666,14 @@ local notation "originalESupport"=>actualExplicitMasterESupportJan02
 structure ActualExplicitELocalGeometryJan02 where
   root:NativeSite M.val
   liftedLength:ℕ
+  fineCoverDiameter:ℝ
+  fineCoverDiameterNonneg:0≤fineCoverDiameter
   extraStencil:Finset (NativeSite M.val)
-variable (cEL:ℝ) -- actual original fixed short connected-length cutoff constant
+-- Original §11.6 E threshold uses dMf(X_i), not lifted
+-- individual path length or the running coarse r. CE is the
+-- fixed numerical hull constant chosen before L. The actual
+-- physical source must supply dMf of the complete original X.
+variable (CE:ℝ)
 variable (globalELocalGeometry:(k:Key)→IndependentSource k→List(ℕ×Bs×Finset Mark)→List Read→
   List (ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
     (actualOldResolvedPair432 N M WMaster).bank)→ActualExplicitELocalGeometryJan02)
@@ -1660,6 +1789,7 @@ local notation "actualStageLegality"=>
     | .determinant p=>p.val∈detMasterKeep
     | _=>True) ∧
   r=(bRegion:ℝ) ∧
+  BadSelected=actualExplicitMasterRawBadSitesJan02 ∧
   (∀s0:Seed,sites s0=seedSitesActual (seedIso s0)) ∧
   regionOf=generatedRegionOf ∧ regionNames=generatedRegionNames ∧
   (∀s∈(Finset.univ:Finset Seed),∀e∈declaredStencil s,
@@ -1668,7 +1798,10 @@ local notation "actualStageLegality"=>
 -- The original physical U raw arguments (not additional graph/outer
 -- measure metadata); complete prior emitted reads and chosen tensor
 -- geometric Wick argument lists are decoded below.
-variable (globalIntrinsicURaw:PhysicalSource→Key→Finset (Link N.val))
+-- A true intrinsic raw source is determined by the immutable
+-- source at its own physical key, not outside completions.
+variable (globalIntrinsicURaw:(k:Key)→IndependentSource k→Finset (Link N.val))
+local notation "intrinsicAt" l=>fun k:Key=>globalIntrinsicURaw k (l k)
 local notation "MasterGeometryReads" l I cs j a b d bs=>fun k:Key=>
   match globalGeometry l I cs j a b d bs with
   | none=>[]
@@ -1689,7 +1822,7 @@ def actualExplicitGlobalPriorFullRawJan02(l:PhysicalSource)
   exact (globalOrder.toFinset.filter (fun k=>actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))).biUnion
     (actualExplicitPriorOwnerFullRawJan02 RF C.forest (MasterPriorArguments cs bs)
       (MasterGeometryReads l I cs j a b d bs) (fun _=>originalESupport l e)
-      (globalIntrinsicURaw l))
+      (intrinsicAt l))
 local notation "globalFullRaw" l I cs j a b d bs=>actualExplicitGlobalPriorFullRawJan02 l I cs j a b d bs
 -- Physical orbit saturation for structural dependency registration
 -- ONLY. Original globalFullRaw still decides the actual numerical
@@ -1711,7 +1844,7 @@ def actualExplicitGlobalPriorOrbitFullRawJan02(l:PhysicalSource)
     (actualExplicitPriorOwnerFullRawJan02 RF C.forest (MasterPriorArguments cs bs)
       (fun k=>MasterGeometryReads l I cs j a b d bs k++MasterOrbitGeometryReads l I cs j a b d bs k)
       (fun _=>originalESupport l e)
-      (globalIntrinsicURaw l))
+      (intrinsicAt l))
 local notation "OrbitFullRaw" l I cs j a b d bs=>actualExplicitGlobalPriorOrbitFullRawJan02 l I cs j a b d bs
 
 /-- Original complete numbered first records at this key,
@@ -1763,7 +1896,7 @@ def actualExplicitMasterKFullRawJan02(l:PhysicalSource)(I:Finset Mark)
     actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inr (.inr q)))).biUnion
       (actualExplicitPriorOwnerFullRawJan02 RF C.forest (MasterPriorArguments cs bs)
         (MasterGeometryReads l I cs j a b d bs) (fun _=>KPacking.original q)
-        (globalIntrinsicURaw l))
+        (intrinsicAt l))
 
 def actualExplicitMasterPriorRecipeJan02(l:PhysicalSource)(I:Finset Mark)
     (cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
@@ -1785,7 +1918,7 @@ def actualExplicitMasterEProjectedStencilJan02(l:PhysicalSource)(I:Finset Mark)
     (cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
     (bs:List(Bs×Bs))(k:Key):Finset (NativeSite M.val):=
   let rs:=MasterGeometryReads l I cs j a b d bs k
-  let rr:=actualOldRHSCompleteFineRawRead432 RF C.forest rs (globalIntrinsicURaw l k)
+  let rr:=actualOldRHSCompleteFineRawRead432 RF C.forest rs (globalIntrinsicURaw k (l k))
   let cr:=actualOldRHSCompleteCoarseRawRead432 RC C.gaugeStep.L rs ∅
   let B:ActualOrdinaryDecoratedRead N.val M.val:=
     {base:=globalOriginalESupport k (l k),paths:=[],slots:=∅,comparisonDeletedSlots:=∅,
@@ -1808,9 +1941,10 @@ def actualExplicitMasterPriorRemoteJan02(l:PhysicalSource)(I:Finset Mark)
   short e:=by
     classical
     exact decide (∀k∈EownerKeys e,
-      ((ELocal l I cs j a b d bs k).liftedLength:ℝ)≤cEL*r)
+      (ELocal l I cs j a b d bs k).fineCoverDiameter^3≤(C.gaugeStep.L:ℝ))
   rectangle e:=(EownerKeys e).biUnion (fun k=>
-    Finset.univ.filter (fun y=>dist y (ELocal l I cs j a b d bs k).root≤Cj*r))
+    let G:=ELocal l I cs j a b d bs k
+    Finset.univ.filter (fun y=>dist y G.root≤CE*r*(1+G.fineCoverDiameter/C.gaugeStep.L)))
   nonTree e:=(globalFullRaw l I cs j a b d bs e).filter (fun e=>Tree e=false)
 local notation "globalRemote"=>actualExplicitMasterPriorRemoteJan02
 
@@ -1833,6 +1967,23 @@ local notation "remoteComplete" l I cs j a b d bs e=>
   actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree
     (explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
       (globalRemote l I cs j a b d bs) (globalFullRaw l I cs j a b d bs)) e
+/-- Complete remote test entails the original actual
+raw coarse clearance on its actual H600 query, not a new
+bad-flag assumption on repaired W or an arbitrary completion. -/
+theorem actualExplicitMasterRemoteCoarseClearanceJan02(l:PhysicalSource)
+    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs))(e:Copy)
+    (hBad:BadSelected=actualExplicitMasterRawBadSitesJan02)
+    (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
+    (hr:remoteComplete l I cs j a b d bs e=true)
+    (q:RegisteredFace M.val)
+    (hq:toNativeSite (Xseed.cx q)∈actualOldWholeSiteRemote600Read432 C.gaugeStep.L r
+      (explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+        (globalRemote l I cs j a b d bs) (globalFullRaw l I cs j a b d bs)) e):
+    chord (Xseed.coarseGroup q)≤v.tc:=by
+  have h:=(of_decide_eq_true hr).1
+  exact actualExplicitMasterRawBadClearanceJan02 hBad hSites _ h q hq
+
 /-- EXACT genuine per-role alternatives on this fixed structural
 branch. Each remote E has principal or one actual list-position
 companion representative; nonremote sole raw. Default directly
@@ -2382,6 +2533,28 @@ def actualExplicitMasterRawShortClassMayerJan02(anchor:Key)(σ:Signature)
       (actualCorrectedShortAffineCurrentJan02 Aσ Dcopy OG.selected localRows z)
       β out p.val.1 p.val.2)-1
 
+/-- Original selected MeanShort scalar per numbered color
+label on the common full three-color physical row source.
+The f extension and profile use the identical selected local
+touching-row set for every color, while the one original
+positive mean square and one Mayer retain their own label. -/
+def actualExplicitMasterMeanShortClassMayerJan02(anchor:Key)(σ:Signature)
+    (p:Rmean)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):ℂ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let P:=actualExplicitMasterMeanProfileBaseJan02 p
+  let direct:=actualExplicitMasterMeanDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected localRows
+    V (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p))
+    χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
+  if out=0 then 0 else Complex.exp (actualOldShortAnalyticMeanExponent432 OG.selected
+    (actualCorrectedShortAffineMeanJan02 Aσ Dcopy OG.selected localRows)
+    β out p.val.1 p.val.2)-1
+
 /-- The actual chart uses the same raw class support and explicit
 coordinate population. The literal original Z membership lemma
 binds the endpoint proof required by the original local ratio
@@ -2694,6 +2867,69 @@ theorem actualExplicitMasterLocalRareMassEqJan02(anchor:Key)(σ:Signature)(p p':
   rw [h]
 
 
+/-- One exact original selected nonratio Mayer on the rebound
+physical class, using the new corrected literal numerical
+source for every one of the ten constructor families. A ratio
+ticket is unit here because its original ratio product is
+evaluated separately, never a second Mayer. The actual rare
+prefixes are likewise attached once by the class base below. -/
+def actualExplicitMasterLocalCurrentMayerJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):ℂ:=by
+  classical
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:p∈Group anchor σ:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
+  have hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qG∈σ.members:=by
+    rw [←actualExplicitMasterReboundMembersJan02 anchor σ ls]
+    exact (actualOldGammaCurrentOptionalMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ qG).mp q.property
+  let width:=actualCOuterRadius CL dout r v
+  let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
+  exact match h:globalTicket.val qG with
+    | .default a=>actualCorrectedCurrentDefaultMayerJan02 S V T v Qcopy cut sites r Aσ
+        anchorsTag covered (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
+        χowner cchart (fun _=>actualExplicitMasterDefaultHardRawJan02 a) a z
+    | .rawShort a=>actualExplicitMasterRawShortClassMayerJan02 anchor σ a χout CL dout z
+    | .meanShort a=>actualExplicitMasterMeanShortClassMayerJan02 anchor σ a χout CL dout z
+    | .determinant a=>actualCorrectedCurrentDetMayerJan02 S V sites r Aσ χout AF (actualExplicitMasterLinkProfileBaseJan02 (.determinant a)) width a z
+    | .haar a=>actualCorrectedCurrentHaarMayerJan02 S V T v Qcopy cut sites r Aσ
+        anchorsTag covered χout (actualExplicitMasterLinkProfileBaseJan02 (.haar a)) width a z
+    | .fineTail a=>actualCorrectedCurrentFineTailMayerJan02 S v cut sites r Aσ
+        χowner cchart β (actualExplicitMasterFineTailHardRawJan02 a) a z
+    | .coarseTail a=>actualCorrectedCurrentCoarseTailMayerJan02 S V v cut β a
+    | .loopC2 a _=>actualExplicitMasterCClassMayerJan02 anchor σ p hp qG (.inl a)
+        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+        hk χhard z (fun u=>χout (u^2)) CL dout
+    | .classicalC3 a _=>actualExplicitMasterCClassMayerJan02 anchor σ p hp qG (.inr (.inl a))
+        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+        hk χhard z (fun u=>χout (u^2)) CL dout
+    | .classicalC4 a _=>actualExplicitMasterCClassMayerJan02 anchor σ p hp qG (.inr (.inr a))
+        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+        hk χhard z (fun u=>χout (u^2)) CL dout
+    | .ratio _=>1
+
+/-- Exact original nonratio scalar product excludes local ratio
+labels, and carries the one genuine rare product (all original
+E companion and default prefix ordinals). The assigned
+inherited E/K coefficient here MUST be the unrefined original
+guarded source. Do not multiply a second prefix in its bank. -/
+def actualExplicitMasterLocalDirectBaseJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (χrare:Link N.val→ℝ→ℝ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):ℂ:=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  actualOldGammaNonRatioBase432 sites r mult Kset O C.gaugeStep.L C.cutF
+    (GlobalTable p).table.decorated (actualExplicitMasterReboundComponentJan02 anchor σ ls)
+    (actualExplicitGlobalMasterLocalRatioKeyJan02 σ)
+    (fun a z=>if ha:a∈LocalOpt anchor σ ls then
+      actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout ⟨a,ha⟩ z
+      else 0)
+    (fun z=>(actualExplicitMasterLocalRareMassJan02 anchor σ p χrare z:ℂ)) z
+
 -- Reenter the actual same fixed repair/tag sample on the true
 -- class chart, not any numerical value from the Unit master.
 local notation "Aσ" anchor σ=>actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
@@ -2961,6 +3197,58 @@ def actualExplicitMasterLocalPointRegionRowsJan02(anchor:Key)(σ:Signature)(p:GB
         pure [⟨fun _=>w,w.term.2,fun _=>rfl,‖w.term.1‖,fun _=>le_rfl⟩]
       else none)).map List.reverse)
 
+/-- Every actual global ordinal is bounded in its literal
+reversed original region list. Use this actual finite index,
+rather than an Option fallback to a zero coefficient. -/
+def actualExplicitMasterReverseRegionIndexJan02(i:Fin regionsM.reverse.length):Fin q:=
+  ⟨q-1-i.val,by
+    have h:i.val<q:=by simpa using i.isLt
+    omega⟩
+local notation "revRegion"=>actualExplicitMasterReverseRegionIndexJan02
+theorem actualExplicitMasterReverseRegionRowJan02(i:Fin regionsM.reverse.length):
+    regionsM.reverse.get i=(regionNames (revRegion i),
+      actualExplicitMasterRegionStructuralWordsJan02 m prior FcM VscM regionOf rFc rVsc query
+        (revRegion i) (regionSelections (revRegion i))):=by
+  rw [List.get_reverse']
+  simp [actualExplicitMasterReverseRegionIndexJan02]
+
+def actualExplicitMasterRegionOrdinalTotalJan02(p:GB)(i:Fin regionsM.reverse.length):
+    Fin (regionSelections (revRegion i)).choices.length:=by
+  let ords:=(actualExplicitOriginalOrdinalAtJan02 () regionsM p.1.2.1.1).1
+  have hlen:ords.length=regionsM.reverse.length:=
+    actualExplicitOriginalOrdinalAtCountJan02 () regionsM p.1.2.1.1
+  let j:Fin ords.length:=Fin.cast hlen.symm i
+  have hv:=actualExplicitOriginalOrdinalAtValidJan02 () regionsM p.1.2.1.1
+  have hh:=hv.get j.isLt (by simpa using i.isLt: i.val<(regionsM.reverse.map Prod.snd).length)
+  have hr:=actualExplicitMasterReverseRegionRowJan02 i
+  refine ⟨ords.get j,?_⟩
+  simpa [j,List.get_map,hr,actualExplicitMasterRegionStructuralWordsJan02] using hh
+
+/-- Total original local point word list: the same actual picked
+ordinal on each true region owned by this physical component,
+retaining original global order and then reversing to the
+chronological argument of the original word recursion. -/
+def actualExplicitMasterLocalPointWordsTotalJan02(anchor:Key)(σ:Signature)(p:GB)
+    (z:(Aσ anchor σ).used→ℝ):
+    List (ActualOldPricedNumberedWord432 (Slot N.val) Read Unit):=
+  (((List.finRange regionsM.reverse.length).filter
+      (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)).map fun i=>
+    let w:=actualExplicitMasterClassRegionWordJan02 anchor σ (revRegion i)
+      (actualExplicitMasterRegionOrdinalTotalJan02 p i) z
+    ⟨fun _=>w,w.term.2,fun _=>rfl,‖w.term.1‖,fun _=>le_rfl⟩).reverse
+
+def actualExplicitMasterLocalPointLwTotalJan02(anchor:Key)(σ:Signature)(p:GB)
+    (z:(Aσ anchor σ).used→ℝ):=
+  actualOldDressedCommonChartWords432 (N:=N)(M:=M) ()
+    ((actualExplicitMasterLocalPointWordsTotalJan02 anchor σ p z).map (fun w=>[w]))
+theorem actualExplicitMasterLocalPointLwCountJan02(anchor:Key)(σ:Signature)(p:GB)
+    (z:(Aσ anchor σ).used→ℝ):
+    (actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z).count=1:=by
+  unfold actualExplicitMasterLocalPointLwTotalJan02 actualOldDressedCommonChartWords432
+  rw [←List.map_reverse]
+  exact actualExplicitOriginalSingletonRowsJan02 ()
+    (actualExplicitMasterLocalPointWordsTotalJan02 anchor σ p z).reverse
+
 def actualExplicitMasterLocalAbsPathLabelsJan02(anchor:Key)(σ:Signature)(p:GB):=
   (MasterProjection p σ).flatMap (fun t=>t.source.assignment)
 
@@ -3039,26 +3327,26 @@ def actualExplicitMasterLocalAssignedAtJan02(anchor:Key)(σ:Signature)
     (d:ActualOldLaterInheritedWickAssignment432 WMaster
       (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
       (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p))
-    (z:(Aσ anchor σ).used→ℝ):Option ℂ:=do
-  let rows←actualExplicitMasterLocalPointRegionRowsJan02 anchor σ p z
-  let Lw:=actualOldDressedCommonChartWords432 (N:=N)(M:=M) () rows
-  if hj:0<Lw.count then
-    let Wz:=actualExplicitMasterClassWickJan02 anchor σ z
-    let sh:=actualExplicitMasterClassWickShapeJan02 anchor σ z
-    let pg:=actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp
-    let T:=actualOldOccupiedPhysicalGuardedPrior432 (Aσ anchor σ) (fun e:E=>mult (.inl e))
+    (z:(Aσ anchor σ).used→ℝ):ℂ:=
+  let Lw:=actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z
+  have hj:0<Lw.count:=by
+    rw [actualExplicitMasterLocalPointLwCountJan02 anchor σ p z]
+    decide
+  let Wz:=actualExplicitMasterClassWickJan02 anchor σ z
+  let sh:=actualExplicitMasterClassWickShapeJan02 anchor σ z
+  let pg:=actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp
+  let T:=actualOldOccupiedPhysicalGuardedPrior432 (Aσ anchor σ) (fun e:E=>mult (.inl e))
       pg v.t χhard χint margin P z
-    let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
+  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
       ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2))
-    some (actualOldLaterProvenanceAssignedRead432 DMn.shape SLMn.shape mult (LocalRoles σ)
+  actualOldLaterProvenanceAssignedRead432 DMn.shape SLMn.shape mult (LocalRoles σ)
       WMaster (fun _:Unit=>Wz) (fun _ _=>False) (fun _=>sh.physicalOpen) (fun _=>sh.physicalPair)
       Lw (fun _ _ _ _ _=>T) odd 1 (fun _=>LocalDiv anchor σ)
       (fun _=>actualExplicitMasterLocalPhysicalPostJan02 anchor σ z)
       I (actualExplicitMasterLocalMarkChainJan02 anchor σ p) out
       ⟨0,hj⟩ (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
       (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p) d
-      (actualExplicitMasterLocalBasisChainJan02 anchor σ p) ())
-  else none
+      (actualExplicitMasterLocalBasisChainJan02 anchor σ p) ()
 
 
 -- Exact admitted global physical sender/input owner and local
@@ -3086,10 +3374,13 @@ theorem actualExplicitMasterGlobalBranchValidJan02(p:GB)(hp:(GlobalTable p).tabl
     (fun _ _ _ _ _ _ _=>globalAdmitted p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2)
     IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) hp
 
-def actualExplicitMasterGlobalSlotOwnJan02(p:GB)(hp:(GlobalTable p).table.admissible):=
-  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+def actualExplicitMasterSlotOwnOfValidJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset):=
   actualOldPregraphPhysicalSlotGasKey432 DMn.shape SLMn.shape mult Bset Kset O
     globalOrder globalRegionKey (ga p) (gc p) (gbs p) hv.1 hv.2.1 (gword p) hv.2.2.2
+def actualExplicitMasterGlobalSlotOwnJan02(p:GB)(hp:(GlobalTable p).table.admissible):=
+  actualExplicitMasterSlotOwnOfValidJan02 p (actualExplicitMasterGlobalBranchValidJan02 p hp)
 local notation "gown" p hp=>actualExplicitMasterGlobalSlotOwnJan02 p hp
 local notation "glabel" p i=>actualExplicitAbsoluteSlotLabelJan02 (gkey p)
   (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank (gd p) i
@@ -3107,16 +3398,29 @@ theorem actualExplicitMasterGlobalSlotCoverJan02(p:GB)(hp:(GlobalTable p).table.
   · exact Or.inl ⟨⟨a,ha⟩,he⟩
   · exact Or.inr ⟨⟨b,hb⟩,he⟩
 
+theorem actualExplicitMasterTraceAssignmentsOfValidJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (k:Key):
+    (actualExplicitGlobalOwnerTraceJan02 p k).assignment=
+      ((List.finRange (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+        ((ga p).sort (·≤·)) ((gc p).sort (·≤·))).length).filter
+          (fun i=>(actualOldPregraphPhysicalSlotGasKey432 DMn.shape SLMn.shape mult Bset Kset O
+            globalOrder globalRegionKey (ga p) (gc p) (gbs p) hv.1 hv.2.1 (gword p) hv.2.2.2) (gkey p i)=some k)).map (fun i=>glabel p i):=by
+  unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitMasterOwnedAbsoluteLabelsJan02
+  dsimp only
+  rw [dif_pos ⟨hv.1,hv.2.1,hv.2.2.2⟩]
+
+/-- Admitted specialization; the underlying ordered owner
+projection is available before the actual numerical/guard
+eligibility is checked. -/
 theorem actualExplicitMasterTraceAssignmentsExactJan02(p:GB)(hp:(GlobalTable p).table.admissible)
     (k:Key):
     (actualExplicitGlobalOwnerTraceJan02 p k).assignment=
       ((List.finRange (actualOldThreeListWord ([]:List (OldRawIndex N.val))
         ((ga p).sort (·≤·)) ((gc p).sort (·≤·))).length).filter
-          (fun i=>gown p hp (gkey p i)=some k)).map (fun i=>glabel p i):=by
-  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitMasterOwnedAbsoluteLabelsJan02 actualExplicitMasterGlobalSlotOwnJan02
-  dsimp only
-  rw [dif_pos ⟨hv.1,hv.2.1,hv.2.2.2⟩]
+          (fun i=>gown p hp (gkey p i)=some k)).map (fun i=>glabel p i):=
+  actualExplicitMasterTraceAssignmentsOfValidJan02 p (actualExplicitMasterGlobalBranchValidJan02 p hp)
 
 /-- Full retained member-key trace determines the independent
 actual source at every key, even a zero-letter/zero-value role. -/
@@ -3321,11 +3625,12 @@ def actualExplicitMasterTraceOwnReadsJan02(v:Trace):List Read:=
 def actualExplicitMasterTraceGeometryReadsJan02(k:Key)(v:Trace):List Read:=
   actualExplicitMasterTracePriorReadsJan02 k v++actualExplicitMasterTraceOwnReadsJan02 v
 
-theorem actualExplicitMasterPriorReadsFromTraceJan02(p:GB)(hp:(GlobalTable p).table.admissible)(k:Key):
+theorem actualExplicitMasterPriorReadsOfValidJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)(k:Key):
     MasterPriorArguments (gcs p) (gbs p) k=
       actualExplicitMasterTracePriorReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
   classical
-  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
   rw [dif_pos hv.2.2.1,dif_pos hv.2.1]
   unfold actualExplicitGlobalPriorKeyReadsJan02 actualExplicitMasterTracePriorReadsJan02
   change _=(List.finRange GlobalRoles.length).filterMap _ |>.flatMap _
@@ -3336,32 +3641,44 @@ theorem actualExplicitMasterPriorReadsFromTraceJan02(p:GB)(hp:(GlobalTable p).ta
   intro i hi
   split <;> simp [List.get_ofFn,i.isLt]
 
+theorem actualExplicitMasterPriorReadsFromTraceJan02(p:GB)(hp:(GlobalTable p).table.admissible)(k:Key):
+    MasterPriorArguments (gcs p) (gbs p) k=
+      actualExplicitMasterTracePriorReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=
+  actualExplicitMasterPriorReadsOfValidJan02 p (actualExplicitMasterGlobalBranchValidJan02 p hp) k
+
 /-- Original generated geometry argument order is exactly the
 prior numbered first reads followed by actual input/path reads
 in the original canonical signed slot order. Outside source
 ordinals and acceptance partners are not numerical read inputs. -/
-theorem actualExplicitMasterGeometryReadsFromTraceJan02(p:GB)(hp:(GlobalTable p).table.admissible)(k:Key):
+theorem actualExplicitMasterGeometryReadsOfValidJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))(k:Key):
     MasterGeometryReads p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
       actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
   classical
-  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  -- Both exact actual gates are part of admitted original branch.
-  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
-    split at hp
-    · exact hp.2
-    · exact False.elim hp
   unfold actualExplicitMasterDecodedGeometryJan02
   rw [dif_pos hv,dif_pos hm]
   unfold actualExplicitGeometryOnlyOwnerArgumentReadsJan02 actualExplicitMasterTraceGeometryReadsJan02
     actualExplicitMasterTraceOwnReadsJan02
-  rw [actualExplicitMasterPriorReadsFromTraceJan02 p hp k,
-    actualExplicitMasterTraceAssignmentsExactJan02 p hp k]
+  rw [actualExplicitMasterPriorReadsOfValidJan02 p hv k,
+    actualExplicitMasterTraceAssignmentsOfValidJan02 p hv k]
   congr 1
   rw [List.flatMap_map]
   apply List.flatMap_congr_left
   intro i hi
   exact (actualExplicitAbsoluteSourceReads_eqJan02 _ _ _ _ _ _ _ _ i).symm
+
+theorem actualExplicitMasterGeometryReadsFromTraceJan02(p:GB)(hp:(GlobalTable p).table.admissible)(k:Key):
+    MasterGeometryReads p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
+  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  exact actualExplicitMasterGeometryReadsOfValidJan02 p hv hm k
 
 /-- Therefore per-key original source and guard legality in
 the fresh direct compiler is a true function of its retained
@@ -3374,6 +3691,191 @@ def actualExplicitMasterTraceSourceLegalJan02(k:Key)(v:Trace)
     (actualExplicitMasterTraceGeometryReadsJan02 k v) ∧
   globalPerKeyGuardLegal k (hkey ▸ v.independent.2)
     (actualExplicitMasterTraceGeometryReadsJan02 k v) v.guard
+
+/-- The reconstructed geometry other-condition really uses
+the original local source records BEFORE admission. The valid
+basis and matching receipts are structural and do not presuppose
+the actual eligibility or other-condition. -/
+theorem actualExplicitMasterDecodedOtherLocalJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p)):
+    (match globalGeometry p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) with
+      | none=>False | some P=>P.other) ↔
+      globalFixedOuterChartLegal ∧ ∀k:Key,globalPerKeySourceLegal k (p.1.1 k)
+        (actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k)):=by
+  have hr:∀k,MasterGeometryReads p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=
+    actualExplicitMasterGeometryReadsOfValidJan02 p hv hm
+  simp_rw [←hr]
+  unfold actualExplicitMasterDecodedGeometryJan02
+  rw [dif_pos hv,dif_pos hm]
+  rfl
+
+/-- A true guard test is required for every actual prior E/K
+owner, including zero-leg roles, and every actual leg owner
+(including a comparison-owned mandatory key). A current
+fixed O or post key with no leg is not an extra E/K guard. -/
+def actualExplicitMasterTraceNeedsGuardJan02(k:Key)(t:Trace):Prop:=
+  t.assignment≠[] ∨ k∈actualOldPregraphPriorGuardOwnerRoster432
+    DMn.shape SLMn.shape mult Bset Kset O globalOrder
+
+/-- Source legality itself is pointwise under actual complete
+trace equality; it is not an additional condition on the
+outside suffixes of a globally reconstructed branch. -/
+theorem actualExplicitMasterTraceIntrinsicRawEqJan02(p p':GB)(k:Key)
+    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
+    globalIntrinsicURaw k (p.1.1 k)=globalIntrinsicURaw k (p'.1.1 k):=by
+  have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent h
+  change (⟨k,p.1.1 k⟩:Σk:Key,IndependentSource k)=⟨k,p'.1.1 k⟩ at hh
+  exact congrArg (globalIntrinsicURaw k) (eq_of_heq (Sigma.mk.inj_iff.mp hh).2)
+
+theorem actualExplicitMasterTraceGuardLocalEqJan02(p p':GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
+    ownerEligible p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 k↔
+      ownerEligible p'.1.1 IGlobal (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') p'.2 k:=by
+  have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent h
+  change (⟨k,p.1.1 k⟩:Σk:Key,IndependentSource k)=⟨k,p'.1.1 k⟩ at hh
+  have hl:p.1.1 k=p'.1.1 k:=eq_of_heq (Sigma.mk.inj_iff.mp hh).2
+  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
+      actualExplicitMasterGeometryReadsOfValidJan02 p' hv' hm',hl]
+  have hg:=congrArg ActualExplicitOwnerSelectionTraceJan02.guard h
+  change GuardOf p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 k=
+    GuardOf p'.1.1 IGlobal (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') p'.2 k at hg
+  rw [h,hg]
+
+/-- The valid complete structural original assignment already
+determines a decoded whole-site record and its actual owner map.
+Neither guard eligibility nor the original other conditions are
+assumed in constructing this receipt. -/
+theorem actualExplicitMasterDecodedGeometryReceiptJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p)):
+    ∃P,globalGeometry p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p)=some P∧
+      P.tensor.jointMatching∧
+      ∀i,P.resolution.own (gkey p i)=actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i):=by
+  classical
+  unfold actualExplicitMasterDecodedGeometryJan02
+  rw [dif_pos hv,dif_pos hm]
+  refine ⟨_,rfl,?_,?_⟩
+  · exact actualExplicitDecodedWholeSiteJointJan02 _ _ _ _ _ _ _ _ _ _ _ _
+  · intro i
+    rfl
+
+/-- Exact original whole-branch admission factorization for
+the fresh actual local-source compiler. The global structure
+(valid bases and generatedMatch) is supplied before admission;
+fixed original stage/K/outer constraints are kept once. The
+only remaining physical tests read the original per-key trace,
+including every zero-leg inherited guard. -/
+theorem actualExplicitMasterPreAdmissionIffJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p)):
+    (GlobalTable p).table.admissible↔
+      ActualExplicitProvenanceChainFiberJan02.valid IGlobal (gcs p) ∧
+      actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf∧actualStageLegality∧
+      globalFixedOuterChartLegal∧
+      (∀k:Key,globalPerKeySourceLegal k (p.1.1 k)
+        (actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k)))∧
+      ∀k:Key,actualExplicitMasterTraceNeedsGuardJan02 k (actualExplicitGlobalOwnerTraceJan02 p k)→
+        ownerEligible p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 k:=by
+  classical
+  obtain ⟨P,hG,hJ,hOwn⟩:=actualExplicitMasterDecodedGeometryReceiptJan02 p hv hm
+  let E:=ownerEligible p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2
+  have ho:∀i,actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=
+      some (P.tensor.owner (P.resolution.leg i)):=
+    fun i=>(hOwn i).symm.trans (P.resolution.owner_eq i)
+  have hLeg:(∀i,E (P.tensor.owner (P.resolution.leg i)))↔
+      ∀k:Key,(actualExplicitGlobalOwnerTraceJan02 p k).assignment≠[]→E k:=by
+    constructor
+    · intro h k hk
+      obtain ⟨u,hu⟩:∃u,u∈(actualExplicitGlobalOwnerTraceJan02 p k).assignment:=by
+        cases he:(actualExplicitGlobalOwnerTraceJan02 p k).assignment with
+        | nil=>exact False.elim (hk he)
+        | cons u us=>exact ⟨u,by simp [he]⟩
+      rw [actualExplicitMasterTraceAssignmentsOfValidJan02 p hv k] at hu
+      obtain ⟨i,hi,he⟩:=List.mem_map.mp hu
+      have hp:actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=some k:=
+        (List.mem_filter.mp hi).2
+      rw [ho i] at hp
+      exact (Option.some.inj hp) ▸ h i
+    · intro h i
+      apply h
+      intro hn
+      have he:glabel p i∈(actualExplicitGlobalOwnerTraceJan02 p
+          (P.tensor.owner (P.resolution.leg i))).assignment:=by
+        rw [actualExplicitMasterTraceAssignmentsOfValidJan02 p hv]
+        exact List.mem_map.mpr ⟨i,List.mem_filter.mpr ⟨List.mem_finRange i,ho i⟩,rfl⟩
+      rw [hn] at he
+      simp at he
+  have hOther:P.other↔globalFixedOuterChartLegal∧∀k:Key,
+      globalPerKeySourceLegal k (p.1.1 k)
+        (actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k)):=by
+    have h:=actualExplicitMasterDecodedOtherLocalJan02 p hv hm
+    simpa [hG] using h
+  unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
+  rw [dif_pos hv]
+  change (globalAdmitted p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2∧
+    actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))↔_
+  simp only [hG,Option.map_some,hm,and_true]
+  rw [actualExplicitReboundAdmissionIffJan02 DMn.shape SLMn.shape mult Bset Kset O globalOrder
+    (gkey p) (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads (gd p) P E]
+  rw [hLeg,hOther]
+  simp only [hJ,true_and]
+  unfold actualExplicitMasterTraceNeedsGuardJan02
+  simp only [or_imp,forall_and]
+  tauto
+
+/-- Genuine per-key local witness transfer. After deterministic
+structural reconstruction the remaining original fresh
+compiler admission is inherited from the actual local
+representatives, not an assumption of assembled admission.
+The mark-chain union is checked by original assembly; K and
+fixed-stage legality remain the genuine common original state. -/
+theorem actualExplicitMasterAdmissionFromLocalWitnessesJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hMark:ActualExplicitProvenanceChainFiberJan02.valid IGlobal (gcs p))
+    (hK:actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf)
+    (hStage:actualStageLegality)(hOuter:globalFixedOuterChartLegal)
+    (witness:Key→GB)(hWitness:∀k,(GlobalTable (witness k)).table.admissible)
+    (hTrace:∀k,actualExplicitGlobalOwnerTraceJan02 p k=
+      actualExplicitGlobalOwnerTraceJan02 (witness k) k):
+    (GlobalTable p).table.admissible:=by
+  have hw:∀k,actualOldValidBasisProvenance432 (ga (witness k)) (gbs (witness k))∧
+      (gbs (witness k)).length=GlobalRoles.length∧(gcs (witness k)).length=GlobalRoles.length∧
+      (gc (witness k))⊆(gword (witness k)).value.raw.toFinset:=
+    fun k=>actualExplicitMasterGlobalBranchValidJan02 (witness k) (hWitness k)
+  have hwm:∀k,actualOldProvenancePhysicalMatch432 WMaster (ga (witness k)) (gc (witness k)) (gd (witness k)):=by
+    intro k
+    have h:=hWitness k
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at h
+    split at h
+    · exact h.2
+    · exact False.elim h
+  apply (actualExplicitMasterPreAdmissionIffJan02 p hv hm).mpr
+  refine ⟨hMark,hK,hStage,hOuter,?_,?_⟩
+  · intro k
+    have h:=(actualExplicitMasterPreAdmissionIffJan02 (witness k) (hw k) (hwm k)).mp (hWitness k)
+    have hs:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent (hTrace k)
+    change (⟨k,p.1.1 k⟩:Σk:Key,IndependentSource k)=⟨k,(witness k).1.1 k⟩ at hs
+    have he:p.1.1 k=(witness k).1.1 k:=eq_of_heq (Sigma.mk.inj_iff.mp hs).2
+    rw [he,hTrace k]
+    exact h.2.2.2.2.1 k
+  · intro k hk
+    have h:=(actualExplicitMasterPreAdmissionIffJan02 (witness k) (hw k) (hwm k)).mp (hWitness k)
+    apply (actualExplicitMasterTraceGuardLocalEqJan02 p (witness k) k hv (hw k) hm (hwm k) (hTrace k)).mpr
+    exact h.2.2.2.2.2 k (by simpa only [←hTrace k] using hk)
 
 /-- Recover the entire original dependent base branch (source,
 Lw ordinal, both bases, dependent assignment, complete input and
@@ -3642,7 +4144,9 @@ source checks are performed on pA, never on an unknown global
 completion. No coefficient/nonzero test. These remaining checks
 are not declared automatic for independent local records. -/
 structure ActualExplicitMasterAssemblyChecksJan02 where
-  admitted:(GlobalTable pA).table.admissible
+  valid:actualOldValidBasisProvenance432 (ga pA) (gbs pA)∧(gbs pA).length=GlobalRoles.length∧
+    (gcs pA).length=GlobalRoles.length∧(gc pA)⊆(gword pA).value.raw.toFinset
+  matched:actualOldProvenancePhysicalMatch432 WMaster (ga pA) (gc pA) (gd pA)
   -- Exact ordered records are checked against raw original
   -- indexed roles, original region ordinals and the actual
   -- reconstructed input-owner restriction, not against an
@@ -3655,7 +4159,7 @@ structure ActualExplicitMasterAssemblyChecksJan02 where
       if rOwner i=k then some (i.val,actualExplicitMasterAssembleRegionOrdinalJan02 t X i) else none)
   inputOwnerOrdered:∀k,(t k).assignment=
     ((List.finRange idxLen).filter
-      (fun i=>gown pA admitted (gkey pA i)=some k)).map (fun i=>glabel pA i)
+      (fun i=>actualExplicitMasterSlotOwnOfValidJan02 pA valid (gkey pA i)=some k)).map (fun i=>glabel pA i)
   EvariantExact:∀k,(traceA k).Evariant=(t k).Evariant
   defaultExact:∀k,(traceA k).defaultRepresentative=(t k).defaultRepresentative
   guardExact:∀k,(traceA k).guard=(t k).guard
@@ -3689,13 +4193,34 @@ theorem actualExplicitMasterAssembleTraceExactJan02(k:Key):traceA k=t k:=by
     · simp [h,hj,ords,List.getElem?_eq_getElem (by simpa using i.isLt)]
     · simp [h]
   have h4:(traceA k).assignment=(t k).assignment:=by
-    rw [actualExplicitMasterTraceAssignmentsExactJan02 pA H.admitted k,H.inputOwnerOrdered k]
+    rw [actualExplicitMasterTraceAssignmentsOfValidJan02 pA H.valid k,H.inputOwnerOrdered k]
   have h5:=H.EvariantExact k
   have h6:=H.defaultExact k
   have h7:=H.guardExact k
   cases traceA k
   cases t k
   simp_all
+
+/-- The original actual reconstructed branch's admission now
+follows from its structurally valid complete assignment and
+actual local witness records. No assumption H.admitted is
+used to establish the trace equality first. -/
+theorem actualExplicitMasterAssembleAdmittedFromWitnessesJan02
+    (hK:actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf)
+    (hStage:actualStageLegality)(hOuter:globalFixedOuterChartLegal)
+    (witness:Key→GB)(hw:∀k,(GlobalTable (witness k)).table.admissible)
+    (ht:∀k,t k=actualExplicitGlobalOwnerTraceJan02 (witness k) k):
+    (GlobalTable pA).table.admissible:=by
+  apply actualExplicitMasterAdmissionFromLocalWitnessesJan02 pA H.valid H.matched
+  · rw [actualExplicitMasterAssembleMarkListJan02 t X Y Z]
+    exact Y.markValid
+  · exact hK
+  · exact hStage
+  · exact hOuter
+  · exact witness
+  · exact hw
+  · intro k
+    exact (actualExplicitMasterAssembleTraceExactJan02 t X Y Z H k).trans (ht k)
 
 local notation "LocalRecord"=>ActualExplicitLocalSourceKeyJan02 (I:=Act)(Source:=Trace)
   DMn SLMn mult sites r Kset O
@@ -3724,11 +4249,12 @@ structure ActualExplicitMasterComponentAssemblyChecksJan02 where
       globalOrder (GlobalTable pA) k=sigs k
 variable (HC:ActualExplicitMasterComponentAssemblyChecksJan02 t X Y Z given anchors sigs)
 
-theorem actualExplicitMasterAssembleClassJan02(k:Key)(hk:k∈anchors):pA∈Group k (sigs k):=by
+theorem actualExplicitMasterAssembleClassJan02(hAdmitted:(GlobalTable pA).table.admissible)
+    (k:Key)(hk:k∈anchors):pA∈Group k (sigs k):=by
   classical
   apply Finset.mem_filter.mpr
   exact ⟨actualExplicitMasterAssembleInGlobalJan02 t X Y Z,
-    H.admitted,(HC.anchorExact k).mp hk,HC.signatureExact k hk⟩
+    hAdmitted,(HC.anchorExact k).mp hk,HC.signatureExact k hk⟩
 
 theorem actualExplicitMasterAssembleProjectionJan02(k:Key):
     MasterProjection pA (sigs k)=
@@ -3754,13 +4280,14 @@ theorem actualExplicitMasterAssembleProjectionJan02(k:Key):
 checks. Every proposed anchored local projection is the one
 computed from ONE actual admitted original branch. No search
 over global completions or independent local product claimed. -/
-theorem actualExplicitMasterCompatibleFamilyAssembledJan02:
+theorem actualExplicitMasterCompatibleFamilyAssembledJan02
+    (hAdmitted:(GlobalTable pA).table.admissible):
     ∃b:GB,b∈allGlobal ∧ (GlobalTable b).table.admissible ∧
       ∀k∈anchors,b∈Group k (sigs k) ∧
         MasterProjection b (sigs k)=
           (globalOrder.filter (fun q=>q∈(sigs k).members)).map given:=by
-  exact ⟨pA,actualExplicitMasterAssembleInGlobalJan02 t X Y Z,H.admitted,
-    fun k hk=>⟨actualExplicitMasterAssembleClassJan02 t X Y Z H given anchors sigs HC k hk,
+  exact ⟨pA,actualExplicitMasterAssembleInGlobalJan02 t X Y Z,hAdmitted,
+    fun k hk=>⟨actualExplicitMasterAssembleClassJan02 t X Y Z H given anchors sigs HC hAdmitted k hk,
       actualExplicitMasterAssembleProjectionJan02 t X Y Z H given anchors sigs HC k⟩⟩
 
 end Assemble
@@ -3854,6 +4381,86 @@ def actualExplicitMasterActualLocalAssignmentJan02(anchor:Key)(σ:Signature)(p:G
     (actualExplicitMasterLocalAbsNoRawJan02 anchor σ p hp)
     (actualExplicitMasterGlobalSendClosureJan02 anchor σ p hp)
 
+
+/-- Complete selected E guard uses EXACTLY the distinct
+regular physical raw inputs of this original occurrence.
+The rare argument order selected in the new compiler is
+the toList order of that set. The original same ordered list
+is retained in the trace before any representative is chosen. -/
+theorem actualExplicitMasterCompanionArgsExactJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(e:Copy)
+    (he:e∈actualExplicitMasterSelectedEJan02 σ):
+    globalCompanionArgs p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=
+      ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp).Eint e).toList:=by
+  simp [actualExplicitMasterCompanionArgsJan02,actualExplicitMasterCertifiedGuardOfMemberJan02,
+    certifySelectedPriorGuardJan02,actualLocalNumericRecipeJan02,he,
+    explicitWholeSiteRecipeJan02,actualOldWholeSiteActualRegularInputs432]
+
+/-- The actual selected original class coefficient before its
+one Gaussian marginal. The margin is exactly original Lemma
+10.8's complete remote guard implication on the same Aσ;
+it is a genuine physical source receipt, not another scalar
+or arbitrary weight. Original Q=1 for unmarked ordinary (and
+explicit external-marker coefficient fixed in the assigned
+bank). The rare prefix product is in the direct base ONCE. -/
+def actualExplicitMasterLocalWeightedAtJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard χint χrare:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (margin:∀e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
+      actualOldOccupiedIntProduct432 (Aσ anchor σ) χint
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e) z≠0→
+      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e)=true∧
+      actualOldOccupiedHardProduct432 (Aσ anchor σ) χhard
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e) z=1)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))
+    (z:(Aσ anchor σ).used→ℝ):ℂ:=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χhard χint margin odd out d z*
+    actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
+      (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χhard χout CL dout χrare) (fun _=>1) z
+
+-- Choose actual original smooth shape and fixed small-noise
+-- margins before the stage fit. The actual standardized scale
+-- is t/g=v.t*sqrt(y), not an independently fitted variable.
+-- χowner is the original smooth shape on squared normalized
+-- radius. δRare≤δInt/16 and the actual delayed margins are
+-- required by the original source, not a new per-label fit.
+variable (δInt δRare CLout:ℝ)(dOut:ℕ)
+local notation "standardScale"=>v.t*Real.sqrt y
+local notation "χHard"=>fun (_:Link N.val) a=>smallProfile χowner (2*(cchart*v.t)) a
+local notation "χInt"=>fun (_:Link N.val) a=>smallProfile χowner (δInt*standardScale/8) a
+local notation "χRare"=>actualCorrectedDefaultRareProfileJan02 (n:=N.val) χowner δRare standardScale
+local notation "χOut"=>χowner
+variable (allClassMargins:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ),
+    ∀e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
+      actualOldOccupiedIntProduct432 (Aσ anchor σ) χInt
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e) z≠0→
+      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e)=true∧
+      actualOldOccupiedHardProduct432 (Aσ anchor σ) χHard
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e) z=1)
+def actualExplicitMasterLocalWeightedSumJan02(anchor:Key)(σ:Signature)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))
+    (z:(Aσ anchor σ).used→ℝ):ℂ:=
+  ∑ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ,
+    actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z
+
+/-- One actual principal marginal for the class union Raw and
+explicit colored Z, on the EXACT old physical row/window
+precision. Integrability and actual positive rooted cap are
+separate source theorems (not inferred from this expression).
+The one Gaussian is already normalized and is multiplied
+with each selected signed local term only once. -/
+def actualExplicitMasterLocalIntegratedJan02(anchor:Key)(σ:Signature)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS)):ℂ:=
+  let A:=Aσ anchor σ
+  ∫ z:A.used→ℝ,
+    actualExplicitMasterLocalWeightedSumJan02 anchor σ odd out z*
+      actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) β z
 
 /-- Every retained first-basis/mark record is exactly one
 original numbered role in the same component. Role ordinal

@@ -125,5 +125,50 @@ theorem actualExplicitEmptyRareZeroJan02(z:A.used→ℝ)(H:ℂ)
   apply hzero
   simp [actualExplicitRareJointJan02]
 
+section CompanionPlateau
+variable {E K Mark Q PriorRead:Type}[Fintype E][DecidableEq E]
+  [Fintype Mark][LinearOrder Mark][LinearOrder (SignedSlot (Slot N.val))]
+variable (mult:E→ℕ)
+local notation "Copy"=>Σe:E,Fin(mult e)
+variable (R:ActualOldOccupiedPriorGuardGeometry432 A mult (K:=K))
+variable (tIn:ℝ)(χhard χint:Link N.val→ℝ→ℝ)
+variable (margin:∀c z,R.remote c=true→
+    actualOldOccupiedIntProduct432 A χint (R.Eint c) z≠0→
+    actualOldOccupiedIncomingGood432 (A.rawNative z) tIn (R.ESupport c)=true∧
+    actualOldOccupiedHardProduct432 A χhard (R.Ehard c) z=1)
+variable (P:Config N.val→ActualOldEmittedPhysicalRoleSource432
+  (N:=N)(Q:=Q)(E:=E)(K:=K)(Mark:=Mark)(Read:=PriorRead))
+
+/-- Exact original E companion zero on the strictly smaller
+rare-profile support. The rare decoder is the same physical
+noise radius (explicit receipt for the untracked alias), and
+the true complete Eint set determines the one ordered list.
+No positivity of E or of the complex Gaussian is required. -/
+theorem actualExplicitActualCompanionPlateauJan02(c:Copy)(J:Finset Mark)(z:A.used→ℝ)
+    (hr:R.remote c=true)(hv:R.variant c=.companion)
+    (hSameRadius:∀e,actualOldRareProfile432 A χrare z e=
+      χrare e (actualOldOccupiedUsedNoiseRadius432 A z e))
+    (hSmall:∀e a,χrare e a≠0→χint e a=1)
+    (hJoint:actualExplicitRareJointJan02 A χrare (R.Eint c).toList z≠0):
+    (actualOldOccupiedPhysicalGuardedPrior432 A mult R tIn χhard χint margin P z).oldE c J=0:=by
+  classical
+  have hi:actualOldOccupiedIntProduct432 A χint (R.Eint c) z=1:=by
+    unfold actualOldOccupiedIntProduct432
+    apply Finset.prod_eq_one
+    intro e he
+    apply hSmall
+    intro hz
+    apply hJoint
+    unfold actualExplicitRareJointJan02
+    rw [Finset.prod_map_toList]
+    apply Finset.prod_eq_zero he
+    exact (hSameRadius e).trans hz
+  have hm:=margin c z hr (by rw [hi];exact one_ne_zero)
+  simp only [actualOldOccupiedPhysicalGuardedPrior432,actualOldOccupiedGuardedPrior432,
+    actualOldOccupiedPhysicalGuard432]
+  rw [hv]
+  exact actualOldOccupiedECompanionPlateau432 _ _ _ _ hm.1 hm.2 hi
+end CompanionPlateau
+
 end
 end Step17Source.Occupied.Marked

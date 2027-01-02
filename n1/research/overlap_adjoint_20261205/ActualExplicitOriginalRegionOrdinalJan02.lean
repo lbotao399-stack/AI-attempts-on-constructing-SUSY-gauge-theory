@@ -36,6 +36,15 @@ theorem actualExplicitOriginalOrdinalEraseJan02(z0:Chart)(rs:List(List PWord)):
     ActualExplicitStrictRegionalOrdinalsJan02.ordinalErase,
     actualExplicitOriginalRegionRowsJan02]
 
+/-- The actual original recursion on one chosen word in each
+retained region has exactly one term, including the no-region
+case. No numerical word equality or zero filtering. -/
+theorem actualExplicitOriginalSingletonRowsJan02(z0:Chart)(ws:List PWord):
+    (actualOldPricedDuhamelExpansion432 z0 (ws.map (fun w=>[w]))).length=1:=by
+  rw [←actualExplicitOriginalRegionRowsJan02]
+  exact ActualExplicitStrictRegionalOrdinalsJan02.originalSingletonRowsCount
+    (fun t q=>actualOldPricedWordJoin432 t q z0) actualExplicitOrdinalUnitJan02 ws
+
 variable {N M:ℕ+}
 local instance : NeZero N.val:=⟨N.ne_zero⟩
 local instance : NeZero M.val:=⟨M.ne_zero⟩

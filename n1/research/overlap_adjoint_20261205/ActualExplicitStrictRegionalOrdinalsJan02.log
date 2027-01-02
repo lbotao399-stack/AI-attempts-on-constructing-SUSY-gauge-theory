@@ -20,3 +20,5 @@ Note: This linter can be disabled with `set_option linter.unnecessarySimpa false
 'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsLength' depends on axioms: [propext, Quot.sound]
 'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsComplete' depends on axioms: [propext, Quot.sound]
 'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelIndexExists' depends on axioms: [propext, Quot.sound]
+'ActualExplicitStrictRegionalOrdinalsJan02.originalSingletonRowsCount' depends on axioms: [propext]
+'ActualExplicitStrictRegionalOrdinalsJan02.ordinalSingletonRowsCount' depends on axioms: [propext, Quot.sound]

@@ -134,6 +134,19 @@ theorem ordinalLabelIndexExists(rs:List (List X))(ords:List ℕ)
   obtain ⟨i,hi⟩:=List.mem_iff_get.mp hv
   exact ⟨i,(congrArg Prod.fst hi).trans he⟩
 
+/-- Once a genuine ordinal in every retained original
+region is fixed, the literal original flatMap recursion
+contains exactly one term, including empty region lists. -/
+theorem originalSingletonRowsCount(ws:List X):
+    (originalRows join unit (ws.map (fun w=>[w]))).length=1:=by
+  induction ws with
+  | nil=>rfl
+  | cons w ws ih=>simp [originalRows,ih]
+
+theorem ordinalSingletonRowsCount(ws:List X):
+    (ordinalRows join unit (ws.map (fun w=>[w]))).length=1:=by
+  rw [ordinalLength,originalSingletonRowsCount]
+
 end ActualExplicitStrictRegionalOrdinalsJan02
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.entriesErase
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalErase
@@ -147,3 +160,6 @@ end ActualExplicitStrictRegionalOrdinalsJan02
 
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsComplete
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelIndexExists
+
+#print axioms ActualExplicitStrictRegionalOrdinalsJan02.originalSingletonRowsCount
+#print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalSingletonRowsCount
