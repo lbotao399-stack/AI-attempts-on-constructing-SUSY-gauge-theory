@@ -85,6 +85,7 @@ import ActualOldOccupiedPhysicalGuardedPrior432
 import ActualExplicitGuardedPriceSupportJan02
 import ActualExplicitPostPriceAtJan02
 import ActualExplicitFiniteColorPricePullJan02
+import ActualExplicitSharpNineMajorantsJan02
 import B7ActualOldChronologicalOneUsedSymGraphContourRead432
 import B7ActualOldSymScalarSelectedFixedLabelIdentity432
 import ActualOldLaterSelectedProvenanceDirectRead432
@@ -3630,6 +3631,12 @@ structure ActualExplicitMasterColorNineMajorantJan02
   Mc:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.Mc
   Ep:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.Ep
   Eh:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.Eh
+def actualExplicitMasterColorNineFromActualJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)
+    (p:ActualPhysicalWickMajorantsJan02 (Bσ anchor σ z).wick):
+    ActualExplicitMasterColorNineMajorantJan02 anchor σ z:=
+  ⟨p.plus,p.J,p.minus,p.P,p.Pc,p.M0,p.Mc,p.Ep,p.Eh⟩
+
 def actualExplicitMasterNinePriceFromColorJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ)(P:ActualExplicitMasterColorNineMajorantJan02 anchor σ z):
     ActualOldWickPrimitivePrice432 WMaster:=
