@@ -95,3 +95,24 @@ The first charged Gaussian exterior algebra test in CHECK-FIRST-CHARGED.log
 uses 27 exact rational positive covariance examples, checks the full
 disconnected normalization and the retained four-slot term. It is
 not a calculation of a physical lattice coupling, alpha or source cap.
+
+## Literal native source binding (strict current receipt)
+
+See NATIVE-BINDING-REPLAY.md and replay_native_binding.sh
+for the independently replayed four-file original native U01
+closure and the new direct finite NativeBinding.lean proof.
+All 52 donor and 14 binding explicit axiom reports are standard
+only, strict exit 0 at the exact original 4.32 toolchain. This
+finite source binding does not constitute a full native selected
+history or the analytic local/tilted moment source replay.
+
+Additional exact finite diagnostics can be rerun with
+python "$d/check_direct_geometry.py",
+python "$d/check_native_local_kinetic.py",
+python "$d/check_rough_faces.py", and
+python "$d/check_spin_pair_reality.py".
+Their recorded original logs are CHECK-DIRECT-GEOMETRY.log,
+CHECK-NATIVE-LOCAL-KINETIC.log, CHECK-ROUGH-FACES.log and
+CHECK-SPIN-PAIR-REALITY.log. The checks are independent finite
+arithmetic diagnostics, not a proof of the general conditional
+analytic donor assumptions.
