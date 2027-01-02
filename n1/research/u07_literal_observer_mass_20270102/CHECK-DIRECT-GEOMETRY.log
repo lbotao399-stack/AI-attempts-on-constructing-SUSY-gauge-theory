@@ -1,0 +1,4 @@
+m=2: 256 ordered pairs, 512 literal signed edge traversals, maximum 16 <= 32
+m=3: 6561 ordered pairs, 23328 literal signed edge traversals, maximum 108 <= 243
+m=4: 65536 ordered pairs, 327680 literal signed edge traversals, maximum 512 <= 1024
+PASS 72353 ordered pairs; 351520 edge traversals; exact edge multiplicities and endpoint AP signs.
