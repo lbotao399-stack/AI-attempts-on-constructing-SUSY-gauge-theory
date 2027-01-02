@@ -1,0 +1,14 @@
+[
+  {
+    "module": "ActualOldNativeSelectedPostRoleCore432",
+    "sourceSHA256": "21f15c5791b9fa4fd17d3d7d54e86611ceb479da1045d1e93ce81409a5695a77",
+    "logSHA256": "c952c98094066b2fea3848cacd1d5a9329f261a6c13aff8757e2940d4c5da24e",
+    "objectSHA256": "2c282b0bd4670aa112902676dd6ce93cafcfc7b6a185a5d75a896706647530f0",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldOccupiedGasBankCore432",
+      "OriginalActualCompletePathMatrix948",
+      "OriginalActualWickAllOutputBound851"
+    ]
+  }
+]

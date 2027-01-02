@@ -1,0 +1,67 @@
+[
+  {
+    "module": "ActualOldNativeA0CurlLiftPrice432",
+    "sourceSHA256": "5a9b04825cc568b03cb36a76f56f5f418a6ede908a75b7615e1c7c0697d193d9",
+    "logSHA256": "1489de6e2140b49c91f85422118d09f6aebeecc3265591c698267992e928aa4d",
+    "objectSHA256": "f3f8c9a1034f3acd5cafbfd5cc3c87a5ccd37f95696a3928e6f3b15dbeb4e92f",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeA0CurlCellDiffRead432",
+      "ActualOldNativeA0CurlLiftWard432",
+      "ActualOldNativeA0UniformContourDelta432"
+    ]
+  },
+  {
+    "module": "ActualOldOrdinaryStationaryRootCoeffShell432",
+    "sourceSHA256": "0a27efe96ae066f1244a0a8f518f6f3b7bbbc5bdc2231c4e785110b2b1f6b92f",
+    "logSHA256": "eb2ecf752519f95e37e180e1b8f1a3db8e4c731c2bc2c9bfeafcc9ceabd9c93f",
+    "objectSHA256": "2a82d334125b95fcd9d287a622d3a88964dadf41320fec3d55a14404c1e48ae9",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldOrdinaryStationaryRootedFaceShell432",
+      "ActualOldOrdinaryStationaryWindingShell432",
+      "ActualOldOrdinaryStationaryLiftRootedSignedEval432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeA0CurlRootedLeaf432",
+    "sourceSHA256": "2a2b42eb625409803ad4fbc7f30ce1d969b2fc66ca4f73dc1cc37f51db8363d5",
+    "logSHA256": "f3f42b15e789c21ae72fa7f33dbeda9fd5eb615111fa0ad2f19adff4cee468a1",
+    "objectSHA256": "bcc907c73c3ae1f4b731ae45e133f9a947c58142f38b300e6acf5cc4c420e6f0",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeA0CurlLiftPrice432",
+      "ActualOldOrdinaryStationaryRootCoeffShell432"
+    ]
+  },
+  {
+    "module": "ActualOldOrdinaryStationaryRootedFaceShell432",
+    "sourceSHA256": "e34402845069b6a7bacf4cc92befb508d488598202a35fbe3719870d4612ebc1",
+    "logSHA256": "621e10f074cb3b09975b0a5de81ff0059e1267993852d1ca694bb408f8007344",
+    "objectSHA256": "f85e367d8c5bfafef011f85f965d535d114db6ad06052a10dd3983b1df7956f3",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldOrdinaryStationaryRootedHits432"
+    ]
+  },
+  {
+    "module": "ActualOldOrdinaryStationaryWindingShell432",
+    "sourceSHA256": "23bc5e2534c3794e3b40f0d90c2ee771e85afdf1b54fd09d979b3120edbd737d",
+    "logSHA256": "2cf156fca489cfda98d3c3e944720c6c15d9039cffca9d86381daa99f8cbb18b",
+    "objectSHA256": "14c36afd0c73d57975ef4722969246fa53a15b58fac0fdff38c3128c383485ea",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldOrdinaryStationaryRootedGeometry432"
+    ]
+  },
+  {
+    "module": "ActualOldOrdinaryStationaryLiftRootedSignedEval432",
+    "sourceSHA256": "9409df4de719c0614d341a7b7eb1c90e46e2a7a045ac8546611da28397a963f9",
+    "logSHA256": "58b71b242b59594915e114761686387abf8c142527a80eebae5a4fbfb8cec47f",
+    "objectSHA256": "14fd9bf211a9a66d08a83aac1cb21a2d717e23e5054148a3ef2f722295de0f09",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldOrdinaryStationaryLiftGradientCancel432"
+    ]
+  }
+]

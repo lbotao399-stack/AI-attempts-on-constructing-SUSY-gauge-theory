@@ -1,0 +1,104 @@
+[
+  {
+    "module": "ActualOldNativeHeldPairCore432",
+    "sourceSHA256": "4365434e65835aba85ef61247081e831d1616c0a5cf63216fa16cfbcf71e8559",
+    "logSHA256": "fc633f923ef2d8d7ec9a5eeb44d37153557d5a0a02b6f9da32357f70d53fd3bc",
+    "objectSHA256": "fcf718941afdb1195ee46719a60015f604fd29eb6c6c857c23dcac1c8404edf5",
+    "axiomReports": 1,
+    "imports": [
+      "XuGap.ActualFiniteSU2OverlapU01"
+    ]
+  },
+  {
+    "module": "ActualOldNativeDistinctP1PrimitiveShape432",
+    "sourceSHA256": "4e616f5719b27d061224ec65f733cd9e26fc057ef253b5d73319127128d91ce0",
+    "logSHA256": "6d15c78cd1f9e37a230f555e328c4a32bb290c174f283f6f0654d28339e61f9c",
+    "objectSHA256": "be2fa4c7b0acc222bec0d89b56f1953fad5e05ae3f79e7d1372ca2d4ad4a0cce",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeFirstAlignedKTShape432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstAlignedPrimitiveShapes432",
+    "sourceSHA256": "d0ca58b4f595c3c9945f0e73cffb807d7b97b5d99abad99e40e08e08c83bb127",
+    "logSHA256": "9f83c7e8a7c9d4ead68196ff631b5ca1539a0f0b528cd7b292a3d5f473d5ce27",
+    "objectSHA256": "60288748c5c62e4b3dcaf14daab00acfe7d72ebdf6681170b98770994ccb4f7f",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeDistinctP1PrimitiveShape432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstAlignedKTShape432",
+    "sourceSHA256": "257648755b5c66d1d0a591e5d5bf0ebaf69ed8f37311d2b51c6e7d2d21118042",
+    "logSHA256": "c9ee737e44b084f42d5f69c18cfafd6aa7d4fd4e2b3cc700d3216c85cff8470a",
+    "objectSHA256": "34f82c9fbe5e0e21921cff255cdcb853c4864bc7aabfc9bc09e082942d09d268",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeFirstAlignedResolventShape432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstAlignedResolventShape432",
+    "sourceSHA256": "aadf447deaf6f51eff0ac74c450f4b9a20fba9d194458a7d2a1e5f18e1599e9d",
+    "logSHA256": "4b82de2d3f9e7e5bcca5eecc771f51af4b30f419b1f2355963f9e44f7c3f1145",
+    "objectSHA256": "7651e50bf2038cf39782055ca09b691f0e615f1782d04bfcab641eca280c363f",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeFirstAlignedPrimitiveShapeCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstAlignedSharpBankCore432",
+    "sourceSHA256": "70ab87786c79acad7e3c682764fb9d3160a553cbadf12415971c5effc10be73e",
+    "logSHA256": "4cdc9ba01106caf7ccc9bc226779a69f53b3c78c08a7e15084e7c88a0e5b8c76",
+    "objectSHA256": "c78dc921ed7fe30244e147ede5d36fe104c476040cfc4792a70d1805cbe6ce18",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeFirstAlignedPrimitiveShapes432",
+      "ActualOldNativeFirstAlignedSharpFreeCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstAlignedSharpWickPaths432",
+    "sourceSHA256": "2a946c6ad75b633bdcefccf5ab126d7720b3f60ca6620f1dd445ee8b56662615",
+    "logSHA256": "404f37c1c169cc47307fa0739ec07e1ed938dbeb5cfba9f2d052075b9617f5b1",
+    "objectSHA256": "90f0be30ca9e75105f18795df91b1c6e1c6d47a6c38e76d2dba30f467382c29b",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeFirstAlignedSharpBankCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstAlignedPrimitiveShapeCore432",
+    "sourceSHA256": "b8a6d01a3e8e4f2a3c4609d493ca4e729a70b95cf4e6704dc734b9f24f1b47ce",
+    "logSHA256": "6ea3b8df2906c2de582004e99d57a441cfe12613357cc673fcc2fdf10c01f1ee",
+    "objectSHA256": "060d65f662dc58c9d0b8f8f6984baec1c99286973df3934f208158d0deda5b8b",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeFirstAlignedPrimitivePaths432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstAlignedPrimitivePaths432",
+    "sourceSHA256": "fcd0ae5392ae935bcc472e5b2bae0edf394c4e2268f7f9ed69161d667f7ef3c3",
+    "logSHA256": "378f0da8fc27fb0099410d05846b796808f1cea22b04200d6869fe9d5b5fb2f9",
+    "objectSHA256": "74d266f366d1eff24d04ebacebfb3c75b451e27134f2a5e2c5bf73761eb77adf",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeFirstPathShapes432",
+      "ActualOldNativeHeldPairCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstAlignedSharpFreeCore432",
+    "sourceSHA256": "7b30f04f28a823731dc1bcf5fd98d2aafe67f9b45601178165a91009d6223db3",
+    "logSHA256": "9bb66963d178fdc691f7c1991718f02cc81fca99d7c26e0c346576e86542e0d0",
+    "objectSHA256": "01b76a23a516438e39af7f40dc2f834150d156b0037daeb72685e1821e8761b9",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeFirstPathShapes432"
+    ]
+  }
+]
