@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativePhysicalBandProjectionStrongFieldBeforeL432",
+  "sourceSHA256": "4f58d9700d43b09661e9173038ba1024133490313bd3b91182760cce2ced8c2f",
+  "logSHA256": "fceb45d480af4805e3dd6d3072349e6d741540dd3737f1e7cc180b3b1de3d3b6",
+  "objectSHA256": "e1f6da3928f3d6a2619eab4c29fa5e86146bd0bc364ced42ebd7e901f47f4a32",
+  "directImportObjects": {
+    "ActualNativePhysicalStrongHalfProjection432": "b94dec5aab32fc4767a2add81708811b30fef4669813c0b49e94deebbc0121c0",
+    "ActualNativePhysicalBandStrengthenedJetBudgetBeforeL432": "a15773790ad80b98afc84522112eabdc6cda022ff7e547b829c8213d9de99496",
+    "ActualOldNativePhysicalBandFieldCommonJetBound432": "76cd95e4b9f97b158cbe0fd33e434ed07d62276870bae76117dba7915c9b3c1f"
+  },
+  "exit": 0,
+  "wallSeconds": 96.2644525489959
+}

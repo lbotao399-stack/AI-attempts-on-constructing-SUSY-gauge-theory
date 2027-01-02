@@ -1,0 +1,14 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualNativePhysicalBandProjectionStrongFieldBeforeL432.lean:63:16: warning: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualNativePhysicalBandProjectionFieldAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePhysicalBandProjectionFieldBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePhysicalBandProjectionStrongFieldBeforeL432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

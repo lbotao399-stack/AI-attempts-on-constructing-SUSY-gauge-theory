@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalStrongHalfProjection432",
+  "sourceSHA256": "85bb126f9d60e26b4d35a74c5e987b89661737298e05ca1fe56f09eb41ee25d6",
+  "logSHA256": "9967bfd8ea01207149a1ba1576b1cd3d898d349745e5b4b6ad6ba49c70d0922a",
+  "objectSHA256": "b94dec5aab32fc4767a2add81708811b30fef4669813c0b49e94deebbc0121c0",
+  "directImportObjects": {
+    "ActualNativePhysicalStrongJetSeries432": "73d15e8afc5e5126190f859a7f3c2c517912814f2b4cb78bb154c73a65e8465f",
+    "ActualNativeHalfProjectionBudget432": "9af43aaa2c695f92be908a4912254f22e499f14a0a7761a7e79d648cb77e4637"
+  },
+  "exit": 0,
+  "wallSeconds": 42.38899100099661
+}
