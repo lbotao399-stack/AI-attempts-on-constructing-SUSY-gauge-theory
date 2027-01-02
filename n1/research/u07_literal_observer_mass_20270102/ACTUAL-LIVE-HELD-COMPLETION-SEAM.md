@@ -63,3 +63,40 @@ same original seed/frozen/profile and native likelihood roster
 can then be used in the separate live owner nonzero transport.
 Full local physical estimates, original source closure and
 normalized fitted history remain explicit. No U grade.
+
+## Actual current master installs both seams
+
+The current construction compiler (080d85fc and following) already
+receives the exact installed forest record
+
+    hForest : C.forest = actualExplicitOuterSampleForestJan02 sample ... .
+
+That source is the literal native auxiliary forest decoded from
+the original sampled FrameOrder. S.tree is the ordinary selected
+forest-tree mask of C.forest. The older native auxiliary forest
+route name actualOldNativeTreeRoute432 (original core blob
+9eed26f127f23eb75ba2d10326ae64c64ecc0f5f) and new raw canonical
+route name actualOldNativeRawLocalTreeRoute432 (complete original
+blob 107ea0e459103d713b616bdc759cdd78993832f6) have literally
+the same ordered-list definitions, with the one actual physical
+parent tag and same exact centered offset. This includes the
+ordered negative predecessor reads; no independent tree is used.
+The actual old mask is the finite union of these stored edge
+reads, and the native canonical raw mask is the existential site
+with the same actual read list. Thus they coincide on every key.
+This is also a previously verified source theorem
+actualOldNativeInstalledForestMaskSameRoot432 in the original
+unified forest source blob e3662765ef4f3e375d030602285343df471d1a43.
+
+The accompanying fresh source seam uses the already-installed
+OLD forest definition and literal rfl old-to-raw route equality,
+rather than importing/redefining a second forest structure.
+The actual copied field equality is also literal rfl (original
+B7ActualOldDirectReferenceDQ432 blob 72cca47ef8b07a2e887aec1872c000ad6326b921).
+The all-H signed copied source then follows the previous exact
+paper/native stored orientation map and these identical copied
+fields, so the actual literal T0 seam is not an additional
+independent physical source. The current HEq T receipt is the
+actual fresh literal T0 reference constructor, with the table
+entry definition exactly its native chosen table. Source-only
+until original coimport; no change to actual installed sample.
