@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**55.9/100** · 56/103 obligations · 缺乏交叉检验
+**57.1/100** · 63/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -8,7 +8,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
-| B | 5.7 | 12 | 9/21 |
+| B | 6.9 | 12 | 16/21 |
 | C | 26.4 | 32 | 16/19 |
 | D | 2 | 16 | 8/20 |
 | E | 9.8 | 20 | 14/24 |
@@ -36,13 +36,13 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | B08.2.1 | 0.3 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
 | B08.2.2.1 | 0.06 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
 | B08.2.2.2 | 0.24 | Accepted in [refit.md](proofs/refit.md), [mass.md](proofs/mass.md) | 缺乏交叉检验 |
-| B08.3.1 | 0.03 | Open | 缺乏交叉检验 |
-| B08.3.2 | 0.03 | Open | 缺乏交叉检验 |
-| B08.3.3 | 0.12 | Open | 缺乏交叉检验 |
-| B08.3.4 | 0.12 | Open | 缺乏交叉检验 |
-| B08.3.5 | 0.24 | Open | 缺乏交叉检验 |
-| B08.3.6 | 0.06 | Open | 缺乏交叉检验 |
-| B08.4 | 0.6 | Open | 缺乏交叉检验 |
+| B08.3.1 | 0.03 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
+| B08.3.2 | 0.03 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
+| B08.3.3 | 0.12 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
+| B08.3.4 | 0.12 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
+| B08.3.5 | 0.24 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
+| B08.3.6 | 0.06 | Accepted in [tuning.md](proofs/tuning.md), [mass.md](proofs/mass.md) | 缺乏交叉检验 |
+| B08.4 | 0.6 | Accepted in [tuning.md](proofs/tuning.md), [fit.md](proofs/fit.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
 | B08.5 | 0.6 | Open | 缺乏交叉检验 |
 | B09 | 1 | Open | 缺乏交叉检验 |
 | B10 | 1 | Open | 缺乏交叉检验 |
