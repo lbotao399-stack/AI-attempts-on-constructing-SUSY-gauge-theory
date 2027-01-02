@@ -130,3 +130,30 @@ closed log's raw and matched-flat path factors require their earlier
 true factor-two comparison and ordered raw-only transport reserve;
 the stronger rate must account for this explicitly. This finite
 root location argument cannot replace those analytic receipts.
+
+## 4. Explicit original scalar raw-only weight specialization
+
+The direct numerical token total D_p used in the fresh role decision is
+not in general the length priced by the native post bank. Introduce
+d_p as that actual intrinsic **stored** length, so the real original
+weight is exp(a d_p). The matched-flat closed Log path is the concrete
+case: the original actualRootLogPathDifference weight prices the raw
+path bank only, whereas current postDirectTokens concatenates raw and
+matched flat. Their literal shape square preserves length and therefore
+D_p=2d_p for that role. For the actual grouped D path with its charged
+canonical comparator, D_p=d_p. Other actual scalar branches require
+their own literal comparison, not an assumption that every role has the
+same factor.
+
+If D_p <= lambda d_p with lambda>=1, the entire preceding proof uses
+C1'=lambda C1 in the spatial bound, and the genuine analytic stronger
+row is at exp((a+delta)d_p). In the closed Log case lambda=2, so the
+spatial kappa is delta L/(2C1), the long threshold is
+d_p > (postCut*r-8L)/10 and the separate long reserve gives
+exp(-delta_t*(postCut*r-8L)/10). For a component decay written against
+Dplus, a reserve u satisfies exp(u Dplus) <= exp(8Lu)exp(10u d_p)
+on this true scalar role. Thus choose 10u below the available physical
+rate difference before fitting, not 5u and not an unrelated
+independently weighted comparator. This is the exact raw-only
+factor-ten correction on the same original scalar static root
+receiver.
