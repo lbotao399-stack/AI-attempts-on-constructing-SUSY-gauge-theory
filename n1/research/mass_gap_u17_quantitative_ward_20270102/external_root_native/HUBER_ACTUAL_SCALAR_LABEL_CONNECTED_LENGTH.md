@@ -64,7 +64,7 @@ positions), not the larger registered actualClassicalC3ReadList or C4
 list. The latter remains in the full raw decision read closure. The
 updated native source takes that exact based list before selection.
 
-If each recorded approach route has length d_j and its based return
+If each recorded actual post-H approach route has length d_j and its based return
 retraces it, the true numeric grade length is L Σ_j(2d_j+4). The existing
 actual rooted C3/C4 coefficient price with exp(a0 Σ_j d_j) pays it using
 a'≤a0/(2L), and the constant 4kL with k=3 or 4 is fixed between
@@ -105,3 +105,11 @@ source, not a claim that the old hidden weight has this formula. The
 same stronger Fourier strip must certify the two based route lengths
 with the constant plaquette overhead; in particular the numerical
 coefficient cap cannot be concluded from this definition alone.
+
+Note on actual original pre-H coefficient radii: the tracked
+ActualClassicalFullHPositiveFaceRecord432 appends up to three
+steps per signed positive-face approach, reverting its face
+orientation consistently. If the input price is expressed in
+pre-H original |z_j|, use the bound d_j<=|z_j|+3 and the
+fixed overhead 10kL rather than 4kL. The complete actual
+post-H direct read in the candidate already retains that prefix.

@@ -67,12 +67,16 @@ Let B_k(b) be its actual rooted sum of absolute coefficient tensor
 component magnitudes times exp(b sum_j |z_j|_1), as supplied by
 that literal row after one fixed rate reduction. The actual based
 route for each curvature contains its approach, elementary face
-boundary and return, all based at record.root. True signed
-canonical paths have actual length |z_j|_1 (winding shifts retained).
-Thus the fresh D_k=L(sum_j 2|z_j|_1+4k) gives exactly
+boundary and return, all based at record.root. The actual pre-H canonical path has length |z_j|_1 (winding
+shifts retained). Crucially the actual tracked
+ActualClassicalFullHPositiveFaceRecord432 appends a signed
+face prefix of length at most 3 to EACH transformed approach.
+Thus the actual based path after H has length at most
+2|z_j|_1+10 (approach, prefix, boundary and return).
+The fresh D_k<=L(sum_j 2|z_j|_1+10k) gives
 
     sum_{labels at root} e^{aD_k}|raw kept C_k|
-       <= C^k exp(4k aL) B_k(b),   2aL<=b.
+       <= C^k exp(10k aL) B_k(b),   2aL<=b.
 
 If a particular record route uses a longer noncanonical word,
 use its actual approach length in B_k, not the absolute value of
@@ -119,3 +123,14 @@ once the tracked generated row receipts are bound on the
 same true admitted carrier, and explicitly isolate J native
 root-length. They do not assert a completed fitted chronology
 or arbitrary all-role normalization.
+
+The exact original C3/C4 local color covariance needs no sum of
+different numbered coefficients: ActualOrdinaryClassicalChildRecord432
+sets each individual C3 record tint to the invariant epsilon and
+each C4 numbered record tint to one of the three invariant delta
+pairings. ActualClassicalC3HRecord432 and C4HRecord432 leave tint
+unchanged while carrying the signed orientation and the normalized
+H factor. The fixed individual complete based color product is
+therefore already invariant under local gauge rotation at its
+record.root. This is distinct from any fixed exposed individual
+color assignment; sum all its finite internal tint indices first.
