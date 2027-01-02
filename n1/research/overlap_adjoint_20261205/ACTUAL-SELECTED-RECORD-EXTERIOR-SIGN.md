@@ -70,3 +70,23 @@ and scalar/identity empty. Its list permutation theorem uses pair-word
 commutation, not a commutative exterior algebra assumption. Thus original
 numbered post lists can be regrouped across the same actual component
 fibers once their pre-existing literal read equality is supplied.
+
+ActualExplicitSelectedMarkedParityJan02 gives the source-level direct
+parity route: strict original record coverage has
+length(opens)+2 length(pairs)=length(input), and generatedMatch says
+open iff this original slot survives. The actual original
+actualAssignedOpenWord432 is precisely the filterMap of open targets,
+so its length equals the actual record open count, including repeated
+physical output labels before canonical collisions. Post D adds two and
+SL zero. Therefore whenever the local selected canonical output is
+nonzero, its parity is the original selected input parity. If actual
+predecessor E/K marked coefficients are combined-even and the original
+regional comparison word is even, the chosen incoming first signature
+has parity equal to the number of its odd external markers, and so
+does the actual local output. Empty factors and zero-length words are
+not excluded. The subsequent normalized integration, connected log,
+and K restore multiply/add such homogeneous coefficients and preserve
+this parity, provided external mark provenance is disjoint as already
+proved in the master. This supplies the exact induction argument, not
+an independent parity postulate on current physical emissions. Source
+candidate uncompiled.
