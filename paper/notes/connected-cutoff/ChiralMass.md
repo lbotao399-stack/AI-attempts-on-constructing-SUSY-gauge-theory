@@ -330,3 +330,117 @@ $$
 Here $\chi$ includes all sites and equal times. The volume term
 cancels. The difference of coefficient ratios has yet to be controlled,
 and this identity does not isolate the strictly time-ordered terms.
+
+## Positivity for every independent signed insertion
+
+Fix a regular gauge field. Use $D$ for the massless overlap and $C$
+for charge conjugation on components. Index the two-spin pairs as in
+`Paper.pairs`, with the lower pair in order $(3,2)$. Introduce one
+complex parameter $s_p$ per site, colour and chirality. Let $R$ be
+diagonal with the same value $s_p$ on both members of pair $p$.
+[PairGenerating.lean](PairGenerating.lean) uses the generating function
+
+$$
+F_U(s)=\frac{\mathrm{fiber}_U(\mathrm{gaussianOn}(C R))}
+                 {\mathrm{sigmaConstant}}.
+$$
+
+This normalization is independent of the gauge field and of the sources.
+The function is affine separately in each parameter. The proof uses
+the square zero of the two-spin monomial. Its zeros are precisely the
+singularities of the doubled matrix
+
+$$
+\begin{pmatrix} C(R-I)& C\\ C & C(D-I)\end{pmatrix}.
+$$
+
+[SourceKernel.lean](SourceKernel.lean) proves that these zeros avoid the
+product of open right half-planes. Indeed a kernel vector $(x,y)$ satisfies
+$x=(1-D)y$ and $Dy=-Rx$. The overlap relation implies
+
+$$
+(1-D)^*D + D^*(1-D) = D+D^*-2D^*D = 0,
+\qquad
+0=\operatorname{Re}\langle x,Dy\rangle
+=-\sum_i \operatorname{Re}R_{ii}\,|x_i|^2.
+$$
+
+Strict positivity forces $x=0$, then $Dy=0$ and $y=x+Dy=0$.
+This permits exact zero modes of $D$.
+
+[SourceConjugate.lean](SourceConjugate.lean) factors out the two copies
+of $C$. The doubled real structure intertwines the entrywise conjugate
+of the remaining matrix with the matrix for $\bar s$. The pair labels
+are crucial here because $R$ commutes with the real structure's spin
+matrix. Singular sources therefore occur in conjugate pairs.
+
+Fix the other coordinates at positive real values. Any nonconstant
+one-coordinate slice now has a unique zero, which must be real and
+nonpositive. Its values at two positive arguments have a positive real
+ratio. The constant slice has ratio one. Starting at $s_p=1/2$ for all
+$p$, the original scalar mass result fixes the sign. Moving one
+coordinate at a time proves $F_U(s)>0$ on the positive orthant.
+
+[SourceAffine.lean](SourceAffine.lean) proves that all iterated
+coordinate differences between 1 and 0 are nonnegative on the closed
+orthant. In an affine slice the difference is the slope, which is
+nonnegative by positivity at arbitrarily large positive arguments.
+[PairDifference.lean](PairDifference.lean) identifies each difference
+at zero with the actual colour product in the fiber. Repeated triples
+vanish. Summing over colours gives, for **every** ordered site and
+chirality list $v$,
+
+$$
+\frac{\mathrm{fiber}_U(\prod_i\mathrm{signedPair}(v_i))}
+     {\mathrm{sigmaConstant}}\ \ge 0 .
+$$
+
+[SignedVariation.lean](SignedVariation.lean) proves the corresponding
+absolute sum identity. For a finite positive regular gauge measure,
+$j\le6N^4$ and a positive integrated vacuum it reads
+
+$$
+\sum_{v:\mathrm{Fin}\,j\to\mathrm{Lattice}\times\mathrm{Bool}}
+ |\mathrm{sigmaSiteMoment}(v)|
+ = j!\,\frac{\mathrm{massCoeff}(j)}{\mathrm{massPartition}(0)}.
+$$
+
+With distinct sites the physical amplitude of the ordinary product of
+the subtracted chiral bilinears is itself nonnegative. The factor
+between that amplitude and the signed fiber above is exactly $2^j$.
+
+## Strictly ordered correlations
+
+[OrderVariation.lean](OrderVariation.lean) injects a strictly ordered
+list together with a permutation into the set of all lists. The strict
+order recovers the permutation, even if the time function on individual
+sites is many-to-one. [SignedSymmetry.lean](SignedSymmetry.lean)
+proves invariance of each signed product under this permutation.
+Consequently the sum over time-ordered configurations uses at most
+$1/j!$ of the full variation.
+
+Let the test have strict time ordering and absolute value bounded by $M$.
+Suppose the bilinear rows of the physical mixing matrix vanish on
+the fermionic columns, and the absolute entries of the two-by-two
+bilinear block are bounded by $D_Z$. For every sequence of chiralities
+and $j\le6N^4$, [OrderedCorrelation.lean](OrderedCorrelation.lean)
+proves for each regulator
+
+$$
+\left|\mathrm{latticeCorrelation}\right|
+\le |a|^{4j} M (2 D_Z)^j
+\frac{\mathrm{massCoeff}(j)}{\mathrm{massPartition}(0)} .
+$$
+
+The two theorems are `smooth_ordered_bound` and `sharp_ordered_bound`.
+Each uses the coefficients of its own gauge law. The sum over input
+chiralities is already included in the coefficient, so the only 2 per
+insertion is the factor from the signed pair normalization. There is no
+remaining permutation or lattice counting factor. The bound does not
+require the mod-four index condition.
+
+A uniform estimate on the scaled coefficient ratios is still needed
+along the actual sequences. The result controls absolute size. Equality
+of the two continuum limits would additionally require comparison of
+the spatial distributions of these positive weights. Mixed fermionic
+columns continue to use [the finite-prefix bound](MinorBounds.md).
