@@ -1,0 +1,6 @@
+'U07ActualMassPolynomial.actual_integrated_word_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualMassPolynomial.affine_productCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualMassPolynomial.eval_orderedWordPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualMassPolynomial.fieldWordPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualMassPolynomial.vacuumPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualMassPolynomial.leftSourcePoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
