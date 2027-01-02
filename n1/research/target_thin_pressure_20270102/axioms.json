@@ -1,0 +1,367 @@
+{
+  "TargetThinPressure.det_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.vec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.row_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.det_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.square_normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.charge_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.square_abs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.entry_le_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.row_contraction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.edge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.edge_skew": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.form_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.edge_form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.gaussian_edge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.gram_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.gram_pencil": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.paired_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.unit_corners": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.massive_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.grow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.grow_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.grow_prod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.vec_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.update_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.double": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.prod_double": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.bump": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.remove_slack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.probe_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.central": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.two_probes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.probe_empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.probe_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.parity_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.probe_odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.native_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.native_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.sea": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.sea_cast": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.sea_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.sea_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.partition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.partition_cast": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.partition_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.partition_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.density_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.integrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.ratio_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.vacuum_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.ratio_vacuum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.raw_variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.reverse_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.fewer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.recover_mixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.matched_variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.centered_variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.centered_of_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.radius_live": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.radius_inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.sublinear_sqrt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.pressure_at_radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.disk_source": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.depth_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.grid_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.affine_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.selected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.constant_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.compare_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinPressure.same_array": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
