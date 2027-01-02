@@ -14,7 +14,7 @@ import ActualExplicitMasterRegionProductJan02
 import ActualExplicitGlobalComponentSignatureJan02
 import ActualExplicitGaugeMasterReadsJan02
 import ActualExplicitGlobalGuardPacketsJan02
-import ActualExplicitDecodedWholeSitePacketJan02
+import ActualExplicitPriorFullRawFromGeometryJan02
 import ActualExplicitNativeProvenanceFiberBridgeJan02
 import ActualExplicitMasterNumericReentryJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
@@ -520,7 +520,12 @@ local notation "SLM"=>({shape:=SLmaster,coeff:=fun (_:Unit) i j p=>SLmaster.coef
 local notation "DMn"=>actualOldNativeCoarseHeldPath432 M C.cutC DM
 local notation "SLMn"=>actualOldNativeCoarseHeldPath432 M C.cutC SLM
 local notation "WMaster"=>actualOldResolveWick432 N M C.spinStep.L C.cutF C.cutC BM.wick keep
-local notation "rGraphMaster"=>actualOldNativeCoarseHeldReads432 M C.cutC DM DM0.reads
+-- Each literal selected D quadratic emits two physical coarse-site
+-- letters even when its kernel path is identity/zero-link. Include the
+-- exact role endpoint tokens in the same original read family.
+local notation "rGraphMaster"=>fun i j p=>
+  actualOldNativeCoarseHeldReads432 M C.cutC DM DM0.reads i j p++
+    [ActualOldPhysicalRead432.coarseSite i.1,ActualOldPhysicalRead432.coarseSite j.1]
 local notation "rScalarMaster"=>actualOldNativeCoarseHeldReads432 M C.cutC SLM SLmasterReads
 
 variable {Q E K Optional Mark PriorRead:Type}
@@ -592,7 +597,9 @@ local notation "regionCoarse" k=>actualOldRHSCompleteCoarseRawRead432 RC C.gauge
 variable (globalReads:Key→List Read)
 variable (globalRaw:Key→Finset (Link N.val))(globalCoarseBase:Key→Finset (Link M.val))
 local notation "globalCoarse"=>fun k:Key=>globalCoarseBase k∪SclHeld k
-local notation "rGraph"=>actualOldNativeCoarseHeldReads432 M C.cutC D Dreads
+local notation "rGraph"=>fun i j p=>
+  actualOldNativeCoarseHeldReads432 M C.cutC D Dreads i j p++
+    [ActualOldPhysicalRead432.coarseSite i.1,ActualOldPhysicalRead432.coarseSite j.1]
 local notation "rScalar"=>actualOldNativeCoarseHeldReads432 M C.cutC SL SLmasterReads
 /-- The actual known fixed global read roles and the complete actual
 post graph/scalar source enter the preowner graph with the same
@@ -1050,7 +1057,10 @@ owner read is suppressed outside an initial component. -/
 local notation "GlobalRoles"=>globalOrder.filterMap
   (actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O)
 local notation "GlobalAssign" a b=>ActualOldLaterInheritedWickAssignment432 WMaster a b
-variable {TensorLabel:Type}[Fintype TensorLabel]
+-- Original independent physical source choices (including old
+-- factor/region/optional/rare ordinals), not a separate proof-only
+-- decoded geometric tensor index.
+variable {PhysicalSource:Type}[Fintype PhysicalSource]
 local notation "GlobalRecipe"=>ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) (fun e:E=>mult (.inl e))
 variable (globalTicket:O→Ticket)
 local notation "GlobalRareDefault"=>actualExplicitMasterGlobalDefaultKeysJan02
@@ -1067,21 +1077,12 @@ local notation "MasterMandatory"=>actualExplicitMasterMandatoryOwnerReadPacketJa
   (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
   (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra)
 local notation "wMaster"=>actualOldOrdinaryNativeWindows432 N M C.gaugeStep.L sites r Tree
-variable (globalRecipe:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→GlobalRecipe)
-variable (globalRemote:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→
+variable (globalRecipe:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→GlobalRecipe)
+variable (globalRemote:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→
   ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)))
-variable (globalCompanion:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Copy→Bool)
-variable (globalFullRaw:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Copy→Finset (Link N.val))
-variable (globalRareCopies:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Finset Copy)
+variable (globalCompanion:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Copy→Bool)
+variable (globalRareCopies:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Finset Copy)
 variable (globalRareArgs:∀l j a b d bs,globalRareCopies l j a b d bs→List (Link N.val))
-local notation "MasterPrior" l j a b d bs=>
-  actualExplicitGlobalPriorGuardPacketJan02 DMn.shape SLMn.shape mult S V T v cut sites r Kset O
-    (globalRecipe l j a b d bs) (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
-    (globalFullRaw l j a b d bs) (globalRareCopies l j a b d bs) (globalRareArgs l j a b d bs)
-local notation "MasterPriorSupport" l j a b d bs=>
-  actualExplicitGlobalPriorRemoteSupportJan02 DMn.shape SLMn.shape mult S sites r Kset O
-    (globalRemote l j a b d bs) (globalFullRaw l j a b d bs)
-
 -- Genuine pre-role master gauge/matter metadata; actual raw Scl
 -- and both regional scalar root endpoints retained as before.
 local notation "masterPreReads" k=>globalReads k++
@@ -1102,22 +1103,76 @@ numbered coordinate resolution on every global branch. This
 replaces the arbitrary admitted callback by the exact original
 whole-site/prior-owner admission; only its true other physical
 branch constraints remain explicit. -/
-variable (globalWholeSite:TensorLabel→Finset Mark→List(Finset Mark×Finset Mark)→Fin LwM.count→
+variable (globalGeometry:PhysicalSource→Finset Mark→List(Finset Mark×Finset Mark)→Fin LwM.count→
   ∀a b:Bs,∀d:GlobalAssign a b,List(Bs×Bs)→
     Option (ActualExplicitWholeSiteAdmissionPacketJan02 (Owner:=Key)
       (actualOldLaterInheritedThreeListKey432 a b)
       (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
       (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d))
--- Distinct original unaggregated tensor occurrences retain their
--- own label even if the resolved coordinate choice is identical.
--- An unresolved/malformed coordinate assignment is structural none,
--- not a request to invent a geometric tensor resolution.
+-- This is the pre-eligibility original decoded geometry (constructor
+-- actualExplicitDecodedWholeSitePacketJan02). Owner eligibility is
+-- rebound only after the complete actual physical U source.
+variable (globalOwnerEligible:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,
+  GlobalAssign a b→List(Bs×Bs)→GlobalRecipe→Key→Prop)
+variable (globalOther:PhysicalSource→Finset Mark→List(Finset Mark×Finset Mark)→Fin LwM.count→
+  ∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Prop)
+-- The original physical U raw arguments (not additional graph/outer
+-- measure metadata); complete prior emitted reads and chosen tensor
+-- geometric Wick argument lists are decoded below.
+variable (globalIntrinsicURaw:PhysicalSource→Key→Finset (Link N.val))
+local notation "MasterGeometryReads" l I cs j a b d bs=>fun k:Key=>
+  match globalGeometry l I cs j a b d bs with
+  | none=>[]
+  | some P=>actualExplicitGeometryOnlyOwnerArgumentReadsJan02
+    (actualOldLaterInheritedThreeListKey432 a b)
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d P k
+local notation "MasterPriorArguments" cs bs=>fun k:Key=>
+  if hc:cs.length=GlobalRoles.length then
+    if hb:bs.length=GlobalRoles.length then
+      actualExplicitGlobalPriorKeyReadsJan02 DMn SLMn mult sites r Kset O globalOrder
+        priorRead cs hc bs hb k else []
+  else []
+/-- Literal per-copy complete prior raw physical U argument source.
+Use each actual numbered E owner only; priorRead is the genuine
+immutable emitter's read list, not other component metadata. True
+indicator plaquette inputs and complete geometric leg path reads
+are decoded before CompleteRemote/active-protector choices. -/
+def actualExplicitGlobalPriorFullRawJan02(l:PhysicalSource)
+    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs))(e:Copy):Finset (Link N.val):=by
+  classical
+  exact (globalOrder.toFinset.filter (fun k=>actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))).biUnion
+    (actualExplicitPriorOwnerFullRawJan02 RF C.forest (MasterPriorArguments cs bs)
+      (MasterGeometryReads l I cs j a b d bs) (fun _=>(globalRecipe l j a b d bs).ESupport e)
+      (globalIntrinsicURaw l))
+local notation "globalFullRaw" l I cs j a b d bs=>actualExplicitGlobalPriorFullRawJan02 l I cs j a b d bs
+local notation "WholeRecipe" l I cs j a b d bs=>explicitWholeSiteRecipeJan02
+  (fun e:E=>mult (.inl e)) (globalRecipe l j a b d bs) C.gaugeStep.L sites r Tree
+  (globalRemote l j a b d bs) (globalCompanion l j a b d bs) (globalFullRaw l I cs j a b d bs)
+local notation "globalWholeSite" l I cs j a b d bs=>
+  (globalGeometry l I cs j a b d bs).map (fun P=>
+    actualExplicitRebindGeometryEligibilityJan02 (actualOldLaterInheritedThreeListKey432 a b)
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+      (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d P
+      (globalOwnerEligible l j a b d bs (WholeRecipe l I cs j a b d bs))
+      (globalOther l I cs j a b d bs))
+-- An unresolved/malformed original coordinate assignment has none,
+-- not a request to invent a geometric resolution.
+local notation "MasterPrior" l I cs j a b d bs=>
+  actualExplicitGlobalPriorGuardPacketJan02 DMn.shape SLMn.shape mult S V T v cut sites r Kset O
+    (globalRecipe l j a b d bs) (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
+    (globalFullRaw l I cs j a b d bs) (globalRareCopies l j a b d bs) (globalRareArgs l j a b d bs)
+local notation "MasterPriorSupport" l I cs j a b d bs=>
+  actualExplicitGlobalPriorRemoteSupportJan02 DMn.shape SLMn.shape mult S sites r Kset O
+    (globalRemote l j a b d bs) (globalFullRaw l I cs j a b d bs)
+
 local notation "globalAdmitted" l=>fun I cs j a b d bs=>
   ActualExplicitProvenanceChainFiberJan02.valid I cs ∧
   (∀k∈globalOrder,∀e,actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e)→
     explicitWholeSiteChoiceAllowedJan02 (fun e:E=>mult (.inl e)) (globalRecipe l j a b d bs)
       C.gaugeStep.L sites r Tree (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
-      (globalFullRaw l j a b d bs) e) ∧
+      (globalFullRaw l I cs j a b d bs) e) ∧
   match globalWholeSite l I cs j a b d bs with
   | none=>False
   | some P=>actualExplicitWholeSiteAdmissionJan02
@@ -1128,28 +1183,22 @@ local notation "globalAdmitted" l=>fun I cs j a b d bs=>
 /-- Whole-site original guard/leg reads enter every actual
 global branch before graph, even for owner with zero legs.
 No inference from numerical coordinate coefficient. -/
-local notation "MasterWholeSiteReads" l I cs j a b d bs=>fun k:Key=>
-  match globalWholeSite l I cs j a b d bs with
-  | none=>[]
-  | some P=>actualExplicitWholeSiteOwnerReadsJan02
-    (actualOldLaterInheritedThreeListKey432 a b)
-    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d
-    DMn.shape SLMn.shape mult Bset Kset O P k
+local notation "MasterWholeSiteReads" l I cs j a b d bs=>
+  MasterGeometryReads l I cs j a b d bs
 local notation "MasterComparisonRead"=>fun (j:Fin LwM.count)(r:Region)=>
   actualOldSelectedComparisonRegionReads432 () regionsM j r ()
 
-def actualExplicitTrueGlobalMasterRecordJan02 (l:TensorLabel)
+def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
     (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
     (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs)):=
   actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM regionKey MasterMandatory MasterOptional
-    (MasterPrior l j a b d bs) (MasterPriorSupport l j a b d bs) wMaster
+    (MasterPrior l I cs j a b d bs) (MasterPriorSupport l I cs j a b d bs) wMaster
     rGraphMaster rScalarMaster (fun k=>globalReads k++MasterWholeSiteReads l I cs j a b d bs k)
     globalRaw globalCoarse priorRead MasterComparisonRead
     RF RC C.forest xiF xiC cF cC (globalAdmitted l) I cs j a b d bs
 
-local notation "GB"=>TensorLabel × (ActualExplicitBranchKeyJan02 WMaster LwM.count GlobalRoles.length ×
+local notation "GB"=>PhysicalSource × (ActualExplicitBranchKeyJan02 WMaster LwM.count GlobalRoles.length ×
   (Fin GlobalRoles.length→Finset Mark×Finset Mark))
 def actualExplicitGlobalMasterBranchesJan02:Finset GB:=by
   classical
