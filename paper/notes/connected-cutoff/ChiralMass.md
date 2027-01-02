@@ -215,3 +215,81 @@ condition concerns the subword of that block, regardless of the other
 blocks in the partition. For example a block with two fermionic
 letters and one bilinear still needs an estimate. Every retained term
 uses the original sign in `Paper.OrderedCumulants.sign`.
+
+## Coincident sites
+
+[ColourPair.lean](ColourPair.lean) orders the two spins as $(0,1)$
+for the upper chirality and $(3,2)$ for the lower one. Write $X_p$ for
+the resulting ordered gluino product at a triple $p=(x,u,a)$ of site,
+chirality and colour. The reversal incorporates the sign in the lower
+pair. Both contractions are $-1$.
+
+For a list $v$ of $j$ site and chirality labels,
+[ColourWord.lean](ColourWord.lean) gives the following physical
+insertion for `sigmaSiteMoment`.
+
+$$
+\sum_{a:\{1,\ldots,j\}\to\{0,1,2\}}
+\mathbf 1_{(v_i,a_i)\ \mathrm{all\ distinct}}
+\prod_{i=1}^j (X_{(v_i,a_i)}-1).
+$$
+
+Before the shear, a repeated triple kills the word by nilpotence and
+even commutation. For a new triple, the auxiliary derivative annihilates
+all earlier pairs, and the last contraction supplies the subtraction.
+This proves the formula by induction in the original multiplication
+order. The same nonzero auxiliary factor multiplies the vacuum and the
+marked integral. It cancels after gauge integration, even when individual
+massless backgrounds have zero Pfaffian.
+
+[ContactSelection.lean](ContactSelection.lean) proves the axial selection
+rule with all of these contacts. In particular, take one site and
+one chirality and let $B$ be its physical lattice bilinear, including
+the original subtraction of six. For two and three copies, the physical
+insertion multiplied by $2^j$ is respectively
+
+$$
+B^2+4B+12,\qquad B^3+12B^2+60B+96.
+$$
+
+Four or more copies give zero. Indeed there are only three distinct
+colours. [ColourContacts.lean](ColourContacts.lean) also proves
+$(B+6)^4=0$. At index in $4\mathbb Z$, writing $G$ for the original
+Gaussian, the exact third-moment relation is
+
+$$
+\operatorname{Ber}(G B^3)
+=-12\operatorname{Ber}(G B^2)-96\operatorname{Ber}(G).
+$$
+
+Thus the vanishing of the odd auxiliary insertion leaves contact
+terms in the ordinary physical power.
+
+## One ordinary physical moment at fixed order
+
+Let $F$ denote the original charge form, $K=6N^4$, and $P_U$ the
+normalized mass polynomial. [ChargeMoments.lean](ChargeMoments.lean)
+adds a real source $t>0$ for $F$ to the massless physical integral.
+The change of variables by $\sqrt{1+t}$ gives a determinant
+$(1+t)^K$. With the fixed `massIntegral` orientation the result is
+
+$$
+(1+t)^K P_U\left(\frac{t}{1+t}\right)
+=\sum_{i=0}^{K} [m^i]P_U(m)\,t^i(1+t)^{K-i}.
+$$
+
+Equality on this interval gives the polynomial identity. For each
+$j\le K$, [ChargeBound.lean](ChargeBound.lean) integrates its coefficient
+to obtain
+
+$$
+\mathrm{baseMoment}(F^j)
+=j!\sum_{i=0}^j {K-i\choose j-i}\,\mathrm{massCoeff}(i).
+$$
+
+Every coefficient on the right is nonnegative. Each binomial weight
+is at least one. With the principal-minor estimate in
+[MinorBounds.md](MinorBounds.md), one physical moment at $j=4k$ now
+bounds every absolute mixed integral at $k$ positions whenever $4k\le K$.
+The unsubtracted moment includes powers of the volume. Its identity
+alone gives no uniform estimate for the subtracted renormalized fields.

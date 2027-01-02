@@ -159,3 +159,47 @@ and the overlap side still has the local one. This leaves a comparison
 of actions on the fitted trajectory. Neither reflection positivity of
 the auxiliary theory nor the required partition ratio follows from the
 kernel estimate.
+
+## Finitely many coefficients for a fixed word
+
+Let $P_U(m)=\sum_j a_j m^j$ be the oriented gluino polynomial and let
+$d_i\in[0,1]$ be the eigenvalues of $D^*D$ in the frame used for the
+principal minor. Set $Q_i(m)=d_i+(1-d_i)m^2$, so $P_U^4=\prod_i Q_i$.
+For a spectral subset $s$ with $h$ omitted indices,
+[MassPrefix.lean](MassPrefix.lean) proves
+
+$$
+\prod_{i\in s}d_i
+=\sum_{j=0}^{2h}[m^j]\left(\prod_{i\in s}d_i\prod_{i\notin s}Q_i(m)\right)
+\le\sum_{j=0}^{2h}[m^j]P_U(m)^4
+\le\left(\sum_{j=0}^{2h}a_j\right)^4 .
+$$
+
+The first equality uses $Q_i(1)=1$ and the degree bound $2h$ on the
+complementary product. The first inequality retains the constant
+coefficient on $s$. The last follows by truncating each nonnegative
+factor of the fourth power separately.
+
+[MinorPrefix.lean](MinorPrefix.lean) averages over the spectral subsets
+of fixed cardinality with the squared moduli of the exterior unitary.
+The fourth power of the absolute amplitude is bounded by the resulting
+principal Gram minor. Hence the amplitude of every ordered word of
+length $h$ is bounded by $\sum_{j=0}^{2h}a_j$, including at zero modes.
+
+[MinorFinite.lean](MinorFinite.lean) needs only words of length at most
+$2k$ for $k$ mixed fields. Let $b(a)$ be 12 for a bilinear and 3 for
+a field strength times one gluino. With $Z$ the original mixing matrix,
+[PrefixMoment.lean](PrefixMoment.lean) proves
+
+$$
+\int |\mathrm{amplitude}(\mathrm{column})|\,d\mu
+\le\prod_{i=1}^k\left(\sum_a |Z_{l_i a}|b(a)\right)
+\sum_{j=0}^{4k}\mathrm{massCoeff}(j).
+$$
+
+When the vacuum is positive and $4k\le6N^4$, normalizing replaces the
+last sum by the sum of the norms of `sigmaMoment` divided by the
+respective factorials. The estimate uses the same finite gauge law
+throughout. Uniform control of those moments along the actual cutoff
+sequence remains open. The full heat replacement still involves words
+of unbounded length.

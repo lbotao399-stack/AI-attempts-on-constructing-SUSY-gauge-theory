@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -153,10 +153,22 @@ AUDIT = {
        centered_odd_statistics one_point_comparison subword_statistics moment_odd_statistics
        moment_odd_chiral connected_sector partition_sector expand_sector connected_eq_sector
        connected_restrict connected_odd_statistics connected_odd_chiral
-       connected_physical_support lattice_physical_sectors signedPair_eq signedPair_sum
-       signedPair_pow sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites
-       sigmaMoment_site_growth massCoeff_of_sites mass_ratio_site_growth
-       sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
+       connected_physical_support lattice_physical_sectors colour_expansion
+       repeated_pair_zero signedPair_colours colourPair_square colourPair_even
+       colourPair_commute colour_sub_commute colour_second_commute charge_colour_entry
+       shear_colour_last shear_colour_word fiber_colour_word fiber_contact
+       sigmaSiteMoment_eq_contact contact_powers contact_square contact_cube contact_fourth
+       colour_diagonal_vanish colour_diagonal_two colour_diagonal_three signedPair_product
+       physical_contact_selection physical_contact_odd bilinear_colours contact_same_two
+       contact_same_three contact_same_vanish contact_same_nilpotent physical_cube_contact
+       physical_charge_source physical_charge_moment massPrefix_nonneg massPrefix_mono
+       massPrefix_mul massPrefix_mul_le coeff_zero_mul_massPrefix_le massPrefix_pow_le
+       subset_gram_prefix quant_mass_prefix amplitude_mass_prefix minor_column_finite
+       column_mass_prefix moment_mass_prefix baseMoment_mass_prefix amplitude_charge_moment
+       baseMoment_charge massCoeff_sum_le_charge mixed_bound_by_charge signedPair_eq
+       signedPair_sum signedPair_pow sigma_fiber_integrable sigmaMoment_sites
+       sigmaMoment_of_sites sigmaMoment_site_growth massCoeff_of_sites
+       mass_ratio_site_growth sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
