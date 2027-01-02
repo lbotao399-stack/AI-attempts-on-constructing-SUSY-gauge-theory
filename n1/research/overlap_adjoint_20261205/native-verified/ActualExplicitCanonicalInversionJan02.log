@@ -1,0 +1,19 @@
+ActualExplicitCanonicalInversionJan02.lean:32:21: warning: This simp argument is unused:
+  List.countP_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵o̵w̵e̵r̵C̵o̵u̵n̵t̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵P̵_̵c̵o̵n̵s̵,̵h̵[̲l̲o̲w̲e̲r̲C̲o̲u̲n̲t̲,̲ ̲h̲ j (by s̵i̵m̵p̵)̵,̵s̵h̵o̵w̵s̲i̲m̲p̲)̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ w.countP (fun j̵=̵>̵d̵e̵c̵i̵d̵e̵j̲ ̲=̲>̲ ̲d̲e̲c̲i̲d̲e̲ (j < i̵)̵)̵=̵0̵i̲)̲)̲ ̲=̲ ̲0̲ from ih (fun k h̵k̵=̵>̵h̵h̲k̲ ̲=̲>̲ ̲h̲ k (by simp [hk]))]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualExplicitCanonicalInversionJan02.lean:76:29: warning: This simp argument is unused:
+  List.countP_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵o̵w̵e̵r̵C̵o̵u̵n̵t̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵P̵_̵c̵o̵n̵s̵,̵h̵j̵,̵p̵o̵w̵_̵a̵d̵d̵]̵[̲l̲o̲w̲e̲r̲C̲o̲u̲n̲t̲,̲ ̲h̲j̲,̲ ̲p̲o̲w̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualExplicitCanonicalInversionJan02.insertData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualExplicitCanonicalInversionJan02.canonicalData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualExplicitCanonicalInversionJan02.canonicalExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualExplicitCanonicalInversionJan02.canonicalSignSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
