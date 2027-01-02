@@ -307,9 +307,11 @@ product is at most one by the six-term AM–GM inequality.
 The bound concerns one link. Multiplying it by the number of removed
 links does not establish convergence of connected correlations.
 
-These formulas put both regulators on the same set of remaining
-links. Control of the difference of their induced local interactions
-along the flow is still needed.
+[Matched.md](Matched.md) gives a summable error for this comparison on
+the native schedules. The smooth inverse coupling differs from the
+prescribed hard one by a single constant fixed by the trace profile.
+The bulk faces and the sum of the connected responses over the lattice
+remain to be controlled.
 
 ## Replay
 
@@ -340,6 +342,8 @@ lake build Mathlib.MeasureTheory.Integral.Bochner.Set Mathlib.MeasureTheory.Cons
 lake build Mathlib.MeasureTheory.Measure.SeparableMeasure Mathlib.Analysis.Normed.Module.WeakDual Mathlib.Topology.MetricSpace.Cauchy
 lake build Mathlib.MeasureTheory.Function.ContinuousMapDense Mathlib.MeasureTheory.Measure.Prokhorov Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 lake build Mathlib.Analysis.MeanInequalities Mathlib.MeasureTheory.Integral.Prod Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+lake build YM.Gauge.Size Mathlib.Analysis.Calculus.ContDiff.Deriv Mathlib.Analysis.Calculus.Deriv.MeanValue
+lake build Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 lake build YM.CF.Continuum.Block YM.CF.Vale.Sail YM.CF.Vale.Archer YM.SectorNext.LARGE_FIELD_REMAINDERS.Delay
 lake build YM.CF.Vale.Basil YM.CF.Girt.Bridge YM.CF.Girt.Quay YM.CF.Skye.Bent YM.Push.SECTOR_MEASURE.Decompose YM.CF.Vale.Spur
 lake env python3 -I -B "$note/check.py" "$PWD"

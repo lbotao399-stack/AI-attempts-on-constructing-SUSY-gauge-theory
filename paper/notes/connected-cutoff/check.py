@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -221,8 +221,16 @@ AUDIT = {
        factoredCorrelation_smooth factoredCorrelation_sharp hidden_center_exists
        hidden_center_unique hidden_star_disjoint starRatio_flat starRatio_flat_sharp
        six_integral_le_one six_integral_change faceSixthNorm_pow faceSixthNorm_nonneg
-       starRatio_integral starRatio_compare starRatio_smooth_sharp
-       sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
+       starRatio_integral starRatio_compare starRatio_smooth_sharp core_radius_log_sq
+       core_tail_uniform core_tail_tendsto_filter core_tail_tendsto core_haar_shell
+       core_haar_bound core_haar_quartic core_haar_lower faceSixthNorm_abs
+       faceSixthNorm_eq_lpNorm faceSixthNorm_const_smul faceSixthNorm_add_le
+       faceSixthNorm_reverse faceSixthNorm_normalize_memLp faceSixthNorm_normalize
+       starRatio_compare_raw core_log_remainder core_size core_log_shift core_flow
+       core_log_error core_inside core_scale_ready core_outside core_relative_bound
+       core_tail_shifted coreSmooth_eq coreSmooth_bounded coreSmooth_unit core_match
+       starRatio_matched starRatio_summable starRatio_month sharpLaw_sigmaMoment_sites
+       sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
