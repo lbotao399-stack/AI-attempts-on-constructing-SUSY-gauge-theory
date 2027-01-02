@@ -2,6 +2,7 @@ import ActualRegularBadReadHaloJan02
 import ActualHistoricalCoverInflationJan02
 import ActualIntrinsicStaticFamilyCopyPrefixJan02
 import ActualFreshCoherentProfilesJan02
+import ActualIntrinsicReferenceAssignmentMatchJan02
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualIntrinsicStaticNativeLeafInputJan02
@@ -579,6 +580,31 @@ theorem actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02
   obtain ⟨⟨rs,HH⟩,hH,AA,hA,he⟩:=h
   cases he
   exact actualIntrinsicCanonicalHeaderCommonOwnerKeysJan02 (rows:=rows) (H:=H) hH
+
+
+/-- Actual successful original assigned header yields its absolute
+matching source directly, with no global witness or guessed send
+facts. The checked original incoming basis cast is exact. -/
+theorem actualIntrinsicCanonicalAssignedAbsoluteFactsJan02
+    (rows:ActualRows)(H:Header rows)(A0:Assigned rows H)
+    (h:actualIntrinsicCanonicalHeaderAndAssignedJan02 S V v cut Qcopy bits b priority d0 χ prior priorScalar
+      lo hi ω commonKeep keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+      rankStatic staticRows labels=some ⟨rows,H,A0⟩):
+    ∃hRaw:∀p∈labels,∃s,(p.1=.inr (.inl s))∨p.1=.inr (.inr s),
+      ∃hSend:∀p∈labels,∀j q,p.2=.inr (.inl ⟨j,q⟩)→∃v∈labels,v.1=j,
+        (labels.map Sigma.fst).Nodup∧
+        actualOldProvenancePhysicalMatch432 W0
+          (actualExplicitAbsoluteIncomingSetJan02 (actualOldResolvedOpen432 N M W0).bank
+            (actualOldResolvedPair432 N M W0).bank labels)
+          (actualExplicitAbsoluteComparisonSetJan02 (actualOldResolvedOpen432 N M W0).bank
+            (actualOldResolvedPair432 N M W0).bank labels)
+          (actualIntrinsicAbsoluteAssignmentJan02 W0 labels hRaw hSend):=by
+  classical
+  unfold actualIntrinsicCanonicalHeaderAndAssignedJan02 at h
+  simp only [Option.bind_eq_some_iff] at h
+  obtain ⟨⟨rs,HH⟩,hH,AA,hA,he⟩:=h
+  cases he
+  exact actualIntrinsicHeaderAssignedSourceFactsJan02 DG SC rows actualOwners rawOwn H W0 labels A0 hA
 
 
 section ReferenceTransport
@@ -2497,6 +2523,51 @@ theorem actualIntrinsicCanonicalCompleteLocalOptionEventJan02
   rw [dif_neg he] at hw
   contradiction
 
+/-- The actual successful local source reads every absolute assigned
+input physical site in its literal final connected support Xout.
+This follows from its selected original owner incidence, not from
+a new graph or the larger emitted Y. It supplies cross-family input
+uniqueness and true basis/root compatibility. -/
+theorem actualIntrinsicCanonicalCompleteLocalAssignedInputSupportJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w)
+    (p:ActualExplicitAbsoluteSlotLabelJan02 OP CP)(hp:p∈labels):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualExplicitInputPhysicalSiteJan02 p.1)∈Xout:=by
+  classical
+  have he:CanonicalEvent:=actualIntrinsicCanonicalCompleteLocalOptionEventJan02 (w:=w) hw
+  dsimp only at he
+  obtain ⟨hSource,_,_,_,hEvent⟩:=he
+  unfold actualIntrinsicCanonicalLocalSourceInputsExactJan02 at hSource
+  have hBuild:actualIntrinsicHeaderAssignedBuildJan02 DG SC rows actualOwners rawOwn H W0 labels=some A0:=by tauto
+  obtain ⟨hRaw,hSend,hUnique,hm⟩:=actualIntrinsicHeaderAssignedSourceFactsJan02 DG SC rows actualOwners rawOwn H W0 labels A0 hBuild
+  obtain ⟨hA,hC⟩:=actualIntrinsicHeaderAssignedBasisSetsExactJan02 DG SC rows actualOwners rawOwn H W0 labels A0 hBuild
+  have hi:p.1∈Set.range key:=by
+    rw [←hA,←hC]
+    exact (actualExplicitCanonicalLocalKeyRangeJan02 W0 labels hRaw p.1).mpr ⟨p,hp,rfl⟩
+  obtain ⟨i,hi⟩:=hi
+  obtain ⟨hCount,hFinal⟩:=hEvent
+  let j:Fin Lw.count:=⟨0,by omega⟩
+  dsimp only at hFinal
+  unfold actualIntrinsicCanonicalFinalLocalEventJan02 at hFinal
+  have hReg:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal:=by tauto
+  have ha:(Rfinal j).table.admissible:=by
+    obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=hReg
+    exact hA.1
+  have hr:∃k:Key,(.fineSite (actualExplicitInputPhysicalSiteJan02 (key i)):Read)∈(Rfinal j).keyRead k:=by
+    unfold actualIntrinsicCanonicalLocalFinalBranchJan02
+    apply actualIntrinsicFinalLocalAssignedInputReadJan02 (hAll:=fun k=>
+      List.mem_toFinset.mp (H.complete.symm ▸ Finset.mem_univ k))
+    exact ha
+  obtain ⟨k,hk⟩:=hr
+  rw [←hi]
+  apply actualIntrinsicFinalLocalProjectedSupportJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+    (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal hReg k
+  rw [actualOldOrdinaryProjectedGraphAdapter_support432,(Rfinal j).decoratedExact ha k]
+  exact ordinaryProjectedFineReadMem C.gaugeStep.L _
+    (actualExplicitInputPhysicalSiteJan02 (key i))
+    (actualOldOrdinaryDecorateOwnerFineSite432 ((Rfinal j).keyBase k)
+      ((Rfinal j).keyRead k) ((Rfinal j).keyRaw k) ((Rfinal j).keyCoarse k) _ hk)
+
 /-- Exact POST-GRAPH emitted mask support of an actual local
 activity. Keep Xout unchanged for the old gas graph, its
 connected tuple/Ursell coefficient and exceptional restoration.
@@ -2800,6 +2871,39 @@ theorem actualIntrinsicCanonicalCompleteStaticRegionOwnerExactJan02
     (rows:=rs) (H:=HD) (picked:=picked) hPicked
   rw [actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader] at h
   exact h
+
+
+/-- The same single actual static numerical source succeeds only
+after its original complete physical assigned header, yielding
+the exact direct local generated-match gate. -/
+theorem actualIntrinsicCanonicalCompleteStaticAbsoluteFactsJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w):
+    ∃hRaw:∀p∈labels,∃s,(p.1=.inr (.inl s))∨p.1=.inr (.inr s),
+      ∃hSend:∀p∈labels,∀j q,p.2=.inr (.inl ⟨j,q⟩)→∃v∈labels,v.1=j,
+        (labels.map Sigma.fst).Nodup∧
+        actualOldProvenancePhysicalMatch432 W0
+          (actualExplicitAbsoluteIncomingSetJan02 (actualOldResolvedOpen432 N M W0).bank
+            (actualOldResolvedPair432 N M W0).bank labels)
+          (actualExplicitAbsoluteComparisonSetJan02 (actualOldResolvedOpen432 N M W0).bank
+            (actualOldResolvedPair432 N M W0).bank labels)
+          (actualIntrinsicAbsoluteAssignmentJan02 W0 labels hRaw hSend):=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  exact actualIntrinsicCanonicalAssignedAbsoluteFactsJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader
+
+
+theorem actualIntrinsicCanonicalCompleteStaticAssignedInputSupportJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w)
+    (p:ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M W0).bank
+      (actualOldResolvedPair432 N M W0).bank)(hp:p∈labels):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualExplicitInputPhysicalSiteJan02 p.1)∈Xout:=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  exact actualIntrinsicCanonicalCompleteLocalAssignedInputSupportJan02 (w:=w) hTerm p hp
 
 
 
@@ -3108,6 +3212,44 @@ theorem actualIntrinsicCanonicalCompleteReferenceRegionOwnerExactJan02
       rcases k with o|q <;> simp at hO
       subst o
       exact ⟨.inl O,List.mem_toFinset.mp (hk.mpr hk0),rfl⟩
+  · rw [if_neg he] at hw
+    contradiction
+
+
+/-- Actual fixed physical reference leaf successful coefficient
+supplies its own reference absolute O/C assignment legality. The
+local physical source uses transported paths; genuine original
+syntax equivalence preserves literal endpoints and send/accept
+decoration, and hence the original generated-match gate. -/
+theorem actualIntrinsicCanonicalCompleteReferenceAbsoluteFactsJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w):
+    ∃hRaw:∀p∈refInput.labels,∃s,(p.1=.inr (.inl s))∨p.1=.inr (.inr s),
+      ∃hSend:∀p∈refInput.labels,∀j q,p.2=.inr (.inl ⟨j,q⟩)→∃v∈refInput.labels,v.1=j,
+        (refInput.labels.map Sigma.fst).Nodup∧
+        actualOldProvenancePhysicalMatch432 Wr
+          (actualExplicitAbsoluteIncomingSetJan02 Or Cr refInput.labels)
+          (actualExplicitAbsoluteComparisonSetJan02 Or Cr refInput.labels)
+          (actualIntrinsicAbsoluteAssignmentJan02 Wr refInput.labels hRaw hSend):=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    obtain ⟨hRaw,hSend,hInput,hm⟩:=actualIntrinsicCanonicalCompleteStaticAbsoluteFactsJan02 (w:=w) hw
+    exact actualIntrinsicReferenceAssignmentSourceFactsJan02 Wr W0 openIso pairIso refInput.labels
+      hRaw hSend hInput hm
+  · rw [if_neg he] at hw
+    contradiction
+
+
+theorem actualIntrinsicCanonicalCompleteReferenceAssignedInputSupportJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w)
+    (p:ActualExplicitAbsoluteSlotLabelJan02 Or Cr)(hp:p∈refInput.labels):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualExplicitInputPhysicalSiteJan02 p.1)∈refData.Xout:=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    let pt:=actualIntrinsicAbsoluteLabelTransportJan02 Or Oa Cr Ca openIso pairIso p
+    have ht:pt∈refData.labels:=List.mem_map.mpr ⟨p,hp,rfl⟩
+    exact actualIntrinsicCanonicalCompleteStaticAssignedInputSupportJan02 (w:=w) hw pt ht
   · rw [if_neg he] at hw
     contradiction
 

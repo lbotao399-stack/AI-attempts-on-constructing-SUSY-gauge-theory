@@ -135,6 +135,32 @@ theorem actualIntrinsicHeaderAssignedSourceFactsJan02
   next=>contradiction
 
 
+theorem actualIntrinsicHeaderAssignedBasisSetsExactJan02
+    (data:ActualIntrinsicHeaderAssignedDataJan02 D SLog rows actualOwners rawOwner header W0 labels)
+    (h:actualIntrinsicHeaderAssignedBuildJan02 D SLog rows actualOwners rawOwner header W0 labels=some data):
+    A0=basisUnion data.value.firstBasis∧C0=data.value.comparison:=by
+  classical
+  unfold actualIntrinsicHeaderAssignedBuildJan02 at h
+  split at h
+  next hRaw=>
+    split at h
+    next hSend=>
+      split at h
+      next hA=>
+        split at h
+        next hInput=>
+          split at h
+          next hLegal=>
+            have he:=Option.some.inj h
+            cases he
+            exact ⟨hA,rfl⟩
+          next=>contradiction
+        next=>contradiction
+      next=>contradiction
+    next=>contradiction
+  next=>contradiction
+
+
 variable (data:ActualIntrinsicHeaderAssignedDataJan02 D SLog rows actualOwners rawOwner header W0 labels)
 
 theorem actualIntrinsicHeaderBasisChainLengthJan02:

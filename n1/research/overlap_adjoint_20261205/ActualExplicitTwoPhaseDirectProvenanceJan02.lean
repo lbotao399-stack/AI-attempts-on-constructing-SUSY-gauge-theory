@@ -35,6 +35,7 @@ import ActualIntrinsicFamilyLiteralMultiplicityJan02
 import ActualIntrinsicStaticFamilyCopyPrefixJan02
 import ActualIntrinsicCompatibleFamilyRegionWordsJan02
 import ActualIntrinsicCompatibleFamilyFirstRowsJan02
+import ActualIntrinsicFamilyAbsoluteAssignmentJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicEmittedBankReplayJan02
@@ -6354,6 +6355,78 @@ theorem actualExplicitMasterPotentialReferenceFamilyFirstKeysNodupJan02
       globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
   · intro l hl l' hl' hn
     simpa only [actualExplicitMasterPotentialReferenceFirstRowsKeysJan02] using hSep l hl l' hl' hn
+
+local notation "RefOP"=>(actualOldResolvedOpen432 N M WMaster).bank
+local notation "RefCP"=>(actualOldResolvedPair432 N M WMaster).bank
+local notation "RefAbs"=>ActualExplicitAbsoluteSlotLabelJan02 RefOP RefCP
+
+def actualExplicitMasterPotentialReferenceAbsoluteLabelsJan02(l:LeafRef):List RefAbs:=
+  (Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicAssignment
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val).toList
+
+local notation "LocalAbs" l=>actualExplicitMasterPotentialReferenceAbsoluteLabelsJan02 l
+local notation "AbsSite" p=>nativeCenteredParent (m:=M.val) C.gaugeStep.L
+  (actualExplicitInputPhysicalSiteJan02 p)
+local notation "AbsFacts" l=>
+  ∃hRaw:∀p∈LocalAbs l,∃u,(p.1=.inr (.inl u))∨p.1=.inr (.inr u),
+    ∃hSend:∀p∈LocalAbs l,∀j q,p.2=.inr (.inl ⟨j,q⟩)→∃u∈LocalAbs l,u.1=j,
+      ((LocalAbs l).map Sigma.fst).Nodup∧
+      actualOldProvenancePhysicalMatch432 WMaster
+        (actualExplicitAbsoluteIncomingSetJan02 RefOP RefCP (LocalAbs l))
+        (actualExplicitAbsoluteComparisonSetJan02 RefOP RefCP (LocalAbs l))
+        (actualIntrinsicAbsoluteAssignmentJan02 WMaster (LocalAbs l) hRaw hSend)
+
+/-- The actual full selected family supplies one true ORIGINAL
+global canonical two-list assignment and its original generated
+match, built only from literal local absolute labels of the same
+sample. No same-global-type F.witness is assumed. An accepted
+CompleteReferenceOption supplies AbsFacts and actual input site
+membership in the original X (not the enlarged output mask Y).
+The original four directed matching facts then give the actual
+strict original Wick record via the previously audited converse. -/
+def actualExplicitMasterPotentialReferenceFamilyAssignedJan02
+    (family:Finset LeafRef)(s:SampleRef)(c:Colours Len)(a:AuxRef→PhysicalSignedTagGroup)
+    (g:FrameRef→SU2)(p:FrameRef→ℝ)
+    (hLive:∀l∈family,∃w,compileRef l s c a g p=some w)
+    (hFacts:∀l s c a g p w,compileRef l s c a g p=some w→AbsFacts l)
+    (hInput:∀l s c a g p w,compileRef l s c a g p=some w→∀q∈LocalAbs l,
+      AbsSite q.1∈(actualExplicitMasterPotentialEmittedLeafJan02 l).X)
+    (hSep:∀l∈family,∀l'∈family,l≠l'→
+      Disjoint (actualExplicitMasterPotentialEmittedLeafJan02 l).X
+        (actualExplicitMasterPotentialEmittedLeafJan02 l').X):
+    Σ A C:Bs,{d:GlobalAssign A C//actualOldProvenancePhysicalMatch432 WMaster A C d}:=by
+  classical
+  let F:Finset ↥family:=Finset.univ
+  let labs:↥family→List RefAbs:=fun l=>LocalAbs l.val
+  have hf:∀l:↥family,AbsFacts l.val:=by
+    intro l
+    obtain ⟨w,hw⟩:=hLive l.val l.property
+    exact hFacts l.val s c a g p w hw
+  let hRaw:=fun l:↥family=>Classical.choose (hf l)
+  let hSend:=fun l:↥family=>Classical.choose (Classical.choose_spec (hf l))
+  have hUnique:∀l∈F,((labs l).map Sigma.fst).Nodup:=fun l _=>
+    (Classical.choose_spec (Classical.choose_spec (hf l))).1
+  have hMatch:∀l∈F,actualOldProvenancePhysicalMatch432 WMaster
+      (actualExplicitAbsoluteIncomingSetJan02 RefOP RefCP (labs l))
+      (actualExplicitAbsoluteComparisonSetJan02 RefOP RefCP (labs l))
+      (actualIntrinsicAbsoluteAssignmentJan02 WMaster (labs l) (hRaw l) (hSend l)):=fun l _=>
+    (Classical.choose_spec (Classical.choose_spec (hf l))).2
+  let X:↥family→Finset (NativeSite M.val):=fun l=>(actualExplicitMasterPotentialEmittedLeafJan02 l.val).X
+  have hPhysical:∀l∈F,∀v∈labs l,AbsSite v.1∈X l:=by
+    intro l _ v hv
+    obtain ⟨w,hw⟩:=hLive l.val l.property
+    exact hInput l.val s c a g p w hw v hv
+  have hSeparate:∀l∈F,∀l'∈F,l≠l'→Disjoint (X l) (X l'):=by
+    intro l _ l' _ hn
+    exact hSep l.val l.property l'.val l'.property (fun h=>hn (Subtype.ext h))
+  let all:=actualIntrinsicFamilyAbsoluteLabelsJan02 WMaster F labs
+  let hAllRaw:=actualIntrinsicFamilyAbsoluteRawJan02 WMaster F labs hRaw
+  let hAllSend:=actualIntrinsicFamilyAbsoluteSendJan02 WMaster F labs hSend
+  exact ⟨actualExplicitAbsoluteIncomingSetJan02 RefOP RefCP all,
+    actualExplicitAbsoluteComparisonSetJan02 RefOP RefCP all,
+    actualIntrinsicAbsoluteAssignmentJan02 WMaster all hAllRaw hAllSend,
+    actualIntrinsicFamilyGlobalPhysicalMatchJan02 WMaster F labs hRaw hSend hUnique
+      (fun k=>AbsSite k) X hPhysical hSeparate hMatch⟩
 
 /-- Literal complete original reference coefficient, retaining
 the actual same fixed held V; the physical moving-U likelihood

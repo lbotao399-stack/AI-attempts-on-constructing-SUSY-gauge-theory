@@ -340,6 +340,51 @@ def actualIntrinsicFinalLocalBranchJan02
     admitted I0 cs j A C d bs
 
 
+/-- Every literal original assigned input is read by its true local
+owner in the final graph. Use the actual valid basis provenance and
+complete picked raw comparison word to prove owner existence,
+then the original selected incidence read. No global witness. -/
+theorem actualIntrinsicFinalLocalAssignedInputReadJan02
+    (I0:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (ha:(actualIntrinsicFinalLocalBranchJan02 D SLog mult sites r Bset Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w rD rS
+      globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted T cutC cut tree tc rsel Xseed I0 cs j A C d bs).table.admissible)
+    (i:Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      (A.sort (·≤·)) (C.sort (·≤·))).length):
+    ∃k:Key,(.fineSite (actualExplicitInputPhysicalSiteJan02
+      (actualOldLaterInheritedThreeListKey432 A C i)):Read)∈
+      (actualIntrinsicFinalLocalBranchJan02 D SLog mult sites r Bset Kset O L cutN read0 keys
+        W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w rD rS
+        globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+        admitted T cutC cut tree tc rsel Xseed I0 cs j A C d bs).keyRead k:=by
+  classical
+  let word:=actualOldComparisonOwnedRosterAt432 z0 regions j
+  unfold actualIntrinsicFinalLocalBranchJan02 at ha ⊢
+  dsimp only at ha ⊢
+  unfold actualIntrinsicCompleteLocalBranchJan02 at ha ⊢
+  split at ha
+  next hvalid=>
+    rw [dif_pos hvalid]
+    dsimp only
+    obtain ⟨k,_,hk⟩:=actualOldPregraphPhysicalSlotGasKey_cover432 DP SP mult Bset Kset O keys
+      regionKey A C bs hvalid.1 hvalid.2.1 word hvalid.2.2.2
+      (fun r=>hAll _) i (by
+        have h:=(actualExplicitCanonicalOldKeyRangeJan02 A C
+          (actualOldLaterInheritedThreeListKey432 A C i)).mp ⟨i,rfl⟩
+        rcases h with ⟨x,hx,rfl⟩|⟨x,hx,rfl⟩
+        · exact Or.inl ⟨⟨x,hx⟩,rfl⟩
+        · exact Or.inr ⟨⟨x,hx⟩,rfl⟩)
+    refine ⟨k,?_⟩
+    unfold actualOldProvenanceKeyCompleteRead432
+    apply List.mem_append_left
+    apply List.mem_append_right
+    exact actualExplicitInputOwnerSiteMemJan02 (actualOldLaterInheritedThreeListKey432 A C)
+      (actualOldResolvedOpen432 N M W0).bank
+      (actualOldResolvedPair432 N M W0).bank _ d i k hk
+  next=>exact False.elim ha
+
 /-- Both the old key list and the actual one-shot
 window seed mask support tokens remain in the literal final
 local pregraph read list. No guess from final numeric Raw. -/
