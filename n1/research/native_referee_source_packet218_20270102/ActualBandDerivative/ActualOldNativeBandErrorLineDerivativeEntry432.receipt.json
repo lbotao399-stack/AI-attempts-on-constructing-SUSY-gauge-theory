@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeBandErrorLineDerivativeEntry432",
+  "sourceSHA256": "2620016b7d64132e5a594145ffc668c928bac2896218e77e6b35d1d598c94286",
+  "logSHA256": "65c8c66e75f0d398b30b6d03779e4508161e2a07bfc71993206d83a2530fa4ae",
+  "objectSHA256": "57dcaa0b7231aa5af68778352d40a508d6cd9b14bc6f5ac889aa3268ee211901",
+  "directImportObjects": {
+    "ActualOldNativeDirectBandErrorLineJet432": "703752ab2ccbbd30e72b2ec631c09779e5646ef733b69cc615a9b1ffb7e09efd",
+    "ActualOldNativeBandFourierBudgetProduct432": null
+  },
+  "exit": 0,
+  "wallSeconds": 91.59259377900162
+}

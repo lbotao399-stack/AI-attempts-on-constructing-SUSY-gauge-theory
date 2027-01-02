@@ -1,0 +1,20 @@
+ActualFirstHardCompoundCrossingRebound432.lean:91:32: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵e̵,̵P̵a̵p̵e̵r̵.̵u̵n̵i̵t̵S̵t̵e̵p̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵N̵e̵.̵s̵y̵m̵m̵[̲h̲,̲ ̲h̲e̲,̲ ̲P̲a̲p̲e̲r̲.̲u̲n̲i̲t̲S̲t̲e̲p̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstHardCompoundCrossingRebound432.lean:139:35: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵j̵,̵h̵s̵,̵P̵a̵p̵e̵r̵.̵u̵n̵i̵t̵S̵t̵e̵p̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵N̵e̵.̵s̵y̵m̵m̵[̲h̲j̲,̲ ̲h̲s̲,̲ ̲P̲a̲p̲e̲r̲.̲u̲n̲i̲t̲S̲t̲e̲p̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualFirstHardMidParentAdvance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstCompoundParentStep432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

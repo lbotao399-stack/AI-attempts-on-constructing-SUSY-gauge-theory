@@ -1,0 +1,17 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-old-reentry/src/ActualOldReverseRawPredictorBondMeasurable432.lean:41:29: warning: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵]̵[̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲s̲u̲c̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-old-reentry/src/ActualOldReverseRawPredictorBondMeasurable432.lean:41:50: warning: This simp argument is unused:
+  Matrix.cons_val_succ
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.cons_val_zero,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualOldReverseRawTaggedPredictor432.rawPredictorMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

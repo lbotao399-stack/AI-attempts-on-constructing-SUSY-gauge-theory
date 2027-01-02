@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeRawBasedMinUnique432",
+  "sourceSHA256": "4525b42d8a0a38c7f1498192354c1bae0f1fd01f6646f5250c5b0db5d5f8b67e",
+  "logSHA256": "ffac91c5e440cebbf10da2fdc104ea13e7b6de5743086b68d36061eb6e23b44b",
+  "objectSHA256": "1776f914fd8d09682d651030c97bf719955e185cd204e55ec2eb8ca6bffd178d",
+  "exit": 0,
+  "wallSeconds": 137.90617644499798,
+  "directImports": {
+    "ActualOldNativeRawSharedSiteGeometry432": "a4f5f9e8f08dc2f0878e403d7895d32be60f3ab28b4e3ac7bfaf15664e641b8e",
+    "ActualOldCompactGivenMinSameRaw432": "241e121e5218f1c4c237a5432e0c6d7a33119c5d17245da80bc1a7b540ed55e9",
+    "ActualOldFrameWeakStationaryUnique432": "1634700a1a2ba60bbf3f267988d199a88387a345b49d83be0eb81dcabe4ced86"
+  }
+}

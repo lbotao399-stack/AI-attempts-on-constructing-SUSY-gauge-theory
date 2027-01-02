@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldFrameOrderedSmoothRead432",
+  "sourceSHA256": "c178a7e4a6b76a60212a334ad4dcf26905a5ee259ab74d26e1fbdbef9493dd75",
+  "logSHA256": "a2e48b979e8d07030bcea674b271c2f0fdd23e99e6037ac0b23d9967e78ff3c0",
+  "objectSHA256": "4fe766bc7f960bb9152fb9b9810b48e70590398be1c50109519f432f43154aa7",
+  "exit": 0,
+  "wallSeconds": 132.53568170799917,
+  "directImports": {
+    "ActualOldFrameYSmoothFromJoint432": "426982e1176561ea95572744e6f477e86cf67e2a92b8ae644709c4c1f32933fe",
+    "ActualOldFrameVelocityGauge432": "786e5d797c8fd4696435d856cb6e16c88ef81c7e8d63dd9301113187bb37e9a5"
+  }
+}

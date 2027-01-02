@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeBandTransportLineDerivativeEntry432",
+  "sourceSHA256": "54ddbff05190c6a1784b56445be74657f9a7e3191c1adfea19f3354b84b70c35",
+  "logSHA256": "80e8adadb206638476df8fe839cbdc775d66eb805b9c2f41b13e2b4e832a4248",
+  "objectSHA256": "5cf2db821058ad545406f591412c32b5d720af4cdb77533210f992534e6e21bb",
+  "directImportObjects": {
+    "ActualOldNativeAdjointWordTraceJet432": "eca07cfe2916c3b38d24aaf672a52ba6df156193d79b295df70b45d71fa10ca9",
+    "ActualOldNativeBandTransportCompletePrice432": null
+  },
+  "exit": 0,
+  "wallSeconds": 22.7936924659989
+}

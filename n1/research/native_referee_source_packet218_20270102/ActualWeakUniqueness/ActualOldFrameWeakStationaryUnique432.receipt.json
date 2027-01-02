@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldFrameWeakStationaryUnique432",
+  "sourceSHA256": "25d513d5894471aeb130adae9fc02a71abf7ad63e2539c5d445cf1f0186b85f8",
+  "logSHA256": "d231601256ff9b44954dc74747aca0364dcf9d00ec2baf2a6d2c1fadc84abbfb",
+  "objectSHA256": "1634700a1a2ba60bbf3f267988d199a88387a345b49d83be0eb81dcabe4ced86",
+  "exit": 0,
+  "wallSeconds": 38.491206200000306,
+  "directImports": {
+    "ActualOldFrameInversePerturbation432": "3d61dc6b7cef9a3047b0bc36366be94dbf514e102a88afefbc87149b541444da",
+    "ActualOldFrameJacobianGauge432": "c1920822c42b555d55fb3bd4f3815a41e028c629592e41c20f2690311e6c5461",
+    "ActualOldFrameYSmoothFromJoint432": "426982e1176561ea95572744e6f477e86cf67e2a92b8ae644709c4c1f32933fe",
+    "ActualOldFrameOrderedSmoothRead432": "4fe766bc7f960bb9152fb9b9810b48e70590398be1c50109519f432f43154aa7",
+    "Mathlib.Analysis.Calculus.MeanValue": "95dcb0d3b9771455903187704d4a2fe145277af13382ec260cf0c2c2f47937fd"
+  }
+}

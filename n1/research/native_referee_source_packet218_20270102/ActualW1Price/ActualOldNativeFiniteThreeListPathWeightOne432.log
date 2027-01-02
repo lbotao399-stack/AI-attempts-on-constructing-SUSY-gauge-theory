@@ -1,0 +1,18 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-old-reentry/src/ActualOldNativeFiniteThreeListPathWeightOne432.lean:51:0: warning: automatically included section variable(s) unused in theorem `OriginalActualCompletePathMatrix948.pathWeightOneRemoval432`:
+  [Fintype f]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype f] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-old-reentry/src/ActualOldNativeFiniteThreeListPathWeightOne432.lean:57:0: warning: automatically included section variable(s) unused in theorem `OriginalActualCompletePathMatrix948.pathWeightOneActualOpen432`:
+  [Fintype c]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype c] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'OriginalActualCompletePathMatrix948.pathWeightOneActualOpen432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualCompletePathMatrix948.pathWeightOneActualPair432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
