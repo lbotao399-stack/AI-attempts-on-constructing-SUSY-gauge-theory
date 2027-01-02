@@ -1,6 +1,6 @@
 # Author score for SU(3)
 
-**68.6/100** · 72/103 obligations · 缺乏交叉检验
+**72.2/100** · 75/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](su3.tsv) and [prerequisites](gates.tsv).
@@ -12,7 +12,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | A | 12 | 12 | 9/9 |
 | B | 12 | 12 | 21/21 |
 | C | 32 | 32 | 19/19 |
-| D | 2.8 | 16 | 9/20 |
+| D | 6.4 | 16 | 12/20 |
 | E | 9.8 | 20 | 14/24 |
 | F | 0 | 8 | 0/10 |
 
@@ -75,16 +75,16 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | D03.2.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [products.md](proofs/products.md) | 缺乏交叉检验 |
 | D03.2.2 | 0.6 | Open | 缺乏交叉检验 |
 | D04.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
-| D04.2 | 0.8 | Open | 缺乏交叉检验 |
+| D04.2 | 0.8 | Accepted in [octet.md](proofs/octet.md), [joint_columns.md](proofs/joint_columns.md), [shells.md](proofs/shells.md), [mixed_jets.md](proofs/mixed_jets.md), [tiled_jets.md](proofs/tiled_jets.md), [source_limit.md](proofs/source_limit.md), [translations.md](proofs/translations.md), [positive_limit.md](proofs/positive_limit.md) | 缺乏交叉检验 |
 | D05 | 2 | Open | 缺乏交叉检验 |
 | D06.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [planes.md](proofs/planes.md), [spectral.md](proofs/spectral.md) | 缺乏交叉检验 |
 | D06.2 | 0.8 | Open | 缺乏交叉检验 |
 | D07.1 | 0.4 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
-| D07.2 | 1.6 | Open | 缺乏交叉检验 |
+| D07.2 | 1.6 | Accepted in [octet.md](proofs/octet.md), [positive_limit.md](proofs/positive_limit.md), [translations.md](proofs/translations.md) | 缺乏交叉检验 |
 | D08 | 1 | Open | 缺乏交叉检验 |
 | D09 | 1 | Open | 缺乏交叉检验 |
 | D10.1 | 0.3 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md) | 缺乏交叉检验 |
-| D10.2 | 1.2 | Open | 缺乏交叉检验 |
+| D10.2 | 1.2 | Accepted in [octet.md](proofs/octet.md), [tiled_jets.md](proofs/tiled_jets.md), [source_limit.md](proofs/source_limit.md), [positive_limit.md](proofs/positive_limit.md) | 缺乏交叉检验 |
 | D11 | 2 | Open | 缺乏交叉检验 |
 | D12 | 1 | Open | 缺乏交叉检验 |
 | E01 | 3 | Accepted in [octet.md](proofs/octet.md), [channels.md](proofs/channels.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
