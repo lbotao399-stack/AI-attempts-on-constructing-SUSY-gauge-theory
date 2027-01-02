@@ -10,6 +10,11 @@ transfer. Source-only. -/
 namespace Step17Source.Occupied.ExplicitStationaryMeasuredChronologyJan02
 open Step17Source.Occupied.Marked Step17Source.Occupied.HardTwo
 open Step17Source.Occupied.ActualExplicitCanonicalStationaryBankJan02
+open Step17Source.Occupied.Marked.VariableHistory
+open Step17Source.Occupied.OriginalMeasuredSymmetricGraphJan02
+open Step17Source.Occupied.OriginalCorrectedFieldAgreementJan02
+open Step17Source.Occupied.OriginalOneSiteGeneratedBanksJan02
+open Step17Source.Occupied.OriginalMaskedOneSiteBanksJan02
 noncomputable section
 variable {N M:ℕ+}{Read Key I:Type}[Fintype I][Nonempty I][DecidableEq I]
 variable (T:ActualOldOrdinaryStationaryPhysicalTemplate N M Read Key I)
