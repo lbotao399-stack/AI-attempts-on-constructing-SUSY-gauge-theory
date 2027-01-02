@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "OrbitBudget"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -90,7 +90,19 @@ AUDIT = {
        sigmaMoment_bound_iff sigmaMoment_slope_iff axial_site axial_bilinear axial_product
        axial_character axial_product_zero axial_ordered_zero axial_charge_form
        axial_marked_support axial_sigma_support axial_mass_support axial_mass_zero
-       axial_mass_order axial_mass_scale axial_mass_bound axial_mass_slope
+       axial_mass_order axial_mass_scale axial_mass_bound axial_mass_slope descend_self
+       descend_step descend_recurrence descend_reading pailEquiv_inner coordinates_inner
+       mark_one orbitMark_one downMark_top downMark_empty downMark_step downMark_value
+       downMark_vacuum downMark_expectation downMark_correlation forestIntegral_congr
+       downMark_agrees downMark_denominator tame_envelope physicalP_collar_continuous
+       filled_collar_continuous bareGauge_continuous coordinates_bareVector initialMark_tame
+       orbitMark_envelope orbit_marked orbit_partition orbit_expectation orbit_correlation
+       orbitNorm_value forest_conditional forest_conditional_norm forest_norm_le
+       orbit_integrable orbit_nonnegative orbitNorm_agrees sharp_weight_nonneg
+       sharp_weight_integrable sharpLaw_regular sharpLaw_integral sharpLaw_norm_integral
+       sharpLaw_vacuum_eq sharpLaw_vacuum orbitMark_norm_integral orbitMark_mass_bound
+       orbitMark_vacuum_mass orbitMark_mass_ratio descend_norm orbit_variation
+       orbit_initial_norm orbit_partition_mass orbit_partition_positive orbit_mass_ratio
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root

@@ -217,7 +217,70 @@ For a history the inputs are the two adjacent smoothing maps, the
 bounds of `smooth` and `regular`, the kernel and the size estimates.
 The proof here takes these data separately.
 
-The scalar integral does not by itself justify passing the contraction
-through a Bochner integral. The remaining tasks include propagation of
-the marked vector bounds through the full history and the cutoff
-comparison at the fitted couplings.
+## 8. Normalization on the orbit trajectory
+
+[OrbitVacuum.lean](OrbitVacuum.lean) proves equality of the empty
+marked vector and the bare vector **before** contraction. The coordinate
+map preserves inner products, so pulling back the identity source gives
+the starting ket. [OrbitEnvelope.lean](OrbitEnvelope.lean) proves
+bounded measurability on each finite lattice. On the closed collar it
+uses continuity of the physical spectral projector, then extends by zero.
+
+Start with this vector with a tame insertion at level $k$ and apply the
+block steps down to $i$. [OrbitEvolve.lean](OrbitEvolve.lean) and
+[OrbitReading.lean](OrbitReading.lean) prove conservation of its integral
+against the vacuum bra if each step preserves envelopes and that integral.
+[OrbitIdentify.lean](OrbitIdentify.lean) identifies the empty trajectory
+almost everywhere with any solution of the same recursion with the bare
+endpoint. For the forest average, a change to the input on a null set
+leaves the output unchanged at **every** coarse configuration.
+[OrbitLadder.lean](OrbitLadder.lean) uses the partition function of this
+solution to normalize arbitrary ordered columns and their joint tests.
+The resulting lattice action is the sharp flow action at the fine coupling.
+
+## 9. Total variation and positivity
+
+For a vector density $v$ set $D(v)=\int |\langle\mathrm{mateK},v(u)\rangle|\,du$.
+The integrals use the orbit measures at their respective scales.
+[OrbitNorm.lean](OrbitNorm.lean) contracts the forest integrand pointwise.
+For a jointly integrable vector transfer the one-step estimate is
+
+$$
+\begin{aligned}
+D(v_i)
+&=\int ds\left|\int du\,T(u,s)\langle\mathrm{mateK},v_{i+1}(u)\rangle\right|\\
+&\le\int du\,|\langle\mathrm{mateK},v_{i+1}(u)\rangle|\int ds\,T(u,s)
+=D(v_{i+1}).
+\end{aligned}
+$$
+
+Here $T$ is the actual nonnegative normalized gauge density.
+[OrbitVariation.lean](OrbitVariation.lean) iterates the inequality with
+constant one. [OrbitMass.lean](OrbitMass.lean) defines $Z(m)$ using the
+same sharp gauge law and the massive gluino. For the empty source,
+$D(v_k)=Z(0)>0$. Conservation of the integral and the triangle inequality
+force $Z(0)\le D(v_i)\le Z(0)$. [OrbitPositive.lean](OrbitPositive.lean)
+and [OrbitBudget.lean](OrbitBudget.lean) integrate the nonnegative
+difference between the norm and the real part. Its integral is zero, so
+the vacuum projection is real and nonnegative almost everywhere at each
+level. This assertion concerns the scalar projection.
+
+For the column with rows $l_j$ of the field matrix $Z$ and $0<m\le1$,
+the same lemmas give
+
+$$
+\frac{D(v_i^{\rm column})}{Z(0)}
+\le \frac{Z(m)}{Z(0)}
+\prod_j\sum_f |Z_{l_jf}|
+\begin{cases}
+6/m+6 & f\text{ is a bilinear},\\
+3/\sqrt m & f\text{ is a strength}.
+\end{cases}
+$$
+
+The comparison mass is auxiliary. No mass is added to the recursion
+or to its normalization. The inequalities still require control of the
+microscopic partition ratio and renormalized rows as the mesh changes.
+The abstract iteration takes the one-step envelope and contraction bounds
+as inputs. A fixed-period cutoff limit also needs approximation by
+observables at retained levels and comparison with the smooth Wilson law.
