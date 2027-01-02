@@ -421,3 +421,31 @@ portB flips sign, scalar arm weights commute, giving transpose−.
 Individual path contributions are **not** assumed skew. This is the
 correct charged flat seed to transport to Lunar, then the actual
 noncash pawn_Q return; the physical source remains fixed.
+
+### Exact charged flat owner and raw reading
+
+The new `ActualSameTagFlatOwner.lean` is a source-level candidate
+using the literal `Oath.Braise.zones` for **both** equal-tag arms,
+`Hype.Ware.quip/quench` with unchanged tag and the original
+`mastH`. A nonzero total ordered row selects a nonzero *actual*
+summand, not a fictitious path. Its actual two source supports lie in
+the original gamma_l, its original fine rock pair in hue_I, and the
+owner condition is the same primeY. The common host plus two halo
+sets therefore gives the very same Zone_A, including complete
+path support and separation. Nothing is inferred from an individually
+skew path.
+
+For the tariff, write e(i)=(tag,i) for the injective same-tag embedding
+of an actual combined rock/slot index. If K is the complete
+wavySame (skew only after both ordered source sums), its flat
+polynomial is P=1/2 sum_{ij} K_ij put(e(i))put(e(j)). At distinct
+a,b, literal portB(P,e(a),e(b))=1/2(K_ab-K_ba)=K_ab; at a=b both
+are zero. This is the precise charged analogue of Hype.Peak.pearl_S:
+by original Prism.Meter.port_eq, |K_ab|=|crumb(P,{e(a),e(b)})|≤||P||.
+Mixed and opposite-tag summands have zero coefficient at this same
+tray. Thus the norm bound also holds for the full mixed+both charged
+flat polynomial, not a projected physical bank. The proof does not
+use mixed tray_in or an artificial factor2. Candidate
+`ActualSameTagFlatRead.lean` implements the exact all-slot reading;
+the original norm_entry receiver is as in Peak.pearl_S. These
+source candidates have not been compiled; no T/score credit.
