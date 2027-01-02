@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativePhysicalGroupedResidualField432",
+  "sourceSHA256": "32920ac38bc9faba255a27a114a3e308474131c46624be0ab87dc10b218e312a",
+  "logSHA256": "732a363722a34a85784924e187e5076559b2702c86f456ecc208b79c98ef89de",
+  "objectSHA256": "27400a770e65957710fb1bf687b1ffdf68a885f67c8eaf1a7f786f5d420a60e8",
+  "directImportObjects": {
+    "ActualOldNativeGroupedResidualCommonField432": "06f6017d9d3dd704cc4155b0efd09222aa3ecf8ea991dc4741ccfd0dcad58cfa",
+    "ActualNativeCommonLabelSubJet432": "3f6124eaab99db6addb4328a73996eec9040a1d90473119eff96058e26e7033b"
+  },
+  "exit": 0,
+  "wallSeconds": 498.084459280999
+}
