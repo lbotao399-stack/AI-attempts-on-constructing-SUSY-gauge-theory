@@ -1,0 +1,10 @@
+ActualOldRetainedPairedEnergy432.lean:20:57: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [star_add, ̲star_one, ̲star_smul, ̲mul_add, ̲add_mul,o̵n̵e̵_̵ ̲mul,̵m̵u̵l̵_one, ̲mul_smul_comm,
+  ̲ ̲ ̲ ̲ ̲smul_mul_assoc, ̲actual_chir_sq] at hg
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.actualOldKMassGamma432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldKMassChiralEnergy432' depends on axioms: [propext, Classical.choice, Quot.sound]

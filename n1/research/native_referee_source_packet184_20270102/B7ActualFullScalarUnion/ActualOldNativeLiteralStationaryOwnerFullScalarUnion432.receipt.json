@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCanonicalInstalledOwnerPhysicalStage432": "0ba83a759a2dcb9ab8bf41bd2d3ec8747b41789b63b52d55c788c92dde459856",
+    "ActualOldNativeLiteralStationaryOwnerNumericalStage432": "dbb21d88e7e3a74da91081637a02c1e48fe80867e2182255fc8ae0b37a6ecd2a",
+    "ActualOldNativeLiteralStationaryRadiusCurve432": "b0f26624944a29c2e566bb27e292a18c16473865f2e8037a27dd52e0b4d969c9",
+    "ActualOldNativeLiteralStationaryT0JointAdmission432": "4b719e1396580707690d6d9cae6ec4fa640a35fc9a8e6822996d2e53d48e7569"
+  },
+  "exit": 0,
+  "logSHA256": "65a9e4ad0cfaff2dd8cb38e6557f5885f7c17afd136dac87e65707a36c48dc73",
+  "module": "ActualOldNativeLiteralStationaryOwnerFullScalarUnion432",
+  "objectSHA256": "b43ecb1165898e337b7072feec5552f32f1e784bec11d3d96abc29819999893d",
+  "sourceSHA256": "04bed2be946f0405e8be694c26708e8875bf698413001664326ddccaca6fb3c4",
+  "wallSeconds": 268.5537228320027
+}
