@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeBareCutCappedPowerEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBarePhysicalBlockBank432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBareInitialCutColorProjectionBank432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
