@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativePhysicalLeafReachRate432",
+  "sourceSHA256": "1618da34924c98593faf7c08ac471721ba327182a210b1eee39d702cee31f48d",
+  "logSHA256": "1658d6b77eb1ef6d58ebc3f10fa6aae8c081fee17f95a969ba08f68ab1e6c211",
+  "objectSHA256": "541ad639597f3a143260e724f28b6b2340bf4419fb8dc743ae1052e4d0b3553a",
+  "directImportObjects": {
+    "ActualNativePhysicalLeafRate432": "bfb06af0c7d7fb9a49d2f4df402e91197c9fab9ae2073df795ce1f3bfc8f492b"
+  },
+  "exit": 0,
+  "wallSeconds": 8.536625717999414
+}

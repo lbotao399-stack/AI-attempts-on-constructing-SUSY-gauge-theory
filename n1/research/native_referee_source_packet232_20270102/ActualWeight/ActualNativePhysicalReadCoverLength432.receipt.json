@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativePhysicalReadCoverLength432",
+  "sourceSHA256": "77d90e951b1a30b66542f2c4e7136b3646f148787ac621cd34b9447a79d8599e",
+  "logSHA256": "382823178ff64b04766e8189372342950e7b54551d96e301f3b28d625543225a",
+  "objectSHA256": "aafa5e66d4498b92cd58b6bc1a05c78c9056ba995e38a9eb0be5cb0713ca244f",
+  "directImportObjects": {
+    "ActualNativePhysicalLiftLen432": "fae677832655764df7c0e0b9480695837462dde75c48fea44db379e1b465fe74"
+  },
+  "exit": 0,
+  "wallSeconds": 158.06614112500029
+}

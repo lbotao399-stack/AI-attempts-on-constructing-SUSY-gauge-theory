@@ -1,0 +1,84 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:36:7: warning: Variable name `i` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:36:9: warning: Variable name `j` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:36:11: warning: Variable name `p` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:36:13: warning: Variable name `c` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:36:15: warning: Variable name `d` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:37:7: warning: Variable name `i` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:37:9: warning: Variable name `j` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:37:11: warning: Variable name `p` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:37:13: warning: Variable name `c` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:37:15: warning: Variable name `d` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:38:7: warning: Variable name `i` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:38:9: warning: Variable name `j` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:38:11: warning: Variable name `p` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:38:13: warning: Variable name `c` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:38:15: warning: Variable name `d` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeGroupedResidualCommonField432.lean:40:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeGroupedCompensatorCommonBound432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeGroupedCompensatorCommonBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

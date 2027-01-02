@@ -1,0 +1,16 @@
+{
+  "module": "ActualNativeLocalPrimitiveChartFields432",
+  "sourceSHA256": "7ab79c34712fdee1a64cf9a36645710a53ab0414b780616e32991298fb451b92",
+  "logSHA256": "47e35b1cc5fe3004abf71bbe1299c23226480497a35ef54fbfcdec825d064a22",
+  "objectSHA256": "810fa77003f85081aef6bc39b97bab85188fea77e7856d76fcf814a727da4c55",
+  "directImportObjects": {
+    "ActualOldNativeLocalPrimitiveChart432": "1a02dbf55e893f1985b2252866935dbca7fd367e651e43ca67275e88b54d117d",
+    "ActualOldNativeDirectSmoothCorrectorFieldWeight432": "600b38f21327703d55838814236c64ec8e99d5751e94ae44f5224e3e31b58afa",
+    "ActualNativeCommonFieldPullback432": "33519cc4661bef370f62e4dcc323060e1554706104d5c7a309d763d638a86a8b",
+    "ActualNativePathFieldEvaluation432": "bb04d1b61e35e3921a0fd95dbe10b2c5d8ddb80febd3dc1355fb917f9327393e",
+    "ActualOldNativeRootLogPathRead432": "461d5fd83aeb81a66f7335e06876f7f17b0f6589d6bf15d153d80d88093ac154",
+    "ActualOldOrdinaryGramContourInverse432": "a24064e7fd6f0dc8cd8423e6efe84673c442691849b9c5aaa516c018c25f6595"
+  },
+  "exit": 0,
+  "wallSeconds": 114.41530763300034
+}

@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeFirstW1ContourCorrectorCommonJetBudget432",
+  "sourceSHA256": "a20ad2d1cc97c3c1d0d8a5de9f2754320d257d6e4b98ad869ec1dde774132d9d",
+  "logSHA256": "3ddb20887c1a4f9a4dc290123016566a0b63f4d530f2d04746822b4147130ead",
+  "objectSHA256": "b17a601b949227539333e0bc4ae83e8ca1c8a70f158f4f01c35f59b3f0db5d04",
+  "directImportObjects": {
+    "ActualOldNativeDirectSmoothCorrectorFieldWeight432": "600b38f21327703d55838814236c64ec8e99d5751e94ae44f5224e3e31b58afa",
+    "ActualOldNativeFirstW1ContourCorrectorFlatScalarTsumPrice432": "93632b8dd93a31d47ef9c1024236f3606a5e61fd820593f99807c0926a9a6dd3",
+    "ActualOldNativeSmoothCorrectorCommonJetBudget432": "925fe1efc7efc7324f1b35cdd95bb03e4e06600a64b7c68618e38e7ffe815ff6"
+  },
+  "exit": 0,
+  "wallSeconds": 8.752382168000622
+}

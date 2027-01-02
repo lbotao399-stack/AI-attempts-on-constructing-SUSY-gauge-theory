@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalResidualReach432",
+  "sourceSHA256": "86cd1890c1573c0f89d3da725b553c28adca5364292e24954a58851839867f34",
+  "logSHA256": "bdb981f8f957e38ec4fad87653b8ef7667168f3313b9a9553952d0366be807de",
+  "objectSHA256": "ee2d1d944fce88c3d0384d0befcc3b7e55644de7cd2f66cd6373905d1a9fc836",
+  "directImportObjects": {
+    "ActualNativePhysicalFinePathReach432": "1518eadd033b0baec74a056cd6cee2e2e5c2f012258a15ccc79028ae15648cfc",
+    "ActualOldNativeCompressionProductEndpoint432": "5c1aff1ed6aae0020ac3eb82ccae2bc8c78bec27bfa4cd13c9d1685f5f18ba9d"
+  },
+  "exit": 0,
+  "wallSeconds": 13.52512634300001
+}

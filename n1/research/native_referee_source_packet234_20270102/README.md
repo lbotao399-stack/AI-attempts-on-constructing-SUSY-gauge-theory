@@ -1,0 +1,9 @@
+# Native packet 234: exact strengthened physical leaf jet budgets, flat residual origin and original local stationary curvature
+
+Base main c2567ce0c01c9e925b65728898e0daadfa77cd1f. Strict native Lean 4.32 trust=0 source/log/object receipts with independent narrow scope reviews. No assessment change.
+
+* Actual same-label stronger price primitives: leaf Reach rate541ad639, envelope receiver4ffd8de0 and exact common strengthened mul/add/adj/scale a945457f, with literal color blocks and no cross-rate full Path casts. Applied to all five actual leaf families in three actual native clients (9a24b3e3, ad2ca305, a1577379): original fixed radius bare H/T/D, S smooth, true all-contour A, coarse H/E. Exact first J=5 contour whole lifted positive row/column tsum 93632b8d and all-parameter common jet b17a601b, with original explicit before-L rate and contour constraints. No arbitrary fit of the full product.
+* Actual original flat residual zero86093a7d: at identical flat physical fine/coarse identity and zero wave, same contour ζ, the actual shape self-composition yields identity by injectivity and literal transport is one. No finite-wave residual smallness follows here. Original Sharp endpoint d24c5f4a provides true free particle/hole and grouped physical endpoint reads on actual path lift/weight/read, with explicit actual same-label hc.
+* Step05 packet331 carries true local stationary lifted-face curvature vs (2L)^−2 b, exact four-edge reads, local exp, compact dressed minimum, raw same-branch IFT reentry and shared original based bank on the same physical pair. Its replay manifests and scope are retained.
+
+These results supply the actual common-rate primitives for the original quantitative full residual and normalized-transfer receivers. No complete U03/U04, Step05 Compared or physical theorem closure is asserted.

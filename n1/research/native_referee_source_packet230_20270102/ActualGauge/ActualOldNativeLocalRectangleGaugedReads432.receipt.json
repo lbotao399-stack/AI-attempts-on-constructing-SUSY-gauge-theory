@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeLocalRectangleGaugedReads432",
+  "sourceSHA256": "9de15f2809530474e10e3fbd9bbece81c911e646b76b2c5efb0aed44c702f3c4",
+  "logSHA256": "6f59eec996f23dc18898070dbfe59a41f0fc92ca971e059453e479d50a1e0ebb",
+  "objectSHA256": "a32f8707116be5b32f8804c25c06e0f38d4620510a69a688ac5465d2c96fe3ac",
+  "directImportObjects": {
+    "ActualOldNativeLocalGaugedPairReadChord432": "eff84715daa44f5aad830cd8d560c5eb7e645300ebe2ab9eba284075ddd4fc08",
+    "ActualOldNativeCommonRectangleGauge432": "e30bbc8849957e8d2eefcadb9c111b2c08a17952e70751f6c3225bdd452521ec"
+  },
+  "exit": 0,
+  "wallSeconds": 64.61163288099851
+}

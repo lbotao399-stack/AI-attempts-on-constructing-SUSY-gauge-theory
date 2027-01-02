@@ -1,0 +1,9 @@
+--- Original/ActualOldNativeFirstW1HistoryRebind432.lean
++++ Coherent/ActualOldNativeFirstW1HistoryRebind432.lean
+@@ -1,4 +1,5 @@
+-import ActualOldNativeFirstPhysicalSharpCoeffMeasurable432
++import ActualOldNativeFreeCellCompression432
++import ActualOldNativeFirstAlignedSharpFreeCore432
+ import ActualOldOrdinaryHistoryPhysicalEndLiteral432
+ import Mathlib.Tactic
+ namespace Step17Source.Occupied.Marked

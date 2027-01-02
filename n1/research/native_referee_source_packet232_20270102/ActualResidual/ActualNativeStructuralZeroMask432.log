@@ -1,0 +1,13 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeStructuralZeroMask432.lean:45:54: warning: This simp argument is unused:
+  iteratedDeriv_const
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵N̵a̵t̵i̵v̵e̵S̵t̵r̵u̵c̵t̵u̵r̵a̵l̵M̵a̵s̵k̵e̵d̵E̵n̵v̵e̵l̵o̵p̵e̵4̵3̵2̵,̵h̵,̵i̵t̵e̵r̵a̵t̵e̵d̵D̵e̵r̵i̵v̵_̵c̵o̵n̵s̵t̵]̵[̲a̲c̲t̲u̲a̲l̲N̲a̲t̲i̲v̲e̲S̲t̲r̲u̲c̲t̲u̲r̲a̲l̲M̲a̲s̲k̲e̲d̲E̲n̲v̲e̲l̲o̲p̲e̲4̲3̲2̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualNativeStructuralMaskFieldBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeStructuralMaskBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,27 @@
+ActualFirstRawCompactGaugeCore432.lean:16:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualFrameRowMinimizer851.actualOldPairCostGauge432`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstRawCompactGaugeCore432.lean:34:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualFrameRowMinimizer851.actualOldFrameGaugeInverse432`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstRawCompactGaugeCore432.lean:48:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualFrameRowMinimizer851.actualOldRootedFrameGauge432`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualFrameRowMinimizer851.actualOldTotalCostGaugeMinimum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualOldRootedFrameGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

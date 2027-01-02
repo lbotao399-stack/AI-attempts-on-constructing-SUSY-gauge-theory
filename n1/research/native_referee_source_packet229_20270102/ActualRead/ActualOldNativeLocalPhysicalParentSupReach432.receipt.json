@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeLocalPhysicalParentSupReach432",
+  "sourceSHA256": "2182b519ecb4b813796428dde503e51922e88c461c0743413670812cb785373f",
+  "logSHA256": "984a483b32a3c44aec7377b2d1e29b8e9845e2b2782c7c779bee51abb29138ad",
+  "objectSHA256": "80dd8d05b6d9c8bc0e83c1fc941e30d24e844546e1f35e0cadb7273f1ef6ff2c",
+  "directImportObjects": {
+    "ActualOldNativeCommonWeakParentReadRadius432": "8cc4bba060468660266507c4f1e4872358a4ba3100b1774a6d0bdd33f31c979b",
+    "ActualOldNativeBareCutHullLocalRecovered432": "0344f51fbcb1a5db2d2588945387de49d65fe1967d9fc874ddf1c5e84b74433c"
+  },
+  "exit": 0,
+  "wallSeconds": 76.957842814998
+}

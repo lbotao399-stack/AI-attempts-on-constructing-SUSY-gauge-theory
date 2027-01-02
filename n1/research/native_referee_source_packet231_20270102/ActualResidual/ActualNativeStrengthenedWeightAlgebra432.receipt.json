@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeStrengthenedWeightAlgebra432",
+  "sourceSHA256": "9b9d506a5bc818099444ad64d5d60107f27a04284a39773d3131f6533f0c9c4f",
+  "logSHA256": "cfaf758a0dd11a6510b5904721524c6c2d9602905057447d756e45665672b489",
+  "objectSHA256": "8c8fe7b61b9f08fdaa5b9a19f947b8dace7ef8d074412ef847272f80fda2c478",
+  "exit": 0,
+  "wallSeconds": 76.11086499199882,
+  "directImports": {
+    "ActualNativeWeightedShortLongBudget432": "da02ec1bf14dfab186a3380118a6c0b12e016595b5bca953ee00670905e6f201"
+  }
+}

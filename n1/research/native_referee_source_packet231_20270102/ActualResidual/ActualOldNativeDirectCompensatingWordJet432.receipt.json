@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeDirectCompensatingWordJet432",
+  "sourceSHA256": "afb352a56f9e839422fa1f46ca504d9ba8ddf65dae9bd58ec6fd309e8c83256a",
+  "logSHA256": "f8110f19960991924074c97b6500d17a85d75fac94a5e18a51b56ee1933ec475",
+  "objectSHA256": "bf72fc2270667108ccb0b8134c6dd3506405c6244c614e22bb9edff9d09d4ebf",
+  "directImportObjects": {
+    "ActualOldNativeDirectSmoothCorrectorCommonJet432": "2d7e051202bc300312a6c17ab0c5f6c8203c0213c9a7da8e84a99f14f661ee2e",
+    "ActualNativeCommonFieldPullback432": "33519cc4661bef370f62e4dcc323060e1554706104d5c7a309d763d638a86a8b"
+  },
+  "exit": 0,
+  "wallSeconds": 133.47105055800057
+}

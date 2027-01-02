@@ -1,0 +1,11 @@
+ActualFirstRawPhysicalBasedFrameGerm432.lean:32:12: warning: Variable name `hψ0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualFirstRawBasedDressedIFTReentry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstRawPhysicalBasedFrameGerm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

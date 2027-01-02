@@ -1,0 +1,14 @@
+{
+  "module": "ActualNativePhysicalLeafRate432",
+  "sourceSHA256": "7a1ced7d2acff8409fe926bc2278aac543b349ec7af9d8b2a88602651dedd317",
+  "logSHA256": "1e096702eacb49df6c1a6af537556e22d995459d046e2e418739202759110bd1",
+  "objectSHA256": "bfb06af0c7d7fb9a49d2f4df402e91197c9fab9ae2073df795ce1f3bfc8f492b",
+  "directImportObjects": {
+    "ActualNativeStrengthenedWeightAlgebra432": "8c8fe7b61b9f08fdaa5b9a19f947b8dace7ef8d074412ef847272f80fda2c478",
+    "ActualNativePhysicalBareBlockReach432": "e1b32bbbefc836a78cb97c988744497092f11d1f17ac05760a536b55f4b7051f",
+    "ActualNativePhysicalFinePathReach432": "1518eadd033b0baec74a056cd6cee2e2e5c2f012258a15ccc79028ae15648cfc",
+    "ActualNativePhysicalBandReach432": "b16d5df32de436771e869cf0d9eac8656bf60bb083f3b75aaec0fe8f21011b5c"
+  },
+  "exit": 0,
+  "wallSeconds": 183.9139083029986
+}

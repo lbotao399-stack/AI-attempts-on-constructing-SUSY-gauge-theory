@@ -1,0 +1,6 @@
+'XuGap.ActualOwnerAncillaryCount851.actualOwnerBallUnionCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOwnerAncillaryCount851.actualPhysicalLikelihoodRosterCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
