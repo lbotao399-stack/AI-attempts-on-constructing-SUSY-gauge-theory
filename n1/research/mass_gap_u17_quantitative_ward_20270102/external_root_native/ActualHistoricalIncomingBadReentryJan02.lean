@@ -1,6 +1,7 @@
 import ActualOldOccupiedInheritedGuardedPrior432
 import OriginalActualOutputBadMagnitudeCoverage851
 import ActualPhysicalRowMatrixRegistration432
+import ActualOldOrdinaryOriginalTuplePath432
 
 /-! Same historical output/current input flag predicate. The
 previous output uses the literal registered positive plaquette
@@ -10,7 +11,7 @@ namespace Step17Source.Occupied.Marked
 open Step17Source.Occupied.HardTwo
 open XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualPhysicalRowPriceBinding851
   XuGap.ActualGeneratedSeedGeometry851 XuGap.ActualOutputBadMagnitudeCoverage851
-  XuGap.ActualOwnerAllFlaggedMagnitude851
+  XuGap.ActualOwnerAllFlaggedMagnitude851 XuGap.ActualReplicaPlaquette851
 noncomputable section
 variable {n m:ℕ}[NeZero n][NeZero m]
 variable {F B K:Type}[Fintype F][Fintype B][Fintype K][DecidableEq F][DecidableEq B]
@@ -20,7 +21,11 @@ variable (hV:R.V=U)(ht:R.tc=t)
 variable (hcx:∀q:RegisteredFace m,R.cx q=q.1)
 variable (hμ:∀q:RegisteredFace m,R.cμ q=orderedFaceAxis q.2 0)
 variable (hν:∀q:RegisteredFace m,R.cν q=orderedFaceAxis q.2 1)
-variable (hinj:Function.Injective (toNativeSite (n:=m)))
+theorem actualHistoricalNativeSiteInjectiveJan02:
+    Function.Injective (toNativeSite : Site m→NativeSite m):=by
+  intro x y h
+  have he:=congrArg (fromNativeSite : NativeSite m→Site m) h
+  simpa only [actualOldOrdinaryOriginalTupleFromTo432] using he
 
 /-- Every one of the four true actual incident vertices agrees.
 The native/site conversion is the actual coordinate equivalence,
@@ -28,7 +33,7 @@ not a parent/centered-copy change at the historical boundary. -/
 theorem actualHistoricalRegisteredFaceIncidentJan02(q:RegisteredFace m)(x:Site m):
     toNativeSite x∈outputFaceIncident R q↔x∈actualOldIncomingFaceVertices432 q:=by
   classical
-  simp [outputFaceIncident,actualOldIncomingFaceVertices432,hcx q,hμ q,hν q,hinj.eq_iff]
+  simp [outputFaceIncident,actualOldIncomingFaceVertices432,hcx q,hμ q,hν q,(actualHistoricalNativeSiteInjectiveJan02 (m:=m)).eq_iff]
 
 /-- Both exact historical threshold and the complete registered
 positive plaquette are retained. Strict inequality is the same
@@ -47,10 +52,10 @@ theorem actualHistoricalRegisteredBadReentryJan02(x:Site m):
   · rintro ⟨q,hx,hq⟩
     apply Finset.mem_biUnion.mpr
     exact ⟨q,(actualHistoricalRegisteredFaceFlagJan02 R U t hV ht hcx hμ hν q).2 hq,
-      (actualHistoricalRegisteredFaceIncidentJan02 R hcx hμ hν hinj q x).2 hx⟩
+      (actualHistoricalRegisteredFaceIncidentJan02 R hcx hμ hν q x).2 hx⟩
   · intro hx
     obtain ⟨q,hq,hi⟩:=Finset.mem_biUnion.mp hx
-    exact ⟨q,(actualHistoricalRegisteredFaceIncidentJan02 R hcx hμ hν hinj q x).1 hi,
+    exact ⟨q,(actualHistoricalRegisteredFaceIncidentJan02 R hcx hμ hν q x).1 hi,
       (actualHistoricalRegisteredFaceFlagJan02 R U t hV ht hcx hμ hν q).1 hq⟩
 
 /-- Current outside-good genuinely excludes bad sites of the
@@ -71,7 +76,7 @@ theorem actualHistoricalOutsideGoodReentryJan02(X D:Finset (Site m))
     exact hxD (Finset.mem_image.mpr ⟨u,hd,he⟩)
   have hfalse:=hg u (Finset.mem_sdiff.mpr ⟨hu,hnot⟩)
   have ht':actualOldIncomingFlagBad432 U t u=true:=
-    (actualHistoricalRegisteredBadReentryJan02 R U t hV ht hcx hμ hν hinj u).2 (he.symm ▸ hbad)
+    (actualHistoricalRegisteredBadReentryJan02 R U t hV ht hcx hμ hν u).2 (by simpa [he] using hbad)
   simp_all
 
 end
