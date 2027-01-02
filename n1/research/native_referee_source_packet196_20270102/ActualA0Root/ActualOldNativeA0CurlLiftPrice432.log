@@ -1,0 +1,6 @@
+'Step17Source.Occupied.HardTwo.actualOldNativeA0CurlLiftCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeA0CurlUniformWard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

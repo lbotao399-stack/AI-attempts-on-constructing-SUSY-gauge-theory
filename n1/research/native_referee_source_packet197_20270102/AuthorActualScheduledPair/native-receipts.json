@@ -1,0 +1,28 @@
+[
+  {
+    "module": "ActualOldNativeFirstAlignedSharpCoeffMeasurable432",
+    "sourceSHA256": "a0b8fa8e738381c10387361f85cf88cfbceea7a2c1026101d8742d5b38e725bf",
+    "logSHA256": "dd8d2110fa04d3bede36f70e1674dfeed14db9f7276733bf62bb3d0e5250979c",
+    "objectSHA256": "b4b2531dde5572b1b6d86262ef9bae6d34dd0011d9ea611d1b36cc631082f697",
+    "axiomReports": 11,
+    "imports": [
+      "ActualOldNativeFirstPhysicalSharpCoeffMeasurable432",
+      "ActualOldNativeHeldPairCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeScheduledPairBorel432",
+    "sourceSHA256": "74fa810d47c3b0c7d5a2f4603d5cc5a2be9731ff5510a9e23173c7e2f42dbae3",
+    "logSHA256": "b01a06e8a53dccf77d3a0fc824e49b7b267a782e0df08bbd706475106d3df31d",
+    "objectSHA256": "e81408818a5567ddf360c8a5c242aabebc87adab3e2d879b35cbf1ccd61bb01a",
+    "axiomReports": 15,
+    "imports": [
+      "OriginalActualRepairCompactAngle851",
+      "ActualOldNativeHeldPairCore432",
+      "ActualOldNativePhysicalPrimitiveContinuous432",
+      "OriginalActualReplicaParent851",
+      "Mathlib.Topology.Maps.Proper.Basic",
+      "Mathlib.Tactic.FunProp"
+    ]
+  }
+]

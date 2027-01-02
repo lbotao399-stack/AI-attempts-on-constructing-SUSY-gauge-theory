@@ -1,0 +1,18 @@
+'Step17Source.Occupied.HardTwo.actualOldNativeA0UniformOrderedDifference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeA0UniformCellAnalytic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeA0UniformCellSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeA0UniformPhysicalFineFourier432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeA0UniformWidthPositive432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeA0UniformLiteralFineFourier432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

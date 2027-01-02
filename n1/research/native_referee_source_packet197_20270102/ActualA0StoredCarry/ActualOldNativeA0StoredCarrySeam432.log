@@ -1,0 +1,18 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldNativeA0StoredCarrySeam432.lean:28:72: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵j̵,̵h̵k̵,̵N̵a̵t̵.̵d̵i̵v̵_̵e̵q̵_̵o̵f̵_̵l̵t̵ ̵h̵r̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲h̲,̲ ̲h̲j̲,̲ ̲h̲k̲,̲ ̲N̲a̲t̲.̲d̲i̲v̲_̲e̲q̲_̲o̲f̲_̲l̲t̲ ̲h̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldNativeA0StoredCarrySeam432.lean:49:28: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵,̵h̵j̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲d̲,̲ ̲h̲j̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeA0CarryOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeA0CenteredAdvanceLift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
