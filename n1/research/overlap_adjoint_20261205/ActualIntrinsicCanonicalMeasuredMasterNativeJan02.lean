@@ -1,3 +1,4 @@
+import ActualIntrinsicCanonicalOwnerReachJan02
 import ActualRegularBadReadHaloJan02
 import ActualHistoricalCoverInflationJan02
 import ActualIntrinsicStaticFamilyCopyPrefixJan02
@@ -2568,6 +2569,48 @@ theorem actualIntrinsicCanonicalCompleteLocalAssignedInputSupportJan02
     (actualOldOrdinaryDecorateOwnerFineSite432 ((Rfinal j).keyBase k)
       ((Rfinal j).keyRead k) ((Rfinal j).keyRaw k) ((Rfinal j).keyCoarse k) _ hk)
 
+/-- Successful direct local activity has exactly original nonempty
+H500 owners, with connectivity/closure on the union of its own
+raw owners. All canonical outside Bad remain in the physical chart
+but are not added to this selected local owner union. -/
+theorem actualIntrinsicCanonicalCompleteLocalOwnerReachJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w)
+    (O:Finset RawSeed)(hO:O∈ownKeys):
+    O.Nonempty ∧ ∀s∈O,actualIntrinsicOwnerPresenceJan02
+      (actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id) (b:ℝ))
+      (ownKeys.biUnion id) O s:=by
+  classical
+  have hOwn:=H.ownerKeysExact
+  have hm:O∈BK.image rawOwn:=hOwn.symm ▸ hO
+  obtain ⟨o,ho,he⟩:=Finset.mem_image.mp hm
+  constructor
+  · rw [←he]
+    apply actualIntrinsicCanonicalActualOwnerNonemptyJan02 S V v cut Qcopy bits (b:ℝ)
+    exact (Finset.mem_filter.mp ho).1
+  · intro s hs
+    exact actualIntrinsicCanonicalOwnerReachInSelectedUnionJan02 S V v cut Qcopy bits (b:ℝ)
+      BK ownKeys hOwn O hO s hs
+
+theorem actualIntrinsicCanonicalCompleteLocalOwnerFootprintJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w)
+    (s:RawSeed)(hs:s∈ownKeys.biUnion id):
+    actualIntrinsicMandatorySeedIdentityFootprintJan02 X C.gaugeStep.L (b:ℝ) s⊆Xout:=by
+  classical
+  have he:CanonicalEvent:=actualIntrinsicCanonicalCompleteLocalOptionEventJan02 (w:=w) hw
+  dsimp only at he
+  obtain ⟨hSource,_,_,_,hEvent⟩:=he
+  unfold actualIntrinsicCanonicalLocalSourceInputsExactJan02 at hSource
+  have hPick:actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked:=by tauto
+  obtain ⟨hCount,hFinal⟩:=hEvent
+  let j:Fin Lw.count:=⟨0,by omega⟩
+  dsimp only at hFinal
+  unfold actualIntrinsicCanonicalFinalLocalEventJan02 at hFinal
+  have hReg:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal:=by tauto
+  exact actualIntrinsicCanonicalOwnSeedFootprintJan02 (j:=j) (hf:=hReg) (hPick:=hPick) s hs
+
 /-- Every actual flag assigned to this old connected component is
 owned by its literal mandatory raw owner key, and conversely.
 The first direction uses the actual exact identity-hit query on Xout
@@ -2958,6 +3001,36 @@ theorem actualIntrinsicCanonicalCompleteStaticAssignedInputSupportJan02
   exact actualIntrinsicCanonicalCompleteLocalAssignedInputSupportJan02 (w:=w) hTerm p hp
 
 
+theorem actualIntrinsicCanonicalCompleteStaticOwnerReachJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w)
+    (O:Finset RawSeed)(hO:O∈((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl Q=>some Q | _=>none)).toFinset):
+    O.Nonempty ∧ ∀s∈O,actualIntrinsicOwnerPresenceJan02
+      (actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id) (b:ℝ))
+      (((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl Q=>some Q | _=>none)).toFinset.biUnion id) O s:=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  have he:=actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader
+  rw [←he] at hO ⊢
+  exact actualIntrinsicCanonicalCompleteLocalOwnerReachJan02 (w:=w) hTerm O hO
+
+theorem actualIntrinsicCanonicalCompleteStaticOwnerFootprintJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w)
+    (s:RawSeed)(hs:s∈((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl Q=>some Q | _=>none)).toFinset.biUnion id):
+    actualIntrinsicMandatorySeedIdentityFootprintJan02 X C.gaugeStep.L (b:ℝ) s⊆Xout:=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  have he:=actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader
+  rw [←he] at hs
+  exact actualIntrinsicCanonicalCompleteLocalOwnerFootprintJan02 (w:=w) hTerm s hs
+
 theorem actualIntrinsicCanonicalCompleteStaticOwnerBadExactJan02
     (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w):
     actualSeedBadPartJan02
@@ -3319,6 +3392,65 @@ theorem actualIntrinsicCanonicalCompleteReferenceAssignedInputSupportJan02
   · rw [if_neg he] at hw
     contradiction
 
+
+theorem actualIntrinsicCanonicalCompleteReferenceOwnerReachJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w)
+    (O:Finset RawSeed)(hO:O∈refInput.owners):
+    O.Nonempty ∧ ∀s∈O,actualIntrinsicOwnerPresenceJan02
+      (actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id) (b:ℝ))
+      (refInput.owners.biUnion id) O s:=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    have hOwners:((refData.rows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl Q=>some Q | _=>none)).toFinset=refInput.owners:=by
+      ext Q
+      have hk:=actualIntrinsicCanonicalReferenceKeyMembershipJan02 (.inl Q)
+      unfold actualIntrinsicNativeLeafInputJan02
+      simp only [Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicOwnerKeys]
+      simp only [List.mem_toFinset,List.mem_filterMap,Finset.mem_toList]
+      constructor
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|q <;> simp at hQ
+        subst o
+        exact ⟨.inl Q,hk.mp (List.mem_toFinset.mpr hk0),rfl⟩
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|q <;> simp at hQ
+        subst o
+        exact ⟨.inl Q,List.mem_toFinset.mp (hk.mpr hk0),rfl⟩
+    rw [←hOwners] at hO ⊢
+    exact actualIntrinsicCanonicalCompleteStaticOwnerReachJan02 (w:=w) hw O hO
+  · rw [if_neg he] at hw
+    contradiction
+
+theorem actualIntrinsicCanonicalCompleteReferenceOwnerFootprintJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w)
+    (s:RawSeed)(hs:s∈refInput.owners.biUnion id):
+    actualIntrinsicMandatorySeedIdentityFootprintJan02 X C.gaugeStep.L (b:ℝ) s⊆refData.Xout:=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    have hOwners:((refData.rows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl Q=>some Q | _=>none)).toFinset=refInput.owners:=by
+      ext Q
+      have hk:=actualIntrinsicCanonicalReferenceKeyMembershipJan02 (.inl Q)
+      unfold actualIntrinsicNativeLeafInputJan02
+      simp only [Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicOwnerKeys]
+      simp only [List.mem_toFinset,List.mem_filterMap,Finset.mem_toList]
+      constructor
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|q <;> simp at hQ
+        subst o
+        exact ⟨.inl Q,hk.mp (List.mem_toFinset.mpr hk0),rfl⟩
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|q <;> simp at hQ
+        subst o
+        exact ⟨.inl Q,List.mem_toFinset.mp (hk.mpr hk0),rfl⟩
+    rw [←hOwners] at hs
+    exact actualIntrinsicCanonicalCompleteStaticOwnerFootprintJan02 (w:=w) hw s hs
+  · rw [if_neg he] at hw
+    contradiction
 
 theorem actualIntrinsicCanonicalCompleteReferenceOwnerBadExactJan02
     (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w):

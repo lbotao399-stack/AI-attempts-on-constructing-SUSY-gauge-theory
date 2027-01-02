@@ -37,6 +37,7 @@ import ActualIntrinsicCompatibleFamilyRegionWordsJan02
 import ActualIntrinsicCompatibleFamilyFirstRowsJan02
 import ActualIntrinsicFamilyAbsoluteAssignmentJan02
 import ActualIntrinsicFamilyPrimarySectorJan02
+import ActualIntrinsicFamilyOwnerReassemblyJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicEmittedBankReplayJan02
@@ -6458,6 +6459,50 @@ theorem actualExplicitMasterPotentialReferenceFamilyPrimaryExactJan02
     obtain ⟨w,hw⟩:=hLive l hl
     exact hBad l s c a g p w hw
   · exact hCover
+
+/-- Exact original H500 owner roster of the reassembled full
+primary sector. The actual successful reference local source
+supplies each own true raw owner component and the same
+physical identity footprint in old connected X. -/
+theorem actualExplicitMasterPotentialReferenceFamilyOwnerExactJan02
+    (family:Finset LeafRef)(s:SampleRef)(c:Colours Len)(a:AuxRef→PhysicalSignedTagGroup)
+    (g:FrameRef→SU2)(p:FrameRef→ℝ)
+    (hLive:∀l∈family,∃w,compileRef l s c a g p=some w)
+    (hOwn:∀l s c a g p w,compileRef l s c a g p=some w→
+      ∀O∈actualExplicitMasterPotentialReferenceOwnerKeysJan02 l,
+        O.Nonempty ∧ ∀v∈O,actualIntrinsicOwnerPresenceJan02
+          (actualPotentialFullOwnerAdjJan02
+            (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id) (r:ℝ))
+          ((actualExplicitMasterPotentialReferenceOwnerKeysJan02 l).biUnion id) O v)
+    (hFoot:∀l s c a g p w,compileRef l s c a g p=some w→
+      ∀v∈(actualExplicitMasterPotentialReferenceOwnerKeysJan02 l).biUnion id,
+        actualIntrinsicMandatorySeedIdentityFootprintJan02 Xseed C.gaugeStep.L (r:ℝ) v⊆
+          (actualExplicitMasterPotentialEmittedLeafJan02 l).X)
+    (hSep:∀l∈family,∀l'∈family,l≠l'→
+      Disjoint (actualExplicitMasterPotentialEmittedLeafJan02 l).X
+        (actualExplicitMasterPotentialEmittedLeafJan02 l').X):
+    let G:=actualExplicitMasterPotentialReferenceFamilyOwnerUnionJan02 family
+    (Finset.univ:Finset ↥G).image (fun z=>actualOwnerRawKeysJan02
+      (actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id) (r:ℝ)) G z.val)=
+      family.biUnion actualExplicitMasterPotentialReferenceOwnerKeysJan02:=by
+  classical
+  dsimp only
+  unfold actualExplicitMasterPotentialReferenceFamilyOwnerUnionJan02
+  apply actualIntrinsicFamilyGlobalOwnerRosterExactJan02 Xseed C.gaugeStep.L (r:ℝ)
+    family actualExplicitMasterPotentialReferenceOwnerKeysJan02
+    (fun l=>(actualExplicitMasterPotentialReferenceOwnerKeysJan02 l).biUnion id)
+    (fun l=>(actualExplicitMasterPotentialEmittedLeafJan02 l).X)
+  · intro l hl O hO v hv
+    obtain ⟨w,hw⟩:=hLive l hl
+    exact (hOwn l s c a g p w hw O hO).2 v hv
+  · intro l hl O hO
+    obtain ⟨w,hw⟩:=hLive l hl
+    exact (hOwn l s c a g p w hw O hO).1
+  · intro l hl v hv
+    obtain ⟨w,hw⟩:=hLive l hl
+    exact hFoot l s c a g p w hw v hv
+  · exact hSep
 
 /-- Literal complete original reference coefficient, retaining
 the actual same fixed held V; the physical moving-U likelihood
