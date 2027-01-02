@@ -25841,3 +25841,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [WeylMaximum](n1/research/overlap_adjoint_20261205/SelectedSector/WeylMaximum/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/700dd806223ab88f653ac176810a0cad0d862f81) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9ee4564f0158c8a464a582ba3572d617bb1d93a2). Relate decay for these link-dependent tests to the lower tail of the least singular value under the original vacuum law. Distinguish uniformity in the tests from convergence for any given fixed source.
 
 Staged trust-zero replay covered 2,100 modules, 22,973 constants and 8,796 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Vacuum probabilities and the opposite-Weyl low tail
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WeylTail/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WeylTail](n1/research/overlap_adjoint_20261205/SelectedSector/WeylTail/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9162f78b71ccdc4c30f03548eb4293c6d4680735) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/edd963c0577e758fc52b1957be062f0923f856a9). Compare the entire even-degree family of physical test bounds with a single normalized capped measure and isolate the residual probability input.
+
+Staged trust-zero replay covered 2,103 modules, 23,185 constants and 8,844 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
