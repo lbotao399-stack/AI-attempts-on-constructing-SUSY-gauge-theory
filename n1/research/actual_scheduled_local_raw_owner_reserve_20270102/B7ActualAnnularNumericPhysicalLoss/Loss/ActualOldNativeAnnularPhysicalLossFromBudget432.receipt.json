@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularOriginalLogBudget432": "3ddc16a4c973d9386eb73c9a60299ad4824477577d0764a5d755efaedc576067",
+    "OriginalActualWeightedAnnularNative851": "33cdba6386581e80f99e83b55f7f9ab19bc0aeca39251d2374712c4cf8481fc9"
+  },
+  "exit": 0,
+  "logSHA256": "48273f965a6469b5c979fc7ec427b4a62da0a1a86ea0d1eaa96c22b1dc86a741",
+  "module": "ActualOldNativeAnnularPhysicalLossFromBudget432",
+  "objectSHA256": "578757ef7496bb946350bb2fdda20851235eaa9612deda450b27a50a6f6cc618",
+  "sourceSHA256": "cce40f67ec2414e09db1ce72b05cfbeed1b5680a95c6be1c8439b18c65003483",
+  "wallSeconds": 42.23563248800929
+}

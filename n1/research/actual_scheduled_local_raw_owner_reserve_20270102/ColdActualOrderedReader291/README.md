@@ -1,0 +1,1 @@
+Actual proper zero-translation pi-turn in space0/time3 on the true matter grid gives exactly -1-x at the two flipped axes, identity elsewhere. Its site map commutes with the genuine target reflected partner site. Strict EXIT0 two std3 named roots; upstream literal cover formula used. No independent approximation, AP or mark parity not yet.

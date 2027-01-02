@@ -1,0 +1,11 @@
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-literal-t0-annular-mismatch-priority10-runs/20270102-032130/ActualOldNativeOwnerAnnularUnaffectedAnchor432.lean:105:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeOwnerAnnularUnaffectedAnchor432`:
+  [DecidableEq TagA]
+  [Fintype Flag]
+  [DecidableEq Flag]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq TagA] [Fintype Flag] [DecidableEq Flag] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeOwnerAnnularUnaffectedAnchor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

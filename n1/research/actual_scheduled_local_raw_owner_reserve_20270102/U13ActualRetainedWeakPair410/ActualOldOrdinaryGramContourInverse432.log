@@ -1,0 +1,27 @@
+ActualOldOrdinaryGramContourInverse432.lean:29:36: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryGramContourInverse432.lean:29:36: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryGramContourInverse432.lean:34:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldOrdinaryGramHermitianDotReal432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramContourDistance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramHermitianDotReal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramContourVectorFloor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramInverseFromFloor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramContourPerturbInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'Paper.actualPortNativePiTurnSignedCommute432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativePiTurnMirrorLinks432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPiTurnMirrorLinks432' depends on axioms: [propext, Classical.choice, Quot.sound]

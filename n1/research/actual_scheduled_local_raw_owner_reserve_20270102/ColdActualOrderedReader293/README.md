@@ -1,0 +1,1 @@
+Literal actual proper pi-turn rent winds are -1 at axes 0 and 3 and zero elsewhere for every actual site. AP payA product exactly +1, no independently imposed phase. Three std3 including upstream cover formula. Selected cut endpoint signs still retained.

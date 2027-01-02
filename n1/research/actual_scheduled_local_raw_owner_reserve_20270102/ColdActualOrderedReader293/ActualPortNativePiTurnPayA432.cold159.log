@@ -1,0 +1,10 @@
+ActualPortNativePiTurnPayA432.lean:20:34: warning: This simp argument is unused:
+  Pi.add_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵a̵t̵u̵r̵a̵l̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵]̵[̲n̲a̲t̲u̲r̲a̲l̲,̲ ̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲ at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortNativePiTurnFlee432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativePiTurnRent432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativePiTurnPayA432' depends on axioms: [propext, Classical.choice, Quot.sound]

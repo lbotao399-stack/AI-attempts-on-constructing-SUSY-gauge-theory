@@ -1,0 +1,11 @@
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-annular-log-stage/ActualOldNativeAnnularOriginalLogBudget432.lean:21:62: warning: Variable name `hCr` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAnnularCountLog432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAnnularOriginalLogBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

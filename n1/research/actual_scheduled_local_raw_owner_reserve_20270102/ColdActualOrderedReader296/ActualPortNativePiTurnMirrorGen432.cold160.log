@@ -1,0 +1,27 @@
+ActualPortNativePiTurnMirrorGen432.lean:32:58: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵h̵a̵p̵e̵L̵o̵c̵a̵l̵M̵a̵t̵r̵i̵x̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲h̲a̲p̲e̲L̲o̲c̲a̲l̲M̲a̲t̲r̲i̲x̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortNativePiTurnMirrorGen432.lean:34:58: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵h̵a̵p̵e̵L̵o̵c̵a̵l̵M̵a̵t̵r̵i̵x̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵N̵e̵.̵s̵y̵m̵m̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲h̲a̲p̲e̲L̲o̲c̲a̲l̲M̲a̲t̲r̲i̲x̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortNativePiTurnMirrorGen432.lean:68:32: warning: This simp argument is unused:
+  ← add_smul
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortNativeProperMirrorSpinTable432,
+  ̲ ̲ ̲ ̲ ̲actualPortTargetMirrorSpinTable432,
+  ̵  ̵ ̵ ̵Fin.sum_univ_four, ̲mul_assoc, ̲←a̵d̵d̵_̵s̵m̵u̵l̵,̵←̵ ̲neg_smul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortNativePiTurnGenSpin432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativePiTurnMirrorGenAnti432' depends on axioms: [propext, Classical.choice, Quot.sound]
