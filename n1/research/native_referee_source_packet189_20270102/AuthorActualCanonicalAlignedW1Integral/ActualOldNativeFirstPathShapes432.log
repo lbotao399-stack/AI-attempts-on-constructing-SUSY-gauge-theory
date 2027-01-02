@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualOldNativeBareProjectionShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSmoothColumnShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBandProjectionShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCorrectorShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCompressionProductShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

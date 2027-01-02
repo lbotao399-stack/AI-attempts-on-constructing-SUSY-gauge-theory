@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "OriginalActualWickPhysicalKey851": "a700637095671ba4fb2cb915664c96b063fb43e01f646421422b491f1362768e"
+  },
+  "exit": 0,
+  "logSHA256": "2183ea91fa903fc4d0235a822e0bf46cd9b72f9cfb5fa93012846f5adc8a6a36",
+  "module": "OriginalActualGeneratedComponentWickCore851",
+  "objectSHA256": "1c2ea89d749b90fa1ef663b5799314d7f6d1b0f56a6558127e054b014dc80d8a",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "a0fea9bf3d6093a314728ecc84d01ebcf313f90ece9311f93ecbfb842b71f2e5",
+  "wallSeconds": 6.1931472109863535
+}

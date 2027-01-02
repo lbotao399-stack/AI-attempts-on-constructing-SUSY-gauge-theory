@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeHeldFiniteColorPath432": "5e7d569dd0657423b84903ff5db5c95a4ceb6aab4540ed08964248400a3f423f"
+  },
+  "exit": 0,
+  "logSHA256": "11b2f62d98d21a56f4ecf672ef00fe47e776a64512f81154f1d3b49e38c04f9b",
+  "module": "ActualOldNativeFixedCountableShape432",
+  "objectSHA256": "e5a714a1dd97d122d819da8e6501e1cf1f3e48afb1f025efe14567bf143e5857",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "3598a89aa4fdbcba828bb647c8033925f47b9c71ea3c83b6e471c390795c0559",
+  "wallSeconds": 6.6479373990005115
+}

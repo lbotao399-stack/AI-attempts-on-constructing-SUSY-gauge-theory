@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "Mathlib.Tactic.Abel": "b7c76163442c9c42272b3b0d4de1e7e80e98da925b8226315a69befbbf295240",
+    "Mathlib.Tactic.Ring": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4",
+    "OriginalActualWickOrderedRecords851": "a94883948693502ecc2ddf0f30b71a63a30b7f6aecf2b128b2c4db2828b92156"
+  },
+  "exit": 0,
+  "logSHA256": "ea01f789204331b5953249ae3a23b8faf57d08adda177db5cba2cafef19a5be4",
+  "module": "OriginalActualWickRecordCoverage851",
+  "objectSHA256": "2bbc9e5a21396e559f46879d413bf3d88bb6a85b48dc58f6922a59c7a005a425",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "85dd1bf79eee094ea889c40b4e80e5a2f8cdfc8ea484dfe5ccb5b4f2942bbde3",
+  "wallSeconds": 3.995185945997946
+}

@@ -1,0 +1,9 @@
+'XuGap.ActualExteriorCoefficientRead851.actualOpenProductList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualExteriorCoefficientRead851.actualSortedOpenBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualExteriorCoefficientRead851.actualCanonicalCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

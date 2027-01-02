@@ -1,0 +1,17 @@
+'XuGap.ActualWickOrderedRecords851.actualPairProductAppend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualFirstContractValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualExtendFirstValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualWickRecordsExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualFirstContractSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualWickSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualSignedContractionRead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualThreeListWickRecords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualOpenTransferBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualOpenTransferWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualOccupiedOrderedWickOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

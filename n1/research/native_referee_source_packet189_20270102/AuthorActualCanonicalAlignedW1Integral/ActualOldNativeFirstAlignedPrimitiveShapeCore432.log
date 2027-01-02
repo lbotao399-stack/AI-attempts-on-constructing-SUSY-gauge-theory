@@ -1,0 +1,4 @@
+'Step17Source.Occupied.Marked.actualOldNativeFirstAlignedP0Shape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFirstHShape432' depends on axioms: [propext, Classical.choice, Quot.sound]

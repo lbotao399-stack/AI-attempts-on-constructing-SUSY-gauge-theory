@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.actualOldNativeBandCappedDifferenceExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFirstSmoothBandProjection432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

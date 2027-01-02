@@ -1,0 +1,19 @@
+'XuGap.ActualWickUniqueness851.actualFirstContractSublist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickUniqueness851.actualWickOpenSublist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickUniqueness851.actualFirstContractInsertInverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickUniqueness851.actualFirstContractNoDuplicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickUniqueness851.actualExtendNoDuplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickUniqueness851.actualRecoverSuffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickUniqueness851.actualWickRecordsNoDuplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickUniqueness851.actualWickRecordDataUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickUniqueness851.actualWickPairSorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickUniqueness851.eqOrderedListsOfSameMembers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickUniqueness851.actualPairExistsFromDecoration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickUniqueness851.actualOpenNotEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickUniqueness851.actualWickDecorationInjective' depends on axioms: [propext, Classical.choice, Quot.sound]

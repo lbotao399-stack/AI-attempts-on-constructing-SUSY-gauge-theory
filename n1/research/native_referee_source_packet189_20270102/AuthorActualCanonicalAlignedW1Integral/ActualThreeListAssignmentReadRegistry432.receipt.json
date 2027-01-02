@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualFiniteColorPathReadRegistry432": "a3ef7b2641b458cbd58528af8a288ff28db8d44248a99d13e1671d781b11306c",
+    "OriginalActualPathMatrixWickRead851": "22733a19ff308bf0ad820ce7189417593330efdde07f43f101bc4fd901210016"
+  },
+  "exit": 0,
+  "logSHA256": "49987880607ddd1293b4519a92ea899629dab3d380d572f805afd052005329a2",
+  "module": "ActualThreeListAssignmentReadRegistry432",
+  "objectSHA256": "f0418cf8e50cb0f6a2cd78b69f7d2928a824ea94de12be6f78cc16b2cc9cd5ae",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "a169b147e787d1d7ac8999e3e11f32f3349872576408a149316b7c5308976c9d",
+  "wallSeconds": 5.988739398002508
+}

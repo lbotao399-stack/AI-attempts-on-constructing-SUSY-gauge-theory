@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeFixedPathWick432": "88057967512b238c540444e6ef9a57fa864ea901e9a28b3bf59a9f2ac9011295",
+    "OriginalActualThreeListOpenPairPaths851": "26bdb50bcd05dbc1eacde5a671a768c1d0dd61917e5380904316df6560048b3a"
+  },
+  "exit": 0,
+  "logSHA256": "f17197af5b3ba184d17d63e18d5fe903bf7acd1c80c421915b3721a004b6fa73",
+  "module": "ActualOldNativeFixedThreeListWick432",
+  "objectSHA256": "fb230a307944b8b5ffb2b429606a48fa872ed7f97356a9a832f2a5f5e847d7e1",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "5b89070f4c90af83f92b87430c8d4fc8143143bb2b4ba091eeec16d2e8dc2a77",
+  "wallSeconds": 57.37556235700322
+}

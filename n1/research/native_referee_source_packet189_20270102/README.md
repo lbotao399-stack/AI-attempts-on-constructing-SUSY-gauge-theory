@@ -1,0 +1,11 @@
+# Actual same-law fixed-W1 integration, original stationary tree chart and physical precision
+
+Actual corrected original native fixed-W1 observer specializes the original canonical selected owner determinant/ratio all-label integral with exactly the same held raw field, original stage, scalar 1 and complex denominator. The full coherent native reentry includes exact source ancestry, import-only compatibility and 46 strict modules. Its integrability, sharp cap, original marked hierarchy and physical weight premises remain explicit.
+
+Actual rooted rare determinant Mayer sum on the same physical selected and empty-tag flat matrices and original windows, exact finite determinant half-price, and the actual mixed finite determinant/ratio moment on the original used principal covariance, with only one complex modulus factor. No extra Gaussian endpoint is assigned to a deterministic determinant factor. Optional analytic covers do not establish mandatory physical exceptional owner gains.
+
+Actual stationary tree frame with original root factor fixes the literal tree mask and has exact anchored lift and predictor gauge relation. Actual old raw fine-plus-noise scalar is exactly the actual joint chart fine-plus-noise scalar on the true supplied fields at fixed coarse input. Actual finite signed transport smoothness and arbitrary moving-gauge compact-log first derivative feed eventual prior cubic and stationary Hessian/correction comparison. No assertion of equality for arbitrary prior bank or complete generated all-depth reserve.
+
+Actual complete original physical Q0 precision and its same inverse all fixed lifted expanding entries Cauchy, with exact weighted cap and physical noise tensor; fixed-t physical normalized Compared transfer remains separate. Actual original scalar producer directly supplies the physical from-record receiver with common literal chronological cutoff. Actual original thermal coBooks declaration/degree pair and literal original raw P3 held spin row zero remain met on exact source, not independent fitted data. The raw P3 direct occurrence-zero lemma alone is not the physical integrated beta derivative.
+
+Independent scoped source acceptance; no score authority change.
