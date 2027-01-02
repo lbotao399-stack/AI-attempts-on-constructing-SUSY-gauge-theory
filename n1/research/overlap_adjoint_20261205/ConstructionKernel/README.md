@@ -22,9 +22,10 @@ the [repeated block](Su2Iteration/Statement.lean),
 the [joint density norm](Su2Joint/Statement.lean),
 the [physical first lift](Su2Fine/Statement.lean),
 the [marked locality laws](Su2Weighted/Statement.lean),
-the [combined statement](Su2Construction/WeightedStatement.lean), its [joint proof](Su2Construction/Weighted.lean)
+the [finite Pfaffian normalization](Su2Scalar/Statement.lean),
+the [combined statement](Su2Construction/ScalarStatement.lean), its [joint proof](Su2Construction/Scalar.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.weighted_construction : WeightedConstruction` takes no inputs.
+`XuGap.Su2Construction.scalar_construction : ScalarConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -473,6 +474,50 @@ factor. The [ordered trace products](Su2Weighted/Cycles.lean) use a single
 trace-class insertion. These estimates leave the summed rooted log-Pfaffian
 expansion and its subtraction to C03.
 
+### Ordered Pfaffian and exact finite subtraction
+
+For [C03](../../openai_november_reproduction_20261201/overlap/C03_ROOTED_FINE_LOG_PFAFFIAN.md)
+write $B_m=D_m+Q^TQ$ on real links. The [segment](Su2Scalar/Segment.lean)
+$(1-s)I+sB_m$ is accretive for $0\le s\le 1$. Multiplying by the original
+charge matrix gives a skew form with the same spin reality. Its
+[ordered Pfaffian](Su2Scalar/Orientation.lean) starts at one, is real
+and never vanishes. Hence $F_m(U)=\operatorname{Pf}(C B_m(U))>0$ on
+each admitted component. With $V=(3n)^4$ fine sites the
+[determinant bounds](Su2Scalar/Density.lean) give
+
+$$
+-6V\log 10000\le \log F_m(U)\le 6V\log(\max(1,m)+1).
+$$
+
+The only [subtraction](Su2Scalar/Subtraction.lean) is the value at the
+flat configuration with identical mass, average and spin seams.
+Writing $L_m(U)=\log F_m(U)-\log F_m(I)$, the scalar with gauge
+density $w_\beta$ and arbitrary spectator $p$ is exactly
+
+$$
+w_\beta(U)\,3^{-6n^4} F_m(I)\exp(L_m(U))p.
+$$
+
+The noise identity holds on the entire coarse exterior algebra. No
+regulator was integrated out in defining the subtraction.
+
+For the [relative matrix](Su2Scalar/Ratio.lean)
+$X=B_m(U)^{-1}(B_m(U)-B_m(Z))$ the same complex ball as C02 gives
+$\|X\|\le 1/2$. The [affine determinant derivative](Su2Scalar/Jacobi.lean)
+and [termwise differentiation](Su2Scalar/Power.lean) prove the
+[exponential identity](Su2Scalar/Exponential.lean). At real admitted
+endpoints the spin involution fixes the inverse and
+[every trace](Su2Scalar/TraceReality.lean). Thus
+
+$$
+L_m(Z)-L_m(U)=-\frac12\sum_{\substack{k\ge 1\\\mathrm{trace\ powers}}}
+\frac{\operatorname{Tr}(X^k)}k .
+$$
+
+This verifies clause 2. The expansion is in powers of the full matrix
+increment. Proving absolute summability over the individual link labels
+with a fixed root and controlling the fifth-order tail are separate steps.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -490,7 +535,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 91 covered clause slots include
+settles the choice in clause 1 through clause 2. The 92 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -512,11 +557,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{451}{120}+\frac{57}{10}+\frac{38}{5}+0=\frac{2047}{120}.
+\frac{455}{120}+\frac{57}{10}+\frac{38}{5}+0=\frac{2051}{120}.
 $$
 
 [Current table](score.tsv) · eighteen gates A01–A08, B01, B04–B06, C01–C02, C05–C06, C08 and C10 of combined weight 19.
-The joint replay covers these eighteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
+The joint replay covers these eighteen and the stated A09, B03, B07 and C03 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -532,11 +577,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 741 project modules
+[Verification log](receipt.txt). The full command rebuilt 756 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 55,866 constants from 4,607 modules through an empty kernel environment.
+sent 56,156 constants from 4,624 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

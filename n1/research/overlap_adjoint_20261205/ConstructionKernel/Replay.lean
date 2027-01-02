@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.weighted_construction
-def entry := `Su2Construction.Weighted
-def statement := `XuGap.Su2Construction.WeightedConstruction
+def theoremName := `XuGap.Su2Construction.scalar_construction
+def entry := `Su2Construction.Scalar
+def statement := `XuGap.Su2Construction.ScalarConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -308,7 +308,13 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Weighted.MarkedCut,
   `Su2Weighted.Cycles,
   `Su2Weighted.Statement,
-  `Su2Construction.WeightedStatement]
+  `Su2Construction.WeightedStatement,
+  `Su2Scalar.Segment,
+  `Su2Scalar.Density,
+  `Su2Scalar.Power,
+  `Su2Scalar.Ratio,
+  `Su2Scalar.Statement,
+  `Su2Construction.ScalarStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -607,7 +613,32 @@ def suppliers := [
   (`XuGap.Su2Construction.Weighted.full_response, `Su2Weighted.TraceLift),
   (`XuGap.Su2Construction.Weighted.inverse_response, `Su2Weighted.TraceLift),
   (`XuGap.Su2Construction.Weighted.avg_actual, `Su2Weighted.TreeChart),
-  (`XuGap.Su2Construction.proveWeightedLaw, `Su2Construction.Weighted)]
+  (`XuGap.Su2Construction.proveWeightedLaw, `Su2Construction.Weighted),
+  (`XuGap.Su2Construction.weighted_construction, `Su2Construction.Weighted),
+  (`XuGap.Su2Construction.Scalar.log_bounds, `Su2Scalar.Density),
+  (`XuGap.Su2Construction.Scalar.flat_subtracted, `Su2Scalar.Density),
+  (`XuGap.Su2Construction.Scalar.density_bound, `Su2Scalar.Density),
+  (`XuGap.Su2Construction.Scalar.det_series, `Su2Scalar.Exponential),
+  (`XuGap.Su2Construction.Scalar.det_jacobi, `Su2Scalar.Jacobi),
+  (`XuGap.Su2Construction.Scalar.segment_real, `Su2Scalar.Orientation),
+  (`XuGap.Su2Construction.Scalar.segment_positive, `Su2Scalar.Orientation),
+  (`XuGap.Su2Construction.Scalar.positive, `Su2Scalar.Orientation),
+  (`XuGap.Su2Construction.Scalar.series_deriv, `Su2Scalar.Power),
+  (`XuGap.Su2Construction.Scalar.provePositiveLaw, `Su2Scalar.Proof),
+  (`XuGap.Su2Construction.Scalar.proveFlatLaw, `Su2Scalar.Proof),
+  (`XuGap.Su2Construction.Scalar.proveExpansionLaw, `Su2Scalar.Proof),
+  (`XuGap.Su2Construction.Scalar.relative_bound, `Su2Scalar.Ratio),
+  (`XuGap.Su2Construction.Scalar.relative_real, `Su2Scalar.Ratio),
+  (`XuGap.Su2Construction.Scalar.det_ratio, `Su2Scalar.Ratio),
+  (`XuGap.Su2Construction.Scalar.physical_series, `Su2Scalar.Ratio),
+  (`XuGap.Su2Construction.Scalar.lifted_fixed, `Su2Scalar.Reality),
+  (`XuGap.Su2Construction.Scalar.segment_skew, `Su2Scalar.Segment),
+  (`XuGap.Su2Construction.Scalar.segment_unit, `Su2Scalar.Segment),
+  (`XuGap.Su2Construction.Scalar.lift_size, `Su2Scalar.Size),
+  (`XuGap.Su2Construction.Scalar.reassemble, `Su2Scalar.Subtraction),
+  (`XuGap.Su2Construction.Scalar.normalized_factor, `Su2Scalar.Subtraction),
+  (`XuGap.Su2Construction.Scalar.normalize_noise, `Su2Scalar.Subtraction),
+  (`XuGap.Su2Construction.proveScalarLaw, `Su2Construction.Scalar)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -688,10 +719,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Scalar || m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.WeightedStatement &&
+  unless s.origin[statement]? == some `Su2Construction.ScalarStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

@@ -20,9 +20,9 @@ PINS = {
     COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
     COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
     COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
-    HERE / "scope.tsv": "348126a87ab60d51a3ac9d3ea8991238ba90d6e31b18766e2223b26d80ab7e77",
-    HERE / "verify.py": "6021f4249537979b17c3c5635644b91ae9221607ceb5fdc951ea4a455cf6d383",
-    HERE / "receipt.txt": "463f8d41a38f90de8d088f00f4cdfd89688d91d5a62a49947c00216bb30be04a",
+    HERE / "scope.tsv": "5cbbf59d84dd80f7b5ce0d72843ad81bb770bba6c3fe3236f793a0fc8e47c77a",
+    HERE / "verify.py": "70c1fae9e800e647ed4cc1a118bdc7d567720c8703e461b642a341f5de327f52",
+    HERE / "receipt.txt": "ef479b5da5fe6e069b5ba85e42cb142e42fd87f4573d4987f993006f62cde765",
 }
 # Only the following suppliers and scope assignments have been inspected.
 # No declaration discovery, file count or imported result can promote a gate.
@@ -50,6 +50,7 @@ CONNECTED = {
 
 # These suppliers carry clause-level results but no whole-gate credit.
 COMPONENTS = {
+    "C03": ("proveScalarLaw",),
     "B07": ("proveInfiniteVolume",),
     "B03": ("proveTimeLaw", "proveSmearLaw"),
     "A09": ("proveCenterLaw", "provePhysicalAxialLaw", "proveAxialLaw"),
@@ -110,6 +111,7 @@ def scope(clauses):
     proof += "\n" + (HERE / "Su2Construction/Joint.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Fine.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Weighted.lean").read_text()
+    proof += "\n" + (HERE / "Su2Construction/Scalar.lean").read_text()
     require(not (CONNECTED.keys() & COMPONENTS.keys()), "ambiguous scope")
     reviewed = {**CONNECTED, **COMPONENTS}
     replay = (HERE / "Replay.lean").read_text()
@@ -186,6 +188,12 @@ def scope(clauses):
                  "marked_adjoint", "trace_wilson", "avg_response", "full_response", "inverse_response",
                  "marked_average_decay", "marked_inverse_decay", "response_cycle"):
         require(f"`XuGap.Su2Construction.Weighted.{name}," in replay, name)
+    for name in ("provePositiveLaw", "proveFlatLaw", "proveExpansionLaw", "lifted_fixed", "segment_skew",
+                 "segment_unit", "segment_real", "segment_positive", "positive", "lift_size", "log_bounds",
+                 "flat_subtracted", "density_bound", "reassemble", "normalized_factor", "normalize_noise",
+                 "det_jacobi", "series_deriv", "det_series", "relative_bound", "det_ratio", "relative_real",
+                 "physical_series"):
+        require(f"`XuGap.Su2Construction.Scalar.{name}," in replay, name)
     return mapped
 
 
@@ -220,8 +228,8 @@ def audit():
     receipt = (HERE / "receipt.txt").read_text()
     digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
     require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
-    require("the kernel accepts XuGap.Su2Construction.weighted_construction : "
-            "XuGap.Su2Construction.WeightedConstruction" in receipt, "no replay")
+    require("the kernel accepts XuGap.Su2Construction.scalar_construction : "
+            "XuGap.Su2Construction.ScalarConstruction" in receipt, "no replay")
     w, clauses, checked = population()
     _, baseline = calculate(w, clauses, checked, set(), set())
     require(baseline == Fraction(53, 24), "baseline")
