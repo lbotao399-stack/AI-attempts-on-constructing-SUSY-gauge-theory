@@ -1,0 +1,5 @@
+Lean 4.32.0 strict copied original physical six-token/closure and Used union leaf
+EXIT=0; five standard reports; two unused section-variable lint warnings, not warningAsError
+d81d2d7ae70369756ae67af2cc33310ffdbeb5fed81c046e64f950f244d635eb  ActualExplicitStrictOrbitReadJan02.lean
+5fd10e8b30f7237fc0cc2b79ded07d2a9324a175e0985999650bbc0171c2b097  ORBIT-READ.strict.log
+Original native API bridge/source-only; no complete actual orbit/hPopulation or score.
