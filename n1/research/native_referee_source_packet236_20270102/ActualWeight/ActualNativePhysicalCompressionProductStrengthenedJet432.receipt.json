@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativePhysicalCompressionProductStrengthenedJet432",
+  "sourceSHA256": "b5a3fb10ddbe43a4804236b0ed129e8747ff2ee993bba41bba363a26e7aea81c",
+  "logSHA256": "0a8732138bc95b7cb4847d450400047f8cc2a72a4a4836302b6659092f0881b8",
+  "objectSHA256": "1b31765071d7f7c947a0c387c221571fa7a709ddb0366db3690aad0ed25c6724",
+  "directImportObjects": {
+    "ActualNativePhysicalStrongJetAFAG432": "774f647827a862376b4c1a00b39fb4c133317084873c68ba695b8e0cf0e2778c"
+  },
+  "exit": 0,
+  "wallSeconds": 6.172178359993268
+}

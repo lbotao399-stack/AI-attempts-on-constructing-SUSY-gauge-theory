@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativePhysicalResidualGaugeShapeJoin432",
+  "sourceSHA256": "a66a1869d2913ba15e9449dd4bb9f22acd1792fab213e6ff170e007f598a9f22",
+  "logSHA256": "0b332629894375d633b6e91477f1f52a668a70b353685b1e8d2b70972cd748d1",
+  "objectSHA256": "327ca01d55f708930afc059d88246e1c353a27b7391c59382cb645822c2828f7",
+  "directImportObjects": {
+    "ActualOldNativePhysicalCompressionResidualGaugeOfFlat432": "011b2a35af984405b939cfcba2efa1aef93723db2c14d9f5052dd021cdda9821"
+  },
+  "exit": 0,
+  "wallSeconds": 5.6075328970036935
+}
