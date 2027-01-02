@@ -1,0 +1,52 @@
+ActualFirstNativeLocalSignedAffineUltra432.lean:53:38: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵s̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeLocalSignedAffineUltra432.lean:62:15: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵s̵,̵Bool.false_eq_true, ̲if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeLocalSignedAffineUltra432.lean:73:119: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵A̵f̵f̵i̵n̵e̵S̵i̵g̵n̵e̵d̵S̵t̵o̵r̵e̵d̵L̵i̵f̵t̵4̵3̵2̵,̵h̵s̵,̵a̵c̵t̵u̵a̵l̵S̵i̵g̵n̵e̵d̵S̵t̵e̵p̵L̵i̵f̵t̵4̵3̵2̵,̵f̵i̵r̵s̵t̵L̵i̵f̵t̵e̵d̵A̵x̵i̵s̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲A̲f̲f̲i̲n̲e̲S̲i̲g̲n̲e̲d̲S̲t̲o̲r̲e̲d̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲h̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲S̲i̲g̲n̲e̲d̲S̲t̲e̲p̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲f̲i̲r̲s̲t̲L̲i̲f̲t̲e̲d̲A̲x̲i̲s̲4̲3̲2̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeLocalSignedAffineUltra432.lean:76:15: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵s̵,̵if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeLocalSignedAffineUltra432.lean:73:139: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualFirstNativeLocalSignedAffineUltra432.lean:91:13: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [hj,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeLocalSignedAffineUltra432.lean:117:29: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp [h̵s̵,̵Int.cast_sub, ̲sub_mul, ̲Finset.sum_sub_distrib, ̲hAxis]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstAffineSignedNativeStored432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstAffineSignedStoredValue432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

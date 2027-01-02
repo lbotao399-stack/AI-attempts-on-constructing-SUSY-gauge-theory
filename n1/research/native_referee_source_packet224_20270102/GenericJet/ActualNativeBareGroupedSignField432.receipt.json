@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeBareGroupedSignField432",
+  "sourceSHA256": "afd0aa647a4e1a811f9ba4ea40cb4908693b4ec07b85c9b8950b5400d8770404",
+  "logSHA256": "49b0506c7d3860471df3901b5fd04b362f6affc275f056dfdd2cd1ae35e3d94d",
+  "objectSHA256": "97e2f5af7975a74bc5d2b612a5c1653f0f4c2af01e6b1f9903eb46ad619ca347",
+  "exit": 0,
+  "wallSeconds": 9.745562617998075,
+  "directImports": {
+    "ActualNativeBareGroupedSignJetBudget432": "0d805db11549c6f7c24be1aa3edcefa2e3c2929a4fc05f176bcf0b294cfd61b1",
+    "ActualNativePathFieldEvaluation432": "bb04d1b61e35e3921a0fd95dbe10b2c5d8ddb80febd3dc1355fb917f9327393e"
+  }
+}

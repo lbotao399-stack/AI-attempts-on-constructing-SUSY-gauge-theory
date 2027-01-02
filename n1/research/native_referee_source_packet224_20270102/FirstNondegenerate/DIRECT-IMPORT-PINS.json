@@ -1,0 +1,36 @@
+{
+  "ActualOldNativePhysicalTokenClosureMem432": {
+    "ActualOldPhysicalReadClosureCore432": "6ecd4d1b596e45281e6fe0f5be0c7d8678b4a75a19c5280c3814cb98c258dd63"
+  },
+  "ActualOldPhysicalReadClosureCore432": {
+    "ActualOldPhysicalReadTokenCore432": "28e10412eb89c6d88c833315ac579f2e18594ae99197d7a22a6d575fe27ec87d",
+    "OriginalActualReplicaParent851": "ce779b5de5b082d38876990eb5f944bf788c8c82b3c6ca5f7d518bbbbea1a245",
+    "ActualOldNativeFineCenterCore432": "83dc0500657e938599a24c705963b24c6319c79947bd882336462685745fe9db"
+  },
+  "Step05ActualOriginalCubes432": {
+    "Step05ActualOriginalCenterPacking432": "bec46c27d86a057b4f357fd4a1993f0cf5d1c7e0423bac56c788778bc4fcdad4",
+    "Step05ActualOriginalPeriodicCellComplexBinding432": "456dfd1b8f5d8d5062178926804b5fba80c5488f008b52a943e6366d22f6e4df"
+  },
+  "ActualOldCurrentReadPacketWindowCore432": {
+    "ActualOldOrdinaryPerOwnerDecoratedGraphReadsCore432": "a0a7c0571b9494945181b8d6f2e48161c85b6723d1962e0ac61f836c9737f617",
+    "ActualOldPhysicalReadClosureCore432": "6ecd4d1b596e45281e6fe0f5be0c7d8678b4a75a19c5280c3814cb98c258dd63",
+    "ActualOldComponentUsedCoordinateUnion432": "84238a224183099b758d8c64eb025262d5cdcadd845493968537aa4b6a817d3c"
+  },
+  "Step05ActualOriginalPeriodicCellComplexBinding432": {
+    "Step05ActualOriginalPeriodicRectCoherence432": "578272c761ee8d915b9e7e2736ba8f390031ff6756212bf0fe20b1e42294ceef",
+    "ActualOldPhysicalReadClosureCore432": "6ecd4d1b596e45281e6fe0f5be0c7d8678b4a75a19c5280c3814cb98c258dd63",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "ActualOldNativeRepairScheduleCore432": {
+    "ActualOldPhysicalReadClosureCore432": "6ecd4d1b596e45281e6fe0f5be0c7d8678b4a75a19c5280c3814cb98c258dd63",
+    "OriginalActualRepairCompactAngle851": "6d97400abab9f3e6f019f197f7a4e2a85bcb75c00bf897b7c60d6adc2112c4b0"
+  },
+  "Step05ActualOriginalPeriodicStratification432": {
+    "Step05ActualOriginalPeriodicPatchDescent432": "bbe65b9caf399690ceab35e1aa69d8aed9aa996888bebadf1e75a4956e651154",
+    "Step05ActualOriginalCubes432": "9c16484bd19ee1e1530c064ce09d39b5794f4717834dd450523289e91c239845",
+    "Mathlib.Algebra.Order.Floor.Ring": "21bb6790e25b05f01b889235d9cf4db1ca4d6dcbec884b9694e0a0f836a5cf87"
+  },
+  "OriginalActualRepairScheduleLocalReads851": {
+    "ActualOldNativeRepairScheduleCore432": "c24ea6da27441cd3edad9a152a50adbb435ac49118d523d30a558bfde03317e1"
+  }
+}

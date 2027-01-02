@@ -1,0 +1,9 @@
+{
+  "literalSources": {
+    "step05-recovery-source/first-hard-native-thin/ActualFirstPaperPhysicalCoverCore432.lean": "51b81639ccc354ebafc2c5448fecfce0e3dadfbd76d86158d6dc7208bc7b8df8",
+    "step05-recovery-source/first-hard-native-thin/ActualPermittedMIDAxisRoutePrefix432.lean": "9ca5b14d44be153885d3630b0ad1b3920e2ae38c4d07db12738300f1f0e0bcab"
+  },
+  "scope": "exact physical cover lemma and actual MID generated root/path/prefix, only imports split from strict actual ordered prefix",
+  "bundleSHA256": "6c2ebc5852cfdcabf3682bd933fa6a51f95d14e173b69b713605ae88a0bc47d3",
+  "replayCorrection": "Exact arithmetic/let elaboration for actual cover and decoded MID tree; unchanged statements"
+}

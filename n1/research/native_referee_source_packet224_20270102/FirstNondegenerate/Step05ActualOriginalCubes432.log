@@ -1,0 +1,9 @@
+'XuGap.ActualRepairInstructionOrbit851.actualOriginalRadiusValid432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualOriginalRadiusEndpointSeparation432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualOriginalUnitCubeCovered432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

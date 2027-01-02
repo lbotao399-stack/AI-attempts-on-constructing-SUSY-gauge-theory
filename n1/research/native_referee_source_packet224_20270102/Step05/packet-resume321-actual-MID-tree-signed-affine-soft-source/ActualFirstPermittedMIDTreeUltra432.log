@@ -1,0 +1,33 @@
+ActualFirstPermittedMIDTreeUltra432.lean:69:21: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualPhysicalCoverPoint432, ̲actualOccupiedPaperEnd, ̲actualSignedStepLift432,
+        Paper.unitStep,P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̲Int.cast_add, ̲Pi.add_apply, ̲Pi.sub_apply, ̲h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstPermittedMIDTreeUltra432.lean:98:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualPhysicalRouteEndCover432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualFirstPermittedMIDTreeUltra432.lean:184:70: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualFirstPermittedMIDTreeUltra432.lean:184:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualFirstPermittedMIDTreeUltra432.lean:184:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualPermittedMIDTreeRouteEnd432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualPermittedMIDTreePrefix432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualPermittedMIDTreeOnRoot432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualPermittedMIDTreeWholePrefix432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

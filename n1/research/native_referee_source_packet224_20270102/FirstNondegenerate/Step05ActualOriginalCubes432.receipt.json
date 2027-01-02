@@ -1,0 +1,11 @@
+{
+  "module": "Step05ActualOriginalCubes432",
+  "sourceSHA256": "57cfb5257e8cc2befdb624b1d8500a44e81ef7309b9155d91ab5f665093eb38c",
+  "logSHA256": "e6ab66d37bfd09c3f2b88f096c98280839f7464c2b73eeff1e6ce535bff41cbe",
+  "objectSHA256": "9c16484bd19ee1e1530c064ce09d39b5794f4717834dd450523289e91c239845",
+  "exit": 0,
+  "wallSeconds": 9.009625082999264,
+  "directImports": {
+    "Step05ActualOriginalPeriodicCellComplexBinding432": "456dfd1b8f5d8d5062178926804b5fba80c5488f008b52a943e6366d22f6e4df"
+  }
+}

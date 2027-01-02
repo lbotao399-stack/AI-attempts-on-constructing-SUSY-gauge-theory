@@ -1,0 +1,30 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePhysicalAFAGField432.lean:23:93: warning: This simp argument is unused:
+  iteratedDeriv_one
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵N̵a̵t̵i̵v̵e̵I̵d̵e̵n̵t̵i̵t̵y̵P̵a̵t̵h̵F̵i̵e̵l̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵N̵a̵t̵i̵v̵e̵P̵a̵t̵h̵O̵n̵e̵E̵n̵v̵e̵l̵o̵p̵e̵4̵3̵2̵,̵i̵t̵e̵r̵a̵t̵e̵d̵D̵e̵r̵i̵v̵_̵s̵u̵c̵c̵,̵i̵t̵e̵r̵a̵t̵e̵d̵D̵e̵r̵i̵v̵_̵o̵n̵e̵]̵[̲a̲c̲t̲u̲a̲l̲N̲a̲t̲i̲v̲e̲I̲d̲e̲n̲t̲i̲t̲y̲P̲a̲t̲h̲F̲i̲e̲l̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲N̲a̲t̲i̲v̲e̲P̲a̲t̲h̲O̲n̲e̲E̲n̲v̲e̲l̲o̲p̲e̲4̲3̲2̲,̲ ̲i̲t̲e̲r̲a̲t̲e̲d̲D̲e̲r̲i̲v̲_̲s̲u̲c̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePhysicalAFAGField432.lean:25:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeIdentityPathFieldAt432`:
+  [NormedAddCommGroup X]
+  [NormedSpace ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup X] [NormedSpace ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePhysicalAFAGField432.lean:103:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeAFFieldBound432`:
+  [NeZero n]
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePhysicalAFAGField432.lean:114:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeAGFieldBound432`:
+  [NeZero n]
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualNativeAFFieldBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeAGFieldBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
