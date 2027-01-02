@@ -37,13 +37,16 @@ For each physical argument tuple, retain each signed hit occurrence in its origi
 ## 4. Explicit numerical geometric measure bound
 
 Let C_src be the actual absolute complete marked coefficient sum with rate c>0 at a fixed root, or at a fixed opposite endpoint (the existing actual primary stationary derivative/Gram source and HISTORY). A rooted source summand with true complete length m has at most C(1+m)^2 signed square/period hits per argument, each generated coefficient path of total length m_new≤C_k(1+m) for k≤2. The original opposite endpoint reanchoring costs another fixed factor in C_k. Each incidence sign has modulus at most one, all actual color-index counts are finite, and the output graph moment uses the extra factor (1+m_new). Choose a>0 with a C_k<c/2, including the actual stride convention. Then for the exact emitted numerical B,
-[
- sum_{j,,p:mathrm{Key}(i,j)}sum_{	ext{all colors}}
-    |B(i,j,p.endpoint,p.arg,	ext{colors})|(1+m_{new})e^{a m_{new}}
- le C'_{k,c}!sum_{q,	ext{original ordered marks}}
-     |c_q|(1+m)^{2k+1}e^{a C_k(1+m)}
- le C''_{k,c} C_{src}.
-]
+\[
+\begin{aligned}
+&\sum_{j,\,p:\mathrm{Key}(i,j)} \sum_{\text{all colors}}
+    |B(i,j,p.\mathrm{endpoint},p.\mathrm{arg},\text{colors})|
+    (1+m_{\mathrm{new}})e^{a m_{\mathrm{new}}}\\
+&\qquad\le C'_{k,c}\sum_{q,\ \text{original ordered marks}}
+     |c_q|(1+m)^{2k+1}e^{a C_k(1+m)}\\
+&\qquad\le C''_{k,c} C_{\mathrm{src}}.
+\end{aligned}
+\]
 Here a source coefficient is allocated once to its exact endpoint/physical mark key; repeating it over the actual incidence hit labels is precisely the finite hit factor on the right. If the native B already aggregates signed hit occurrences, triangle inequality gives the same bound, without repeating its aggregated value. The same proof with the opposite true endpoint fixed gives the column. The first inequality uses only an exact same-source signed sum and actual source-length bound, before taking its absolute value; no assertion that a measured collapsed matrix norm controls an arbitrary unfolded tensor. The last inequality is the spare exponential bound on a fixed polynomial, uniformly in volume and depth at a fixed admitted stage. For the late inherited degree-k term its separate sharp recurrence remains HISTORY, rather than repeating this generated polynomial bound through all scales.
 
 This is the missing mathematical supplier for the actual old stationary geometric measure receiver ActualOldStationaryMeasuredDegreePositiveMass432 provided its key/decoder is bound to this emitter. The existing ActualOldStationaryFullMeasuredPositiveMass432 then supplies the literal full averaged graph row/column with its fixed color, spin/H and AP constants. No independent stationary numerical cap on an arbitrary B is being postulated. The actual imported key/decoder's exact finite adoption and the native replay still remain.

@@ -46,8 +46,8 @@ variable (Gout:ActualCountableColorPath (SpinSite M) (SpinSite M) Read)(z:ℂ)
 local notation "L0"=>C.gaugeStep.L
 local notation "A0"=>(ordinaryMaskedVariableBank N M C.gaugeStep tail U V W assigned F d0 χ
   C.cutF C.cutC η K C.a raw repaired assignment colRead incomingRead coarse Gin Gout z).contour
-local notation "Aflat" => ordinaryMaskedVariableFlatContour N M C.gaugeStep tail assigned F
-  C.cutF C.cutC η K C.a raw repaired assignment colRead coarse Gin
+local notation "Aflat" => ordinaryMaskedVariableTrialFlatContour N M C.gaugeStep tail assigned F
+  C.cutF C.cutC η K C.a raw repaired assignment colRead coarse Gin z
 /-- This is the literal same-shape receipt for the generated actual/flat
 contour banks; no alternate numerical flat comparator can be provided. -/
 variable (shape:∀i,(A0.bank 0).Path i i≃(Aflat.bank 0).Path i i)

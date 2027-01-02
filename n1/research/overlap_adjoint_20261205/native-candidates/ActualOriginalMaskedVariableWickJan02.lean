@@ -103,6 +103,22 @@ def ordinaryMaskedVariableFlatContour (step:ActualOrdinaryHistoryStep)
     (fineReadOfOriginal N step.L cutF colRead) (coarseReadOfOriginal M cutC coarse)
     (Gin.scale 0) 0
 
+/-- Direct corresponding extracted scalar contour at zero fields and
+SAME trial wave with precisely the prior Gin labels retained at zero value,
+same original variable history and same current path reads. -/
+def ordinaryMaskedVariableTrialFlatContour (step:ActualOrdinaryHistoryStep)
+    (tail:List ActualOrdinaryHistoryStep)(assigned:Finset (Link N.val))
+    (F:CommonForest N.val)(cutF:Paper.Lattice N)(cutC:Paper.Lattice M)(η K a:ℝ)
+    (raw repaired assignment colRead:Link N.val→List Read)(coarse:Link M.val→List Read)
+    (Gin:ActualCountableColorPath (SpinSite N) (SpinSite N) Read)(z:ℂ):
+    ActualRootContourPathFamily (SpinCompression N M) Read :=
+  actualHistoryOrdinaryContour step tail (fun _=>1) (fun _=>1) (fun _=>1)
+    (actualCenteredFineCut N step.L cutF) (actualCenteredCoarseCut M cutC) η K a
+    (fineReadOfOriginal N step.L cutF
+      (correctedFineRead N M step.L assigned F raw repaired assignment coarse))
+    (fineReadOfOriginal N step.L cutF colRead) (coarseReadOfOriginal M cutC coarse)
+    (Gin.scale 0) z
+
 /-- The actual finite O,C numerical values/read maps come from the
 complete resolved bank itself by the existing exact centered slot
 reindex. Its keep must be the actual retained countable path labels. -/
@@ -141,3 +157,5 @@ end
 #print axioms Step17Source.Occupied.OriginalMaskedVariableWickJan02.resolveActualVariableBankOnChart
 #print axioms Step17Source.Occupied.OriginalMaskedVariableWickJan02.resolvedActualOpen
 #print axioms Step17Source.Occupied.OriginalMaskedVariableWickJan02.resolvedActualPair
+
+#print axioms Step17Source.Occupied.OriginalMaskedVariableWickJan02.ordinaryMaskedVariableTrialFlatContour
