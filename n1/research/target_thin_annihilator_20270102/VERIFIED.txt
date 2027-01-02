@@ -1,0 +1,90 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T19:33:37+08:00
+Input main b761b805d9b76eb003d44d6e714f7a22c3d6a4b1 plus the 45 thin row and 61 thin gluino modules at 388b7749e2c9101868d3d8a7d5ce2e8796e53389
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1729 upstream sources and verified object files, all direct dependency lists checked
+65 new modules, 1 import and query file, two separate output directories
+186 theorems and 50 definitions
+236 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 4e833726a6b15e3b8d3838e729402df7f8f04df4043ef7058eff267bef0ebf6a
+9c848ef911453db935a226f87fe71c81fd0cf3d287cb8fd3d185887b2dcd2009 MODULES.sha256
+d9f66098646014a7d5808f9be5d30a0914ce22161afd915c7017508143a11a1b declarations.tsv
+4fb5025f10e7fbb6b7def6beb8c41f5b1ea540aa9042f552949668f91f693708 upstream.tsv
+1a9f24f00372b8452fe12fd7dfddec3fa140c1b1e706e1c237d91ac82bd4f070 outputs.sha256
+6196b30d9ef3933cf4a3167c8a30e20b77155d86c72c96da59fbc7637f2caf48 upstream-objects.sha256
+0bd6e878ce86c9181fe310dfb31fc75624c2aae32f15d01ff0dcd968c2cda744 axioms.json
+cc641fe2f489b54cca96f6176304c293624a974dde51decc97288d840867efab verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinAnnihilator/Letters 2027-01-02T19:33:42+08:00
+ok TargetThinAnnihilator/Untwist 2027-01-02T19:33:45+08:00
+ok TargetThinAnnihilator/Deletions 2027-01-02T19:33:48+08:00
+ok TargetThinAnnihilator/Single 2027-01-02T19:33:52+08:00
+ok TargetThinAnnihilator/Excision 2027-01-02T19:33:55+08:00
+ok TargetThinAnnihilator/Traverse 2027-01-02T19:33:58+08:00
+ok TargetThinAnnihilator/Faithful 2027-01-02T19:34:01+08:00
+ok TargetThinAnnihilator/Fixed 2027-01-02T19:34:04+08:00
+ok TargetThinAnnihilator/Dual 2027-01-02T19:34:08+08:00
+ok TargetThinAnnihilator/Middle 2027-01-02T19:34:11+08:00
+ok TargetThinAnnihilator/Cut 2027-01-02T19:34:14+08:00
+ok TargetThinAnnihilator/Strip 2027-01-02T19:34:17+08:00
+ok TargetThinAnnihilator/Criterion 2027-01-02T19:34:20+08:00
+ok TargetThinAnnihilator/Ball 2027-01-02T19:34:23+08:00
+ok TargetThinAnnihilator/Residue 2027-01-02T19:34:26+08:00
+ok TargetThinAnnihilator/Blocks 2027-01-02T19:34:29+08:00
+ok TargetThinAnnihilator/OnArray 2027-01-02T19:34:32+08:00
+ok TargetThinAnnihilator/Tame 2027-01-02T19:34:35+08:00
+ok TargetThinAnnihilator/Layers 2027-01-02T19:34:39+08:00
+ok TargetThinAnnihilator/TwoPieces 2027-01-02T19:34:42+08:00
+ok TargetThinAnnihilator/Available 2027-01-02T19:34:45+08:00
+ok TargetThinAnnihilator/Multiple 2027-01-02T19:34:48+08:00
+ok TargetThinAnnihilator/Capacity 2027-01-02T19:34:51+08:00
+ok TargetThinAnnihilator/Peel 2027-01-02T19:34:54+08:00
+ok TargetThinAnnihilator/AllPieces 2027-01-02T19:34:57+08:00
+ok TargetThinAnnihilator/Incidence 2027-01-02T19:35:00+08:00
+ok TargetThinAnnihilator/Tariff 2027-01-02T19:35:03+08:00
+ok TargetThinAnnihilator/Clean 2027-01-02T19:35:06+08:00
+ok TargetThinAnnihilator/DoubleHit 2027-01-02T19:35:09+08:00
+ok TargetThinAnnihilator/Orders 2027-01-02T19:35:12+08:00
+ok TargetThinAnnihilator/BareKernel 2027-01-02T19:35:15+08:00
+ok TargetThinAnnihilator/Counting 2027-01-02T19:35:18+08:00
+ok TargetThinAnnihilator/Crossing 2027-01-02T19:35:21+08:00
+ok TargetThinAnnihilator/CutLetter 2027-01-02T19:35:25+08:00
+ok TargetThinAnnihilator/LeafIntegral 2027-01-02T19:35:28+08:00
+ok TargetThinAnnihilator/Partners 2027-01-02T19:35:31+08:00
+ok TargetThinAnnihilator/Couples 2027-01-02T19:35:35+08:00
+ok TargetThinAnnihilator/Defect 2027-01-02T19:35:38+08:00
+ok TargetThinAnnihilator/Distinct 2027-01-02T19:35:41+08:00
+ok TargetThinAnnihilator/Payment 2027-01-02T19:35:44+08:00
+ok TargetThinAnnihilator/Survivors 2027-01-02T19:35:47+08:00
+ok TargetThinAnnihilator/Distances 2027-01-02T19:35:51+08:00
+ok TargetThinAnnihilator/Integrated 2027-01-02T19:35:54+08:00
+ok TargetThinAnnihilator/Readings 2027-01-02T19:35:57+08:00
+ok TargetThinAnnihilator/StencilCount 2027-01-02T19:36:00+08:00
+ok TargetThinAnnihilator/UniqueCut 2027-01-02T19:36:03+08:00
+ok TargetThinAnnihilator/Exponential 2027-01-02T19:36:07+08:00
+ok TargetThinAnnihilator/Functional 2027-01-02T19:36:10+08:00
+ok TargetThinAnnihilator/Population 2027-01-02T19:36:13+08:00
+ok TargetThinAnnihilator/Difference 2027-01-02T19:36:17+08:00
+ok TargetThinAnnihilator/Fused 2027-01-02T19:36:20+08:00
+ok TargetThinAnnihilator/Polynomial 2027-01-02T19:36:24+08:00
+ok TargetThinAnnihilator/JointError 2027-01-02T19:36:27+08:00
+ok TargetThinAnnihilator/Peeling 2027-01-02T19:36:31+08:00
+ok TargetThinAnnihilator/JointPrice 2027-01-02T19:36:34+08:00
+ok TargetThinAnnihilator/TotalMass 2027-01-02T19:36:37+08:00
+ok TargetThinAnnihilator/Deleted 2027-01-02T19:36:40+08:00
+ok TargetThinAnnihilator/Suppression 2027-01-02T19:36:43+08:00
+ok TargetThinAnnihilator/MixBound 2027-01-02T19:36:47+08:00
+ok TargetThinAnnihilator/Uniform 2027-01-02T19:36:50+08:00
+ok TargetThinAnnihilator/LetterPrice 2027-01-02T19:36:53+08:00
+ok TargetThinAnnihilator/PreserveDecay 2027-01-02T19:36:57+08:00
+ok TargetThinAnnihilator/ExtraPrice 2027-01-02T19:37:00+08:00
+ok TargetThinAnnihilator/PhysicalTransfer 2027-01-02T19:37:03+08:00
+ok TargetThinAnnihilator/Separated 2027-01-02T19:37:06+08:00
+ok CheckThinAnnihilator 2027-01-02T19:37:09+08:00
+byte-exact
+Cold verification finished 2027-01-02T19:37:11+08:00
+Independent process, leanchecker -v --fresh CheckThinAnnihilator
+replaying CheckThinAnnihilator with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:35.32
+Maximum resident set size (kbytes): 8941776
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T19:55:59+08:00
