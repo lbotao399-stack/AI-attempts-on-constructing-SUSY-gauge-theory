@@ -31,7 +31,7 @@ import B7ActualOldChronologicalOneUsedGraphScalarComponentRefs432
 import B7ActualOldChronologicalOneUsedSymGraphContourRead432
 import B7ActualOldSymScalarSelectedFixedLabelIdentity432
 import ActualOldLaterSelectedProvenanceConditionalRaw432
-import ActualOldLaterProvenanceFullComponentMask432
+import ActualOldLaterStructuralComponentMask432
 import B7ActualOldRareSeparateProfileOriginalIdentity432
 import B7ActualOldRHSXiPhysicalSample432
 import ActualOldRHSRepairReferenceBorel432
@@ -793,9 +793,34 @@ def actualOldProvenanceOwnerTableRHSDirectSymCompleteSclRead432 (t:BranchTable):
        | .inl o=>{d' with outputSupport:=d'.outputSupport∪actualOldGlobalFullOwnerHull432 sites r o}
        | .inr _=>d' }
 local notation "BT"=>fun I cs j a b d bs=>actualOldProvenanceOwnerTableRHSDirectSymCompleteSclRead432 sites r correctedSupport (table I cs j a b d bs)
-local notation "pAllowed"=>actualOldLaterProvenanceFullComponentMask432 Dn.shape SLn.shape mult
-  Roles W0 Lw Bset Kset O C.gaugeStep.L C.cutF BT anchor.val c.val
-  (actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF Bank read c.val) targetReads
+/-- Explicit original outer guard and tracked actual complete
+component predicate. The historical full-mask file is absent;
+the tracked ratio transport proof unfolds it using these exact
+length/valid-basis and branch-admissibility guards. -/
+def actualExplicitFullComponentMaskJan02 (I:Finset Mark)
+    (cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)(a b:Bs)
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):Bool:=by
+  classical
+  exact if bs.length=Roles.length ∧ actualOldValidBasisProvenance432 a bs ∧
+      actualOldLaterBranchAdmissible432 Dn.shape SLn.shape mult Bset Kset O
+        C.gaugeStep.L C.cutF anchor.val c.val
+        (actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF Bank read c.val)
+        targetReads (BT I cs j a b d bs)
+    then true else false
+local notation "pAllowed"=>actualExplicitFullComponentMaskJan02
+
+theorem actualExplicitFullComponentMask_iffJan02 (I:Finset Mark)
+    (cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)(a b:Bs)
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):
+    pAllowed I cs j a b d bs=true ↔
+    bs.length=Roles.length ∧ actualOldValidBasisProvenance432 a bs ∧
+    actualOldLaterBranchAdmissible432 Dn.shape SLn.shape mult Bset Kset O
+      C.gaugeStep.L C.cutF anchor.val c.val
+      (actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF Bank read c.val)
+      targetReads (BT I cs j a b d bs):=by
+  classical
+  unfold actualExplicitFullComponentMaskJan02
+  split <;> simp_all
 
 /-- Direct coefficient of one actual refined original selected
 component. The original h multiplied by the selected DISTINCT
@@ -856,11 +881,11 @@ def actualStructuralZRosterJan02:Finset Act:=
   actualCompleteSelectedZRosterJan02 bkeep c.val OwnersΓ OptΓ branchPacket
     mandatoryPacket OPacket zSeed A.w
 
-/-- Actual original invalid-basis branch table has admissible=False
-when bs has wrong length, hence pAllowed rejects. Its original
-opaque full-mask consumer must be replayed for this receipt. -/
-variable (hAllowedLength:∀j a b d bs,pAllowed I0 cs0 j a b d bs=true→
-  bs.length=Roles.length)
+/-- Malformed basis list rejection is not an independent input.
+The exact original outer length guard enforces it before the
+actual finite physical branch table. -/
+local notation "hAllowedLength" => fun j a b d bs h=>
+  ((actualExplicitFullComponentMask_iffJan02 I0 cs0 j a b d bs).mp h).1
 /-- These are the pregraph fixed structural union rosters transported
 to the actual A chart. The actual branch shape/label/read identities
 must prove this construction, not a post-hoc enlargement on observed
@@ -999,7 +1024,7 @@ theorem actualOptPacketFromPopulationJan02 (q:Optional)(hq:q∈OptΓ):
     exact actualOptionalZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w q hq
 
 include hDefaultArgs hRareSelected hRareArgs hPriorMetric hForest hRegion hRegionComplete hDefaultZero hCompanion hCompanionZero hPriorRead hComparisonRead
-  hAllowedLength hPopulation in
+  hPopulation in
 def actualExplicitTwoPhaseChronologicalOneUsedRawGroupJan02
     (out:Finset (SignedSlot NS)):ℂ:=
   actualOldLaterProvenanceConditional432 Dn.shape SLn.shape mult Roles W0 Wz agree
