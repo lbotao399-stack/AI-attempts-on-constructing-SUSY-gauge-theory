@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.rawTopNativeFineSupTensorWeightEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeSignedRootTensorWeightPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeSignedTensorMassTransfer432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
