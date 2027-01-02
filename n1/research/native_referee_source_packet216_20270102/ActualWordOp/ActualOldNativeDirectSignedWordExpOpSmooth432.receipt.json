@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeDirectSignedWordExpOpSmooth432",
+  "sourceSHA256": "6f6a022109c76eb12a202d90c4b4bdf83f33f34dd51052cfd1280472ce1841dd",
+  "logSHA256": "06b42c01367f5fac5e7d0f2473609b80af51d61ecee7979716dc634283ff634e",
+  "objectSHA256": "80e81c9e4800c677063d19002a9eb6980a7096b57f204533de6ed6c9b700ba5e",
+  "directImportObjects": {
+    "ActualOldNativeDirectSignedWordExpSmooth432": "1d369829529e76790baf9900fb8b6bfeab542526c1ffd7f8a41a8e616701d08f",
+    "Mathlib.Analysis.CStarAlgebra.Matrix": "f1b10b2dff76086dbb9162e47e3c60a0dd6d1bfd2b8e94d8e2945c4d751537a9",
+    "Mathlib.Data.Matrix.Basis": null
+  },
+  "exit": 0,
+  "wallSeconds": 133.3157124620011
+}

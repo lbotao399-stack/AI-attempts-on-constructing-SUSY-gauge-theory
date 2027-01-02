@@ -1,0 +1,12 @@
+{
+  "module": "ActualFullSelectedAssignmentPreSum432",
+  "sourceSHA256": "f82e32115d2fc11a3f1b6388dce0ccdc1f70b6cace72cfd6e74889b23a12ba8e",
+  "logSHA256": "8b29a10fba5b1eb915f56b1a308ff629e4ec22d9eea920b9ad87e7ee62a58ab7",
+  "objectSHA256": "18eb78bbd119905a866ba96ebfa8bf2effb62c91ec9f7e018fb2b1cec9ab1994",
+  "exit": 0,
+  "wallSeconds": 35.56704315800016,
+  "directImports": {
+    "OriginalActualGeneratedComponentIntegrated851": "dea352ae55d478ae0ecec5b512b45980d4596d0f8ec0e1ea6b881a3b34328777",
+    "OriginalActualFullMandatoryMagnitudeReserve851": "5092c68ce888e82767d35fe8317315c85453bf24d0e5d8cb2cb9e8566ee55efb"
+  }
+}

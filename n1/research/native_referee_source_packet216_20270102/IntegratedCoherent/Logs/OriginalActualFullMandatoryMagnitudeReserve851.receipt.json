@@ -1,0 +1,11 @@
+{
+  "module": "OriginalActualFullMandatoryMagnitudeReserve851",
+  "sourceSHA256": "920cccdf3154e76f6869a15a95800ed47f52c1c0b1d28fea008597fcfae2d7c8",
+  "logSHA256": "1625fa23e82be48717005f419cd7f697ba5ecab1b8ef96a45a1b6556786255f5",
+  "objectSHA256": "5092c68ce888e82767d35fe8317315c85453bf24d0e5d8cb2cb9e8566ee55efb",
+  "exit": 0,
+  "wallSeconds": 7.668177218998608,
+  "directImports": {
+    "OriginalActualFullPhysicalMandatoryFlagReserve851": "ea44560f77f2f82183c4c30d16595372a8e8c23b9f206d5228297b53908d2e58"
+  }
+}

@@ -1,0 +1,6 @@
+'XuGap.ActualGeneratedComponentIntegrated851.actualClippedWickBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualGeneratedFullSelectedIntegrated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

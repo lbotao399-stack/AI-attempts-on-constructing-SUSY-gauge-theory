@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeLocalC2Series432",
+  "sourceSHA256": "d73d697a3bcbaabe62efbcb4aea9078d48681f9863bd022ed933945cf69797d8",
+  "logSHA256": "f253c68a0bb464acc793e3aa9aee94322fa52fcc1d1d4846e40ebdd77d2b3bfb",
+  "objectSHA256": "8f16250fad8dea6ecbbac56b7f0df5adb8b4dc5e0251fb1643fbee2be7c51b1b",
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.SmoothSeries": null,
+    "Mathlib.Analysis.Calculus.ContDiff.Comp": null
+  },
+  "exit": 0,
+  "wallSeconds": 152.05370603300253
+}

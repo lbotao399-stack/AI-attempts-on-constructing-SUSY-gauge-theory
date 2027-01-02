@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldRegisteredComplementUnified432",
+  "sourceSHA256": "4ffdb0e375b0d0243dd987b0b02d286d4e5bccd34c6ae9621ce53dbc7ad626d4",
+  "logSHA256": "16a81ad29f9bff064e1a5b22d3c2d9bc3258609def71a14d803616a2755990a0",
+  "objectSHA256": "e7d8b45473ab33ae0f53190005ec34e7d76c32c62840167ad422d4cbac78663e",
+  "exit": 0,
+  "wallSeconds": 36.38887502199941,
+  "directImports": {
+    "ActualOldRegisterPositivePhysicalRows432": "0decd8a7d8f40451611bdce26b71c9b70e169afc5472d3bb71df763a6e4988aa"
+  }
+}
