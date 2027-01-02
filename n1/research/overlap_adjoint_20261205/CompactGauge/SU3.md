@@ -1,6 +1,6 @@
 # Author score for SU(3)
 
-**43.5/100** · 32/103 obligations · 缺乏交叉检验
+**51.7/100** · 51/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](su3.tsv) and [prerequisites](gates.tsv).
@@ -10,10 +10,10 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
-| B | 3.5 | 12 | 4/21 |
-| C | 20 | 32 | 13/19 |
-| D | 0 | 16 | 0/20 |
-| E | 8 | 20 | 6/24 |
+| B | 4.5 | 12 | 5/21 |
+| C | 23.4 | 32 | 15/19 |
+| D | 2 | 16 | 8/20 |
+| E | 9.8 | 20 | 14/24 |
 | F | 0 | 8 | 0/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
@@ -33,7 +33,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | B04 | 0.5 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B05 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B06 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
-| B07 | 1 | Open | 缺乏交叉检验 |
+| B07 | 1 | Accepted in [octet.md](proofs/octet.md), [spatial.md](proofs/spatial.md) | 缺乏交叉检验 |
 | B08.1 | 0.6 | Open | 缺乏交叉检验 |
 | B08.2.1 | 0.3 | Open | 缺乏交叉检验 |
 | B08.2.2.1 | 0.06 | Open | 缺乏交叉检验 |
@@ -61,29 +61,29 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | C11 | 2 | Accepted in [octet.md](proofs/octet.md), [exterior.md](proofs/exterior.md), [reserve.md](proofs/reserve.md), [compact.md](proofs/compact.md), [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md), [two_steps.md](proofs/two_steps.md) | 缺乏交叉检验 |
 | C12 | 3 | Accepted in [octet.md](proofs/octet.md), [exterior.md](proofs/exterior.md), [compact.md](proofs/compact.md), [reserve.md](proofs/reserve.md) | 缺乏交叉检验 |
 | C13 | 3 | Accepted in [octet.md](proofs/octet.md), [extraction.md](proofs/extraction.md), [compact.md](proofs/compact.md) | 缺乏交叉检验 |
-| C14.1 | 0.4 | Open | 缺乏交叉检验 |
+| C14.1 | 0.4 | Accepted in [octet.md](proofs/octet.md), [means.md](proofs/means.md), [passages.md](proofs/passages.md), [pressure.md](proofs/pressure.md), [heat.md](proofs/heat.md) | 缺乏交叉检验 |
 | C14.2 | 1.6 | Open | 缺乏交叉检验 |
-| C15 | 3 | Open | 缺乏交叉检验 |
+| C15 | 3 | Accepted in [octet.md](proofs/octet.md), [reentry.md](proofs/reentry.md), [two_steps.md](proofs/two_steps.md), [compact.md](proofs/compact.md), [exterior.md](proofs/exterior.md) | 缺乏交叉检验 |
 | C16 | 3 | Open | 缺乏交叉检验 |
 | C17 | 3 | Open | 缺乏交叉检验 |
 | C18 | 1 | Open | 缺乏交叉检验 |
-| D01.1 | 0.3 | Open | 缺乏交叉检验 |
+| D01.1 | 0.3 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
 | D01.2 | 1.2 | Open | 缺乏交叉检验 |
-| D02.1 | 0.2 | Open | 缺乏交叉检验 |
+| D02.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
 | D02.2 | 0.8 | Open | 缺乏交叉检验 |
-| D03.1 | 0.2 | Open | 缺乏交叉检验 |
-| D03.2.1 | 0.2 | Open | 缺乏交叉检验 |
+| D03.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [products.md](proofs/products.md), [endpoints.md](proofs/endpoints.md), [gluing.md](proofs/gluing.md), [neutral.md](proofs/neutral.md) | 缺乏交叉检验 |
+| D03.2.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [products.md](proofs/products.md) | 缺乏交叉检验 |
 | D03.2.2 | 0.6 | Open | 缺乏交叉检验 |
-| D04.1 | 0.2 | Open | 缺乏交叉检验 |
+| D04.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
 | D04.2 | 0.8 | Open | 缺乏交叉检验 |
 | D05 | 2 | Open | 缺乏交叉检验 |
-| D06.1 | 0.2 | Open | 缺乏交叉检验 |
+| D06.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [planes.md](proofs/planes.md), [spectral.md](proofs/spectral.md) | 缺乏交叉检验 |
 | D06.2 | 0.8 | Open | 缺乏交叉检验 |
-| D07.1 | 0.4 | Open | 缺乏交叉检验 |
+| D07.1 | 0.4 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | D07.2 | 1.6 | Open | 缺乏交叉检验 |
 | D08 | 1 | Open | 缺乏交叉检验 |
 | D09 | 1 | Open | 缺乏交叉检验 |
-| D10.1 | 0.3 | Open | 缺乏交叉检验 |
+| D10.1 | 0.3 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md) | 缺乏交叉检验 |
 | D10.2 | 1.2 | Open | 缺乏交叉检验 |
 | D11 | 2 | Open | 缺乏交叉检验 |
 | D12 | 1 | Open | 缺乏交叉检验 |
@@ -93,23 +93,23 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | E04 | 1 | Accepted in [octet.md](proofs/octet.md), [ward.md](proofs/ward.md) | 缺乏交叉检验 |
 | E05 | 1 | Accepted in [octet.md](proofs/octet.md), [subtraction.md](proofs/subtraction.md) | 缺乏交叉检验 |
 | E06 | 1 | Accepted in [octet.md](proofs/octet.md), [ward.md](proofs/ward.md) | 缺乏交叉检验 |
-| E07.1 | 0.2 | Open | 缺乏交叉检验 |
+| E07.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [breakings.md](proofs/breakings.md), [poles.md](proofs/poles.md), [first.md](proofs/first.md) | 缺乏交叉检验 |
 | E07.2 | 1.8 | Open | 缺乏交叉检验 |
-| E08.1 | 0.4 | Open | 缺乏交叉检验 |
+| E08.1 | 0.4 | Accepted in [octet.md](proofs/octet.md), [breakings.md](proofs/breakings.md), [poles.md](proofs/poles.md) | 缺乏交叉检验 |
 | E08.2 | 1.6 | Open | 缺乏交叉检验 |
 | E09 | 1 | Open | 缺乏交叉检验 |
-| E10.1 | 0.2 | Open | 缺乏交叉检验 |
+| E10.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [forces.md](proofs/forces.md), [neutral.md](proofs/neutral.md) | 缺乏交叉检验 |
 | E10.2 | 0.8 | Open | 缺乏交叉检验 |
 | E11 | 1 | Open | 缺乏交叉检验 |
-| E12.1 | 0.2 | Open | 缺乏交叉检验 |
+| E12.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [first.md](proofs/first.md), [breakings.md](proofs/breakings.md) | 缺乏交叉检验 |
 | E12.2 | 0.8 | Open | 缺乏交叉检验 |
-| E13.1 | 0.2 | Open | 缺乏交叉检验 |
+| E13.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [products.md](proofs/products.md), [endpoints.md](proofs/endpoints.md) | 缺乏交叉检验 |
 | E13.2 | 0.8 | Open | 缺乏交叉检验 |
-| E14.1 | 0.2 | Open | 缺乏交叉检验 |
+| E14.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [stress.md](proofs/stress.md) | 缺乏交叉检验 |
 | E14.2 | 0.8 | Open | 缺乏交叉检验 |
-| E15.1 | 0.2 | Open | 缺乏交叉检验 |
+| E15.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [stress.md](proofs/stress.md) | 缺乏交叉检验 |
 | E15.2 | 0.8 | Open | 缺乏交叉检验 |
-| E16.1 | 0.2 | Open | 缺乏交叉检验 |
+| E16.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [ordered.md](proofs/ordered.md) | 缺乏交叉检验 |
 | E16.2 | 0.8 | Open | 缺乏交叉检验 |
 | F01 | 0.5 | Open | 缺乏交叉检验 |
 | F02 | 1 | Open | 缺乏交叉检验 |
