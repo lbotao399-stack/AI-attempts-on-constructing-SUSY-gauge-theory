@@ -1,0 +1,25 @@
+ActualOriginalPerBasisDirectPortJan02.lean:34:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualWickGeneratedBase851.actualGeneratedPerBasisEnvelope_bound432`:
+  [Fintype Out]
+  [(i : Fin n) → Fintype (O i)]
+  [(i j : Fin n) → Fintype (P i j)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Out] [(i : Fin n) → Fintype (O i)] [(i j : Fin n) → Fintype (P i j)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOriginalPerBasisDirectPortJan02.lean:82:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualWickGeneratedBase851.actualGeneratedPerBasisEnvelope_nonneg432`:
+  [Fintype Out]
+  [(i : Fin n) → Fintype (O i)]
+  [(i j : Fin n) → Fintype (P i j)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Out] [(i : Fin n) → Fintype (O i)] [(i j : Fin n) → Fintype (P i j)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualWickGeneratedBase851.actualGeneratedPerBasisEnvelope_bound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualGeneratedPerBasisEnvelope_nonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualGeneratedPerBasisEnvelope_mass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

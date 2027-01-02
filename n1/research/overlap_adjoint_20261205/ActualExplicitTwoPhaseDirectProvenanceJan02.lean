@@ -9,6 +9,7 @@ import ActualCorrectedSymSharpPriceReadJan02
 import ActualExplicitIntrinsicStageRosterJan02
 import ActualExplicitIntrinsicRegionalScalarKeyJan02
 import ActualIntrinsicStaticNativeCarrierJan02
+import ActualIntrinsicEmittedBankReplayJan02
 import ActualIntrinsicStaticLeafDecodeJan02
 import ActualIntrinsicTraceEncodeJan02
 import ActualIntrinsicRegionStoredQueryRosterJan02
@@ -5156,6 +5157,73 @@ local notation "PotentialRegionWords" => actualIntrinsicReferencePotentialRegion
   (fun i j=>actualIntrinsicReferenceGraphKeepJan02 m prior regionLength regionPower
     (PotentialSlotRef i).1 (PotentialSlotRef j).1)
   regionAd regionBareDegree regionTailDegree
+
+/-- One immutable physical-key-ordered guard row, including
+the original E variant, default representative ordinal and
+literal complete prior mask-query pair. Both guard and mask
+are projected from the SAME static key, not two independently
+chosen lists/partitions. The independent all-Config original
+local compiler consumes this payload after its true key
+decoder; no GB or current admitted representative appears. -/
+def actualExplicitMasterPotentialGuardMaskRowsJan02(l:ActualExplicitMasterPotentialLeafJan02):
+    List (ActualCrossPrimaryMasterKeyJan02×ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val)×
+      Option (Bool×Option ℕ)×Option ℕ×(Finset (NativeSite M.val)×Finset (Link N.val))):=
+  let ord:=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicKeyOrder
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l
+  ord.map (fun k=>
+    let d:=l.2.1 k
+    (k.val,Step17Source.Occupied.IntrinsicStageJan02.actualStaticGuardDecode d.2.1,
+      d.2.2.1.map (fun p=>(p.1,p.2.map Fin.val)),d.2.2.2.1.map Fin.val,d.2.2.2.2.2))
+
+/-- The exact historical static projections agree with this
+single combined keyed payload. This is structural, not an
+assumption of same physical current row values after replay. -/
+theorem actualExplicitMasterPotentialGuardMaskRowsExactJan02(l:ActualExplicitMasterPotentialLeafJan02):
+    (actualExplicitMasterPotentialGuardMaskRowsJan02 l).map
+      (fun t=>(t.1,t.2.1,t.2.2.1,t.2.2.2.1))=
+      Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicGuardRows
+        globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l∧
+    (actualExplicitMasterPotentialGuardMaskRowsJan02 l).map
+      (fun t=>(t.1,t.2.2.2.2))=
+      Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicPriorMaskQueries
+        globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l:=by
+  constructor <;>
+    simp [actualExplicitMasterPotentialGuardMaskRowsJan02,
+      Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicGuardRows,
+      Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicPriorMaskQueries,
+      List.map_map,Function.comp_def]
+
+/-- Immutable original connected/restore leaf shape taken
+directly from the fixed physical static code. This shape is
+not an image of global admissibility: every locally legal
+potential leaf has its own actual physical X, assigned D,
+ordered nonempty first mark groups and complete emitted H.
+The actual local activity and same auxiliary integration
+will supply only the numeric value of this SAME leaf. -/
+abbrev ActualExplicitMasterPotentialShapeLeafJan02:Type:=
+  {l:ActualExplicitMasterPotentialLeafJan02//actualExplicitMasterPotentialShapeLegalJan02 l}
+
+instance actualExplicitMasterPotentialShapeLeafFiniteJan02:
+    Fintype ActualExplicitMasterPotentialShapeLeafJan02:=by
+  classical
+  unfold ActualExplicitMasterPotentialShapeLeafJan02
+  infer_instance
+
+def actualExplicitMasterPotentialEmittedLeafJan02
+    (l:ActualExplicitMasterPotentialShapeLeafJan02):
+    ActualIntrinsicEmittedLeafJan02 (N:=M) (Site:=NativeSite M.val) (Mark:=Mark) where
+  X:=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicX
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+  D:=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicD
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+  markedInput:=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicMarkedGroups
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+  markedNonempty:=fun I h=>
+    Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicMarkedGroupsNonempty
+      globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val I h
+  markedDisjoint:=l.property.2.2
+  held:=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicHeldEmitted
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
 
 /-- Direct role encoder on the original actual outside-free trace
 record. This uses the same exact guard, original first basis/mark,

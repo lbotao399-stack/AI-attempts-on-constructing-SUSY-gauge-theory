@@ -1,0 +1,30 @@
+{
+  "status": "native elaboration PASS with linter warnings; NOT strict warning-as-error",
+  "exit": 0,
+  "lean": "4.32.0",
+  "source": {
+    "file": "ActualOriginalPerBasisDirectPortJan02.lean",
+    "git_blob": "cd0e497bf4c4fec3ee7ee7fd984a3eaf5dbfc51a"
+  },
+  "log": {
+    "file": "ActualOriginalPerBasisDirectPortJan02.native-jan02.log",
+    "git_blob": "8f61e573bcfa83ffb8d5ef051faf2c24c2ca80ea"
+  },
+  "original": {
+    "commit": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+    "path": "n1/research/dot_actual_old_later_full_nested_positive_assignment_sources_20261231/ActualChartGeneratedPerBasisEnvelope432.lean",
+    "git_blob": "f5b3eea84701c0dcd2fee806569dbf9dff74abf7",
+    "body_exact": "original first three imports replaced by exact original AllOutput native dependency, all remaining original declarations byte-identical, three appended #print axioms"
+  },
+  "originalDependency": "aa4783784195f3d047596cc4f2194091c03e5db0",
+  "audits": 3,
+  "auditAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "warnings": 2,
+  "warningsDetail": "unused section Fintype arguments in original bound/nonneg theorems",
+  "gateCredit": false,
+  "olean_sha256": "1cb34b79a27715fc49bdccc31a295ad4a95af6ca1ac960e12ce94b1c5e9c5096"
+}
