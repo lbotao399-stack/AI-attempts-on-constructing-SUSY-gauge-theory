@@ -65,7 +65,7 @@ abbrev PotentialKeyData (k:Key):Type:=
   Option (Finset Basis×Finset Mark) ×
     GuardCode (FineSite:=FineSite)(FineLink:=FineLink) ×
     Option (Bool×Option (Fin NL)) × Option (Fin NL) ×
-    PotentialRegionChoice regionWords k
+    PotentialRegionChoice regionWords k × (Finset CoarseSite×Finset FineLink)
 
 /-- Static finite read and physical support code. Read/Raw/Z
 registries are sets only for dependency support; exact ordered
@@ -87,7 +87,7 @@ The physical target/output support and two held read sets
 (current chart and next emitted full flag/history closure)
 are part of the exact deterministic source registry. -/
 abbrev ActualStaticIntrinsicLeaf:Type:=
-  Σs:Keys,(∀k:s.val,PotentialKeyData regionWords k.val)×
+  Σs:Keys,(∀k:s.val,PotentialKeyData (CoarseSite:=CoarseSite) regionWords k.val)×
     Finset AbsLabel ×
     StaticPhysicalRegistry (Seed:=Seed)(FineLink:=FineLink)(CoarseSite:=CoarseSite)
       (CoarseLink:=CoarseLink)(Read:=Read)

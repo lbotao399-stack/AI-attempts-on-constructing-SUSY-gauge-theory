@@ -75,8 +75,22 @@ def actualStaticRegionChoice(k:Key):
   | .inr _=>fun _=>none
 
 def actualStaticIntrinsicRegionWords:List Region:=
-  ordered.filterMap (fun k=>actualStaticRegionChoice regionWords k.val (data k).2.2.2.2)
+  ordered.filterMap (fun k=>actualStaticRegionChoice regionWords k.val (data k).2.2.2.2.1)
 
+
+/-- Actual deterministic per-key original mask query code. It
+must be reproduced exactly by the local physical E/K source
+recompiler before presence; no other mask code is another
+physical coefficient or an independent choice. -/
+def actualStaticIntrinsicPriorMaskQueries:
+    List (Key×(Finset CoarseSite×Finset FineLink)):=
+  ordered.map (fun k=>(k.val,(data k).2.2.2.2.2))
+
+/-- Exact local structural recompiler test: every deterministic
+queried site/link pair agrees, and no unused key row is added. -/
+def actualStaticIntrinsicPriorMaskQueriesLegal
+    (recomputed:Key→Finset CoarseSite×Finset FineLink):Prop:=
+  ∀k:s.1.val,(data k).2.2.2.2.2=recomputed k.val
 /-- Actual assigned physical input roster as an unordered
 set only for local dependency membership. The original
 numerical assignment decoder regenerates the canonical
