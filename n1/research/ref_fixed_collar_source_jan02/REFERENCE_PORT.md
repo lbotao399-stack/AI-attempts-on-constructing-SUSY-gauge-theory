@@ -244,3 +244,52 @@ and Vale.curtain. Raw Loom equality is used only where the cutoff
 product is nonzero; zero product fields vanish by linearity. This
 candidate is a full physical Fock density identity on FleetS,
 not a bare scalar normalized statement, and not yet native checked.
+
+## Actual fixed-ready supply, literal binding, and adjoint phase (candidate follow-up)
+
+The candidate `NativeSoftFactory.lean` connects the fixed collar to the original
+`Timing.afford` order-six/power-two ledger, not a new margin hypothesis. With
+(A' = \max(A,1)) from `Taxi.ori_u`, original real/imaginary polygon bounds
+are each at most (2y) for large (y). Original `book(2y)\le y^{-1.1}`,
+and `dleaf\ge 1/(2y)` eventually, so (Ay^{-1.1}\le dleaf/1000) once
+`log y ≥ 10 log (2000 A')`. This preserves the original capacity, geometric
+strip, trial band and exact selected scalar. The verified standalone
+`FixedPlateau.lean` establishes the intended smooth plateau: one for its
+normalized chord-square argument ≤1/4, zero for argument ≥1.
+The original FleetS almost-everywhere qualification remains mandatory.
+
+The candidate `PaperBareBridge.lean` uses the literal target's normalized
+operator norm squared (existing `Paper.Step24.size_trace`, not a Frobenius
+norm), positive face ordering, native-to-literal unitary group isomorphism,
+and uniqueness of normalized Haar on each link, then product Haar on all
+links. The scalar Wilson discrepancy is exactly the gauge-independent
+`exp(-β * number_of_faces)`; only normalized ratios cancel it. This
+does not itself identify the fermion readout.
+
+The candidate `NativeMasslessPhase.lean` eliminates the native chart phase
+in the adjoint specialization: `SU.Pair.pairM` is independent of its
+auxiliary argument, so `palt` and `postC` are constant. On each actual
+guarded path segment, `CoinG.fresh` supplies `PairsB` and the `rail_g`
+Gaze. The coincident clause gives exactly zero `openC`; hence native
+torque, antler, tread, cost, song, hum and candle vanish. Independently the
+matrix defect in `Slow.inter_hop` vanishes exactly by constant local
+pairing, hence `band.antiunitary` yields (P C=C\bar P) with zero error.
+Here the finite Wilson-kernel admissibility band does not assume a
+continuum or physical overlap mass gap. The `Salary.determinant_filled`
+identity has shrinkV=1 for a projection P and unitary C, so the filled
+donor is unit norm. Thus the physical one-block `changeM` can be the
+actual `filled P C` itself, including physical overlap zero modes.
+
+**Important unresolved seam difference:** literal Paper.Target reads
+`opposite N` (coordinate N/2), whereas native `anticut N` is −1.
+Basis transport alone does not identify the sign projector. A real
+site-sign diagonal map z(x)=(-1)^(number of coordinates with representative
+strictly greater than N/2) changes these cuts by a coboundary, including
+the wrap link. This conjugates the Wilson kernel and sign projector and
+preserves the constant quaternionic pair. Every raw ordered fermion
+must be transported with its site sign; local even words are invariant
+but separated odd words require the correct chart pullback. No unqualified
+all-word equivalence is claimed here.
+
+All three Native/Paper candidate modules need native replay; no rubric
+or gate credit is claimed from these source-shaped drafts.
