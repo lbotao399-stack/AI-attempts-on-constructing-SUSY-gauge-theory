@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalUniformStageData432",
+  "sourceSHA256": "1e247e95bccaab657060bb99840c83a3f5dd8de0633412f69f9ca4c8a90fa407",
+  "logSHA256": "14e58731a395c93f97c178f852dc8916008891d566c282004e4a537f5d703148",
+  "objectSHA256": "5d7919de834c1da248c23931ec26d7d2c19cad12438fd5d6249a4103389eb315",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Genuine original uniform same-J sign Fourier and corrector envelope suppliers, jointly chosen before periods and field data."
+}

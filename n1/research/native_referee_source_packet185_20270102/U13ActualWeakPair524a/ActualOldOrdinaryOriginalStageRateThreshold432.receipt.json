@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalStageRateThreshold432",
+  "sourceSHA256": "2663376fcda5ed8840c1ee59f140690022d39e684cb81816bbe408be56212737",
+  "logSHA256": "0c6fd8f0bb0f77b1cf34b79411bb2f0720c3a04d758cdaa09a5635a5db52b75c",
+  "objectSHA256": "9abb87b4e87fb6fcb0795aa4817e205be79435f530cfe71f2de3c98833a25ac3",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Genuine fixed L,m,B,sigma,etaA,K,Acap choose positive a=min sign/corrector rates and eps joint threshold before physical fields, both stride and corrector rate admissible; no physical cap claim."
+}

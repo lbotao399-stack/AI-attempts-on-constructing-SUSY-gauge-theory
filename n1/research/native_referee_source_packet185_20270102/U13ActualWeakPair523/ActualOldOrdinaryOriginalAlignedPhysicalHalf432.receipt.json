@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalAlignedPhysicalHalf432",
+  "sourceSHA256": "9f15102b5ddae9dc67511b5526bf6ea46d14d9630ed1348759f39696fbac1632",
+  "logSHA256": "7feaf005cc9f3dac5adedeca810ff4eaeceb5e0a5737f201c78742112e456403",
+  "objectSHA256": "38a8a634a471b8e6cf46eabdd1f55cf8c5f8bf04d0fdfcc586aedda7c77bb884",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual corrected aligned intermediate P0 and raw repaired W, hRead and hWeak supplied from same actual forest p522 under true coarse hU and eta+8d<=epsilon. Chronological Gin, corrector and numeric half threshold explicit."
+}

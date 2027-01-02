@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalStationaryOutputGraph432",
+  "sourceSHA256": "38f0b6c2ab119413c103f379046ccb96a2e9f4f3198935f33545b512873fec34",
+  "logSHA256": "efca987ae6b0cc3042d327498b422999d031df17c5b4a77aa47384a4c7f72ae6",
+  "objectSHA256": "8f8ce9493b4366a780d735619d5d7929b83fdf3e7dc82ffa8425a4e793b0fbaa",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact same actual S/P/H/A/E corrected inverse and right KT row, literal Y graph and separate uncollapsed once-projected residual core, no coefficient/derivative equality."
+}

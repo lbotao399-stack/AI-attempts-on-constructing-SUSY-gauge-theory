@@ -1,0 +1,1 @@
+Literal original Spark.crossL/cartsL bijective Fock relabeling: exact pairWave and quantized heat/reference/mark transport, then actual native Fourier and arbitrary anti-reader on literal image cut and same relabeled charge. Native std3 five roots; actual Model/Single/physical instantiation separate.

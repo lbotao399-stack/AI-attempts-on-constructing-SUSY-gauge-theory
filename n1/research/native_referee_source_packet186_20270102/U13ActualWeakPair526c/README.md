@@ -1,0 +1,1 @@
+Actual one signed geometry-only same-lift face roster for all periods and cochains, literal padding and swap chain, exact count quadratic and stem cap. No winding or historical tie registration asserted. Strict native and B7 independent peer.
