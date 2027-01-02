@@ -1,0 +1,1 @@
+Actual one fixed positive small threshold for both original sign reserve and actual numerical complete product group half-bound, physical envelope/Gin/read coherence remain separate. Strict native and B7 peer. No score.

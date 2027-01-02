@@ -1,0 +1,14 @@
+ActualOldOrdinaryOriginalBudgetPhysicalLeaves432.lean:46:45: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+ActualOldOrdinaryOriginalBudgetPhysicalLeaves432.lean:58:6: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.stageColumnLinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.stageBandLinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.stageColumnFinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.stageBandFinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

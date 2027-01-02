@@ -1,0 +1,3 @@
+'Paper.actualPortAuxWholeContactOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetCenteredWholeRatio432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetNegativePackedWholeContactRatio432' depends on axioms: [propext, Classical.choice, Quot.sound]

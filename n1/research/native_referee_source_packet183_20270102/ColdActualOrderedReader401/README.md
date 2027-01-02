@@ -1,0 +1,1 @@
+Actual fixed auxiliary contraction against arbitrary physical first-copy spectator, exact on ordered word and full canonical exterior polynomial. Same split algebra and true auxiliary orientation. Enables nondegenerate whole contact equality, not a fitted normalized law.

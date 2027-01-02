@@ -1,0 +1,27 @@
+{
+  "module": "ActualOldRetainedCenteredEnergy432",
+  "sourceSHA256": "17ddf3fc42b03e66a3e758efeee4afe86aaf0450db3a0d1a81abc8e48a1e0a2a",
+  "logSHA256": "2c15e7ffeb11b92ab3ce919742f6262de4236a440039371e8deb975e9ac537be",
+  "objectSHA256": "24b28252644bed7c38b6e56c2ec91ebe28ffa067590dde96709fba4f25faf753",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedPairCenteredMass432.olean",
+      "sha256": "0859b53e5916ad2bd2923e6f86fe78f694a406af1010047d18638082e9041628"
+    },
+    {
+      "name": "B7ActualOldOriginalAPPlusContact432.olean",
+      "sha256": "b6ff9759d9ca41fdb8c3ff2c4f3a961bd56ffc325181497519c1945256c5698e"
+    },
+    {
+      "name": "ActualOldRetainedCenteredEnergy432.lean",
+      "sha256": "17ddf3fc42b03e66a3e758efeee4afe86aaf0450db3a0d1a81abc8e48a1e0a2a"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual original positive-mass overlap K_m definition, exact inverse decomposition and GW energy circle, true gauge admission and 0<m<1. No normalized source bound."
+}
