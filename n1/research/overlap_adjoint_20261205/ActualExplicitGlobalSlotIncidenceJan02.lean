@@ -22,7 +22,7 @@ local notation "Read"=>OldPhysicalRead (N:=N)(M:=M)
 local notation "K0"=>ActualSlots (Slot N.val)
 local notation "Out"=>SignedSlot (Slot M.val)
 def actualExplicitInputPhysicalSiteJan02:K0→Site N.val
-  | .inl a=>(actualOldComparisonUnderlyingCoord432 a).1
+  | .inl a=>a.1
   | .inr (.inl a)=>(actualOldComparisonUnderlyingCoord432 a).1
   | .inr (.inr a)=>(actualOldComparisonUnderlyingCoord432 a).1
 

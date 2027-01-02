@@ -25,7 +25,7 @@ def actualOldSignedSite432 {n:ℕ}(s:SignedSlot (Slot n)):SignedSlot (Site n):=
 
 def actualOldWholeSiteThreeListSlot432 (s:ActualSlots (Slot N.val)):
     ActualSlots (Site N.val):=
-  s.map actualOldSignedSite432 (fun u=>u.map actualOldSignedSite432 actualOldSignedSite432)
+  s.map Prod.fst (fun u=>u.map actualOldSignedSite432 actualOldSignedSite432)
 
 inductive ActualOldWholeSiteLegDecoration432
     (n m:ℕ)(Leg OPath PPath:Type) where
