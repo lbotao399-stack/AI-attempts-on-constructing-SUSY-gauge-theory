@@ -86,7 +86,7 @@ theorem actualIntrinsicAssignedEHardNonzeroJan02
   intro h0
   have hp:=actualIntrinsicAssignedChosenPriorNonzeroJan02 A D SLog mult Klocal guard
     t χhard χint margin P W0 q words z0 W agree ho hc odd out z h
-  have hmem:Prior.oldE c∈q.roles.map
+  have hmem:(Prior).oldE c∈q.roles.map
       (actualOldLaterPhysicalRoleEntry432 DP SP mult Prior):=by
     exact List.mem_map.mpr ⟨.inl c,hc0,rfl⟩
   apply hp
@@ -103,7 +103,7 @@ theorem actualIntrinsicAssignedKHardNonzeroJan02
   intro h0
   have hp:=actualIntrinsicAssignedChosenPriorNonzeroJan02 A D SLog mult Klocal guard
     t χhard χint margin P W0 q words z0 W agree ho hc odd out z h
-  have hmem:Prior.oldK k∈q.roles.map
+  have hmem:(Prior).oldK k∈q.roles.map
       (actualOldLaterPhysicalRoleEntry432 DP SP mult Prior):=by
     exact List.mem_map.mpr ⟨.inr (.inr k),hk,rfl⟩
   apply hp
