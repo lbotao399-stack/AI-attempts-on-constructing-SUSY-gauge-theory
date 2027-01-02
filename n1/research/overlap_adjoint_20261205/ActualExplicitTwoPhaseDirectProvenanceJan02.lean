@@ -9219,7 +9219,8 @@ theorem actualExplicitMasterPostGraphStaticFiniteJan02(anchor:Key)(σ:Signature)
     (hraw:∀z,actualExplicitMasterRawGraphLabelPriceJan02 anchor σ z p≤Mraw)
     (hHard:∀z,|actualExplicitMasterPostHardProfileJan02 anchor σ (some (.inl p)) z|≤1)
     (hOut:∀z,|actualExplicitMasterPostOuterProfileJan02 anchor σ (some (.inl p)) z|≤1)
-    (hRadial:∀z,
+    (hM0:0≤M0)(hMflat:0≤Mflat)(hM1:0≤M1)(hM2:0≤M2)
+    (hRadial:∀z,actualExplicitMasterPostOuterProfileJan02 anchor σ (some (.inl p)) z≠0→
       let F:=actualExplicitMasterPostGraphRadialEntryJan02 anchor σ p.1 p.2.1 p.2.2 z
       ‖F 1 0‖≤M0 ∧ ‖F 1 ω‖≤M0 ∧
       ‖actualOldShortTaylor432 (fun s=>F s 0) 0‖≤Mflat ∧
@@ -9231,9 +9232,12 @@ theorem actualExplicitMasterPostGraphStaticFiniteJan02(anchor:Key)(σ:Signature)
   unfold actualExplicitMasterPostGraphGradePriceJan02
   dsimp only
   split
-  · obtain ⟨h0,hw,hf,h1,h2⟩:=hRadial z
-    exact (actualCorrectedPostStaticFinitePriceJan02 _ _ _ M0 Mflat M1 M2
-      (hOut z) h0 hw hf h1 h2).trans (le_max_right _ _)
+  · by_cases hzero:actualExplicitMasterPostOuterProfileJan02 anchor σ (some (.inl p)) z=0
+    · simp only [actualExplicitPostShortGradePriceJan02,hzero,if_pos]
+      exact (by positivity:0≤3*M0+Mflat+2*M1+2*M2).trans (le_max_right _ _)
+    · obtain ⟨h0,hw,hf,h1,h2⟩:=hRadial z hzero
+      exact (actualCorrectedPostStaticFinitePriceJan02 _ _ _ M0 Mflat M1 M2
+        (hOut z) h0 hw hf h1 h2).trans (le_max_right _ _)
   · have hn:0≤actualExplicitMasterRawGraphLabelPriceJan02 anchor σ z p:=norm_nonneg _
     calc
       _≤1*actualExplicitMasterRawGraphLabelPriceJan02 anchor σ z p:=
@@ -9248,7 +9252,8 @@ theorem actualExplicitMasterPostScalarStaticFiniteJan02(anchor:Key)(σ:Signature
     (hraw:∀z,actualExplicitMasterRawScalarLabelPriceJan02 anchor σ z p≤Mraw)
     (hHard:∀z,|actualExplicitMasterPostHardProfileJan02 anchor σ (some (.inr p)) z|≤1)
     (hOut:∀z,|actualExplicitMasterPostOuterProfileJan02 anchor σ (some (.inr p)) z|≤1)
-    (hRadial:∀z,
+    (hM0:0≤M0)(hMflat:0≤Mflat)(hM1:0≤M1)(hM2:0≤M2)
+    (hRadial:∀z,actualExplicitMasterPostOuterProfileJan02 anchor σ (some (.inr p)) z≠0→
       let F:=actualExplicitMasterPostScalarRadialEntryJan02 anchor σ p.1 p.2 z
       ‖F 1 0‖≤M0 ∧ ‖F 1 ω‖≤M0 ∧
       ‖actualOldShortTaylor432 (fun s=>F s 0) 0‖≤Mflat ∧
@@ -9262,9 +9267,12 @@ theorem actualExplicitMasterPostScalarStaticFiniteJan02(anchor:Key)(σ:Signature
   split
   · exact (hraw z).trans (le_max_left _ _)
   · split
-    · obtain ⟨h0,hw,hf,h1,h2⟩:=hRadial z
-      exact (actualCorrectedPostStaticFinitePriceJan02 _ _ _ M0 Mflat M1 M2
-        (hOut z) h0 hw hf h1 h2).trans (le_max_right _ _)
+    · by_cases hzero:actualExplicitMasterPostOuterProfileJan02 anchor σ (some (.inr p)) z=0
+      · simp only [actualExplicitPostShortGradePriceJan02,hzero,if_pos]
+        exact (by positivity:0≤3*M0+Mflat+2*M1+2*M2).trans (le_max_right _ _)
+      · obtain ⟨h0,hw,hf,h1,h2⟩:=hRadial z hzero
+        exact (actualCorrectedPostStaticFinitePriceJan02 _ _ _ M0 Mflat M1 M2
+          (hOut z) h0 hw hf h1 h2).trans (le_max_right _ _)
     · have hn:0≤actualExplicitMasterRawScalarLabelPriceJan02 anchor σ z p:=norm_nonneg _
       calc
         _≤1*actualExplicitMasterRawScalarLabelPriceJan02 anchor σ z p:=
