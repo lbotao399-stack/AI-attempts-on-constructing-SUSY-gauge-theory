@@ -91,3 +91,18 @@ has exactly unit modulus, `rawCrack` equals the original synthetic
 crack by finite reindex, and Haro.soft/softL reconstruct the actual
 raw same-type matrix Risk with original horn and sigmaR. This
 does not modify the physical domain or native coordinate map.
+
+The native same-type three-factor price is implemented in
+`ActualSameTagTriple.lean`. The true block is left adjoint, centre
+same-tag, right complex-conjugate; the false block is left transpose,
+centre same-tag, right unchanged. Both transpose and conjugation
+are real-linear norm isometries (`Scroll.norm_cc` and native star),
+so Haro Allows derivative and Risk norms are preserved exactly.
+Use the actual `roam_p` twice and original path `leaf_h` once to
+get the full three-factor difference bound
+((1+wheel_l)3wheel_l(3wheel_l v c)w u).
+The actual taxiSame uses native Haro.taxi; its true right path is
+conjugated and its false right path unchanged, by fixed J congruence.
+Gauge-undo maps use genuine Haro.ship_x on the correct two unitary
+endpoints rather than transpose the whole expression. No additional
+colour loss. This is still candidate source, not a native replay.
