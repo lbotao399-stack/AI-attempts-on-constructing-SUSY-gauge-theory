@@ -1,0 +1,1 @@
+Original physical four-axis contour shift for complex Fourier coefficient uses actual opposite face seam only: at Re=-π, all coordinates real abs≤π and imaginary abs≤η. Exact actual slice q verifies side guards and integer character phase. Strict native EXIT0 trust0 std3, independent B1 ACCEPT. No extra full-overlap periodicity or projection claim.

@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldCompactGivenMinSameRaw432": "814b00e6f51ef90f90fd7eb93436512e89ef809180103a14b108c00cad966a2b",
+    "ActualOldNativeAllChannelFrozenProfile432": "bbb40d34c3378badda9fadec4d7bdc2fa1280d7e320ed017ab4491b8b7b4dcbb",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse": "d6958bd0e586f0d59fbdd66f917e65780d7f481e0bc97104d4b21f366a83e11a"
+  },
+  "exit": 0,
+  "logSHA256": "244b6295dc352594c2efa195b1316eb20c9edab2c7164a7d667a0d6d7da20540",
+  "module": "ActualOldNativeFrozenCompactLogReentry432",
+  "objectSHA256": "cc9f13350772acd81815c80a4596ec6121157d122add6f90a2a78690ee104971",
+  "sourceSHA256": "2d0b5b3a1d736405b475219335a3b7d1decd401d28f1cc57390cb505f7b3d1db",
+  "wallSeconds": 12.96138138200331
+}

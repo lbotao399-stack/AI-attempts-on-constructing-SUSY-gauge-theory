@@ -1,0 +1,7 @@
+# Actual original physical projection Fourier cover and original H200 weak read suppliers
+
+Step05 packets 206–209: literal original projection entries on the admitted history holomorphic strip with its true opposite-face seams. Actual complex Fourier coefficients are absolutely summable and weighted before periodization, with inversion on the physical closed box. In particular the infinite cover sum at zero equals the actual origin (I−γ5)/2; constant local spin profiles give the corresponding occupied/complement action on the lifted cover. This is not a finite AP zero mode or the full doubled physical marked comparison.
+
+U13 direct original continuous physical Eh coefficient equals the regular weighted alias bank via actual punctured Eq5 and null singleton, not a fitted physical inverse or a complex adjoint assertion. Author exact off-flat raw Q derivative, one-hot selected derivative, frozen compact logarithm on strict chord<1 and same-direction exp addition; no global frozen plateau or full signed spatial raw Q equivalence.
+
+Actual H200 strong fine and noise nearby mandatory selection each force the same original H200 point into the actual inner union under the same installed nonzero owner. The contrapositive gives local weak bounds (noise threshold 2 Wth t) on the annulus, not a global raw clamp or complete annular numerical reserve. Explicit sites equality is literal generated seeds. No score or unconditional construction credit.
