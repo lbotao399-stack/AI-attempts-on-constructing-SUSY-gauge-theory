@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedT0PredictorSuccess432": "2b15744c7742a897c767f7c74b3380b4983e3a89162ea9cd5ae2359f9229c754",
+    "ActualOldNativeAffineSignedT0UniformPredictor432": "40ef6b100efb9cca3bdfbdf9cce31088265fee52b4c5979799ba22c718064462",
+    "ActualOldNativeAllChannelLiteralT0RawLaw432": "79c00d589f11c2a00bf16fe47d4867c63f607059575d5f242ab6172c495af2b6",
+    "ActualOldNativeRawSiteOKUniformUnique432": "edb304be10710e9938d8a6e668bb4227bc85ca4473c711d16027251220cb7c24",
+    "ActualOldNativeRawUniformThresholdSpec432": "4508c92c021faeb3704262846da7372f9d524eeb72f0fa0206d674b5d370be0a"
+  },
+  "exit": 0,
+  "logSHA256": "3c7a27914ba2fdb9f426f62e83078c22d926f7aa25ba34c4be40e81c78f62a7e",
+  "module": "ActualOldNativeAllChannelLiteralT0SignedPredictor432",
+  "objectSHA256": "a7c810941cfbc681cbe18d11397f81ac56d55a7271a61029f99159ff467500d8",
+  "sourceSHA256": "91f7302fc095428c8b6f401fa752de356ad79344f81ab30cfe2c6ef7fc395ded",
+  "wallSeconds": 9.97613271800219
+}

@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedT0UniformPredictor432": "40ef6b100efb9cca3bdfbdf9cce31088265fee52b4c5979799ba22c718064462",
+    "ActualOldNativeRawQLocalUniformThreshold432": "406b7618b0bb7c5fc334b0ac7bbe6468cfbe33f0b04ecd78f0408699bedfe422"
+  },
+  "exit": 0,
+  "logSHA256": "8dfbcd292ec6a1901115bf4671875643d58af60cc6a5d6c24e314df5658b34a5",
+  "module": "ActualOldNativeAffineSignedT0LocalQLaw432",
+  "objectSHA256": "ceadf3e972fe5e1759126d7021aafb5792deabb890c5043cdffa0c46c56302a3",
+  "sourceSHA256": "f736af66c2ac46f651e23053c9d2a7852481295379f72460e4d3e61ec9acad09",
+  "wallSeconds": 9.992367034006747
+}

@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelCopiedAffineRows432": "bc65255715e805d5a2d92e544c1148f0fbf164a6a1cb74d283148ff223e5bc42",
+    "ActualOldNativeAnnularTaylorFromActualC2Jet432": "c670237d531943b4d3e91e2598ed9ba0765d77fba5ca0353339b283c3282f14b",
+    "ActualOldNativeSelectedNoiseFullDirectionError432": "3f31c90ea41fc722e3739a09f7220b4e5b3f673823f2e75834ad0ead5016ff25",
+    "ActualOldNativeSignedCopiedInputNorm432": "5ecff15ed5c971c517751f3f1720801c62838dd2129baa421e7d1e185f4c0f0d",
+    "ActualOldNativeSignedFullDirectionalDQ432": "d1fdcd607eb1fc69eaa795b2ed24270015d37d893702086550fb071f147a1965"
+  },
+  "exit": 0,
+  "logSHA256": "c866b7cb590d529d1e181feacc7ef9e93df3a9f78c0d9cf4ff3a2c127ed05efc",
+  "module": "ActualOldNativeAnnularSignedNoiseTaylor432",
+  "objectSHA256": "40573007688e7905583f6003d293c450a860cee32ac82f10e1d1312374c202b5",
+  "sourceSHA256": "68d01531e653c27d1e0586ed801682130fc61ee4d8ba1c9ce6cb465173878be0",
+  "wallSeconds": 22.114803332995507
+}

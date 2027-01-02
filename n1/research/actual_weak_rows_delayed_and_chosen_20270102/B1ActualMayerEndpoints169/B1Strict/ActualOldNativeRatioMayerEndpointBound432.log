@@ -1,0 +1,38 @@
+b1-resume/ActualOldNativeRatioMayerEndpointBound432.lean:41:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRatioEndpointMonomialPrice432`:
+  [Fintype G]
+  [DecidableEq G]
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+b1-resume/ActualOldNativeRatioMayerEndpointBound432.lean:50:27: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [ratioEndpoints,n̵o̵r̵m̵_̵m̵u̵l̵,̵ ̲Complex.norm_real, ̲Real.norm_eq_abs, ̲← ̲sq_abs, ̲pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeRatioMayerEndpointBound432.lean:50:79: warning: This simp argument is unused:
+  pow_two
+
+Hint: Omit it from the simp argument list.
+  simp [ratioEndpoints, ̲norm_mul, ̲Complex.norm_real, ̲Real.norm_eq_abs, ̲← ̲sq_abs,̵p̵o̵w̵_̵t̵w̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeRatioMayerEndpointBound432.lean:53:43: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵t̵i̵o̵E̵n̵d̵p̵o̵i̵n̵t̵s̵,̵h̵i̵k̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵i̵k̵,̵n̵o̵r̵m̵_̵m̵u̵l̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵r̵e̵a̵l̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵]̵[̲r̲a̲t̲i̲o̲E̲n̲d̲p̲o̲i̲n̲t̲s̲,̲ ̲h̲i̲k̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲i̲k̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲r̲e̲a̲l̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeComplexMayerBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeComplexMayerHalfPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRatioMayerEndpointBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

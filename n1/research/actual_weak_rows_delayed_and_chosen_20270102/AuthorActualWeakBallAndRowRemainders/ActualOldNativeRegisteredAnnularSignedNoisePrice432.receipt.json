@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularNoiseTaylorPrice432": "4f0ca75d8bfd0072c2be56207f1e562e0e9c993e2cf557fc28f68e5e458ada89",
+    "ActualOldNativeAnnularSignedNoiseTaylor432": "40573007688e7905583f6003d293c450a860cee32ac82f10e1d1312374c202b5",
+    "ActualOldRegisteredOrdinaryInputCoreUnified432": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f"
+  },
+  "exit": 0,
+  "logSHA256": "c771735cf6b9608017952aac3b7b04264e337df19c228e152ef257060cea1387",
+  "module": "ActualOldNativeRegisteredAnnularSignedNoisePrice432",
+  "objectSHA256": "20ad10043d60a0f98c3ea5242d4eb68f75dec2e22a1656eabd326da959c779c3",
+  "sourceSHA256": "6bcf3f6920dc894bf6055bfe94db0490946b6afafdaf20ccd7136ee333321ffc",
+  "wallSeconds": 13.079908547995728
+}

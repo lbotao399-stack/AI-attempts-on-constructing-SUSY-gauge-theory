@@ -1,0 +1,23 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeRawPhysicalUniformMean432": "69dfe650bf08475f09c3749484b6546d213c810e0a59a759e2a731f39a8e3630",
+    "ActualOldNativeSameDirectionInsertionAdd432": "46984ee88bf9eab0d77e89ea82ba745082b05e114094ab993e7d452544c8b43a",
+    "ActualOldNativeScalarLineJetShift432": "8b96ccfb026bd7720a6eccfafce7865786f20b14f3ac1d07364b71abad458843",
+    "ActualOldNativeVectorLineDerivativePrice432": "1ba636cf68c94a60a9de5a5b48a3a9dffb35ec7684545c7a0297ca6b3ff41fab",
+    "Step05ActualNativeActualPredictorExternalValueJet432": "7b11e28e93ae0c2cd272d826c5a74de8193841034da4dd8e0370fa46daf954a6",
+    "Step05ActualNativeActualRootedFromSameBorel432": "b342a5f0fc2f7d16ebffeb7d6bc5c5813e274052c0672d6f25219f80a3403947",
+    "Step05ActualNativeActualSelectedDQTwoStageReceiver432": "9fd041ccd1651b2fbc671104e9037454d9fc58335445200a5ab12edd0e70777a",
+    "Step05ActualNativeBasedPhysicalUniformReentry432": "b3071d8f03a813d32cc0eb0bdca50a6e1c6df8c9869177067ccc58f4e3a351a8",
+    "Step05ActualNativeMat2StarCLM432": "9a9b3eba0bc0b5e12c85e1d3bbc9eb7f675e52530338ace20541912ac2fc4ccd",
+    "Step05ActualNativeTwoStageModelPredictorUniformOrder432": "cac0281670610dd21f4d4e1539d207ec7289050333e5029dc02945c83fe9c452",
+    "Step05ActualNativeTwoStageWeakGerm432": "ef837172dc698e351ba7265573fc43c5494308db986fb7cf1faff0f8b528afb2",
+    "Step05ActualNativeTwoStageWeakPredictorGerm432": "fab0db6153255dfe5797037e7108a12bddbd3189d468f3a72378f3da5e7d4da1",
+    "Step05ActualOriginalNormalizedMeanGeneric432": "bedf4d42a4e9c43ab48dc7c4fde91726d68093fbab62b980fd8108f9cffa9228"
+  },
+  "exit": 0,
+  "logSHA256": "cf1a669627e9b66d3409b42483e48cba7295f6b5d0dfa90d36205493bf7f87eb",
+  "module": "ActualOldNativeAnnularRawPredictorArcValueJet432",
+  "objectSHA256": "c849c97267aa641c48008a35b3baf223e083181eec74ae8091ed12994a497eb6",
+  "sourceSHA256": "1eb04ccd1647294a0c68ccee4203ad62e2ca4b77e84710caca7ff5b95ca02a99",
+  "wallSeconds": 13.499824155005626
+}

@@ -1,0 +1,1 @@
+Literal physical target named C D0 and exact heat-weight scalar now bound using the exact ORDERED Finset complement of same physical cut carried by actual native packed h, p245 proof-irrelevant equality. Kernel p244 with ordered cut and inferred same scalar congruence p256. No different cut or fitted law. Strict EXIT0 two std3.

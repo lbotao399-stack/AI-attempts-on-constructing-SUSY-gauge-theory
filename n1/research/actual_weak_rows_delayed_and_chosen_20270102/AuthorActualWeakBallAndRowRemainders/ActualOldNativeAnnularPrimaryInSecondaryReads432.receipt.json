@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularSecondaryReadSet432": "106c44ea4ce555d1411d56eed89efeac6fa3f0f0f68dbe6f907270999b0c1aee"
+  },
+  "exit": 0,
+  "logSHA256": "227f2bbcfb82dce98feea7e974aa2f12e2da9b90216500df62be4aaf1da763bf",
+  "module": "ActualOldNativeAnnularPrimaryInSecondaryReads432",
+  "objectSHA256": "19c5bc5c846ed0fbbc0054527a2fedd5e529d40689c7ff57c4d748ad7541d49a",
+  "sourceSHA256": "925b7f8100b899e759d8de449d27b905b61d7dadd01f33ce3484bc4c392c344b",
+  "wallSeconds": 9.699476850000792
+}
