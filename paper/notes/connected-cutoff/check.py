@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -165,10 +165,12 @@ AUDIT = {
        massPrefix_mul massPrefix_mul_le coeff_zero_mul_massPrefix_le massPrefix_pow_le
        subset_gram_prefix quant_mass_prefix amplitude_mass_prefix minor_column_finite
        column_mass_prefix moment_mass_prefix baseMoment_mass_prefix amplitude_charge_moment
-       baseMoment_charge massCoeff_sum_le_charge mixed_bound_by_charge signedPair_eq
-       signedPair_sum signedPair_pow sigma_fiber_integrable sigmaMoment_sites
-       sigmaMoment_of_sites sigmaMoment_site_growth massCoeff_of_sites
-       mass_ratio_site_growth sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
+       baseMoment_charge massCoeff_sum_le_charge mixed_bound_by_charge susceptibility_fixed
+       susceptibility_integral susceptibility_normalized susceptibility_mass
+       susceptibility_regulators mesh_prefix_ratio signedPair_eq signedPair_sum
+       signedPair_pow sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites
+       sigmaMoment_site_growth massCoeff_of_sites mass_ratio_site_growth
+       sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root

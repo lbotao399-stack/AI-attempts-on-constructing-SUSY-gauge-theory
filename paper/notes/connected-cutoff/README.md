@@ -21,6 +21,10 @@ third coincident insertions. [PrefixMoment.lean](PrefixMoment.lean)
 bounds all mixed columns at k sites by mass coefficients through
 order 4k. [ChargeBound.lean](ChargeBound.lean) gives the corresponding
 bound by one ordinary charge moment.
+[MeshPrefix.lean](MeshPrefix.lean) propagates this finite-order control
+through the mesh. [SusceptibilityLaw.lean](SusceptibilityLaw.lean)
+cancels the common volume term in the full second moment of the sharp
+and smooth laws.
 
 [MeshLimit.lean](MeshLimit.lean) proves one common sharp cutoff
 subsequence for all countably indexed periods, each fixed observing
@@ -184,7 +188,7 @@ lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake build YM.CF.Spire.City YM.CF.Tap.Gamin YM.CF.Skye.Snap YM.RG.Block
 lake build YM.CF.Scree.Locus YM.CF.Skye.Pine YM.RG.Masks
 lake build Mathlib.Algebra.BigOperators.NatAntidiagonal Mathlib.Algebra.Polynomial.BigOperators Mathlib.Algebra.Polynomial.Degree.Lemmas
-lake build Mathlib.Algebra.Ring.Subring.Basic Mathlib.Data.List.OfFn Mathlib.Data.List.FinRange Mathlib.Tactic.Abel
+lake build Mathlib.Data.Nat.Choose.Cast Mathlib.Algebra.Ring.Subring.Basic Mathlib.Data.List.OfFn Mathlib.Data.List.FinRange Mathlib.Tactic.Abel
 lake build Mathlib.Algebra.Ring.Parity Mathlib.Topology.CompactOpen Mathlib.Topology.MetricSpace.Pseudo.Pi Mathlib.Data.Set.Finite.Range Mathlib.Tactic.Ring
 lake build Mathlib.MeasureTheory.Integral.Bochner.Set Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 lake build Mathlib.MeasureTheory.Measure.SeparableMeasure Mathlib.Analysis.Normed.Module.WeakDual Mathlib.Topology.MetricSpace.Cauchy

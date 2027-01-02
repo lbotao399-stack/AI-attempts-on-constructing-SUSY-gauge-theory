@@ -203,3 +203,11 @@ respective factorials. The estimate uses the same finite gauge law
 throughout. Uniform control of those moments along the actual cutoff
 sequence remains open. The full heat replacement still involves words
 of unbounded length.
+
+[MeshPrefix.lean](MeshPrefix.lean) applies the bound to every retained
+level of the finite native mesh. For a fixed physical column, the total
+variation of its descended mark divided by the modulus of the propagated
+vacuum satisfies the same bound with each coefficient divided by
+`massPartition` at zero. The proof uses the roof identity for the initial
+mark, contraction of variation at each step, and exact conservation
+of the vacuum. No factor accumulates with the number of steps.

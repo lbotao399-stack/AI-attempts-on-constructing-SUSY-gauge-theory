@@ -293,3 +293,40 @@ is at least one. With the principal-minor estimate in
 bounds every absolute mixed integral at $k$ positions whenever $4k\le K$.
 The unsubtracted moment includes powers of the volume. Its identity
 alone gives no uniform estimate for the subtracted renormalized fields.
+
+## The second moment of the subtracted field
+
+Write $S$ for one half the sum over sites of both physical bilinears,
+including the original subtraction in each. Thus $S=F-K$. At a
+regular background, put $a_i=[m^i]P_U(m)$. The first two moments above give
+
+$$
+\begin{aligned}
+\mathrm{amplitude}(S^2)
+ &= K(K-1)a_0+2(K-1)a_1+2a_2
+    -2K(Ka_0+a_1)+K^2a_0\\
+ &= 2a_2-2a_1-Ka_0.
+\end{aligned}
+$$
+
+[Susceptibility.lean](Susceptibility.lean) proves this before gauge
+integration. On a law supported at index in $4\mathbb Z$, $a_1=0$.
+If the integrated vacuum is positive, the normalized second moment
+is $2\,\mathrm{massCoeff}(2)/\mathrm{massCoeff}(0)-6N^4$.
+
+[SusceptibilityLaw.lean](SusceptibilityLaw.lean) applies the identity
+on the same lattice to a fixed smooth Wilson cutoff and the sharp action
+of the flow. The index theorem determines the common support window.
+For each allowed period and both couplings the difference is exactly
+
+$$
+\chi_{\rm smooth}-\chi_{\rm sharp}
+=2\left(\frac{\mathrm{massCoeff}_{\rm smooth}(2)}
+              {\mathrm{massCoeff}_{\rm smooth}(0)}
+       -\frac{\mathrm{massCoeff}_{\rm sharp}(2)}
+              {\mathrm{massCoeff}_{\rm sharp}(0)}\right).
+$$
+
+Here $\chi$ includes all sites and equal times. The volume term
+cancels. The difference of coefficient ratios has yet to be controlled,
+and this identity does not isolate the strictly time-ordered terms.
