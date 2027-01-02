@@ -1,0 +1,4 @@
+'YM.CF.Buffered.Advance.loom_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.loom_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.link_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.link_mult' depends on axioms: [propext, Classical.choice, Quot.sound]

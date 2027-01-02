@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularGaugeFlatDirection432": "9293079cec19e34084d5b2238bd7fe1ced89fbdfad146c12405990954824d996",
+    "ActualOldNativeAnnularNoiseSineTaylorFold432": "b9a8aa71909b118ca0219387e7ac5efe762e9f3c3a47cda92915731a7f205424",
+    "ActualOldNativeAnnularRootedSineInsertionPrice432": "cf0b6cf413a0deba9471fcf866e731e9a3957c550b4c8f14a23026e4d0747a87"
+  },
+  "exit": 0,
+  "logSHA256": "4d9aa29a5e48a10d837fa9fa193cd74b967f8360e1839b864f396fca84edc331",
+  "module": "ActualOldNativeAnnularRootedNoiseSineFold432",
+  "objectSHA256": "f03ea2f8dcfc14d90856f663ef56d53dc644be8368d47f697ad6b5d99e7c6dbb",
+  "planSHA256": "f01a4b422f2e767a6a1cfee5ac6620dd6e20a7f4eeb6683094cd0b74a73ba1db",
+  "sourceSHA256": "3c2f35a82bd2973555673aba2e751c2a9a740afcbf7638b4e1fb3ea90fabc281",
+  "wallSeconds": 114.50885688199196
+}

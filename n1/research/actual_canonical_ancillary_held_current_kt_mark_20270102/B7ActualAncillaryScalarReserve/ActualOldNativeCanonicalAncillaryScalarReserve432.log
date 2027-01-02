@@ -1,0 +1,28 @@
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-ancillary-scalar-receiver-v3/ActualOldNativeCanonicalAncillaryScalarReserve432.lean:116:8: warning: Variable name `Gcap` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-ancillary-scalar-receiver-v3/ActualOldNativeCanonicalAncillaryScalarReserve432.lean:117:8: warning: Variable name `Pcap` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-ancillary-scalar-receiver-v3/ActualOldNativeCanonicalAncillaryScalarReserve432.lean:118:8: warning: Variable name `Hcap` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-ancillary-scalar-receiver-v3/ActualOldNativeCanonicalAncillaryScalarReserve432.lean:119:8: warning: Variable name `Bf` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-ancillary-scalar-receiver-v3/ActualOldNativeCanonicalAncillaryScalarReserve432.lean:120:8: warning: Variable name `Bt` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalAncillaryScalarReserve432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

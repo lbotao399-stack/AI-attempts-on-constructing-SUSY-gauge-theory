@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldAffineLocalDirection432": "0c087d0fdfbb50596665000ea09058c561c29acf917f51f9bf7f6e929581d269"
+  },
+  "exit": 0,
+  "logSHA256": "80ebc09e42d2d975129d1025eccd84286fe4051065b8403a1687a0566eaef799",
+  "module": "ActualOldNativeCanonicalHeldFineSecondaryLocalAffine432",
+  "objectSHA256": "01ee96738a29d4f270c14df693cb0b690888c6ad88eb1660d6a8a875ec755fa2",
+  "planSHA256": "1c45bd53e0d9700a67d2eaefc982aa3e09a5b6ffff7cf4ea4f9809134a9d0730",
+  "sourceSHA256": "3462a046ac26dbc54158cbd2f8ede5e83113a9f25ddc807cc4c6aac3304e8c34",
+  "wallSeconds": 38.37481087500055
+}

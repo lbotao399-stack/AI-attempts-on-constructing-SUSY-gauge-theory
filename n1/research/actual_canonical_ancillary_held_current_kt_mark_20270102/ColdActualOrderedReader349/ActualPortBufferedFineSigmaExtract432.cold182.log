@@ -1,0 +1,23 @@
+ActualPortBufferedFineSigmaExtract432.lean:15:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortBufferedNativeLowerReaderInverse432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortBufferedFineSigmaExtract432.lean:53:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortBufferedNativeDriftTag432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortBufferedFineSigmaExtract432.lean:72:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortBufferedSigmaExtractUnsupported432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortBufferedNativeAntiDrift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedNativeAntiTag432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedNativeDriftTag432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedSigmaExtractRead432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedSigmaExtractUnsupported432' depends on axioms: [propext, Classical.choice, Quot.sound]

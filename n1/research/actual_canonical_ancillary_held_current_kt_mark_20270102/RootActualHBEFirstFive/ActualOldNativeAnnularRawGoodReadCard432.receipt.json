@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeRawGoodBondReadRoster432": "95545b661f9bd15797cfb7991bac7a6180cbbf6ff59ace91b000cb304e1a5b5c",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset": "d9a3dc782f7ce4927980e3fefc658e5d789b0f2ffb431b8bfe690593ff2d7d5a",
+    "Mathlib.Tactic.Ring": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4"
+  },
+  "exit": 0,
+  "logSHA256": "9ecaaf55982014f0c68a9c728477028e02f6418f702c39a1782f13a34e6e67fd",
+  "module": "ActualOldNativeAnnularRawGoodReadCard432",
+  "objectSHA256": "f7a7bd579e7f82b1da973b3e0dcbabd679f0fe741fb53291bd648051af8714e3",
+  "planSHA256": "d827931eb610a0090f693b1013f3ce47a01e0106c5bc68c70ebb0867df7134ff",
+  "sourceSHA256": "0859912b65641698f93ec984c7326a54876c437747aa7b4d48d9e73fd3941091",
+  "wallSeconds": 10.201015223006834
+}

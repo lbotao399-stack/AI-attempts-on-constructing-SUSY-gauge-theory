@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Data.Real.Basic": "8097d6032476af4520f0c0a08f69eb04c7adbdedb5fc0e719af580878d817d6e",
+    "Mathlib.Tactic.FinCases": "768410b204858d98ae3e571beb8c1c0ff12268fa4706d42a7b0b1ecc28a2d643",
+    "Mathlib.Tactic.Positivity": "2cc0157fed7329f829258ec4d02d8a507b75db2dbe35836992c0781ab860f91c"
+  },
+  "exit": 0,
+  "logSHA256": "cae9f055db02e5d1e80a61add855922ccf3ce10382c2a6d3f53604adab6fe6e8",
+  "module": "ActualOldNativeAnnularThreeColorRadius432",
+  "objectSHA256": "6621405a9f7edc4b06f956052adca206d60ca92123c4a0978670546a54bf3d4a",
+  "planSHA256": "135f74d929113d5a54abaded2138b1918561d2cd916486fe4ea93c0fd5187ba8",
+  "sourceSHA256": "fe1f533fa87de15e3b1d86dcbab060270fd6894241eea4abeaea8c06633892f1",
+  "wallSeconds": 4.246464001000277
+}

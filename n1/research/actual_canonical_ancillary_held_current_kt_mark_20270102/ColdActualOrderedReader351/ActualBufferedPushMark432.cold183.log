@@ -1,0 +1,4 @@
+'YM.CF.Buffered.Advance.env_pushed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.outright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.surround' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Advance.separated_mult' depends on axioms: [propext, Classical.choice, Quot.sound]

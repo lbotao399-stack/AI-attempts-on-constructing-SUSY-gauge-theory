@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedReplicaCommute432": "acc9310127e8ef07dcb6e0fb0347e4971afe8b833d3b8e6f845c3d89f6586afe",
+    "ActualOldNativeAnnularLiteralT0NoiseReadRadius432": "266a962d3318f4b2c2bcc35138e52cf7ee689e05f19a8a64168be5ba51de93be",
+    "ActualOldNativeCommonFrameHeldCopyWeakBall432": "b95cfcbe77e9686c724fc70903f9b0ec9118783cd3d9818fba10803ffe32abb8",
+    "ActualOldNativeOwnerLocalCoarseEq106Reads432": "65a3acdb23acbb11c5d7ead3402531d8fcfe9a5a9564d6f1abd676f57c17e0e9"
+  },
+  "exit": 0,
+  "logSHA256": "b50171d8443c63ffc3f789338da629d8d71b3b13bcad7ed9448e90833f8ac9a4",
+  "module": "ActualOldNativeOwnerAnnularNoiseCopiedWeak432",
+  "objectSHA256": "fc2eca4cb2cb296f334e3d553afe64d0c86822a9a85a5f8e17e429a293046707",
+  "planSHA256": "3d14f9043ea03d3d9cd787c6e5685b45cef8b98026f3ba27eb1664af40cbac31",
+  "sourceSHA256": "c42b2e7e902b28a971158cc93af6c98ad81e81f89f17dc5da398790c9c29eba7",
+  "wallSeconds": 36.234571267006686
+}

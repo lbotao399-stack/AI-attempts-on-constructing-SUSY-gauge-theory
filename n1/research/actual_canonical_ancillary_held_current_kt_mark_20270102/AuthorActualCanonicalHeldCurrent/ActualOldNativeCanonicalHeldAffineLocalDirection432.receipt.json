@@ -1,0 +1,17 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAllChannelHeldEnergyBank432": "7bbed1f4a09af3670e0a1fea348b65b9b367af08b18a713c731e81ab34ed9e37",
+    "ActualOldNativeCanonicalHeldAffineDefinition432": "e2063ef72a901b7227a3657e9d56a571a6eb0a2ead077417e480d6f03b14e96c",
+    "ActualOldNativeCanonicalSelectedRawProjections432": "1e811c3f1e5a20463e03343b2c12a811e1306db7d96b544e2e3634b0a0a7db66",
+    "ActualOldNativeGenericSelectedHeldLocal432": "453a8db8033bc37ea894f02f53baac526ca72d9a8e3b3f3ef3522c9cc5c219f0",
+    "ActualOldNativeLocalReadRestrictionCore432": "7615a9870f4c8f191e2534d4cffa9330c0fda85b73bbae4d645f8fc004330788"
+  },
+  "exit": 0,
+  "logSHA256": "1a011e91dbbd2a86471b6f4606924c0d2e9868ab7a4d1a9f9eba34797fce6dba",
+  "module": "ActualOldNativeCanonicalHeldAffineLocalDirection432",
+  "objectSHA256": "0c087d0fdfbb50596665000ea09058c561c29acf917f51f9bf7f6e929581d269",
+  "planSHA256": "7072ee9be37c883a941914e02de4ef723cd2c1fae5d5b6761af127d53baca8fd",
+  "sourceSHA256": "62c01e435e568779c3a8cd890f7e88665677095257ada9d72a234d8c3a1469a7",
+  "wallSeconds": 55.62641113701102
+}

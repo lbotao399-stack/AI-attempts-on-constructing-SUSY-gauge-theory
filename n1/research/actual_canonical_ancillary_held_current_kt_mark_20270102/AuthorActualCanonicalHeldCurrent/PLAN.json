@@ -1,0 +1,323 @@
+{
+  "baseline": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects",
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "externalObjectPins": {
+    "ActualOldNativeAllChannelHeldEnergyBank432": {
+      "object": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects/ActualOldNativeAllChannelHeldEnergyBank432.olean",
+      "sha256": "7bbed1f4a09af3670e0a1fea348b65b9b367af08b18a713c731e81ab34ed9e37"
+    },
+    "ActualOldNativeAnnularRegisteredFineReadLocal432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040341/ActualOldNativeAnnularRegisteredFineReadLocal432.olean",
+      "sha256": "419d05c86e1c7c65945c0bf87afb4887ea7dfa158740eeae630640c2fc7c9802"
+    },
+    "ActualOldNativeAnnularSignedReadRestriction432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-035830/ActualOldNativeAnnularSignedReadRestriction432.olean",
+      "sha256": "6282463fba873fc4dfa3cac7d9c45188c5c274f702bbbdb41600fc8d7204928b"
+    },
+    "ActualOldNativeAnnularSignedSecondaryReadRadius432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-secondary-noise-independent-runs/20270102-040746/ActualOldNativeAnnularSignedSecondaryReadRadius432.olean",
+      "sha256": "feebe52666ffadef20917918f598044f30d9636d82904aaf9a0df5f2fc2a5e73"
+    },
+    "ActualOldNativeAnnularThinSignedFineTaylor432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040555/ActualOldNativeAnnularThinSignedFineTaylor432.olean",
+      "sha256": "7ae2d2cbb5b48b371860b839ffb43ff1624e7943656fd8a157859b5b8f1c24e4"
+    },
+    "ActualOldNativeCanonicalHeldAffineDefinition432": {
+      "object": "root-actual-affine-definitions-v5/ActualOldNativeCanonicalHeldAffineDefinition432.olean",
+      "sha256": "e2063ef72a901b7227a3657e9d56a571a6eb0a2ead077417e480d6f03b14e96c"
+    },
+    "ActualOldNativeCanonicalRowSupportRadius432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-033600/ActualOldNativeCanonicalRowSupportRadius432.olean",
+      "sha256": "7286222c9a9316256375c315d655fd275a07663e62528fa8122cf98795138688"
+    },
+    "ActualOldNativeCanonicalSelectedRawProjections432": {
+      "object": "root-actual-affine-definitions/ActualOldNativeCanonicalSelectedRawProjections432.olean",
+      "sha256": "1e811c3f1e5a20463e03343b2c12a811e1306db7d96b544e2e3634b0a0a7db66"
+    },
+    "ActualOldNativeFrameInsertionChordCore432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-035830/ActualOldNativeFrameInsertionChordCore432.olean",
+      "sha256": "805a1a13c9e85d77d52eea40f7940b608fbd31b6b1de4f81865b5bc6e392e248"
+    },
+    "ActualOldNativeGenericSelectedHeldLocal432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-042844/ActualOldNativeGenericSelectedHeldLocal432.olean",
+      "sha256": "453a8db8033bc37ea894f02f53baac526ca72d9a8e3b3f3ef3522c9cc5c219f0"
+    },
+    "ActualOldNativeLiteralT0OwnerWeakRouteBounds432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-extras/20270102-031604/ActualOldNativeLiteralT0OwnerWeakRouteBounds432.olean",
+      "sha256": "db37f311b238b7ec9b60f32d8037258d3e56228ffadcf98eda724999d4edb3a0"
+    },
+    "ActualOldNativeLocalReadRestrictionCore432": {
+      "object": "root-annular-primary-priority10/ActualOldNativeLocalReadRestrictionCore432.olean",
+      "sha256": "7615a9870f4c8f191e2534d4cffa9330c0fda85b73bbae4d645f8fc004330788"
+    },
+    "ActualOldNativeOwnerLocalHeldPlateauArc432": {
+      "object": "root-seed-owner-plateau-arc-final-v3/ActualOldNativeOwnerLocalHeldPlateauArc432.olean",
+      "sha256": "ea5307b50d9fc6afd54c6779165c766d3926d14a5af15ded34d85e829bf4aaec"
+    },
+    "ActualOldNativePathWeakAdjoint432": {
+      "object": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects/ActualOldNativePathWeakAdjoint432.olean",
+      "sha256": "64e41446ef0b9ce055e38953d5578e148826fe5392394d6784ad886f3b7013df"
+    },
+    "ActualOldNativePhysicalAbsEntry432": {
+      "object": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects/ActualOldNativePhysicalAbsEntry432.olean",
+      "sha256": "95507d0b7da07a4ce0c043bb938f21141fba6ad9c799f5da3d1af277a05a282d"
+    },
+    "ActualOldNativePhysicalEndpointMass432": {
+      "object": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects/ActualOldNativePhysicalEndpointMass432.olean",
+      "sha256": "e1617e733712691ca62c956a17c1bfb8b6a5fb086dd6c76e8778ae5dcfd7f898"
+    },
+    "ActualOldNativePhysicalInputInsertion432": {
+      "object": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects/ActualOldNativePhysicalInputInsertion432.olean",
+      "sha256": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4"
+    },
+    "ActualOldNativeRegisteredAnnularFineSecondaryPrice432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-secondary-noise-independent-runs/20270102-040746/ActualOldNativeRegisteredAnnularFineSecondaryPrice432.olean",
+      "sha256": "2ad2ad50e3339147b305a28052b835b20154224fa2b58406d22f12ab390130e3"
+    },
+    "ActualOldNativeRegisteredAnnularThinFinePrimaryPrice432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040555/ActualOldNativeRegisteredAnnularThinFinePrimaryPrice432.olean",
+      "sha256": "966bf97dba010c8808b9d7605cbeaf6410c9cf693342c4d5fbf5a4c391be03fa"
+    },
+    "ActualOldNativeSameCutRowCap432": {
+      "object": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects/ActualOldNativeSameCutRowCap432.olean",
+      "sha256": "a882fb97620ace15d7cec2f1273145c3b5e3cba843fbbbc923d96179484a2d11"
+    },
+    "ActualOldNativeSignedFrameInputNormCore432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000/ActualOldNativeSignedFrameInputNormCore432.olean",
+      "sha256": "c336abaa61c2f0b41a171de5bb4fb5a68e56164c8c8e066526ae1be336aecb96"
+    },
+    "ActualOldRegisteredOrdinaryInputCoreUnified432": {
+      "object": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects/ActualOldRegisteredOrdinaryInputCoreUnified432.olean",
+      "sha256": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "object": "mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Ring/Finset.olean",
+      "sha256": "c7e5f04a69633a14b57a58099c82285c8250b738c4cd38ac256fcae7e26c7bbb"
+    },
+    "Mathlib.Data.Real.Basic": {
+      "object": "mathlib/.lake/build/lib/lean/Mathlib/Data/Real/Basic.olean",
+      "sha256": "8097d6032476af4520f0c0a08f69eb04c7adbdedb5fc0e719af580878d817d6e"
+    },
+    "Mathlib.Tactic.Ring": {
+      "object": "mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean",
+      "sha256": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4"
+    },
+    "OriginalActualAnnularAffineReserve851": {
+      "object": "root-seed-owner-coherent-value-closure/OriginalActualAnnularAffineReserve851.olean",
+      "sha256": "b837af8628eee8738309f3369d2069881798314b991daf570d2194e565c6672a"
+    }
+  },
+  "missing": [],
+  "paths": [
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-042844",
+    "root-actual-affine-definitions-v5",
+    "root-actual-affine-definitions",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040555",
+    "author-presum-lane/mixed-jets-native/owner-secondary-noise-independent-runs/20270102-040746",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040341",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040156",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-035830",
+    "root-annular-primary-priority10",
+    "author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-034623",
+    "author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-033600",
+    "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects",
+    "root-seed-owner-actual-affected-joint-v6",
+    "root-seed-owner-signed-fine-closures-v5",
+    "root-seed-owner-actual-flag-cover-v3",
+    "root-seed-owner-box-stage-card",
+    "root-seed-owner-no-large-box-v4",
+    "root-seed-owner-scheduled-pre",
+    "root-seed-owner-original-pre-scalar",
+    "root-seed-owner-actual-delayed-v5",
+    "root-seed-owner-inner-coarse-count",
+    "root-seed-owner-inner-chosen-aggregate-v5",
+    "root-seed-owner-inner-chosen-fine",
+    "root-seed-owner-inner-chosen-noise",
+    "root-seed-owner-chosen-image-deceq",
+    "root-seed-owner-chosen-flag-same-sites-v8",
+    "root-seed-owner-generic-chosen-witness",
+    "root-seed-owner-flag-incidence-generic-v3",
+    "root-seed-owner-flag-caps-v3",
+    "root-seed-owner-count-budget",
+    "root-seed-owner-affected-count-v3",
+    "root-seed-owner-signed-affected-input-v5",
+    "root-seed-owner-local-box-provider-v3",
+    "root-seed-owner-local-box-v4",
+    "root-seed-owner-registered-geometry",
+    "root-seed-owner-local-elig-v6",
+    "root-seed-owner-local-likelihood",
+    "root-seed-owner-generic-local-elig-sites",
+    "root-seed-owner-generic-local-elig-v2",
+    "root-seed-owner-local-profile",
+    "root-seed-owner-signed-box-chord-v2",
+    "root-seed-owner-coarse-disjunctive-v3",
+    "root-seed-owner-coarse-box-closure-v2",
+    "root-seed-owner-direct-box-own",
+    "root-seed-owner-scheduled-affected-caps-v2",
+    "root-seed-owner-affected-joint-v4",
+    "root-seed-owner-signed-box-mass-v3",
+    "root-seed-owner-signed-mixed-rows-v3",
+    "root-seed-owner-output-bad",
+    "root-seed-owner-coherent-value-closure",
+    "root-seed-owner-noise-chord",
+    "root-seed-owner-h200-inner",
+    "root-seed-owner-box-distance-v4",
+    "root-seed-owner-inner-strong-noise",
+    "root-seed-owner-hflag",
+    "root-seed-owner-signed-box-split",
+    "root-seed-owner-inner-strong-fine",
+    "root-seed-owner-signed-incidence-v2",
+    "root-seed-owner-signed-incidence",
+    "mathlib/.lake/build/lib/lean",
+    "toolchain/lib/lean",
+    "mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "mathlib/.lake/packages/Qq/.lake/build/lib/lean",
+    "mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "root-seed-owner-plateau-arc-final-v3",
+    "root-seed-owner-eq106-local-reads",
+    "root-seed-owner-eq106-coarse-reads",
+    "root-seed-owner-h200-strong-fine-v6-wide",
+    "root-seed-owner-h200-noise-wide",
+    "root-seed-owner-selected-current-v2",
+    "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929",
+    "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-extras/20270102-031604"
+  ],
+  "priorGenericReceiptSHA256": "6cac525794f591eda48e3e25c39bf15b10a8ef4c1ebf3bdf5cfc8a6713ecd35d",
+  "sourceModules": [
+    {
+      "imports": [
+        "ActualOldNativePathWeakAdjoint432",
+        "ActualOldNativePhysicalEndpointMass432",
+        "ActualOldNativePhysicalAbsEntry432"
+      ],
+      "module": "ActualOldNativeAnnularRelativeContourVariation432",
+      "sha256": "cc300a7be81862b92983dee6ed3131c2f96e9179d8a3a669597aeee9212a6b30",
+      "source": "owner-priority10-geometry-drafts/secondary-v4/ActualOldNativeAnnularRelativeContourVariation432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeAnnularRelativeContourVariation432",
+        "ActualOldNativeFrameInsertionChordCore432",
+        "ActualOldNativePhysicalInputInsertion432",
+        "ActualOldRegisteredOrdinaryInputCoreUnified432"
+      ],
+      "module": "ActualOldNativeAnnularRegisteredEllRelativeVariation432",
+      "sha256": "0c1b4a566b29f4fb3d1bb6e1696f904c70f743ed239dc22fa11968bcf139e8a4",
+      "source": "owner-priority10-geometry-drafts/ActualOldNativeAnnularRegisteredEllRelativeVariation432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeGenericSelectedHeldLocal432",
+        "ActualOldNativeAllChannelHeldEnergyBank432",
+        "ActualOldNativeLocalReadRestrictionCore432",
+        "ActualOldNativeCanonicalSelectedRawProjections432",
+        "ActualOldNativeCanonicalHeldAffineDefinition432"
+      ],
+      "module": "ActualOldNativeCanonicalHeldAffineLocalDirection432",
+      "sha256": "62c01e435e568779c3a8cd890f7e88665677095257ada9d72a234d8c3a1469a7",
+      "source": "owner-priority10-geometry-drafts/primary-v20/ActualOldNativeCanonicalHeldAffineLocalDirection432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeCanonicalHeldAffineLocalDirection432"
+      ],
+      "module": "ActualOldNativeCanonicalHeldFineNoiseLocalAffine432",
+      "sha256": "55b7b00e14b6e1f78a7c264548dfcf97ef17031eb4a38b8bb1d4e451c3ee2a57",
+      "source": "owner-priority10-geometry-drafts/primary-v3/ActualOldNativeCanonicalHeldFineNoiseLocalAffine432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeCanonicalHeldAffineLocalDirection432"
+      ],
+      "module": "ActualOldNativeCanonicalHeldFineSecondaryLocalAffine432",
+      "sha256": "b95be6e6d8841aa89f45bfcfa7abde343d9f35bfec61cc67231ee30007e7b325",
+      "source": "owner-priority10-geometry-drafts/primary-v3/ActualOldNativeCanonicalHeldFineSecondaryLocalAffine432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeCanonicalHeldFineNoiseLocalAffine432",
+        "ActualOldNativeCanonicalHeldFineSecondaryLocalAffine432",
+        "OriginalActualAnnularAffineReserve851"
+      ],
+      "module": "ActualOldNativeCanonicalHeldAnnularRemainder432",
+      "sha256": "b2c326985f21bf6aa493eeceee6e7fa4df08646eccc684d7f1475cdf98b7d26c",
+      "source": "owner-priority10-geometry-drafts/primary-v3/ActualOldNativeCanonicalHeldAnnularRemainder432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeCanonicalHeldAnnularRemainder432",
+        "ActualOldNativeAnnularRegisteredFineReadLocal432",
+        "ActualOldNativeRegisteredAnnularThinFinePrimaryPrice432",
+        "ActualOldNativeAnnularSignedReadRestriction432"
+      ],
+      "module": "ActualOldNativeCanonicalHeldFinePrimaryThinTaylor432",
+      "sha256": "82178ec906278cf488243d6a73787c56b5308b16ed4fc7a12d980a792bef8414",
+      "source": "owner-priority10-geometry-drafts/primary-v3/ActualOldNativeCanonicalHeldFinePrimaryThinTaylor432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeCanonicalHeldAnnularRemainder432",
+        "ActualOldNativeAnnularRegisteredFineReadLocal432",
+        "ActualOldNativeRegisteredAnnularFineSecondaryPrice432",
+        "ActualOldNativeAnnularSignedReadRestriction432",
+        "ActualOldNativeAnnularThinSignedFineTaylor432"
+      ],
+      "module": "ActualOldNativeCanonicalHeldFineSecondaryThinTaylor432",
+      "sha256": "613a6d3fc69a9982bb70aedcc1469454874f72358f656b637a1b9a52300fdbe2",
+      "source": "owner-priority10-geometry-drafts/secondary-v2/ActualOldNativeCanonicalHeldFineSecondaryThinTaylor432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeCanonicalHeldAnnularRemainder432",
+        "ActualOldNativeAnnularRegisteredFineReadLocal432",
+        "ActualOldNativeAnnularRegisteredEllRelativeVariation432",
+        "ActualOldNativeAnnularSignedReadRestriction432",
+        "ActualOldNativeSignedFrameInputNormCore432"
+      ],
+      "module": "ActualOldNativeCanonicalHeldLocalEllRelativeVariation432",
+      "sha256": "dfd01c87ecc612f0cbd8522a3cd32e7e96db1baa7b37ea302dfb2831bc188c23",
+      "source": "owner-priority10-geometry-drafts/secondary-v2/ActualOldNativeCanonicalHeldLocalEllRelativeVariation432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeCanonicalHeldAffineLocalDirection432",
+        "ActualOldNativeCanonicalRowSupportRadius432"
+      ],
+      "module": "ActualOldNativeAnnularRowParentBallSupport432",
+      "sha256": "1cbc41ef2ce15c06709013b588134e0f9df45e965223ee526b5f74e90fa4a9c0",
+      "source": "owner-priority10-geometry-drafts/ActualOldNativeAnnularRowParentBallSupport432.lean",
+      "sourceRoot": "lane"
+    },
+    {
+      "imports": [
+        "ActualOldNativeOwnerLocalHeldPlateauArc432",
+        "ActualOldNativeAnnularRowParentBallSupport432",
+        "ActualOldNativeAnnularSignedSecondaryReadRadius432",
+        "ActualOldNativeCanonicalHeldFinePrimaryThinTaylor432",
+        "ActualOldNativeCanonicalHeldFineSecondaryThinTaylor432",
+        "ActualOldNativeCanonicalHeldLocalEllRelativeVariation432",
+        "ActualOldNativeLiteralT0OwnerWeakRouteBounds432",
+        "ActualOldNativeSameCutRowCap432",
+        "OriginalActualAnnularAffineReserve851"
+      ],
+      "module": "ActualOldNativeOwnerLiteralT0AnnularFineTaylor432",
+      "sha256": "6fae1b0097600af53e8f766dec6a444fc765b523548845f5df350d1189c982eb",
+      "source": "owner-priority10-geometry-drafts/ActualOldNativeOwnerLiteralT0AnnularFineTaylor432.lean",
+      "sourceRoot": "lane"
+    }
+  ]
+}

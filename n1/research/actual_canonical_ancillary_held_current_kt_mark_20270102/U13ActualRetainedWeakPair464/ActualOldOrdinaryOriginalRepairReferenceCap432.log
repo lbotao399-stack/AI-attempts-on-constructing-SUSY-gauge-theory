@@ -1,0 +1,7 @@
+'XuGap.ActualRepairReferenceCell851.repairedWholeCellFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairReferenceCell851.repairedReferencePlaquette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairReferenceCell851.actualOldOrdinaryOriginalRepairReferenceUndoCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

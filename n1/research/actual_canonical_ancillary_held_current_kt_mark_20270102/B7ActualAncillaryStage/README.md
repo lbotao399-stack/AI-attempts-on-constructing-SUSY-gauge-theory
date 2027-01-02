@@ -1,0 +1,2 @@
+# Actual original stage scalar admission for ancillary loss
+At the original fixed L and real y=exp(v) chart, exact g=1/sqrt y, x=v/2=log(1/g), original comparable t lower and r≤Cr v². The literal b=ceil(500r) satisfies b≤(2000Cr+1)x²; the quotient S=t/g is auxiliary and pays the lower log-square bound. All logarithmic and fixed polynomial hSize conditions eventually hold in the same stage before both periods. The actual external β.re*g²≥1/2 is a separate original disk condition. P/H and c are fixed. No arbitrary new scale or field bound.
