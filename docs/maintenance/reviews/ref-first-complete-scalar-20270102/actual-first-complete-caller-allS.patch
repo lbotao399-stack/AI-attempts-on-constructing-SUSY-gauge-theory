@@ -1,0 +1,76 @@
+--- ActualFirstSelectedMeasuredChartFromRaw432.lean
++++ ActualFirstSelectedMeasuredChartFromRaw432.lean
+@@ -1,3 +1,6 @@
++import ActualFirstNativeEllOptionalRegistry432
++import ActualFirstPhysicalPrExactOptional432
++import Step05ActualFirstOptionalSelectedKeyReentry432
+ import ActualFirstTopDetPhysicalSelectedRole432
+ import ActualFirstGroupedEnergyRead432
+ import Step05ActualFirstRegularEnergySelectedScalarReentry432
+@@ -364,6 +367,66 @@
+       axialDecode member decode δF δQ Cn hard soft v a b hδ rad Sf Sn Bad r tree
+       ε hε hsmall hWeak UF aCap χ used unused y hy) z0 k
+ 
++/-- Concrete occupied optional S keys. Primary E is empty:
++actual numbered E stays in Old. Native ell ordered columns use
++explicit physical decoder, not opaque canonical alias. -/
++abbrev ActualFirstTrueOptionalKey432 (regular:Finset (Link (N*2).val)) (Rcut:ℕ) :=
++  ActualFirstTopDetScalarKey432 N ⊕
++    (ActualFirstTrueRegularEnergyKey432 (N:=N)(M:=M) ⊕
++      (ActualFirstNativeEllKey432 N M step Rcut ⊕
++        ActualFirstOriginalPhysicalPr432 N F B regular))
++
++local notation "Reg" => actualFirstHeldRegularPhysicalRoster432 A
++local notation "Skey" => ActualFirstTrueOptionalKey432 step Reg
++
++/-- Complete finite structural truncation before the actual
++selected variant. The native ell labels keep both integer paths. -/
++def actualFirstTrueOptionalKeep432 (coverDepth detDepth ellDepth Rcut:ℕ):
++    Finset (Skey Rcut):=by
++  classical
++  exact (actualFirstTrueTopDetKeep432 (N:=N) coverDepth detDepth).disjSum
++    ((actualFirstTrueRegularEnergyRoster432 (N:=N)(M:=M)).disjSum
++      ((actualFirstNativeEllKeep432 N M step Rcut ellDepth).disjSum Finset.univ))
++
++/-- Same full G,V0,A on all four branches. Raw protected
++exponent for C/energy/ell; true Pr default and protected Haar
++are distinct. For selected short analytic alternative use
++its original outer-profile worker rather than this raw worker.
++No new independent selection. -/
++def actualFirstTrueOptionalRawValue432
++    (topMID:ActualFlagshipWilsonTopFamily432)
++    (X3zero:ActualClassicalC3CoverKey432 (N*2)×ActualStationaryHChannel→Finset (Paper.Lattice (N*2)))
++    (X4zero:ActualClassicalC4CoverKey432 (N*2)×ActualStationaryHChannel→Finset (Paper.Lattice (N*2)))
++    (βunit:ℂ)(Rcut:ℕ)
++    (eligible:Z→Skey Rcut→Bool)
++    (guardHard:(Skey Rcut)→Finset (FineLink N))
++    (χhard:Link (N*2).val→(Fin 3→ℝ)→ℝ)
++    (haarOuter:Link (N*2).val→(Fin 3→ℝ)→ℝ)
++    (prHard:Z→ActualFirstOriginalPhysicalPr432 N F B Reg→ℂ)
++    (z0:Z)(k:Skey Rcut):ℂ:=by
++  classical
++  let hold:=fun z e=>actualHeldBroadChartValue432 A.w A.rows (Real.sqrt A.y)⁻¹ χhard
++    (actualHeldCompletion A.used z A.unused) ((siteEquiv (N*2) cutF).symm e.1,e.2)
++  let qEligible:=fun x=>decide (actualOriginalQEligible432 selectedK originalSupport x)
++  exact match k with
++    | .inl p=>actualFirstTrueTopDetPhysicalScalar432 step hNM cutF cutN cutOut W T
++        axialDecode member decode δF δQ Cn hard soft v a b hδ rad Sf Sn Bad r tree
++        ε hε hsmall hWeak UF aCap χ used unused y hy topMID X3zero X4zero
++        βunit (fun z p=>eligible z (.inl p)) (fun p=>guardHard (.inl p)) hold z0 p
++    | .inr (.inl p)=>actualFirstTrueRegularEnergyProtectedRaw432 step hNM cutF cutN cutOut W T
++        axialDecode member decode δF δQ Cn hard soft v a b hδ rad Sf Sn Bad r tree
++        ε hε hsmall hWeak UF aCap χ used unused y hy sg selectedK originalSupport δ W0 chart haarExtension
++        βunit (fun z p=>eligible z (.inr (.inl p))=true)
++        (fun p=>guardHard (.inr (.inl p))) (fun e z=>hold z e) z0 p
++    | .inr (.inr (.inl p))=>actualFirstNativeEllOptional432 N M step Rcut cutF cutN cutOut
++        hard soft v A χhard W
++        (fun p=>(guardHard (.inr (.inr (.inl p)))).image
++          (fun e=>((siteEquiv (N*2) cutF).symm e.1,e.2)))
++        (fun z p=>eligible z (.inr (.inr (.inl p)))) βunit z0 p
++    | .inr (.inr (.inr p))=>actualFirstPhysicalPrExactOptional432 Reg G V0 A.w A.rows
++        (Real.sqrt A.y)⁻¹ (fun z=>actualHeldCompletion A.used z A.unused)
++        haarOuter Sf Sn qEligible (fun z p=>eligible z (.inr (.inr (.inr p)))) prHard z0 p
++
+ local notation "af" => actualFirstHeldUnweightedFine432 A z
+ local notation "ab" => actualFirstHeldUnweightedNoise432 A z
+ local notation "mf" => actualFirstHeldUnweightedMeanFine432 A
