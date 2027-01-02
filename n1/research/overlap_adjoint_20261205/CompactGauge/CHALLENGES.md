@@ -127,3 +127,17 @@ rechecks the extra migration clauses separately.
   that same expansion. See [pairs](checks/pairs.py) and
   [networks](checks/network.py). The fixed-period exponential
   remains present in C17.
+* C14.2 and C18 require the compact radius after division.
+  At the [two cuts](proofs/cut.md) a temporal diagram or
+  permutation changes the exit operator. The squared norm
+  erases that direction, so the [tile bound](proofs/radius.md)
+  allows the extra spatial restrictions at each stage.
+  The [separate scalars](proofs/comparison.md) include the
+  field-dependent heat trace. The [common divisor](proofs/normalized.md)
+  includes the count and central covolume, all raw and
+  saturated coefficients, and the joint noise at every
+  measured width. On the untwisted octet the first possible
+  singular term with only plus rows needs six, while
+  corrected sectors can need two. See the exact
+  [cut](checks/cut.py) and [saturation](checks/saturation.py)
+  examples.
