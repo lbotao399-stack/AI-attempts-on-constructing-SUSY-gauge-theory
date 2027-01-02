@@ -82,6 +82,7 @@ import ActualOldCurrentOptionalUnitPrior432
 import B7ActualOldGammaFullOwnerRoster432
 import ActualOldReverseLocalOwnerScalarPrice432
 import ActualOldOccupiedPhysicalGuardedPrior432
+import ActualExplicitGuardedPriceSupportJan02
 import B7ActualOldChronologicalOneUsedSymGraphContourRead432
 import B7ActualOldSymScalarSelectedFixedLabelIdentity432
 import ActualOldLaterSelectedProvenanceDirectRead432
@@ -5979,17 +5980,27 @@ theorem actualExplicitMasterEffectivePriorPriceBoundJan02(U:Config N.val)(e:E⊕
 raw field. Actual prior emitted occurrence sums, not a new
 coefficient oracle or a norm evaluated at some unrelated U. -/
 def actualExplicitMasterGuardedPriorRolePriceAtJan02(anchor:Key)(σ:Signature)
-    (z:(Aσ anchor σ).used→ℝ):ActualOldComponentInheritedRole432 DMn.shape SLMn.shape mult→
-    Finset Mark→Bs→ℝ:=
-  actualOldGuardedRoleCommonPrice432 DMn.shape SLMn.shape mult
-    (fun e=>actualExplicitMasterEffectivePriorPriceJan02 ((Aσ anchor σ).rawNative z) (.inl e.val))
-    (fun q=>actualExplicitMasterEffectivePriorPriceJan02 ((Aσ anchor σ).rawNative z) (.inr q))
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(z:(Aσ anchor σ).used→ℝ):
+    ActualOldComponentInheritedRole432 DMn.shape SLMn.shape mult→Finset Mark→Bs→ℝ :=
+  let A:=Aσ anchor σ
+  let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls
+  fun role I B=>match role with
+    | .inl e=>if actualOldOccupiedIncomingGood432 (A.rawNative z) v.t (R.ESupport e)=true∧
+        actualOldOccupiedHardProduct432 A χhard (R.Ehard e) z≠0 then
+          actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inl e.val) I B
+        else 0
+    | .inr (.inl _)=>if I=∅ ∧ B=∅ then 1 else 0
+    | .inr (.inr q)=>if actualOldOccupiedIncomingGood432 (A.rawNative z) v.t (R.KSupport q\R.KFlags q)=true∧
+        actualOldOccupiedHardProduct432 A χhard (R.Khard q) z≠0 then
+          actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inr q) I B
+        else 0
 
-/-- Actual literal old pointwise guarded prior coefficient
-cap. The original hard/int profiles lie in [0,1]; all requested
-products use the same current raw/held Aσ and genuine strict
-principal margin. The current O scalar is already in Weight,
-so its old optional prior is only the empty unit. -/
+/-- Actual literal old pointwise guarded prior coefficient cap.
+A vanishing genuine original guard gets price zero but is not
+deleted from the structural source. The grouped fitted price is
+only consumed on the original E good/hard or K outside/hard support.
+Thus no uniform rough-field price is claimed outside the guard. -/
 theorem actualExplicitMasterGuardedPriorRolePriceBoundJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (χhard χint:Link N.val→ℝ→ℝ)
@@ -6007,30 +6018,55 @@ theorem actualExplicitMasterGuardedPriorRolePriceBoundJan02(anchor:Key)(σ:Signa
     ‖actualOutputCoefficient B (actualOldLaterPhysicalRoleEntry432 DMn.shape SLMn.shape mult
       (actualOldOccupiedPhysicalGuardedPrior432 (Aσ anchor σ) (fun e:E=>mult (.inl e))
         (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls) v.t χhard χint margin P z) role I)‖≤
-      actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ z role I B:=by
-  unfold actualOldOccupiedPhysicalGuardedPrior432 actualExplicitMasterGuardedPriorRolePriceAtJan02
-  apply actualOldGuardedRoleCommonPriceBound432
-  · intro e I B
-    change ‖actualOutputCoefficient B (actualOldEmittedRoleExterior432
-      (P ((Aσ anchor σ).rawNative z)) (.inl e.val) I)‖≤_
-    rw [actualOldEmittedRoleExterior_coeff432]
-    exact actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _
-  · intro q I B
-    change ‖actualOutputCoefficient B (actualOldEmittedRoleExterior432
-      (P ((Aσ anchor σ).rawNative z)) (.inr q) I)‖≤_
-    rw [actualOldEmittedRoleExterior_coeff432]
-    exact actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _
-  all_goals
-    intro e
-    constructor
-    · apply Finset.prod_nonneg
-      intro a ha
-      exact (by first | exact (hχhard _ _).1 | exact (hχint _ _).1)
-    · apply Finset.prod_le_one
-      · intro a ha
-        exact (by first | exact (hχhard _ _).1 | exact (hχint _ _).1)
-      · intro a ha
-        exact (by first | exact (hχhard _ _).2 | exact (hχint _ _).2)
+      actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z role I B:=by
+  classical
+  let A:=Aσ anchor σ
+  let T:=actualOldEmittedNextPriorBank432 (P (A.rawNative z)) (fun e:E=>mult (.inl e)) (fun _:Optional=>1)
+  let R:=actualOldOccupiedPhysicalGuard432 A (fun e:E=>mult (.inl e))
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls) v.t χhard χint margin z
+  have hard:∀L:Finset (Link N.val),0≤actualOldOccupiedHardProduct432 A χhard L z∧
+      actualOldOccupiedHardProduct432 A χhard L z≤1:=by
+    intro L
+    unfold actualOldOccupiedHardProduct432
+    exact ⟨Finset.prod_nonneg (fun e _=>(hχhard _ _).1),
+      Finset.prod_le_one (fun e _=>(hχhard _ _).1) (fun e _=>(hχhard _ _).2)⟩
+  have int:∀L:Finset (Link N.val),0≤actualOldOccupiedIntProduct432 A χint L z∧
+      actualOldOccupiedIntProduct432 A χint L z≤1:=by
+    intro L
+    unfold actualOldOccupiedIntProduct432
+    exact ⟨Finset.prod_nonneg (fun e _=>(hχint _ _).1),
+      Finset.prod_le_one (fun e _=>(hχint _ _).1) (fun e _=>(hχint _ _).2)⟩
+  rcases role with e|⟨o|q⟩
+  · change ‖actualOutputCoefficient B ((actualOldOccupiedGuardedPrior432 T R).oldE e I)‖≤_
+    change _≤if R.good e=true∧R.hardE e≠0 then
+      actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inl e.val) I B else 0
+    split
+    · apply actualOldOccupiedGuardedEReadPrice432 T R e I B
+      · unfold T
+        rw [actualOldEmittedRoleExterior_coeff432]
+        exact actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _
+      · exact hard _
+      · exact int _
+    · next hn=>
+      have he:R.good e=false∨R.hardE e=0:=by
+        by_cases hg:R.good e=true
+        · exact Or.inr (not_not.mp (fun h=>hn ⟨hg,h⟩))
+        · exact Or.inl (Bool.eq_false_of_not_eq_true hg)
+      rw [actualExplicitVariantBadZeroJan02 T R e I he,map_zero,norm_zero]
+  · by_cases hi:I=∅ <;> by_cases hb:B=∅ <;>
+      simp [actualExplicitMasterGuardedPriorRolePriceAtJan02,actualOldLaterPhysicalRoleEntry432,
+        actualOldOccupiedPhysicalGuardedPrior432,actualOldOccupiedGuardedPrior432,
+        actualOldOccupiedUnitExteriorCoeff432,hi,hb]
+  · change ‖actualOutputCoefficient B ((actualOldOccupiedGuardedPrior432 T R).oldK q I)‖≤_
+    change _≤if R.outsideK q=true∧R.hardK q≠0 then
+      actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inr q) I B else 0
+    split
+    · apply actualOldOccupiedGuardedKReadPrice432 T R q I B
+      · unfold T
+        rw [actualOldEmittedRoleExterior_coeff432]
+        exact actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _
+      · exact hard _
+    · next hn=>simp [actualOldOccupiedGuardedPrior432,hn]
 
 /-- Literal assigned positive price from original selected
 Wick path grammar, true previous role prices, actual region
@@ -6041,6 +6077,7 @@ def actualExplicitMasterLocalAssignedPositiveEnvelopeJan02(anchor:Key)(σ:Signat
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (wp0:ActualOldWickPrimitivePrice432 WMaster)
     (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
+    (χhard:Link N.val→ℝ→ℝ)
     (z:(Aσ anchor σ).used→ℝ)(out:Finset (SignedSlot NS)):ℝ:=
   let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
   let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
@@ -6051,7 +6088,7 @@ def actualExplicitMasterLocalAssignedPositiveEnvelopeJan02(anchor:Key)(σ:Signat
     ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2))
   let cS:=actualExplicitMasterLocalMarkChainJan02 anchor σ p
   let bS:=actualExplicitMasterLocalBasisChainJan02 anchor σ p
-  let prices:=(LocalRoles σ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ z)
+  let prices:=(LocalRoles σ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z)
   let Lw:=actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z
   let j:Fin Lw.count:=⟨0,by rw [actualExplicitMasterLocalPointLwCountJan02];decide⟩
   actualOldLaterNextBasisEnvelope432 WMaster A B 1
@@ -6084,7 +6121,7 @@ theorem actualExplicitMasterAssignedPriceBoundJan02(anchor:Key)(σ:Signature)
     let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
     let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
     ‖actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χhard χint margin odd out d z‖≤
-      actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp z out:=by
+      actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp χhard z out:=by
   classical
   let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
   let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
@@ -6094,9 +6131,9 @@ theorem actualExplicitMasterAssignedPriceBoundJan02(anchor:Key)(σ:Signature)
   let j:Fin Lw.count:=⟨0,by rw [actualExplicitMasterLocalPricedCountJan02];decide⟩
   let pri:=actualOldOccupiedPhysicalGuardedPrior432 (Aσ anchor σ) (fun e:E=>mult (.inl e))
     (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls) v.t χhard χint margin P z
-  let prices:=(LocalRoles σ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ z)
+  let prices:=(LocalRoles σ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z)
   have hP:∀role I B,‖actualOutputCoefficient B (actualOldLaterPhysicalRoleEntry432
-    DMn.shape SLMn.shape mult pri role I)‖≤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ z role I B:=
+    DMn.shape SLMn.shape mult pri role I)‖≤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z role I B:=
     actualExplicitMasterGuardedPriorRolePriceBoundJan02 anchor σ ls χhard χint hχhard hχint margin z
   have hcap:=actualOldLaterProvenanceAssignedRead_bound432 DMn.shape SLMn.shape mult
     (LocalRoles σ) WMaster (fun _:Unit=>Wz) (fun _ _=>False)
@@ -6319,7 +6356,7 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
     (hmF:∀g,Measurable (F0 g))
     (hFbound:∀g z,F0 g z≤x g*Real.exp (2*x g*(1+∑i,d g i*(z i)^2)))
     (k:ℕ)(hSc:0≤Sc)
-    (hScore:∀z,actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp z out≤
+    (hScore:∀z,actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp χHard z out≤
       Sc*(1+∑i,(z i)^2)^k)
     (hf:Measurable (fun z=>actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
       (allClassMargins anchor σ ls) odd out z)):
