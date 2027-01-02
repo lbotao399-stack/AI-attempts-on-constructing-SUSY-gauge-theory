@@ -118,11 +118,10 @@ local notation "record"=>actualIntrinsicPhysicalCRecordJan02 S stages
 variable (declared:(q:CKey)→ActualCDeclaredGeometry A.cut (record q))
 variable (extra:ActualCExtraShortRead (M:=M) C.gaugeStep.L r Cj A.cut record declared)
 variable (hull:CKey→ActualOldOccupiedShortAxialHull432 N M)
-variable (complete:∀q i,(A.w.loc i).1∈(declared q).rawReads→i∈A.used)
 variable (χhard:Link N.val→ℝ→ℝ)
 local notation "OptVal"=>actualIntrinsicPhysicalOptionalMayerJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
   raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b j0 β χowner rho δ W cchart
-  χout CL dout Cj stages pot declared extra hull complete χhard
+  χout CL dout Cj stages pot declared extra hull χhard
 /-- The actual optional source existence test is one finite
 structural check before integration. It need not quantify
 over all numerical Used variables as an independent
@@ -134,7 +133,7 @@ theorem actualIntrinsicOptionalRosterPresenceFromZeroJan02
   intro p z
   have h:=actualIntrinsicPhysicalOptionalPresenceJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
     raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b j0 β χowner rho δ W cchart
-    χout CL dout Cj stages pot declared extra hull complete χhard p.val z 0
+    χout CL dout Cj stages pot declared extra hull χhard p.val z 0
   rw [h]
   exact h0 p
 variable (hOpt:∀p:opt,∀z,(OptVal p.val z).isSome)
@@ -254,7 +253,7 @@ def actualIntrinsicCompleteTraceWeightJan02(z:A.used→ℝ)(out:Finset Out):ℂ:
     (∏p:Rratio,actualIntrinsicRatioMayerJan02 A C.gaugeStep.L r Rratio hEnd β p z) *
     actualIntrinsicCompleteOptionalProductJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
       raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b j0 β χowner rho δ W cchart
-      χout CL dout opt stages pot Cj declared extra hull complete χhard hOpt z *
+      χout CL dout opt stages pot Cj declared extra hull χhard hOpt z *
     (actualIntrinsicLocalRareJan02 A χrare rarePs z:ℂ) *
     actualIntrinsicPhysicalAssignedJan02 A D SLog mult Klocal Rguard t χhard χint margin priorP
       W0 tr words z0 Wphys agree ho hc odd out z
@@ -281,10 +280,73 @@ def actualIntrinsicCompleteLocalTraceIntegralJan02
     (∏p:Rratio,actualIntrinsicRatioMayerJan02 A C.gaugeStep.L r Rratio hEnd β p z) *
     actualIntrinsicCompleteOptionalProductJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
       raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b j0 β χowner rho δ W cchart
-      χout CL dout opt stages pot Cj declared extra hull complete χhard hOpt z *
+      χout CL dout opt stages pot Cj declared extra hull χhard hOpt z *
     (actualIntrinsicLocalRareJan02 A χrare rarePs z:ℂ) *
     actualIntrinsicPhysicalAssignedJan02 A D SLog mult Klocal Rguard t χhard χint margin priorP
       W0 tr words z0 Wphys agree ho hc odd out z)
+
+/-- Deterministic Option coefficient on the exact original
+canonical physical role source. All missing/invalid finite
+labels are rejected by actual structural decoders. The
+analytic protected prior guard is a genuine proved
+source obligation for every decoded guard, never a
+numeric-pruning condition. The event argument is to be
+instantiated by actualIntrinsicCanonicalLocalPresentJan02
+on the SAME decoded original static leaf and sample;
+this receiver alone does not establish that equality.
+No arbitrary local value function occurs here. -/
+def actualIntrinsicCompleteLocalTraceOptionJan02
+    (canonicalLocalEvent:Prop)(joinQuery:Finset RawSeed)
+    (guardMargin:∀G0:ActualIntrinsicGuardDecodeReceiptJan02 A (fun e:E=>mult (.inl e))
+      Klocal Eguards Kguards,
+      let Q0:=actualIntrinsicPriorGuardGeometryJan02 A (fun e:E=>mult (.inl e)) Klocal
+        (actualIntrinsicPriorGuardFromTraceJan02 A (fun e:E=>mult (.inl e)) Klocal Eguards Kguards G0)
+      ∀c z,Q0.remote c=true→actualOldOccupiedIntProduct432 A χint (Q0.Eint c) z≠0→
+        actualOldOccupiedIncomingGood432 (A.rawNative z) t (Q0.ESupport c)=true∧
+        actualOldOccupiedHardProduct432 A χhard (Q0.Ehard c) z=1):
+    Option (CoeffExt (Out:=Out)):=by
+  classical
+  exact if canonicalLocalEvent then
+    if h0:ownerKeys=actualIntrinsicLocalOwnersFromRowsJan02 D SLog rows∧
+        Klocal=actualIntrinsicLocalKFromRowsJan02 D SLog rows∧
+        opt=actualIntrinsicLocalOptionalFromRowsJan02 D SLog rows∧
+        rareRows.map ActualIntrinsicCompleteRareRowJan02.key=rows.map Prod.fst∧
+        actualIntrinsicBadPresenceJan02 q Bad∧
+        actualIntrinsicCanonicalOwnerPresenceJan02 S V v cut Qcopy q r ownerKeys∧
+        actualIntrinsicSeedYesJan02 q∩joinQuery=(ownerKeys.biUnion id)∩joinQuery∧
+        actualExplicitOriginalKCompatibleJan02 KPacking Klocal q.fineYes then
+      if h1:∀p:Rratio,∀c∈ratioEndpoints p.val,c∈Set.range (actualOldRatioUsedLoc432 A) then
+        if h2:∀p:opt,(OptVal p.val 0).isSome then
+          if h3:(actualIntrinsicCompleteRareDecodeJan02 S V T v cut Qcopy q r
+            axialDecode member decode δF δQ D SLog rareRows).isSome then
+            if hRaw0:∀p∈labels,∃s,(p.1=.inr (.inl s))∨p.1=.inr (.inr s) then
+              if hSend0:∀p∈labels,∀j q,p.2=.inr (.inl ⟨j,q⟩)→∃v∈labels,v.1=j then
+                if h4:(actualIntrinsicAssignedTraceWithRegionsJan02 D SLog rows W0 labels
+                  hRaw0 hSend0 words z0).isSome then
+                  match actualIntrinsicGuardDecodeBuildJan02 A (fun e:E=>mult (.inl e))
+                    Klocal Eguards Kguards with
+                  | none=>none
+                  | some G0=>
+                    let O0:=actualIntrinsicOptionalRosterPresenceFromZeroJan02 S V T v cut Qcopy q r
+                      UF dchart cfrozen χfrozen raw colored y hy KPacking Klocal axialDecode member decode
+                      δF δQ hδ a b j0 β χowner rho δ W cchart χout CL dout opt stages pot Cj declared
+                      extra hull χhard h2
+                    some (actualIntrinsicCompleteLocalTraceIntegralJan02
+                      S V T v cut Qcopy q r UF dchart cfrozen χfrozen raw colored y hy
+                      ownerKeys KPacking Klocal axialDecode member decode δF δQ hδ a b
+                      j0 β χowner rho δ W cchart χout CL dout opt h1 stages pot Cj declared extra hull
+                      χhard O0 χrare D SLog rows rareRows h3 G0 t χint (guardMargin G0)
+                      priorP W0 labels hRaw0 hSend0 words z0 h4 Wphys agree ho hc odd
+                      h0.1 h0.2.1 h0.2.2.1 h0.2.2.2.1 h0.2.2.2.2.1 h0.2.2.2.2.2.1
+                      joinQuery h0.2.2.2.2.2.2.1 h0.2.2.2.2.2.2.2)
+                else none
+              else none
+            else none
+          else none
+        else none
+      else none
+    else none
+  else none
 
 end
 end Step17Source.Occupied.Marked

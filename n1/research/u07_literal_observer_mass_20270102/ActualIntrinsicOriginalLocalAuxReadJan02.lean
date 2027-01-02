@@ -70,5 +70,28 @@ theorem actualIntrinsicOriginalLocalAuxReplayJan02
   · rw [dif_pos h,dif_pos ((hp s c a g t).mp h),hv s c a g t h]
   · rw [dif_neg h,dif_neg (fun h'=>h ((hp s c a g t).mpr h'))]
 
+/-- Preferred production interface: one actual canonical
+local Option compiler, not independent presence/value
+callbacks. The caller MUST use the canonical physical
+presence and actual CompleteLocalTraceOption source; this
+operator does not establish that its input is that source.
+The original auxiliary operator is unchanged. -/
+def actualIntrinsicOriginalLocalAuxOptionCoeffJan02
+    (compile:Label→Sample→Colours len→(Aux→G)→(X→SU2)→(X→ℝ)→Option Ext)
+    (l:Label)(o:Finset Out):ℂ:=
+  Dref.read (fun s=>repairAuxRead len (fun c a g t=>
+    match compile l s c a g t with
+    | none=>0
+    | some w=>actualOutputCoefficient o w)) x
+
+theorem actualIntrinsicOriginalLocalAuxOptionReadJan02
+    (compile:Label→Sample→Colours len→(Aux→G)→(X→SU2)→(X→ℝ)→Option Ext)
+    (l:Label)(o:Finset Out):
+    actualIntrinsicOriginalLocalAuxOptionCoeffJan02 U treeW treeUnit x len compile l o=
+      Dref.read (fun s=>repairAuxRead len (fun c a g t=>
+        match compile l s c a g t with
+        | none=>0
+        | some w=>actualOutputCoefficient o w)) x:=rfl
+
 end
 end Step17Source.Occupied.Marked

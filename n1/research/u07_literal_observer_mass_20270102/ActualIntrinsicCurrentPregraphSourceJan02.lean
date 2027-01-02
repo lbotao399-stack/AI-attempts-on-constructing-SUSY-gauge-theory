@@ -282,6 +282,14 @@ abbrev ActualIntrinsicCurrentCStencilReceiptJan02:Prop:=
 abbrev ActualIntrinsicCurrentCLiftReceiptJan02:Prop:=
   ∀p:CKey,actualCDeclaredShortLengthOK r C.cutF (Crec p) (Cdeclared p)=true→
     0≤Cj*r∧10*Cj*r<(M.val:ℝ)
+/-- Numerical C reentry consumes these SAME original
+declared/raw and geometric short-selector sources. No new
+whole-support callback or independent C root fit. -/
+def actualIntrinsicCurrentCDeclaredJan02(p:CKey):ActualCDeclaredGeometry C.cutF (Crec p):=
+  Cdeclared p
+def actualIntrinsicCurrentCExtraJan02:ActualCExtraShortRead (M:=M) C.gaugeStep.L r Cj C.cutF Crec Cdeclared:=
+  Cextra
+
 local notation "Cshort"=>actualCScalarShort C.gaugeStep.L r Cj C.cutF Crec Cdeclared Cextra Tree sites
 local notation "Cqueries"=>actualCScalarRemoteSeedReads C.gaugeStep.L r Cj C.cutF
   Crec Cdeclared Cextra Tree

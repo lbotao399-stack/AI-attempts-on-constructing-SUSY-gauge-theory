@@ -71,6 +71,28 @@ structure ActualIntrinsicGuardDecodeReceiptJan02 where
   kHardIn:∀l a,a∈((actualIntrinsicLookupKGuardJan02 Klocal Krows l).get (kPresent l)).hard→
     ∀i:I,(A.w.loc i).1=a→i∈Used
 
+/-- Deterministic checked finite guard decoder on the same
+canonical Used roster. All receipts are structural and
+decidable, not a numerical alpha/price or global event. -/
+def actualIntrinsicGuardDecodeBuildJan02:
+    Option (ActualIntrinsicGuardDecodeReceiptJan02 A mult Klocal Erows Krows):=by
+  classical
+  exact if hu:(Erows.map Prod.fst).Nodup∧(Krows.map Prod.fst).Nodup then
+    if he:∀c,(actualIntrinsicLookupEGuardJan02 mult Erows c).isSome then
+      if hk:∀l,(actualIntrinsicLookupKGuardJan02 Klocal Krows l).isSome then
+        let eAt:=fun c=>(actualIntrinsicLookupEGuardJan02 mult Erows c).get (he c)
+        let kAt:=fun k=>(actualIntrinsicLookupKGuardJan02 Klocal Krows k).get (hk k)
+        if h:(∀c,actualOldOccupiedEVariantValid432 (eAt c).remote (eAt c).variant)∧
+            (∀k,(kAt k).flags⊆(kAt k).support)∧
+            (∀c a,a∈(eAt c).hard→∀i:I,(A.w.loc i).1=a→i∈Used)∧
+            (∀c a,a∈(eAt c).int→∀i:I,(A.w.loc i).1=a→i∈Used)∧
+            (∀k a,a∈(kAt k).hard→∀i:I,(A.w.loc i).1=a→i∈Used) then
+          some ⟨hu.1,hu.2,he,hk,h.1,h.2.1,h.2.2.1,h.2.2.2.1,h.2.2.2.2⟩
+        else none
+      else none
+    else none
+  else none
+
 variable (R:ActualIntrinsicGuardDecodeReceiptJan02 A mult Klocal Erows Krows)
 local notation "eAt" c=>(actualIntrinsicLookupEGuardJan02 mult Erows c).get (R.ePresent c)
 local notation "kAt" k=>(actualIntrinsicLookupKGuardJan02 Klocal Krows k).get (R.kPresent k)
