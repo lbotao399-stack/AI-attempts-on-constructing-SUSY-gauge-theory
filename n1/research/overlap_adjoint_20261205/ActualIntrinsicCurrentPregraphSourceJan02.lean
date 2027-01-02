@@ -282,6 +282,14 @@ abbrev ActualIntrinsicCurrentCStencilReceiptJan02:Prop:=
 abbrev ActualIntrinsicCurrentCLiftReceiptJan02:Prop:=
   ∀p:CKey,actualCDeclaredShortLengthOK r C.cutF (Crec p) (Cdeclared p)=true→
     0≤Cj*r∧10*Cj*r<(M.val:ℝ)
+/-- Numerical C reentry consumes these SAME original
+declared/raw and geometric short-selector sources. No new
+whole-support callback or independent C root fit. -/
+def actualIntrinsicCurrentCDeclaredJan02(p:CKey):ActualCDeclaredGeometry C.cutF (Crec p):=
+  Cdeclared p
+def actualIntrinsicCurrentCExtraJan02:ActualCExtraShortRead (M:=M) C.gaugeStep.L r Cj C.cutF Crec Cdeclared:=
+  Cextra
+
 local notation "Cshort"=>actualCScalarShort C.gaugeStep.L r Cj C.cutF Crec Cdeclared Cextra Tree sites
 local notation "Cqueries"=>actualCScalarRemoteSeedReads C.gaugeStep.L r Cj C.cutF
   Crec Cdeclared Cextra Tree
@@ -416,6 +424,26 @@ def actualIntrinsicCurrentSelectedQuerySupportJan02:Finset (NativeSite M.val):=
 def actualIntrinsicCurrentSelectedTypedQueriesJan02:Finset RawSeed:=
   actualIntrinsicCurrentTypedSeedQueriesJan02 S V T v cut Qcopy q r KPacking Klocal
     axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift data.native
+
+/-- Optional-near query identities are eligibility tests,
+not per-owner joined graph membership. C geometry is the
+separate true joining query. -/
+def actualIntrinsicCurrentSelectedNearQueriesJan02:Finset RawSeed:=
+  actualCReverseSeedLabels X C.gaugeStep.L id
+    (actualIntrinsicCurrentOptionalNearSitesJan02 S V T v cut Qcopy q r KPacking Klocal ratioKeep data.native)
+
+def actualIntrinsicCurrentSelectedCJoinQueriesJan02:Finset RawSeed:=
+  match actualIntrinsicCurrentCKeyOfTicketJan02 data.native with
+  | none=>∅
+  | some k=>actualCReverseSeedLabels X C.gaugeStep.L id (Cqueries k∪Cclass k)
+
+theorem actualIntrinsicCurrentSelectedQuerySplitJan02:
+    actualIntrinsicCurrentSelectedTypedQueriesJan02 S V T v cut Qcopy q r KPacking Klocal
+      axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift p data=
+      actualIntrinsicCurrentSelectedNearQueriesJan02 S V T v cut Qcopy q r KPacking Klocal
+        axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift p data∪
+      actualIntrinsicCurrentSelectedCJoinQueriesJan02 S V T v cut Qcopy q r KPacking Klocal
+        axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift p data:=rfl
 
 def actualIntrinsicCurrentSelectedRootReadsJan02:List (ActualOldPhysicalRead432 N.val M.val):=
   actualIntrinsicCurrentScalarRootReadJan02 S V T v cut Qcopy q r KPacking Klocal ratioKeep stages data.native

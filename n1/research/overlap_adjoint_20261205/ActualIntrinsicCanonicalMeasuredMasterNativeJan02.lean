@@ -1399,7 +1399,10 @@ local notation "hitQ"=>actualIntrinsicMandatoryIdentityHitQueryJan02 X C.gaugeSt
 the actual immutable local descriptor. All actual Bad(V)
 remain in the canonical completion; the original fine/noise
 sample is restricted only to the exact query IDs. No
-global numeric admissibility or coefficient nonzero test. -/
+global numeric admissibility or coefficient nonzero test.
+The activity depends only on its intrinsic owner union;
+actual outside Sf/Sn are used only by the separate global
+assembly validation, never by the numerical activity. -/
 def actualIntrinsicCanonicalLocalSourceInputsExactJan02:Prop:=
   DecodedRows=some rows∧
   actualIntrinsicStaticLocalHeaderBuildJan02 DG SC rows actualOwners rawOwn=some H∧
@@ -1413,13 +1416,26 @@ def actualIntrinsicCanonicalLocalSourceInputsExactJan02:Prop:=
     regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked∧
   actualIntrinsicCanonicalOwnedRegionSingletonsJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
     regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some regions∧
-  bits=actualIntrinsicSeedBitsMeasuredJan02 seedQueries actualSf actualSn (actualOutputBadSites X)∧
+  bits=actualIntrinsicSeedBitsFromOwnersJan02 seedQueries (ownKeys.biUnion id)∧
+  actualIntrinsicBadPresenceJan02 bits (actualOutputBadSites X)∧
   (∀p:↥OO,CurrentDecode p.val=some (current p))∧
   actualOutputBadSites X∩Xout=Dout
 
 local notation "optionalQuery" k=>match k.val with
   | .inr (.inr (.inl p))=>if h:p∈OO then
       actualIntrinsicCurrentSelectedTypedQueriesJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+        axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
+      else ∅
+  | _=>∅
+local notation "optionalNear" k=>match k.val with
+  | .inr (.inr (.inl p))=>if h:p∈OO then
+      actualIntrinsicCurrentSelectedNearQueriesJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+        axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
+      else ∅
+  | _=>∅
+local notation "optionalJoin" k=>match k.val with
+  | .inr (.inr (.inl p))=>if h:p∈OO then
+      actualIntrinsicCurrentSelectedCJoinQueriesJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
         axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
       else ∅
   | _=>∅
@@ -1442,9 +1458,28 @@ roster. Include the exact per-seed mandatory identity
 footprint hit (not a larger geometric neighborhood)
 separately from original local numeric and mask queries.
 No fresh independent seed choice. -/
+def actualIntrinsicCanonicalLocalJoinSeedQueryRegistryJan02(S0:Record):Finset RawSeed:=
+  H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k))
+def actualIntrinsicCanonicalLocalNearSeedQueryRegistryJan02:Finset RawSeed:=
+  H.keys.toFinset.biUnion (fun k=>optionalNear k)
 def actualIntrinsicCanonicalLocalSeedQueryRegistryJan02(S0:Record):Finset RawSeed:=
-  H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalQuery k∪postQuery k∪priorQuery k∪ARquery k∪
-    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k))∪hitQ
+  (H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k)))∪
+  (H.keys.toFinset.biUnion (fun k=>optionalNear k))∪hitQ
+
+/-- External sector replay is a validation of actual global
+assembly, NOT an extra reference random variable. Positive
+join and exact identity-hit ids are owned locally; every
+optional-near query is genuinely negative. All true Bad
+of the held coarse field remain in both site geometries. -/
+def actualIntrinsicCanonicalGlobalSectorValidationJan02(S0:Record):Prop:=
+  MeasuredSeeds∩(H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k)))=
+      ownKeys.biUnion id∩(H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+        actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k)))∧
+  MeasuredSeeds∩(H.keys.toFinset.biUnion (fun k=>optionalNear k))=∅∧
+  MeasuredSeeds∩hitQ=ownKeys.biUnion id∩hitQ
 
 /-- The exact physical local event once the actual original
 skeleton and FINAL locally recompiled table are given by
@@ -1457,7 +1492,12 @@ observer positives outside this exact hit are not forced
 into the local owner union. -/
 def actualIntrinsicCanonicalFinalLocalEventJan02(S0 R:Record):Prop:=
   actualIntrinsicCanonicalLocalSeedQueryRegistryJan02 S0=seedQueries∧
-  MeasuredSeeds∩hitQ=ownKeys.biUnion id∩hitQ∧
+  A∩hitQ=ownKeys.biUnion id∩hitQ∧
+  A∩(H.keys.toFinset.biUnion (fun k=>optionalNear k))=∅∧
+  A∩(H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k)))=
+    ownKeys.biUnion id∩(H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k)))∧
   actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys R
     wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal∧
   heldEmitted=heldCurrent∪actualOldFinalFlagOnlyReads432 X Xout∪
@@ -1511,7 +1551,7 @@ def actualIntrinsicCanonicalLocalPresentJan02:Prop:=
     (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree) (regionLabels:=regionLabels) (rows:=rows) (H:=H) (A0:=A0)
     (decodedPayloads:=decodedPayloads) (picked:=picked) (ticketType:=ticketType) (axialDecode:=axialDecode) (member:=member) (decode:=decode)
     (δF:=δF) (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=hCStencil)
-    (hCLift:=hCLift) (current:=current) (regions:=regions) (fixedPayloads:=fixedPayloads) (actualSf:=actualSf) (actualSn:=actualSn)
+    (hCLift:=hCLift) (current:=current) (regions:=regions) (fixedPayloads:=fixedPayloads)
     (Xout:=Xout) (Dout:=Dout) (seedQueries:=seedQueries)
   let geometry:=actualIntrinsicCanonicalGeometryFromHeaderJan02
     (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
@@ -1563,7 +1603,7 @@ def actualIntrinsicCanonicalLocalPresentJan02:Prop:=
     (CE:=CE) (decodedPayloads:=decodedPayloads) (payloadReceipt:=payloadReceipt) (selection:=selection) (postCut:=postCut) (postRect:=postRect)
     (picked:=picked) (ticketType:=ticketType) (axialDecode:=axialDecode) (member:=member) (decode:=decode) (δF:=δF)
     (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=hCStencil) (hCLift:=hCLift)
-    (current:=current) (regions:=regions) (actualSf:=actualSf) (actualSn:=actualSn) (Xout:=Xout) (Dout:=Dout)
+    (current:=current) (regions:=regions) (Xout:=Xout)
     (completeReads:=completeReads) (rawFinal:=rawFinal) (heldCurrent:=heldCurrent) (heldEmitted:=heldEmitted) (coloredFinal:=coloredFinal) (seedQueries:=seedQueries)
       G0 G1
 

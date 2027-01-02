@@ -43,17 +43,24 @@ def actualIntrinsicCMayerJan02
     (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
     (q:Q)(shortStored:Bool)(z:A.used→ℝ):Option ℂ:=
   if shortStored=actualCScalarShort L r Cj A.cut record declared extra tree sites q then
-    let G:=actualIntrinsicCGuardGeometryJan02 A record declared complete
-    let good:=actualCRawGood A G v.t q z
-    let hard:=actualCRawHard A G χhard q z
     let U:=actualNativeFieldToPaper N A.cut (A.rawNative z)
     if shortStored then
       some (Complex.exp (actualCProtectedShortExponent A (hull q) L V (record q) β
         (actualCFreshProtectedProfileArgs A (hull q))
         (fun u=>χout (u^2)) (actualCOuterRadius CL dout r v) z)-1)
-    else some (Complex.exp (selectedScalarExponent false good hard 0
-      (match record q with | .inl _=>1 | .inr _=>β)
-      (actualCOuterUnitValue (record q) U))-1)
+    else
+      -- Only the SELECTED raw label requires all its actual
+      -- raw coordinates. An outside unselected loop must
+      -- never enlarge the single local Used set.
+      if h:∀i,(A.w.loc i).1∈(declared q).rawReads→i∈A.used then
+        let G:=actualIntrinsicCGuardGeometryJan02 A
+          (fun _:Unit=>record q) (fun _=>declared q) (fun _=>h)
+        let good:=actualCRawGood A G v.t () z
+        let hard:=actualCRawHard A G χhard () z
+        some (Complex.exp (selectedScalarExponent false good hard 0
+          (match record q with | .inl _=>1 | .inr _=>β)
+          (actualCOuterUnitValue (record q) U))-1)
+      else none
   else none
 /-- Presence depends only on the true original short/raw
 decision, not a numerical probe or a zero Mayer value. -/
@@ -61,13 +68,13 @@ theorem actualIntrinsicCMayerPresenceJan02
     (V:Config M.val)(v:ActualPhysicalRowScalars)(β:ℂ)
     (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
     (q:Q)(shortStored:Bool)(z z':A.used→ℝ):
-    (actualIntrinsicCMayerJan02 A L r Cj record declared extra tree sites hull complete
+    (actualIntrinsicCMayerJan02 A L r Cj record declared extra tree sites hull
       V v β χhard χout CL dout q shortStored z).isSome=
-    (actualIntrinsicCMayerJan02 A L r Cj record declared extra tree sites hull complete
+    (actualIntrinsicCMayerJan02 A L r Cj record declared extra tree sites hull
       V v β χhard χout CL dout q shortStored z').isSome:=by
   unfold actualIntrinsicCMayerJan02
   split
-  · cases shortStored <;> rfl
+  · cases shortStored <;> (first | rfl | split <;> rfl)
   · rfl
 
 end
