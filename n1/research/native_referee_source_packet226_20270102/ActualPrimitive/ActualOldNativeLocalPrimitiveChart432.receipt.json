@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeLocalPrimitiveChart432",
+  "sourceSHA256": "9e79216db5576538288c8589325bd424e3f36d73cc11567c425e00d0a570fdaf",
+  "logSHA256": "e17cd3db9ac47da0cfe767eec4ecce7bbbb95ecbc003404cd838649a0d3c11a1",
+  "objectSHA256": "1a02dbf55e893f1985b2252866935dbca7fd367e651e43ca67275e88b54d117d",
+  "directImportObjects": {
+    "ActualOldNativeLocalPhysicalLog432": "ad8fa712f5dbef7519fc47f3a24080adf8b60bce17e1b034c2afaf374cd8c75a",
+    "ActualOldNativeHeldPairCore432": "fcf718941afdb1195ee46719a60015f604fd29eb6c6c857c23dcac1c8404edf5"
+  },
+  "exit": 0,
+  "wallSeconds": 9.606008038001164
+}
