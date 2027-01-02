@@ -1,0 +1,1429 @@
+import ActualExplicitBranchUsedPopulationJan02
+import ActualExplicitPriorEmissionShapeJan02
+import ActualExplicitGaugeChartWithCopyQJan02
+import ActualExplicitClassicalGaugeCarrierJan02
+import ActualExplicitOutputRawUnitSclJan02
+import ActualExplicitGaugeOwnerOptionalJan02
+import ActualExplicitGaugeSixNestedReadsJan02
+import ActualExplicitMeasuredSymmetricReadJan02
+import ActualExplicitSelectedScalarRootRebindJan02
+import ActualExplicitFixedSymmetricRegionJan02
+import ActualExplicitRegionalFiniteReadsJan02
+import ActualExplicitMasterRegionChoicesJan02
+import ActualExplicitMasterRegionProductJan02
+import ActualExplicitGlobalComponentSignatureJan02
+import ActualExplicitGaugeMasterReadsJan02
+import ActualExplicitGlobalGuardPacketsJan02
+import ActualExplicitDecodedWholeSitePacketJan02
+import ActualExplicitNativeProvenanceFiberBridgeJan02
+import ActualExplicitMasterNumericReentryJan02
+import ActualOriginalRHSBranchTableWithMarginJan02
+import ActualCorrectedRegionalClosedScalarJan02
+import ActualCorrectedFixedSymmetricRegionJan02
+import ActualOriginalFixedRHSReadJan02
+import ActualCorrectedSymScalarLabelJan02
+import ActualOriginalMeasuredSymmetricReadJan02
+import ActualCorrectedSymmetricRegionJan02
+import ActualOriginalMeasuredSymmetricGraphJan02
+import ActualOriginalCorrectedUsedNumericJan02
+import ActualOriginalCorrectedReadRosterJan02
+import B7ActualOldChronologicalOneUsedPrior432
+import B7ActualOldNativeCoarseSelectedPost432
+import ActualOldReverseLocalOwnerLiveSelectedGroupCost432
+import B7ActualOldOneUsedRatio432
+import B7ActualOldGammaOptionalScalarPartition432
+import ActualOldCurrentOptionalUnitPrior432
+import B7ActualOldGammaFullOwnerRoster432
+import ActualOldReverseLocalOwnerScalarPrice432
+import ActualOldOccupiedPhysicalGuardedPrior432
+import B7ActualOldOneUsedRareChosenExtra432
+import B7ActualOldChronologicalOneUsedGraphScalarComponentRefs432
+import B7ActualOldChronologicalOneUsedSymGraphContourRead432
+import B7ActualOldSymScalarSelectedFixedLabelIdentity432
+import ActualOldLaterSelectedProvenanceConditionalRaw432
+import ActualOldLaterStructuralComponentMask432
+import B7ActualOldRareSeparateProfileOriginalIdentity432
+import B7ActualOldRHSXiPhysicalSample432
+import ActualOldRHSRepairReferenceBorel432
+import B7ActualOldRHSXiDecodedInstruction432
+import B7ActualOldOuterSampleChartRebind432
+import B7ActualOldRHSConcreteProvenanceRemotePacketTable432
+import B7ActualOldWholeSiteRemoteGeometry432
+import B7ActualOldComparisonPickedRegionReadRoster432
+
+/-! Two-phase explicit-reference corrected one original Used source. Structural PG and rare argument recipe enters the full pregraph before numerical Used proof fields. Source-only candidate. With the
+gauge-only classical carrier, exact original total copied Qcopy
+and actual newly fitted physical Val/T/v. No historical measured
+S dependency; fresh actual chosen Qcopy and row/fit receipts
+remain required.
+
+Actual corrected one original Used numerical source with
+same original physical gauge weight, direct owner/optional/RHS
+and provenance tables. Only the occupied corrected variable
+W,D,SLog and complete corrected pregraph support/order are
+rebound. The actual inherited regional words and complete raw/
+Used support and assigned-mask receipts still have to be
+provided by the original source. Pending strict replay. -/
+noncomputable section
+namespace Step17Source.Occupied.ExplicitTwoPhaseDirectProvenanceJan02
+open Step17Source.Occupied.Marked
+open Step17Source.Occupied.OriginalMeasuredVariableGraphJan02
+open Step17Source.Occupied.OriginalMeasuredSymmetricGraphJan02
+open Step17Source.Occupied.ExplicitStationaryMeasuredChronologyJan02
+open Step17Source.Occupied.ExplicitMeasuredSymmetricReadJan02
+open Step17Source.Occupied.ExplicitSelectedScalarRootRebindJan02
+open Step17Source.Occupied.ExplicitCorrectedFixedSymmetricRegionJan02
+open Step17Source.Occupied.ExplicitGaugeOwnerOptionalJan02
+open Step17Source.Occupied.OriginalMeasuredSymmetricReadJan02
+open Step17Source.Occupied.OriginalCorrectedSymScalarLabelJan02
+open Step17Source.Occupied.OriginalFixedRHSReadJan02
+open Step17Source.Occupied.OriginalCorrectedRegionalClosedScalarJan02
+open Step17Source.Occupied.OriginalRHSTagMarginJan02
+open Step17Source.Occupied.OriginalRHSNormalizedWindowReadJan02
+open Step17Source.Occupied.OriginalCorrectedSymmetricRegionJan02
+open Step17Source.Occupied.OriginalCorrectedFixedSymmetricRegionJan02
+open Step17Source.Occupied.OriginalMaskedVariableWickJan02
+open Step17Source.Occupied.OriginalMaskFrozenScalarLedgerJan02
+open Step17Source.Occupied.OriginalCorrectedFieldAgreementJan02
+open Step17Source.Occupied.OriginalOneSiteGeneratedBanksJan02
+open XuGap.ActualCommonTreeGauge851 XuGap.ActualOriginalMaskFrozenCommonFineJan02
+open Step17Source.Occupied.HardTwo Step17Source.Occupied.Reindex
+open Step17Source.Occupied.Marked.MeasuredOldOrdinaryHeld
+open Step17Source.Occupied.Marked.MeasuredOldOrdinaryFinite
+open XuGap XuGap.Sprint19 XuGap.ActualGeneratedAffineMask851
+  XuGap.ActualGeneratedSeedGeometry851 XuGap.ActualFiniteSU2OverlapU01
+  XuGap.ActualPhysicalRowPriceBinding851 XuGap.ActualSelectedGramWindowBinding851
+  XuGap.ActualPredictorTrueMean851 XuGap.ActualRepairReferenceCell851
+open scoped BigOperators Matrix
+variable {N M:ℕ+}{J I Seed:Type}
+  [Fintype I][Nonempty I][DecidableEq I]
+  [Fintype J][Nonempty J][DecidableEq J][Fintype Seed]
+local instance : NeZero N.val:=⟨N.ne_zero⟩
+local instance : NeZero M.val:=⟨M.ne_zero⟩
+local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+
+local notation "Read" => OldPhysicalRead (N:=N)(M:=M)
+variable {TagA TagB Pad:Type}[Fintype TagA][Nonempty TagA][Fintype TagB][Nonempty TagB]
+open XuGap.ActualCompleteRepairTreeLiftSeamSource
+variable (sample:ActualOldReverseWholeRawSample432 M.val TagA TagB FrameOrder (Link N.val) Pad)
+variable (S:ActualExplicitClassicalGaugeCarrierJan02 N M Read J)
+local notation "C" => S.template.common
+local notation "Tree" => S.tree
+variable (hForest:S.template.common.forest=
+  actualOldOuterSampleForest432 sample C.gaugeStep C.hNM)
+variable (V:Config M.val)
+variable (T:ActualOldOrdinarySharedReferenceTable432 (I:=I) C.gaugeStep C.hNM C.cutF V)
+variable (v:ActualPhysicalRowScalars)
+variable (Qcopy:Config M.val)
+variable (cut:ℕ)(sites:Seed→Finset (NativeSite M.val))(r:ℝ)
+local notation "Act" => ActualOldOrdinaryActiveCol432 N M C.gaugeStep.L sites r Tree
+variable (Sraw:Finset (Link N.val))(Zreads:Finset Act)
+
+local notation "UF"=>actualOldOuterSampleFrozenField432 sample
+variable (dchart cfrozen:ℝ)(χfrozen:ℝ→ℝ)
+variable (unused:Act→ℝ)(y:ℝ)(hy:0<y)
+local notation "Used" => actualExplicitGaugeUsedJan02 S.template sites r Sraw Zreads
+local notation "A" => actualExplicitGaugeChartWithCopyQJan02 S.template V T v cut sites r
+  UF dchart cfrozen χfrozen Sraw Zreads unused y hy Qcopy
+section Occupied
+open XuGap.ActualRepairInstructionOrbit851 XuGap.ActualRepairInstructionJoint948
+local instance : Fintype PhysicalSignedTagGroup:=Fintype.ofFinite _
+variable (HF HC C0F C0C:ℕ)
+local notation "rF"=>1000*HF
+local notation "rC"=>1000*HC
+variable (auxColours:Colours (actualOldRHSCycleLenPair432 N.val M.val rF rC))
+variable (auxMarks:ActualOldRHSAuxPair432 N.val M.val→PhysicalSignedTagGroup)
+variable (auxFrames:ActualOldRHSFramePair432 N.val M.val→SU2)
+variable (numberingF:(ActualOldRHSFiniteColorRecord432 rF×ActualOldRHSFiniteMarkRecord432 rF)→ℕ)
+variable (numberingC:(ActualOldRHSFiniteColorRecord432 rC×ActualOldRHSFiniteMarkRecord432 rC)→ℕ)
+variable (rankF rankC:Finset ℕ→ℕ)
+variable (referenceNetF referenceNetC:(Fin 4→ℕ)→List (XuGap.ActualNativeFaceSelectorBall851.Index→SU2))
+local notation "AF"=>DisplacementFields (n:=N.val) (384*rF)
+local notation "AC"=>DisplacementFields (n:=M.val) (384*rC)
+local notation "MF"=>ScaledMarks N.val PhysicalSignedTagGroup
+local notation "MC"=>ScaledMarks M.val PhysicalSignedTagGroup
+variable (geoF:∀a:AF,∀m:MF,0<instructionLaw (384*rF) (a,m)→
+  ActualOldRHSCellGeometryReceipt432 HF C0F (actualOldRHSDecodedSiteColor432 HF numberingF a m) rankF)
+variable (geoC:∀a:AC,∀m:MC,0<instructionLaw (384*rC) (a,m)→
+  ActualOldRHSCellGeometryReceipt432 HC C0C (actualOldRHSDecodedSiteColor432 HC numberingC a m) rankC)
+variable (sitesF:∀a:AF,∀m:MF,∀hp:0<instructionLaw (384*rF) (a,m),
+  ∀P:actualOldRHSPhysicalCells432 HF (actualOldRHSDecodedSiteColor432 HF numberingF a m) rankF C0F,
+    (actualOldRHSRectSites432 P.val).Nonempty)
+variable (sitesC:∀a:AC,∀m:MC,∀hp:0<instructionLaw (384*rC) (a,m),
+  ∀P:actualOldRHSPhysicalCells432 HC (actualOldRHSDecodedSiteColor432 HC numberingC a m) rankC C0C,
+    (actualOldRHSRectSites432 P.val).Nonempty)
+local notation "recordF"=>actualOldRHSInstructionFromPhysicalSample432 HF C0F numberingF rankF
+  referenceNetF geoF sitesF
+local notation "recordC"=>actualOldRHSInstructionFromPhysicalSample432 HC C0C numberingC rankC
+  referenceNetC geoC sitesC
+variable (capF capC:ℝ)(radiusF radiusC:ℕ→ℝ)
+local notation "RF"=>recordF (actualOldRHSFineColors432 N.val M.val rF rC auxColours)
+  (actualOldRHSFineMarks432 N.val M.val auxMarks)
+local notation "RC"=>recordC (actualOldRHSCoarseColors432 N.val M.val rF rC auxColours)
+  (actualOldRHSCoarseMarks432 N.val M.val auxMarks)
+local notation "Vs" => fun z:Used→ℝ=>actualOldRHSRepairRecordValue432
+  (A.rawNative z) (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF RF
+local notation "Us" => actualOldRHSRepairRecordValue432
+  V (actualOldRHSCoarseFrame432 N.val M.val auxFrames) capC radiusC RC
+variable (d0:ℝ)(χ:ℝ→ℝ)
+variable (readVs:(Paper.Lattice N×Fin 4)→List Read)
+variable (ω:ℂ)
+
+
+
+/-- Same original physical forest and owner-tagged Used chart;
+only the occupied compatible column receives the corrected fixed
+assignment. Assignment and its complete original predicate reads
+are registered on the same true physical sector before guards. -/
+local notation "F0" => (⟨C.forest.root,C.forest.route,C.forest.endpoint,C.forest.rootPath⟩:CommonForest N.val)
+local notation "raw" => (fun e:Link N.val=>([.raw e]:List Read))
+local notation "repaired" => (fun e:Link N.val=>([.incoming e]:List Read))
+local notation "coarse" => (fun e:Link M.val=>([.coarse e]:List Read))
+local notation "incoming" => repaired
+local notation "colRead" => (fun e:Link N.val=>([.column e]:List Read)++
+  rawColumnRead N M C.gaugeStep.L F0 raw coarse e)
+variable (assigned:Finset (Link N.val))(assignment:Link N.val→List Read)
+local notation "m" => S.template
+variable (prior : ExplicitGraphState N)
+variable (priorScalar : ExplicitMeasuredScalarState N)
+variable (hPriorMetric : priorScalar.σ = C.row.σfine)
+variable (lo hi : ℝ)
+local notation "Rin" => priorScalar.raw
+local notation "Rout" => measuredScalarRout2 m prior (some priorScalar) lo hi
+local notation "B" => fun z:Used→ℝ=>actualExplicitMeasuredMaskedBank m prior
+  (A.rawNative z) (Vs z) Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse ω
+
+open OriginalActualCompletePathMatrix948 OriginalActualThreeListArgumentMatrices948
+open XuGap.NativeSchwartz XuGap.ActualOrdinaryProjectedComponentWindow851
+open XuGap.ActualGeneratedComponentIntegrated851 XuGap.ActualGeneratedOwnerData851
+  XuGap.ActualExteriorCoefficientRead851 XuGap.ActualMicroscopicRowsU01
+open MeasureTheory
+
+local notation "NS" => XuGap.ActualFiniteSU2OverlapU01.Slot M.val
+local notation "PS" => Paper.ActualAuthorGeneratedExteriorRead432.Slot M
+local notation "agree" => fun z:Used→ℝ=>fixedRoleAgree (m:=M.val) RF C.forest
+  (A.rawNative 0) (A.rawNative z)
+/-- Literal physical registered raw/repair decoder equality inputs.
+All symmetric path read transports are generated from these; the
+coarse repaired field Us is fixed here on this actual one-Used chart. -/
+local notation "hRaw" z => fun l h=>fixedRoleRawEq (m:=M.val) RF C.forest
+  (A.rawNative 0) (A.rawNative z) l (h (.raw l) (by simp))
+local notation "hRepair" z => fun l h=>fixedRoleIncomingEq (m:=M.val) RF C.forest
+  (A.rawNative 0) (A.rawNative z) (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF l
+  (h (.incoming l) (by simp))
+local notation "hW" z => actualExplicitMeasuredSymmetricWickRead m prior (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
+local notation "hG" z => actualExplicitMeasuredSymmetricGraphRead m prior (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
+local notation "hCL" z => actualExplicitMeasuredSymmetricContourRead m prior (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
+/-- Immutable actual full sharp/symmetric master at filled identity
+fields, same trial wave; only its structural labels are used.
+The physical base coefficient remains that of B 0. -/
+local notation "BM"=>actualExplicitMeasuredMaskedBank m prior
+  (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse ω
+local notation "masterW"=>actualExplicitMasterWickJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "masterG"=>actualExplicitMasterGraphJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "masterCL"=>actualExplicitMasterContourJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "masterSlot"=>actualExplicitMasterAuthorCoarseEquivJan02 M C.cutC
+variable (keepG:∀i j,Finset (BM.graph.Path i j))
+local notation "D"=>actualExplicitMasterHeldFamilyJan02 BM.graph (fun z=>(B z).graph)
+  (0:Used→ℝ) agree masterG (fun z=>hG z) keepG masterSlot masterSlot
+local notation "Dreads"=>actualExplicitMasterHeldReadsJan02 BM.graph (fun z=>(B z).graph)
+  (0:Used→ℝ) agree masterG (fun z=>hG z) keepG masterSlot masterSlot
+variable (keepRi:Finset (ScalarRootKey N))
+variable (keepJi:Finset (ActualFirstStationaryUnitRootKey N))
+variable (keepRo:Finset (ScalarRootKey M))
+variable (keepJo:Finset (ActualFirstStationaryUnitRootKey M))
+variable (keepLogMaster:Finset (ActualPhysicalContourRootKey BM.contour))
+local notation "masterRootMap" => (Equiv.sigmaCongrRight (fun i=>masterCL.atZero.shape i i):
+  ActualPhysicalContourRootKey BM.contour≃ActualPhysicalContourRootKey (B 0).contour)
+local notation "keepLogBase"=>keepLogMaster.map masterRootMap.toEmbedding
+local notation "keepLog" z=>selectedRootKeep (fun t=>(B t).contour) (0:Used→ℝ)
+    agree (fun t=>hCL t) keepLogBase z
+local notation "g0" z=>explicitIncomingBank prior C.spinStep
+  (centeredFineOfOriginal N C.gaugeStep.L C.cutF
+    (maskFrozenFine C.gaugeStep.L Us (A.rawNative z) (Vs z) assigned F0 d0 χ))
+  (actualCenteredFineCut N C.gaugeStep.L C.cutF)
+  (fineReadOfOriginal N C.gaugeStep.L C.cutF
+    (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)) C.a
+local notation "g1"=>explicitGraphBank (generatedOut m prior)
+  (centeredCoarseOfOriginal M C.cutC Us) (actualCenteredCoarseCut M C.cutC)
+  (coarseReadOfOriginal M C.cutC coarse) C.gaugeStep.L C.a
+local notation "flatCL" z=>ordinaryMaskedSymmetricTrialFlatContour N M C.gaugeStep
+  C.spinHs C.spinStep assigned F0 C.cutF C.cutC C.η C.K C.a
+  raw repaired assignment colRead coarse (g0 z) ω
+local notation "pairCL" z => ordinaryMaskedSymmetricTrialFlatShape N M C.gaugeStep
+  C.spinHs C.spinStep (A.rawNative z) (Vs z) Us assigned F0 d0 χ C.cutF C.cutC C.η C.K C.a
+  raw repaired assignment colRead incoming coarse (g0 z)
+  g1 ω
+
+local notation "hFlatCL" z=>actualExplicitMeasuredSymmetricTrialFlatRead m prior (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+    raw repaired assignment colRead coarse (hRaw z) (hRepair z) (fun _ _=>rfl) ω
+local notation "hPairCL" z=>actualExplicitMeasuredSymmetricTrialPairSquare m prior (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+    raw repaired assignment colRead incoming coarse (fun e b hb=>List.mem_append_right _ hb)
+    (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
+
+/-- The selected scalar contour master uses the same physical
+trial wave and exact raw/flat pair as the actual chart. Only
+path shape/read/weight information enters the master. -/
+local notation "masterFineField"=>maskFrozenFine C.gaugeStep.L (fun _=>1) (fun _=>1) (fun _=>1)
+  assigned F0 d0 χ
+local notation "gM"=>explicitIncomingBank prior C.spinStep
+  (centeredFineOfOriginal N C.gaugeStep.L C.cutF masterFineField)
+  (actualCenteredFineCut N C.gaugeStep.L C.cutF)
+  (fineReadOfOriginal N C.gaugeStep.L C.cutF
+    (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)) C.a
+local notation "gMout"=>explicitGraphBank (generatedOut m prior)
+  (centeredCoarseOfOriginal M C.cutC (fun _=>1)) (actualCenteredCoarseCut M C.cutC)
+  (coarseReadOfOriginal M C.cutC coarse) C.gaugeStep.L C.a
+local notation "flatM"=>ordinaryMaskedSymmetricTrialFlatContour N M C.gaugeStep
+  C.spinHs C.spinStep assigned F0 C.cutF C.cutC C.η C.K C.a
+  raw repaired assignment colRead coarse gM ω
+local notation "pairM"=>ordinaryMaskedSymmetricTrialFlatShape N M C.gaugeStep
+  C.spinHs C.spinStep (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ
+  C.cutF C.cutC C.η C.K C.a raw repaired assignment colRead incoming coarse gM gMout ω
+local notation "masterFlatCL"=>actualExplicitMasterTrialFlatJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "masterPairCL" i p=>actualExplicitMasterTrialPairJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω i p
+
+/-- Exactly the original physical root label map, restricted
+to the original master keep and then to the anchored physical
+base keep (selectedRootKeep_atBase). -/
+def actualMasterContourKeepEquivJan02:
+    keepLogMaster≃keepLog 0:=by
+  classical
+  have hb:=selectedRootKeep_atBase (fun t=>(B t).contour) (0:Used→ℝ)
+    agree (fun t=>hCL t) keepLogBase
+  exact
+    {toFun:=fun p=>⟨masterRootMap p.val,by rw [hb];exact Finset.mem_map.mpr ⟨p.val,p.property,rfl⟩⟩
+     invFun:=fun q=>⟨masterRootMap.symm q.val,by
+       have hq:q.val∈keepLogBase:=hb ▸ q.property
+       obtain ⟨p,hp,he⟩:=Finset.mem_map.mp hq
+       simpa [←he] using hp⟩
+     left_inv:=fun p=>Subtype.ext (masterRootMap.symm_apply_apply p.val)
+     right_inv:=fun q=>Subtype.ext (masterRootMap.apply_symm_apply q.val)}
+
+theorem actualMasterContourKeepRootJan02(p:keepLogMaster):
+    (actualMasterContourKeepEquivJan02 p).val.1=p.val.1:=by
+  unfold actualMasterContourKeepEquivJan02
+  rfl
+
+/-- Keep original raw coarse unit action and all physical raw
+support labels at the corrected component selection below. -/
+variable (meshes:ActualFlagshipBareRectangleMeshFamily432 C.gaugeStep)
+variable (SclX3:ActualClassicalC3CoverKey432 M×ActualStationaryHChannel→Finset (Paper.Lattice M))
+variable (SclX4:ActualClassicalC4CoverKey432 M×ActualStationaryHChannel→Finset (Paper.Lattice M))
+variable (SclKeep:Finset (ActualOldOutputSclKey432 M))
+variable (SclWeight:ActualOldOutputSclKey432 M→ℝ)(SclWeightNonneg:∀k,0≤SclWeight k)
+local notation "Scl0"=>actualExplicitOutputSclSelectedPathJan02 S meshes V v SclX3 SclX4
+  SclKeep SclWeight SclWeightNonneg
+local notation "oldF" z=>centeredCoarseOfOriginal N C.cutF
+  (maskFrozenFine C.gaugeStep.L Us (A.rawNative z) (Vs z) assigned F0 d0 χ)
+local notation "oldRead"=>coarseReadOfOriginal N C.cutF
+  (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)
+local notation "Ifine" z=>explicitIBank Rin (oldF z) keepRi keepJi C.cutF 1 C.a
+  C.gaugeHs priorScalar.σ
+local notation "Iin" z=>explicitScalarParentBank (Ifine z) C.spinStep C.cutF C.cutC
+local notation "rIin" z=>explicitScalarParentReads (Ifine z) C.spinStep C.cutF C.cutC
+  (explicitIReads Rin (oldF z) oldRead keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ)
+local notation "Rfield"=>centeredCoarseOfOriginal M C.cutC Us
+local notation "SLbase" z=>explicitPositiveScalarBank C.a C.spinStep C.cutC
+  (B z).contour (flatCL z) (pairCL z) (keepLog z) Scl0 (Iin z)
+  Rout Rfield keepRo keepJo (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+local notation "SLbaseReads" z=>explicitPositiveScalarReads C.a C.spinStep C.cutC
+  (B z).contour (flatCL z) (pairCL z) (keepLog z) Scl0 (Iin z)
+  Rout Rfield keepRo keepJo (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+  (coarseReadOfOriginal M C.cutC coarse)
+  (actualExplicitOutputSclSelectedReadsJan02 S meshes V v SclX3 SclX4 SclKeep SclWeight SclWeightNonneg (fun _=>[]))
+  (rIin z)
+
+local notation "masterOldF"=>centeredCoarseOfOriginal N C.cutF masterFineField
+local notation "masterIfine"=>explicitIBank Rin masterOldF keepRi keepJi C.cutF 1 C.a
+  C.gaugeHs priorScalar.σ
+local notation "masterIin"=>explicitScalarParentBank masterIfine C.spinStep C.cutF C.cutC
+local notation "masterRIin"=>explicitScalarParentReads masterIfine C.spinStep C.cutF C.cutC
+  (explicitIReads Rin masterOldF oldRead keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ)
+local notation "masterRfield"=>centeredCoarseOfOriginal M C.cutC (fun _=>1)
+local notation "SLbaseM"=>explicitPositiveScalarBank C.a C.spinStep C.cutC BM.contour flatM pairM
+  keepLogMaster Scl0 masterIin Rout masterRfield keepRo keepJo
+  (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+local notation "SLbaseReadsM"=>explicitPositiveScalarReads C.a C.spinStep C.cutC BM.contour flatM pairM
+  keepLogMaster Scl0 masterIin Rout masterRfield keepRo keepJo
+  (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+  (coarseReadOfOriginal M C.cutC coarse)
+  (actualExplicitOutputSclSelectedReadsJan02 S meshes V v SclX3 SclX4 SclKeep SclWeight SclWeightNonneg (fun _=>[]))
+  masterRIin
+local notation "LogM"=>actualPhysicalContourScalarFiniteBank BM.contour flatM pairM
+  C.gaugeStep.L C.cutC lo hi keepLogMaster
+local notation "Log0"=>actualPhysicalContourScalarFiniteBank (B 0).contour (flatCL 0) (pairCL 0)
+  C.gaugeStep.L C.cutC lo hi (keepLog 0)
+
+def actualMasterLogAtBaseShapeJan02 (i j:PS):(LogM).Path i j≃(Log0).Path i j:=
+  (actualMasterContourKeepEquivJan02).subtypeEquiv (fun p=>by
+    rw [actualMasterContourKeepRootJan02])
+
+local notation "sBaseMaster" i j=>(Equiv.sumCongr (Equiv.sumCongr
+  (Equiv.sumCongr (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _))
+    (actualMasterLogAtBaseShapeJan02 i j)) (Equiv.refl _)) (Equiv.refl _):
+  (SLbaseM).Path i j≃(SLbase 0).Path i j)
+
+theorem actualMasterLogReadEqJan02 (i j:PS)(p:(LogM).Path i j):
+    let q:=actualMasterLogAtBaseShapeJan02 i j p
+    ((B 0).contour.bank 0).reads q.val.val.1 q.val.val.1 q.val.val.2 ++
+      ((flatCL 0).bank 0).reads q.val.val.1 q.val.val.1 (pairCL 0 q.val.val.1 q.val.val.2)=
+    (BM.contour.bank 0).reads p.val.val.1 p.val.val.1 p.val.val.2 ++
+      (flatM.bank 0).reads p.val.val.1 p.val.val.1 (pairM p.val.val.1 p.val.val.2):=by
+  dsimp [actualMasterLogAtBaseShapeJan02,actualMasterContourKeepEquivJan02]
+  rw [←masterPairCL p.val.val.1 p.val.val.2]
+  rw [←masterCL.atZero.sameReads p.val.val.1 p.val.val.1 p.val.val.2,
+      ←masterFlatCL.atZero.sameReads p.val.val.1 p.val.val.1 (pairM p.val.val.1 p.val.val.2)]
+
+theorem actualMasterScalarBaseReadEqJan02(i j:PS)(p:(SLbaseM).Path i j):
+    SLbaseReads 0 i j (sBaseMaster i j p)=SLbaseReadsM i j p:=by
+  rcases p with (((p|p)|p)|p)|p
+  · rfl
+  · rfl
+  · exact actualMasterLogReadEqJan02 i j p
+  · rfl
+  · rfl
+
+local notation "LShape" z i j => selectedLogShape (fun t=>(B t).contour) (fun t=>flatCL t) (0:Used→ℝ)
+  agree (fun t=>hCL t) (fun t=>pairCL t) keepLogBase C.gaugeStep.L C.cutC lo hi z i j
+local notation "sBaseShape" z i j => (Equiv.sumCongr (Equiv.sumCongr
+  (Equiv.sumCongr (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _)) (LShape z i j))
+    (Equiv.refl _)) (Equiv.refl _):(SLbase 0).Path i j≃(SLbase z).Path i j)
+def actualCorrectedScalarWeight (z:Used→ℝ)(i j:PS)
+    (p:(SLbase 0).Path i j):
+    (SLbase z).weight i j (sBaseShape z i j p)=(SLbase 0).weight i j p := by
+  rcases p with (((p|p)|p)|p)|p
+  · rfl
+  · rfl
+  · exact selectedLogWeight (fun t=>(B t).contour) (fun t=>flatCL t) (0:Used→ℝ)
+      agree (fun t=>hCL t) (fun t=>pairCL t) keepLogBase C.gaugeStep.L C.cutC lo hi z i j p
+  · rfl
+  · rfl
+
+def actualCorrectedScalarReadsEq (z:Used→ℝ)(i j:PS)
+    (p:(SLbase 0).Path i j):
+    SLbaseReads z i j (sBaseShape z i j p)=SLbaseReads 0 i j p := by
+  rcases p with (((p|p)|p)|p)|p
+  · rfl
+  · rfl
+  · exact selectedLogReads_eq (fun t=>(B t).contour) (fun t=>flatCL t) (0:Used→ℝ)
+      agree (fun t=>hCL t) (fun t=>hFlatCL t) (fun t=>pairCL t) (fun t=>hPairCL t)
+      keepLogBase C.gaugeStep.L C.cutC lo hi z i j p
+  · rfl
+  · rfl
+
+
+/-- Donor §119.22 multiplies each true region comparison by
+exp(Iold−Inew). Its scalar exponents commute with every raw
+comparison word. Register each actual prior-root difference as
+its own closed scalar key before the original owner graph,
+preserving the region ordinal and exact physical reads. -/
+variable (q:ℕ)(regionOf:ActualMidStoredLink432 N→Option (Fin q))
+variable (query:(Paper.Lattice N×Fin 4)→List Read)
+local notation "Fc" => fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (maskFrozenFine C.gaugeStep.L Us (A.rawNative z) (Vs z) assigned F0 d0 χ)
+local notation "Vsc" => fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (Vs z)
+local notation "rFc" => fineReadOfOriginal N C.gaugeStep.L C.cutF
+  (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)
+local notation "rVsc" => fineReadOfOriginal N C.gaugeStep.L C.cutF repaired
+local notation "SLregion" z=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarBank Rin keepRi keepJi C.a C.gaugeHs
+  priorScalar.σ C.spinStep C.cutF C.cutC (Fc z) (Vsc z) regionOf
+local notation "SLregionReads" z=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarReads Rin keepRi keepJi C.a C.gaugeHs
+  priorScalar.σ C.spinStep C.cutF C.cutC (Fc z) (Vsc z) regionOf rFc rVsc query
+local notation "SLbank" z=>addPath (SLbase z) (SLregion z)
+local notation "SLreads" z=>fun i j p=>match p with
+  | .inl k=>SLbaseReads z i j k
+  | .inr k=>SLregionReads z i j k
+local notation "FcM"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF masterFineField
+local notation "VscM"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (fun _=>1)
+local notation "SLregionM"=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarBank Rin keepRi keepJi C.a C.gaugeHs
+  priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf
+local notation "SLregionReadsM"=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarReads Rin keepRi keepJi C.a C.gaugeHs
+  priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf rFc rVsc query
+local notation "SLmaster"=>addPath SLbaseM SLregionM
+local notation "SLmasterReads"=>fun i j p=>match p with
+  | .inl k=>SLbaseReadsM i j k
+  | .inr k=>SLregionReadsM i j k
+local notation "sMaster0" i j=>(Equiv.sumCongr (sBaseMaster i j) (Equiv.refl _):
+  SLmaster.Path i j≃(SLbank 0).Path i j)
+local notation "sShape" z i j=>(Equiv.sumCongr (sBaseShape z i j) (Equiv.refl _):
+  (SLbank 0).Path i j≃(SLbank z).Path i j)
+
+/-- Complete closed scalar label transport: prior base roles use their
+same actual root anchor; regional ordinal/prior physical path and
+both endpoint read lists are fixed on this chart. -/
+def actualCorrectedCompleteScalarWeight (z:Used→ℝ)(i j:PS)
+    (p:(SLbank 0).Path i j):
+    (SLbank z).weight i j (sShape z i j p)=(SLbank 0).weight i j p := by
+  cases p with
+  | inl p=>apply actualCorrectedScalarWeight
+  | inr p=>rfl
+
+def actualCorrectedCompleteScalarReadsEq (z:Used→ℝ)(i j:PS)
+    (p:(SLbank 0).Path i j):
+    SLreads z i j (sShape z i j p)=SLreads 0 i j p := by
+  cases p with
+  | inl p=>apply actualCorrectedScalarReadsEq
+  | inr p=>rfl
+
+
+local notation "sMaster" z i j=>(sMaster0 i j).trans (sShape z i j)
+/-- Master shape bank has the actual physical zero coefficient
+from the original scalar consumer; the immutable master numeric
+value is never used. Keep scalar log's original raw−flat sign. -/
+def actualExplicitMasterScalarShapeJan02:PathMatrix PS PS where
+  Path:=SLmaster.Path
+  finite:=SLmaster.finite
+  coef i j p:=(SLbank 0).coef i j (sMaster0 i j p)
+  weight:=SLmaster.weight
+  weight_nonneg:=SLmaster.weight_nonneg
+local notation "SL" => ({shape:=actualExplicitMasterScalarShapeJan02,
+  coeff:=fun z i j p=>(SLbank z).coef i j (sMaster z i j p)}:
+  ActualHeldPathFamily (Used→ℝ) PS PS)
+theorem actualExplicitMasterScalarReadsJan02(z:Used→ℝ)(i j:PS)(p:SLmaster.Path i j):
+    SLreads z i j (sMaster z i j p)=SLmasterReads i j p:=by
+  rw [actualCorrectedCompleteScalarReadsEq]
+  cases p with
+  | inl p=>exact actualMasterScalarBaseReadEqJan02 i j p
+  | inr p=>rfl
+local notation "Dn" => actualOldNativeCoarseHeldPath432 M C.cutC D
+local notation "SLn" => actualOldNativeCoarseHeldPath432 M C.cutC SL
+variable (keep:ActualOldPrimitiveFiniteSelection432 N M BM.wick)
+local notation "W0"=>actualOldResolveWickOnChart432 C.spinStep.L C.cutF C.cutC masterW keep
+local notation "Wz"=>fun z=>actualOldResolveWickOnChart432 C.spinStep.L C.cutF C.cutC
+  (actualExplicitMasterWickComposedReadJan02 masterW (hW z)) keep
+local notation "RW"=>fun z=>actualExplicitMasterResolvedWickAgreementJan02
+  masterW (hW z) C.spinStep.L C.cutF C.cutC keep
+
+/-- Pure structural master banks used only by the complete
+global pregraph registry. Their dependent path labels are the
+same master subtypes as the physical W0/D/SL; coefficients on
+Unit are not integrated or copied into the physical banks. -/
+local notation "DM0"=>actualOldResolvedColorPath432 BM.graph keepG masterSlot masterSlot
+local notation "DM"=>({shape:=DM0.bank,coeff:=fun (_:Unit) i j p=>DM0.bank.coef i j p}:
+  ActualHeldPathFamily Unit PS PS)
+local notation "SLM"=>({shape:=SLmaster,coeff:=fun (_:Unit) i j p=>SLmaster.coef i j p}:
+  ActualHeldPathFamily Unit PS PS)
+local notation "DMn"=>actualOldNativeCoarseHeldPath432 M C.cutC DM
+local notation "SLMn"=>actualOldNativeCoarseHeldPath432 M C.cutC SLM
+local notation "WMaster"=>actualOldResolveWick432 N M C.spinStep.L C.cutF C.cutC BM.wick keep
+local notation "rGraphMaster"=>actualOldNativeCoarseHeldReads432 M C.cutC DM DM0.reads
+local notation "rScalarMaster"=>actualOldNativeCoarseHeldReads432 M C.cutC SLM SLmasterReads
+
+variable {Q E K Optional Mark PriorRead:Type}
+  [Fintype E][DecidableEq E][DecidableEq K][DecidableEq Optional][DecidableEq Seed]
+  [Fintype Mark][LinearOrder Mark]
+variable [LinearOrder (Slot N.val)][LinearOrder (SignedSlot (Slot N.val))]
+variable [LinearOrder NS][LinearOrder (SignedSlot NS)]
+variable [DecidableEq NS]
+local instance : Fintype (ActualPostGraphKey Dn.shape):=by
+  letI:∀i j:NS,Fintype (Dn.shape.Path i j):=Dn.shape.finite
+  infer_instance
+local instance : Fintype (ActualClosedScalarKey SLn.shape):=by
+  letI:∀i:NS,Fintype (SLn.shape.Path i i):=fun i=>SLn.shape.finite i i
+  infer_instance
+local instance : DecidableEq (ActualPostGraphKey Dn.shape):=Classical.decEq _
+local instance : DecidableEq (ActualClosedScalarKey SLn.shape):=Classical.decEq _
+variable (mult:ActualStageExponentKey Dn.shape SLn.shape E→ℕ)
+/-- The genuine previous complete connected-log/flagged
+emission roster has one immutable grouping and read list per
+ordered occurrence. Current field values enter its numeric
+emitter and price only, not the structural prior read bank. -/
+variable (priorShape:ActualExplicitPriorEmissionShapeJan02 Q E K Mark PriorRead)
+variable (priorRaw:Config N.val→Q→Finset Mark→Finset (SignedSlot (Slot N.val))→ℂ)
+variable (priorPrice:Config N.val→Q→Finset Mark→Finset (SignedSlot (Slot N.val))→ℝ)
+variable (priorPriceBound:∀U q,q∈priorShape.keys→∀I A,‖priorRaw U q I A‖≤priorPrice U q I A)
+local notation "P"=>actualExplicitPriorEmissionJan02 priorShape priorRaw priorPrice priorPriceBound
+local notation "Owner" => originalFullSeedComponent851 sites r
+local instance : DecidableEq Owner:=Classical.decEq _
+local notation "Bset" => actualOldGlobalFullOwnerRoster432 sites r
+variable (Kset:Finset K)(O:Finset Optional)
+local notation "Bank" => actualOccupiedSelectedBank mult Bset Kset O
+local notation "Key" => ActualSelectedGasKey Bank
+/-- Exact raw held read for a selected Scl branch of the
+actual closed scalar path key. Other R/J/Log/Iin terms retain
+their ordinary original token queries. Direct raw Scl is
+not a repaired-coarse numerical read. -/
+local notation "SclHeld" k=>
+  match actualOldSelectedPostRoleOfKey432 Dn SLn mult Bset Kset O k with
+  | some (.inr p)=>match p.2 with
+    | .inl (.inl (.inr q))=>actualExplicitOutputSclRawPhysicalReadJan02 S meshes v SclX3 SclX4 q.val.val
+    | _=>∅
+  | _=>∅
+/-- The original global pregraph registration now includes
+both physical vertices of every actual raw held Scl link.
+This is ordinary current literal dependency, before the
+component test, not an output-only final flag halo. -/
+local notation "SclSupport" k=>
+  (SclHeld k).biUnion fun e=>
+    {toNativeSite e.1,toNativeSite (advance e.1 e.2)}
+/-- Actual regional scalar key reads on the exact native closed
+scalar path reindex. Each chosen root's two endpoint lists are
+registered before owner-component formation, not after CAR. -/
+local notation "regionReads" k=>match actualOldSelectedPostRoleOfKey432 Dn SLn mult Bset Kset O k with
+  | some (.inr p)=>match p.2 with
+    | .inr _=>actualOldNativeCoarseHeldReads432 M C.cutC SL SLmasterReads p.1 p.1 p.2
+    | _=>[]
+  | _=>[]
+local notation "xiF" => actualSafeXiLinkCenters HF (actualMasterColorSet rF numberingF)
+local notation "xiC" => actualSafeXiLinkCenters HC (actualMasterColorSet rC numberingC)
+local notation "cF" => 3*384*rF
+local notation "cC" => 3*384*rC
+variable (readBase:Key→ActualOrdinaryDecoratedRead N.val M.val)
+-- This is the literal extra corrected complete projected support,
+-- from the actual registered compatible/assignment and repaired
+-- read roster, including the physical original Used inputs.
+variable (correctedSupport:Key→Finset (NativeSite M.val))
+local notation "regionFine" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (regionReads k) ∅
+local notation "regionCoarse" k=>actualOldRHSCompleteCoarseRawRead432 RC C.gaugeStep.L (regionReads k) ∅
+variable (globalReads:Key→List Read)
+variable (globalRaw:Key→Finset (Link N.val))(globalCoarseBase:Key→Finset (Link M.val))
+local notation "globalCoarse"=>fun k:Key=>globalCoarseBase k∪SclHeld k
+local notation "rGraph"=>actualOldNativeCoarseHeldReads432 M C.cutC D Dreads
+local notation "rScalar"=>actualOldNativeCoarseHeldReads432 M C.cutC SL SLmasterReads
+/-- The actual known fixed global read roles and the complete actual
+post graph/scalar source enter the preowner graph with the same
+original deterministic ξ windows and law margins as the branch
+table. Regional scalar endpoint reads enter here exactly as an
+ordinary actual post scalar key. Remaining branch-dependent
+O/C/old/comparison reads still require their true completeness
+receipt in the original selected support. -/
+local notation "preRoleReads" k=>globalReads k++
+  actualOldSelectedPostRoleReads432 Dn SLn rGraph rScalar
+    (actualOldSelectedPostRoleOfKey432 Dn SLn mult Bset Kset O k)
+local notation "preRaw" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (preRoleReads k) (globalRaw k)
+local notation "preWin" k=>((actualOldComponentCoordinates432 A.w (preRaw k) ∅).biUnion A.w.patch).image
+  (fun a=>a.1.1)
+local notation "read0" => fun k:Key=>
+  let d:ActualOrdinaryDecoratedRead N.val M.val:={readBase k with
+    outputSupport:=(readBase k).outputSupport∪SclSupport k∪correctedSupport k}
+  actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L (preRoleReads k)
+    (globalRaw k) (globalCoarse k) xiF xiC cF cC
+      {d with windowReads:=d.windowReads∪preWin k}
+
+local notation "read" => actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF read0
+variable (c:ActualPhysicalComponent N M C.gaugeStep.L C.cutF Bank read)
+variable (globalOrder:List Key)(hOrder:globalOrder.Nodup)(hAll:∀k:Key,k∈globalOrder)
+local notation "selected"=>({keys:=globalOrder.filter (fun k=>decide (k∈c.val)),
+  nodup:=hOrder.filter _,exact:=fun k=>by simp [hAll k]}:
+    ActualOldOrderedComponentKeys432 Dn.shape SLn.shape mult Bset Kset O
+      N M C.gaugeStep.L C.cutF read c)
+local notation "OwnersΓ" => actualOldGammaFullOwners432 sites r mult Kset O C.gaugeStep.L C.cutF read0 c
+local notation "Roles" => actualOldComponentInheritedRoles432 Dn.shape SLn.shape mult Bset Kset O
+  N M C.gaugeStep.L C.cutF read c selected
+local notation "Vg" => actualOldNativeCoarseSelectedPostValue432 M C.cutC D SL mult C.gaugeStep.L
+  C.cutF Bset Kset O read c
+local notation "Div" => actualOldNativeCoarseSelectedFirstDivisor432 M C.cutC D SL mult C.gaugeStep.L
+  C.cutF Bset Kset O read c
+variable {Region:Type}[DecidableEq Region]
+variable (regionNames:Fin q→Region)
+variable (regionSelections:∀j:Fin q,ActualExplicitMasterRegionSelectionsJan02
+  m prior FcM VscM regionOf rFc rVsc query j)
+variable (hRegionComplete:∀z e,regionOf e=none→Fc z e=Vsc z e)
+local notation "regionWord" j i z=>actualExplicitMasterRegionPhysicalWordJan02
+  m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) Fc Vsc i z
+local notation "regionRaw" j i=>actualExplicitMasterRegionRawJan02
+  m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) i
+variable (regionPrice:∀j:Fin q,Fin (regionSelections j).choices.length→ℝ)
+variable (regionRawEq:∀j i z,(regionWord j i z).term.2=regionRaw j i)
+variable (regionPriceBound:∀j i z,‖(regionWord j i z).term.1‖≤regionPrice j i)
+local notation "regions" => List.ofFn (fun j:Fin q=>(regionNames j,
+  actualExplicitMasterRegionPricedWordsJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j) Fc Vsc (regionPrice j) (regionRawEq j) (regionPriceBound j)))
+local notation "Lw"=>actualOldDressedCommonChartWords432 (N:=N)(M:=M) (0:Used→ℝ) (regions.map Prod.snd)
+local notation "regionsM"=>List.ofFn (fun j:Fin q=>(regionNames j,
+  actualExplicitMasterRegionStructuralWordsJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j)))
+local notation "LwM"=>actualOldDressedCommonChartWords432 (N:=N)(M:=M) () (regionsM.map Prod.snd)
+variable (regionKey:Region→Key)
+variable (hRegion:∀a:Region,regionKey a∈selected.keys)
+
+
+open XuGap.ActualOldReverseRawTaggedPredictor432 XuGap.ActualGeneratedComponentIntegrated851
+  XuGap.ActualSixPhysicalRows851 XuGap.ActualOldReversePhysicalOwnerGeometryValues432
+open scoped Matrix
+local notation "Box0" => (Fin 4→Fin C.gaugeStep.L)
+local instance : Nonempty Box0:=⟨fun _=>⟨0,C.gaugeStep.hL⟩⟩
+variable (axialDecode:Site M.val→TagA→I×FrameOrder)
+variable (member:Link M.val→TagB→I)
+variable (decode:Link M.val→(Fin C.gaugeStep.J→Box0)→TagB)
+variable (δF δQ Cn:ℝ)(hδ:δQ≤1)
+local notation "a"=>actualOldOuterSampleSiteTag432 sample
+local notation "b"=>actualOldOuterSampleBondTag432 sample
+local notation "G" => actualOldRawSharedLiftPredictorGeometry432 T axialDecode member decode δF δQ Cn
+local notation "Moving" => actualOldReverseHeldTaggedMovingInput432 G A a b hδ C.gaugeHs C.gaugeStep
+  C.row v V C.cutC cut
+
+variable (anchorsTag:ActualOldReverseLikelihoodKey432 M.val→Finset (NativeSite M.val))
+variable (covered:Site N.val→Bool)
+
+
+local notation "OG" => explicitOwnerGeometry S V T v Qcopy cut sites r anchorsTag covered
+variable (j0:ℝ)(β:ℂ)(Aflat:Matrix (Link N.val×Fin 3) (Link N.val×Fin 3) ℝ)
+variable (χowner rho:ℝ→ℝ)(δ W cchart:ℝ)
+variable (Sf:Finset (RegisteredFace N.val))(Sn:Finset (RegisteredBond M.val))
+variable (bad:(Used→ℝ)→Site N.val→Bool)(rlink:(Used→ℝ)→Link N.val→ℝ)
+
+
+local notation "OV" => actualOldReverseHeldWeightedOwnerValues432 A Moving j0 β Aflat C.gaugeStep.L r
+    χowner rho δ W cchart Sf Sn covered bad (actualActiveLink sites C.gaugeStep.L r Tree) rlink
+    C.gaugeStep.J (fun (_:Unit)=>rawSiteOK432 G)
+    (fun (_:Unit)=>rawSiteEligible432 G) (fun (_:Unit)=>rawBondOK432 G)
+    decode (fun _=>()) a b
+
+variable {γ:Type}[Fintype γ]
+variable (lab:γ↪RatioLabel (Link N.val×Fin 3) Act)
+variable (hEnds:∀k i,i∈ratioEndpoints (lab k)→i∈Used)
+local notation "Ratio" => actualOldOneUsedRatioMayer432 A C.gaugeStep.L r lab hEnds β
+variable (ratioKey:γ↪Optional)
+variable (hR:∀k,ratioKey k∈actualOldGammaCurrentOptional432 sites r mult Kset O C.gaugeStep.L C.cutF read0 c)
+open XuGap.ActualNativeSignedRootedPredictor851 XuGap.ActualFrameCompletedProjector851
+  XuGap.ActualPhysicalWindowResidual851 XuGap.ActualPhysicalFlatSymbolEntry851
+local notation "F"=>RegisteredFace N.val
+local notation "Bf"=>RegisteredBond M.val
+local notation "Cc"=>RegisteredFace M.val
+local notation "Kc"=>RegisteredComplement M.val
+local notation "H"=>ActualFirstSignedChannel432
+local notation "Pr"=>ActualOldOwnerProfileKey432 F Bf N.val
+local notation "Rraw"=>actualOldAnalyticOptionalRawRoster432 sites r OG.fine OG.noise OG.coarse OG.compl
+local notation "Rmean"=>actualOldAnalyticOptionalMeanRoster432 OG.selected sites r OG.fine OG.noise
+local notation "Dlabel"=>ActualFirstPhysicalDeterminantLabel432 (Link N.val)
+local notation "Dkeep"=>{p:Dlabel//explicitDetEligible S sites r p}
+local notation "Rhaar"=>actualOldOptionalHaarRoster432 (N:=N) (M:=M) C.gaugeStep.L sites r Tree
+local notation "QF"=>{q:ActualOldNativeEllColumn432×ActualOldNativeEllColumn432//
+  actualOldNativeEllTail432 cut q.1 q.2}
+local notation "QC"=>{q:ActualOldNativeEllColumn432×ActualOldNativeEllColumn432//
+  actualOldNativeEllTail432 (cut/C.gaugeStep.L) q.1 q.2}
+local notation "K2"=>ActualOldLoopC2CoverKey432 N×ActualStationaryHChannel
+local notation "K3"=>ActualClassicalC3CoverKey432 N×ActualStationaryHChannel
+local notation "K4"=>ActualClassicalC4CoverKey432 N×ActualStationaryHChannel
+local notation "Ticket"=>ExplicitGaugeOptionalTicket
+  (actualOldOptionalDefaultRoster432 OG) Rraw Rmean Dkeep Rhaar
+  (H×F×QF) (H×Cc×QC) K2 K3 K4 γ
+local notation "OptΓ"=>actualOldGammaCurrentOptional432 sites r mult Kset O
+  C.gaugeStep.L C.cutF read0 c
+
+variable (stages:{ls:List ActualOldLoopStage432//ls.map ActualOldLoopStage432.classical=S.before})
+variable (hY:∀h:H,∀z:Site M.val,
+    actualFrameY
+      (actualOldOrdinarySignedCopyNative432 C.gaugeStep C.cutF (fun _=>1) h)
+      (actualOrderedFrameTable (fineCenter C.gaugeStep.L C.gaugeStep.hL C.hNM z)
+        (T.flatSites432 h).lift ((T.flatSites432 h).order z)) 0
+        ((T.flatSites432 h).z z)=0)
+variable (hnz0:∀b:Link M.val,actualAvg ((T.flatTable432 hY).connector actualFirstIdentityChannel432 b)
+  (fun _=>(1:ℝ)/(C.gaugeStep.L:ℝ)^(4*C.gaugeStep.J))≠0)
+variable (hardPr:Pr→(Used→ℝ)→ℝ)
+variable (outRaw:(Used→ℝ)→Rraw→ℝ)(outMean:(Used→ℝ)→Rmean→ℝ)
+variable (outDet:(Used→ℝ)→Link N.val→ℝ)
+variable (outHaar:Link N.val→(Used→ℝ)→ℝ)
+variable (hardTail:H×F×QF→(Used→ℝ)→ℝ)
+variable (good2:K2→(Used→ℝ)→Bool)(hard2 out2:K2→(Used→ℝ)→ℝ)
+variable (good3:K3→(Used→ℝ)→Bool)(hard3 out3:K3→(Used→ℝ)→ℝ)
+variable (good4:K4→(Used→ℝ)→Bool)(hard4 out4:K4→(Used→ℝ)→ℝ)
+local notation "Table"=>explicitCurrentOptionalValue
+  (S:=S) (V:=V) (T:=T) (v:=v) (Qcopy:=Qcopy) (cut:=cut) (sites:=sites) (r:=r) (A:=A)
+  (anchorsTag:=anchorsTag) (covered:=covered)
+  (axialDecode:=axialDecode) (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (Cn:=Cn) (hδ:=hδ) (a:=a) (b:=b)
+  (j0:=j0) (β:=β) (Aflat:=Aflat) (χ:=χowner) (rho:=rho) (δ:=δ) (W:=W) (cchart:=cchart)
+  (Sf:=Sf) (Sn:=Sn) (bad:=bad) (rlink:=rlink)
+  (hY:=hY) (hnz0:=hnz0) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+  (lab:=lab) (hEnds:=hEnds) (stages:=stages)
+  (hardPr:=hardPr) (outRaw:=outRaw) (outMean:=outMean) (outDet:=outDet) (outHaar:=outHaar)
+  (hardTail:=hardTail) (good2:=good2) (hard2:=hard2) (out2:=out2)
+  (good3:=good3) (hard3:=hard3) (out3:=out3) (good4:=good4) (hard4:=hard4) (out4:=out4)
+
+/-- Selected actual graph O keys decode to their one concrete
+physical gauge scalar ticket. Full prior graph retains every
+actual rare representative/negative test. In a valid selected
+component, choosing alternative representatives cannot choose
+the same original base numerical factor twice. The injection
+is for the actually selected O set, not all global alternatives. -/
+variable (ticket:{d:OptΓ↪Ticket//∀k:γ,d ⟨ratioKey k,hR k⟩=.ratio k})
+
+def actualOldConcreteSelectedOptionalValueRareProvenanceRHSDirectSymCompleteSclRead432(q:Optional)(z:Used→ℝ):ℂ:=
+  if h:q∈OptΓ then Table z (ticket.val ⟨q,h⟩) else 0
+local notation "hOriginal"=>fun q z=>if h:q∈OptΓ then Table z (ticket.val ⟨q,h⟩) else 0
+/-- Only actual selected background defaults have an original
+χrare representative. The same physical q and representative
+are fixed in every branch admitted to this Γ. --/
+def actualOldConcreteRareDefaultKeysRHSDirectSymCompleteSclRead432:Finset Optional:=by
+  classical
+  exact OptΓ.filter fun q=>∃hq:q∈OptΓ,∃p,ticket.val ⟨q,hq⟩=.default p
+local notation "RareDefault"=>actualOldConcreteRareDefaultKeysRHSDirectSymCompleteSclRead432 (ticket:=ticket)
+/-- Structural rare default argument records enter the pregraph before
+the Used witness. The numeric witness afterwards reads exactly these
+arguments and original plateau identities. -/
+variable (defaultArgs:RareDefault→List (Link N.val))
+variable (Rdefault:ActualOldRareSelectedRead432 A (O:=RareDefault))
+variable (hDefaultArgs:∀q,Rdefault.args q=defaultArgs q)
+variable (χrare:Link N.val→ℝ→ℝ)
+variable (hDefaultZero:∀z q:RareDefault,actualOldRareJointProfile432 A Rdefault χrare z q≠0→hOriginal q.val z=0)
+theorem actualOldDefaultRefinementComplementRHSDirectSymCompleteSclRead432(z:Used→ℝ)(q:RareDefault):
+    ((1-actualOldRareJointProfile432 A Rdefault χrare z q:ℝ):ℂ)*hOriginal q.val z=hOriginal q.val z:=
+  actualOldRareScalarComplementIdentity432 A Rdefault χrare z q (hOriginal q.val z) (hDefaultZero z q)
+local notation "current"=>fun q z=>if h:q∈RareDefault then
+  (actualOldRareChosenVariant432 A Rdefault χrare z ⟨q,h⟩:ℂ)*hOriginal q z
+  else hOriginal q z
+
+
+local notation "Base" => actualOldGammaNonRatioBase432 sites r mult Kset O C.gaugeStep.L
+  C.cutF read0 c ratioKey current (fun _=>1)
+
+/-- Both existing ratio labels and actual numerical current
+optional values are bound to the exact selected key.
+The original optional coefficient product is represented
+once by Ratio × Base (with its separate actual extra).
+This is the explicit equality receipt missing from the
+earlier raw-group source. -/
+theorem actualOldChronologicalConcreteOptionalRatioRareProvenanceRHSDirectSymCompleteSclRead432(k:γ)(z:Used→ℝ):
+    current (ratioKey k) z=Ratio k z:=by
+  have hNot:ratioKey k∉RareDefault:=by
+    intro h
+    obtain ⟨hq,p,hp⟩:=(Finset.mem_filter.mp h).2
+    have he:ticket.val ⟨ratioKey k,hq⟩=.ratio k:=ticket.property k
+    rw [he] at hp
+    cases hp
+  simp only [hNot,dif_neg,hR k,dif_pos]
+  rw [ticket.property k]
+  rfl
+
+theorem actualOldChronologicalConcreteOptionalOneChargeRareProvenanceRHSDirectSymCompleteSclRead432(z:Used→ℝ):
+    (∏q∈actualOldGammaCurrentOptional432 sites r mult Kset O C.gaugeStep.L C.cutF read0 c,current q z)*
+      1=(∏k:γ,Ratio k z)*Base z:=by
+  rw [actualOldGammaOptionalProduct432 sites r mult Kset O C.gaugeStep.L C.cutF read0 c
+    ratioKey hR current z]
+  unfold actualOldGammaNonRatioBase432
+  simp_rw [actualOldChronologicalConcreteOptionalRatioRareProvenanceRHSDirectSymCompleteSclRead432]
+  ring
+
+open XuGap.ActualRecordPathAssignments851 XuGap.ActualPathMatrixWickRead851
+local notation "Bs" => Finset (SignedSlot (Slot N.val))
+local notation "Copy" => Σe:E,Fin (mult (.inl e))
+local notation "BranchTable" => ActualOldLaterRegisteredBranchTable432 (N:=N)(M:=M) Dn.shape SLn.shape mult Bset Kset O
+local notation "Packet"=>ActualOldCurrentReadPacket432 N.val M.val Act
+/-- The current metadata is now constructed by the actual literal six/affine/own-window dispatcher for the numerical ticket,
+complete original dispatcher (same fixed current rows, raw
+and analytic Q source, exact ratio lab and physical path
+labels). Other original components retain their own actual
+global base records. Do not populate these from numeric zeros
+or an arbitrary support callback. --/
+variable (pot:H→Cc→Finset Bf)
+variable (extra:Ticket→Packet)
+open XuGap.ActualGeneratedMandatorySplit851 XuGap.ActualSelectedEnergyRoster851
+  XuGap.ActualEnergyOccurrence851 XuGap.ActualGeneratedOwnerModulus851
+local notation "Mand"=>PhysicalMandatory (F:=F)(B:=Bf)(C:=Cc)(K0:=Kc)
+  (De:=Link N.val)(Tag:=ActualOldReverseLikelihoodKey432 M.val)(Pr:=Pr) OG.selected
+variable (mandatoryExtra:Mand→Packet)
+local notation "currentPacketByTicket"=>
+  actualExplicitCurrentOptionalFullReadPacketFromSixNestedJan02
+    (S:=S) (V:=V) (T:=T) (v:=v) (Qcopy:=Qcopy) (cut:=cut) (sites:=sites) (r:=r) (A:=A)
+    (axialDecode:=axialDecode) (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (Cn:=Cn)
+    (hδ:=hδ) (a:=a) (b:=b) (anchorsTag:=anchorsTag) (covered:=covered)
+    (lab:=lab) (stages:=stages) (pot:=pot) (extra:=extra)
+local notation "mandatoryPacket"=>
+  actualExplicitCurrentMandatoryOwnerReadPacketFromSixNestedJan02
+    (S:=S) (V:=V) (T:=T) (v:=v) (Qcopy:=Qcopy) (cut:=cut) (sites:=sites) (r:=r) (A:=A)
+    (axialDecode:=axialDecode) (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (Cn:=Cn)
+    (hδ:=hδ) (a:=a) (b:=b) (anchorsTag:=anchorsTag) (covered:=covered)
+    (pot:=pot) (mandatoryExtra:=mandatoryExtra)
+variable (otherOptionalPacket:Optional→Packet)
+/-- The chosen representative retains its entire physical
+argument list, including negative tests and complete active
+color block, before the selected graph. No added numerical
+profile factor. Underlying original extra guards remain. -/
+def actualOldRHSDefaultRareReadSymCompleteScl432(q:RareDefault):Packet:=
+  let es:Finset (Link N.val):=(defaultArgs q).toFinset
+  let js:=actualOldCurrentPhysicalCoordinateUsed432 A.w es
+  let cols:=es.product (Finset.univ:Finset (Fin 3))
+  cols.toList.foldl (fun acc k=>actualOldCurrentReadPacketUnion432 acc
+    (actualOldAffineColumnFullCurrent432 T C.cutC cut sites r Tree v.tc v.rsel A.w k))
+    {columns:=cols,z:=js}
+
+local notation "OPacket"=>fun q=>if h:q∈OptΓ then
+  let P:=currentPacketByTicket (ticket.val ⟨q,h⟩)
+  if hq:q∈RareDefault then actualOldCurrentReadPacketUnion432 P
+    (actualOldRHSDefaultRareReadSymCompleteScl432 ⟨q,hq⟩)
+  else P
+  else otherOptionalPacket q
+
+/-- Actual previous complete emitter's original physical
+label/read roster is stable under evaluation at the different
+same-held raw completions. Do not infer this from numeric
+coefficient agreement; this is the actual unmasked prior bank.
+If a previous emitted label contains distinct tensor eligibility
+sources, retain those unaggregated sources before grouping
+(or prove the original same-source invariance). -/
+variable (priorDecode:PriorRead→List Read)
+local notation "hPriorRead"=>fun z q I=>
+  actualExplicitPriorEmissionReadsJan02 priorShape priorRaw priorPrice priorPriceBound
+    (A.rawNative z) (A.rawNative 0) q I
+local notation "priorRead"=>fun (role:ActualOldComponentInheritedRole432 Dn.shape SLn.shape mult)
+    (I:Finset Mark)(_ :Bs)=>
+  match role with
+  | .inl e=>((priorShape.keys.filter (fun q=>decide (priorShape.emission q=.inl e.1))).flatMap (fun q=>priorShape.reads q I)).flatMap priorDecode
+  | .inr (.inr q)=>((priorShape.keys.filter (fun u=>decide (priorShape.emission u=.inr q))).flatMap (fun u=>priorShape.reads u I)).flatMap priorDecode
+  | .inr (.inl _)=>[]
+/-- True selected one leaf per original chronological region,
+including zero-letter terms. The same complete read shape must
+be retained on the actual fixed held chart, not an arbitrary
+numeric equality or a moving keep. -/
+/-- The literal complete fine decoder always contains its own
+raw stored link, even when repair/assignment adds other reads.
+The repaired decoder is the actual incoming singleton. -/
+theorem actualExplicitRegionalFineReadNonemptyJan02 (e:Paper.Lattice N×Fin 4):
+    rFc e≠[]:=by
+  let l:=((siteEquiv N C.cutF).symm (actualCenteredFineRead N C.gaugeStep.L C.cutF e).1,
+    (actualCenteredFineRead N C.gaugeStep.L C.cutF e).2)
+  have hm:(.raw l:Read)∈rFc e:=by
+    change (.raw l:Read)∈correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse l
+    unfold correctedFineRead
+    apply List.mem_append_left
+    apply List.mem_flatMap.mpr
+    exact ⟨l,by simp [completeFineRead],by simp⟩
+  exact fun h=>by simpa [h] using hm
+
+theorem actualExplicitRegionalRepairReadNonemptyJan02 (e:Paper.Lattice N×Fin 4):
+    rVsc e≠[]:=by
+  simp [fineReadOfOriginal,nativeRead]
+
+/-- Same dependent finite numbered word and source reads, on
+the original fixed assigned region profile and fixed base keep. -/
+theorem actualExplicitComparisonReadJan02 (z:Used→ℝ)(j:Fin Lw.count)(r:Region):
+  actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r z=
+  actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r 0:=by
+  apply actualFixedComparisonReadFromWordsJan02
+  intro R hR t hT w
+  obtain ⟨i,hi⟩:=List.mem_ofFn.mp hR
+  subst R
+  obtain ⟨k,hk⟩:=List.mem_ofFn.mp hT
+  subst t
+  exact (actualExplicitMasterRegionPhysicalReadJan02 m prior FcM VscM regionOf rFc rVsc query i
+    (regionSelections i) Fc Vsc actualExplicitRegionalFineReadNonemptyJan02
+    actualExplicitRegionalRepairReadNonemptyJan02 k w).trans
+    (actualExplicitMasterRegionPhysicalReadJan02 m prior FcM VscM regionOf rFc rVsc query i
+    (regionSelections i) Fc Vsc actualExplicitRegionalFineReadNonemptyJan02
+    actualExplicitRegionalRepairReadNonemptyJan02 k 0).symm
+theorem actualExplicitMasterRegionsErasedJan02(z:Used→ℝ):
+    actualExplicitRegionListEraseJan02 () regionsM=
+      actualExplicitRegionListEraseJan02 z regions:=by
+  simp only [actualExplicitRegionListEraseJan02,List.map_ofFn,
+    actualExplicitMasterRegionStructuralWordsJan02,actualExplicitMasterRegionPricedWordsJan02,
+    actualExplicitRegionWordEraseJan02]
+  congr 1
+  funext j
+  congr 1
+  funext i
+  exact (actualExplicitMasterRegionErasedWordEqJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j) Fc Vsc actualExplicitRegionalFineReadNonemptyJan02
+    actualExplicitRegionalRepairReadNonemptyJan02 i z).symm
+
+local notation "masterRegionIndex" j=>actualExplicitMasterRegionIndexJan02 regionsM regions
+  (0:Used→ℝ) (0:Used→ℝ) (actualExplicitMasterRegionsErasedJan02 0) j
+theorem actualExplicitMasterComparisonReadAtJan02(j:Fin Lw.count)(r:Region):
+    actualOldSelectedComparisonRegionReads432 () regionsM (masterRegionIndex j) r ()=
+      actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r 0:=
+  actualExplicitMasterComparisonReadsJan02 regionsM regions (0:Used→ℝ) (0:Used→ℝ)
+    (actualExplicitMasterRegionsErasedJan02 0) j r
+theorem actualExplicitMasterComparisonOwnedAtJan02(j:Fin Lw.count):
+    (actualOldComparisonOwnedRosterAt432 () regionsM (masterRegionIndex j)).letters=
+    (actualOldComparisonOwnedRosterAt432 (0:Used→ℝ) regions j).letters:=
+  actualExplicitMasterRegionOwnedAtJan02 regionsM regions (0:Used→ℝ) (0:Used→ℝ)
+    (actualExplicitMasterRegionsErasedJan02 0) j
+local notation "hComparisonRead"=>actualExplicitComparisonReadJan02
+local notation "comparisonRead"=>fun (j:Fin Lw.count)(r:Region)=>
+  actualOldSelectedComparisonRegionReads432 () regionsM (masterRegionIndex j) r ()
+
+/-- Actual original unaggregated whole-site tensor/leg and
+physical admissibility receipt. bs captures numbered old
+basis owner, not by itself all original site-tensor geometry.
+This branch admission must come from that original source. -/
+variable (admitted:Finset Mark→List(Finset Mark×Finset Mark)→Fin Lw.count→
+  ∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Prop)
+
+/-- The same actual emitted prior evaluated on current raw U.
+Every complete provenance term uses its registered physical
+guard geometry (including possible negative tests).
+Rare representative division-free splitting must be supplied
+by the actual chosen role identity, not a unconditional
+extra factor multiplying an already-split companion. -/
+variable (baseRecipe:∀j:Fin Lw.count,∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→
+  List(Bs×Bs)→ActualExplicitPriorGuardRecipeJan02 (N:=N) (K:=K) (fun e:E=>mult (.inl e)))
+/-- The actual whole-site tensor source supplies this stencil
+before spin/color resolutions. Same geometric tensor term and
+all its resolutions share the actual test record and selected
+variant. A canonical bs alone is insufficient. The original
+short rectangle, full path/flag/argument lists, and true
+11r frozen owner receipt remain part of that source registration. -/
+variable (remoteRoster:∀j:Fin Lw.count,∀a b:Bs,
+  ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→
+  ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)))
+variable (chooseCompanion:∀j:Fin Lw.count,∀a b:Bs,
+  ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Copy→Bool)
+variable (priorFullRaw:∀j:Fin Lw.count,∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Copy→Finset (Link N.val))
+local notation "Recipe" => fun j a b d bs =>
+  explicitWholeSiteRecipeJan02 (fun e:E=>mult (.inl e))
+    (baseRecipe j a b d bs) C.gaugeStep.L sites r Tree
+    (remoteRoster j a b d bs) (chooseCompanion j a b d bs) (priorFullRaw j a b d bs)
+variable (rareCopiesStructural:∀j:Fin Lw.count,∀a b:Bs,
+  ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Finset Copy)
+variable (rareArgs:∀j a b d bs,rareCopiesStructural j a b d bs→List (Link N.val))
+/-- Actual numbered inherited E/K guard and rare profile reads
+are attached to their exact physical selected role BEFORE its
+branch-specific projected graph. The complete original coefficient
+read remains in priorRead, including whole tensor labels. All
+profile lists retain their actual explicit Gaussian color blocks
+and actual held physical radii carry own window source. Only the
+actual selected target keys receive branch-specific PG. Other
+components keep their genuine global baseline, not arbitrary PG. -/
+def actualOldRHSInheritedSymCompleteScl432
+    (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
+    (bs:List(Bs×Bs))(k:Key):Packet:=by
+  classical
+  let P:=Recipe j a b d bs
+  let complete:=fun (es:Finset (Link N.val)) (rs:Finset (Link N.val))=>
+    let cols:=es.product (Finset.univ:Finset (Fin 3))
+    let zs:=actualOldCurrentPhysicalCoordinateUsed432 A.w es
+    cols.toList.foldl (fun acc k=>actualOldCurrentReadPacketUnion432 acc
+      (actualOldAffineColumnFullCurrent432 T C.cutC cut sites r Tree v.tc v.rsel A.w k))
+      ({raw:=rs,columns:=cols,z:=zs}:Packet)
+  exact if k∈c.val then match actualOldComponentInheritedRole432 Dn.shape SLn.shape mult Bset Kset O k with
+  | some (.inl e)=>
+    let rare:=if h:e∈rareCopiesStructural j a b d bs then
+      (rareArgs j a b d bs ⟨e,h⟩).toFinset else ∅
+    complete (P.Ehard e∪P.Eint e∪rare)
+      (ActualExplicitPriorGuardRecipeJan02.EGateRaw (fun e:E=>mult (.inl e)) P e ∪ priorFullRaw j a b d bs e)
+  | some (.inr (.inr q))=>
+    complete (P.Khard q) (ActualExplicitPriorGuardRecipeJan02.KGateRaw (fun e:E=>mult (.inl e)) P q)
+  | _=>{}
+  else {}
+/-- Every actual 600r negative/positive remoteness query is
+ordinary pregraph dependency support for its own numbered E.
+It is not a final fixed-output flag halo or synthetic raw link. -/
+def actualOldRHSSymCompleteSclPriorSupport432(j:Fin Lw.count)(a b:Bs)
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs))(k:Key):
+    Finset (NativeSite M.val):=
+  if k∈c.val then match actualOldComponentInheritedRole432 Dn.shape SLn.shape mult Bset Kset O k with
+    | some (.inl e)=>explicitWholeSiteCompleteRemoteSupportJan02 (fun e:E=>mult (.inl e)) C.gaugeStep.L r Tree
+      (remoteRoster j a b d bs) (priorFullRaw j a b d bs) e
+    | _=>∅
+  else ∅
+local notation "table"=>fun I cs j a b d bs=>
+  actualCorrectedRHSConcreteProvenanceBranchTableRemotePacketJan02 Dn SLn mult sites r
+    Kset O C.gaugeStep.L C.cutF read0 c selected W0 0 regions regionKey
+    mandatoryPacket OPacket (actualOldRHSInheritedSymCompleteScl432 j a b d bs)
+    (actualOldRHSSymCompleteSclPriorSupport432 j a b d bs) A.w rGraph rScalar globalReads globalRaw globalCoarse
+    priorRead comparisonRead RF RC C.forest xiF xiC cF cC
+    (fun I cs j a b d bs=>admitted I cs j a b d bs ∧
+      ∀k∈c.val,∀e,actualOldComponentInheritedRole432 Dn.shape SLn.shape mult Bset Kset O k=some (.inl e)→
+        explicitWholeSiteChoiceAllowedJan02 (fun e:E=>mult (.inl e)) (baseRecipe j a b d bs)
+          C.gaugeStep.L sites r Tree (remoteRoster j a b d bs) (chooseCompanion j a b d bs)
+          (priorFullRaw j a b d bs) e) I cs j a b d bs
+variable (anchor:{i:Key//i∈c.val})(targetReads:Finset Read)
+/-- Include exactly the original mandatory owner hull in each full
+provenance branch before its graph, just as the fixed target c. -/
+def actualOldProvenanceOwnerTableRHSDirectSymCompleteSclRead432 (t:BranchTable):BranchTable:=
+  { t with decorated:=fun i=>
+      let d:=t.decorated i
+      let d':={d with outputSupport:=d.outputSupport∪correctedSupport i}
+      match i.val with
+       | .inl o=>{d' with outputSupport:=d'.outputSupport∪actualOldGlobalFullOwnerHull432 sites r o}
+       | .inr _=>d' }
+local notation "BT"=>fun I cs j a b d bs=>actualOldProvenanceOwnerTableRHSDirectSymCompleteSclRead432 sites r correctedSupport (table I cs j a b d bs)
+
+section ActualGlobalMaster
+/-- The original full global role list and selected branch roster.
+Unlike the older local target compiler, no prior role or
+owner read is suppressed outside an initial component. -/
+local notation "GlobalRoles"=>globalOrder.filterMap
+  (actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O)
+local notation "GlobalAssign" a b=>ActualOldLaterInheritedWickAssignment432 WMaster a b
+variable {TensorLabel:Type}[Fintype TensorLabel]
+local notation "GlobalRecipe"=>ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) (fun e:E=>mult (.inl e))
+variable (globalTicket:O→Ticket)
+local notation "GlobalRareDefault"=>actualExplicitMasterGlobalDefaultKeysJan02
+  (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+  (anchorsTag:=anchorsTag)(covered:=covered)(O:=O) globalTicket
+variable (globalDefaultArgs:GlobalRareDefault→List (Link N.val))
+local notation "MasterOptional"=>actualExplicitMasterGlobalOptionalPacketJan02
+  (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+  (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+  (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)(extra:=extra)
+  (O:=O)(globalTicket:=globalTicket) globalDefaultArgs
+local notation "MasterMandatory"=>actualExplicitMasterMandatoryOwnerReadPacketJan02
+  (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+  (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+  (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra)
+local notation "wMaster"=>actualOldOrdinaryNativeWindows432 N M C.gaugeStep.L sites r Tree
+variable (globalRecipe:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→GlobalRecipe)
+variable (globalRemote:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→
+  ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)))
+variable (globalCompanion:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Copy→Bool)
+variable (globalFullRaw:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Copy→Finset (Link N.val))
+variable (globalRareCopies:TensorLabel→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Finset Copy)
+variable (globalRareArgs:∀l j a b d bs,globalRareCopies l j a b d bs→List (Link N.val))
+local notation "MasterPrior" l j a b d bs=>
+  actualExplicitGlobalPriorGuardPacketJan02 DMn.shape SLMn.shape mult S V T v cut sites r Kset O
+    (globalRecipe l j a b d bs) (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
+    (globalFullRaw l j a b d bs) (globalRareCopies l j a b d bs) (globalRareArgs l j a b d bs)
+local notation "MasterPriorSupport" l j a b d bs=>
+  actualExplicitGlobalPriorRemoteSupportJan02 DMn.shape SLMn.shape mult S sites r Kset O
+    (globalRemote l j a b d bs) (globalFullRaw l j a b d bs)
+
+-- Genuine pre-role master gauge/matter metadata; actual raw Scl
+-- and both regional scalar root endpoints retained as before.
+local notation "masterPreReads" k=>globalReads k++
+  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster
+    (actualOldSelectedPostRoleOfKey432 DMn SLMn mult Bset Kset O k)
+local notation "masterPreRaw" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (masterPreReads k) (globalRaw k)
+local notation "masterPreWin" k=>((actualOldComponentCoordinates432 wMaster (masterPreRaw k) ∅).biUnion wMaster.patch).image
+  (fun a=>a.1.1)
+local notation "masterRead0"=>fun k:Key=>
+  let d:ActualOrdinaryDecoratedRead N.val M.val:={readBase k with
+    outputSupport:=(readBase k).outputSupport∪SclSupport k∪correctedSupport k}
+  actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L (masterPreReads k)
+    (globalRaw k) (globalCoarse k) xiF xiC cF cC
+      {d with windowReads:=d.windowReads∪masterPreWin k}
+
+/-- Actual unaggregated geometric tensor record and its
+numbered coordinate resolution on every global branch. This
+replaces the arbitrary admitted callback by the exact original
+whole-site/prior-owner admission; only its true other physical
+branch constraints remain explicit. -/
+variable (globalWholeSite:TensorLabel→Finset Mark→List(Finset Mark×Finset Mark)→Fin LwM.count→
+  ∀a b:Bs,∀d:GlobalAssign a b,List(Bs×Bs)→
+    Option (ActualExplicitWholeSiteAdmissionPacketJan02 (Owner:=Key)
+      (actualOldLaterInheritedThreeListKey432 a b)
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+      (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d))
+-- Distinct original unaggregated tensor occurrences retain their
+-- own label even if the resolved coordinate choice is identical.
+-- An unresolved/malformed coordinate assignment is structural none,
+-- not a request to invent a geometric tensor resolution.
+local notation "globalAdmitted" l=>fun I cs j a b d bs=>
+  ActualExplicitProvenanceChainFiberJan02.valid I cs ∧
+  (∀k∈globalOrder,∀e,actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e)→
+    explicitWholeSiteChoiceAllowedJan02 (fun e:E=>mult (.inl e)) (globalRecipe l j a b d bs)
+      C.gaugeStep.L sites r Tree (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
+      (globalFullRaw l j a b d bs) e) ∧
+  match globalWholeSite l I cs j a b d bs with
+  | none=>False
+  | some P=>actualExplicitWholeSiteAdmissionJan02
+    (actualOldLaterInheritedThreeListKey432 a b)
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d
+    DMn.shape SLMn.shape mult Bset Kset O globalOrder P
+/-- Whole-site original guard/leg reads enter every actual
+global branch before graph, even for owner with zero legs.
+No inference from numerical coordinate coefficient. -/
+local notation "MasterWholeSiteReads" l I cs j a b d bs=>fun k:Key=>
+  match globalWholeSite l I cs j a b d bs with
+  | none=>[]
+  | some P=>actualExplicitWholeSiteOwnerReadsJan02
+    (actualOldLaterInheritedThreeListKey432 a b)
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d
+    DMn.shape SLMn.shape mult Bset Kset O P k
+local notation "MasterComparisonRead"=>fun (j:Fin LwM.count)(r:Region)=>
+  actualOldSelectedComparisonRegionReads432 () regionsM j r ()
+
+def actualExplicitTrueGlobalMasterRecordJan02 (l:TensorLabel)
+    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs)):=
+  actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    masterRead0 globalOrder WMaster () regionsM regionKey MasterMandatory MasterOptional
+    (MasterPrior l j a b d bs) (MasterPriorSupport l j a b d bs) wMaster
+    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterWholeSiteReads l I cs j a b d bs k)
+    globalRaw globalCoarse priorRead MasterComparisonRead
+    RF RC C.forest xiF xiC cF cC (globalAdmitted l) I cs j a b d bs
+
+local notation "GB"=>TensorLabel × (ActualExplicitBranchKeyJan02 WMaster LwM.count GlobalRoles.length ×
+  (Fin GlobalRoles.length→Finset Mark×Finset Mark))
+def actualExplicitGlobalMasterBranchesJan02:Finset GB:=by
+  classical
+  letI:=actualExplicitBranchFintypeJan02 WMaster LwM.count GlobalRoles.length
+  exact Finset.univ
+
+variable (IGlobal:Finset Mark)
+local notation "allGlobal"=>actualExplicitGlobalMasterBranchesJan02
+local notation "GlobalTable"=>fun p:GB=>
+  actualExplicitTrueGlobalMasterRecordJan02 p.1 IGlobal (List.ofFn p.2.2)
+    p.2.1.1 p.2.1.2.1 p.2.1.2.2.1 p.2.1.2.2.2.1 (List.ofFn p.2.1.2.2.2.2)
+local notation "Signature"=>ActualExplicitComponentSignatureJan02 DMn SLMn mult sites r Kset O
+variable (baseGlobalZ:Signature→Finset Act)
+
+def actualExplicitGlobalMasterClassRawJan02(anchor:Key)(σ:Signature):Finset (Link N.val):=
+  actualExplicitComponentRawUnionJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF globalOrder
+    allGlobal GlobalTable anchor σ
+def actualExplicitGlobalMasterClassZJan02(anchor:Key)(σ:Signature):Finset Act:=
+  actualExplicitComponentZUnionJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF globalOrder
+    allGlobal GlobalTable wMaster baseGlobalZ anchor σ
+
+/-- Actual physical selected gauge chart on the exact immutable
+global master class population. Its W/graph/scalar numerical
+families are reentered on the true displayed raw/Z sets;
+no hPopulation assumption in this constructor. The old local
+coefficient projection must still be bound once to its class. -/
+def actualExplicitGlobalMasterPhysicalChartJan02(anchor:Key)(σ:Signature):=
+  actualExplicitGaugeChartWithCopyQJan02 S.template V T v cut sites r UF dchart cfrozen χfrozen
+    (actualExplicitGlobalMasterClassRawJan02 anchor σ)
+    (actualExplicitGlobalMasterClassZJan02 anchor σ) unused y hy Qcopy
+
+end ActualGlobalMaster
+/-- Explicit original outer guard and tracked actual complete
+component predicate. The historical full-mask file is absent;
+the tracked ratio transport proof unfolds it using these exact
+length/valid-basis and branch-admissibility guards. -/
+def actualExplicitFullComponentMaskJan02 (I:Finset Mark)
+    (cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)(a b:Bs)
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):Bool:=by
+  classical
+  exact if bs.length=Roles.length ∧ actualOldValidBasisProvenance432 a bs ∧
+      actualOldLaterBranchAdmissible432 Dn.shape SLn.shape mult Bset Kset O
+        C.gaugeStep.L C.cutF anchor.val c.val
+        (actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF Bank read c.val)
+        targetReads (BT I cs j a b d bs)
+    then true else false
+local notation "pAllowed"=>actualExplicitFullComponentMaskJan02
+
+theorem actualExplicitFullComponentMask_iffJan02 (I:Finset Mark)
+    (cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)(a b:Bs)
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):
+    pAllowed I cs j a b d bs=true ↔
+    bs.length=Roles.length ∧ actualOldValidBasisProvenance432 a bs ∧
+    actualOldLaterBranchAdmissible432 Dn.shape SLn.shape mult Bset Kset O
+      C.gaugeStep.L C.cutF anchor.val c.val
+      (actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF Bank read c.val)
+      targetReads (BT I cs j a b d bs):=by
+  classical
+  unfold actualExplicitFullComponentMaskJan02
+  split <;> simp_all
+
+/-- Direct coefficient of one actual refined original selected
+component. The original h multiplied by the selected DISTINCT
+χrare summand is a genuine representative, not a second
+profile complement. The typed zero identities are the actual
+original strict plateau receipts needed for summing branches;
+one Gaussian law, one local selected B owner product,
+one common current optional product, and no density score.
+Each branch's actual rare representative, its complete queried
+list, and its original role must be in the very same registered
+pAllowed table (not selected by numerical nonzero).
+A default is common only if its event and numerical factor
+really are fixed by this actual Γ ticket. Otherwise split
+the component's branch registry before forming this Weight.
+The true original base-key-exclusive alternative table,
+complete Used support and all actual source prices remain. -/
+variable (I0:Finset Mark)(cs0:List (Finset Mark×Finset Mark))(odd:Mark→Bool)
+/-- Actual numbered roles in this selected component only. No
+globally unselected metadata is changed by private numerical guards. -/
+local notation "selE" => (Roles.filterMap (fun role=>match role with
+  | .inl e=>some e
+  | _=>none)).toFinset
+local notation "selK" => (Roles.filterMap (fun role=>match role with
+  | .inr (.inr q)=>some q
+  | _=>none)).toFinset
+/-- Actual finite structural branch roster: each Wick occurrence and
+ordered old basis record is retained; only the genuine original
+full component mask selects, never a numeric coefficient. -/
+local notation "Branch" => ActualExplicitBranchKeyJan02 W0 Lw.count Roles.length
+def actualStructuralBranchKeepJan02 : Finset Branch := by
+  classical
+  letI := actualExplicitBranchFintypeJan02 W0 Lw.count Roles.length
+  exact Finset.univ.filter fun p=>pAllowed I0 cs0 p.1 p.2.1 p.2.2.1
+    p.2.2.2.1 (List.ofFn p.2.2.2.2)=true
+
+local notation "bkeep" => actualStructuralBranchKeepJan02
+local notation "branchRaw" => fun p:Branch=>
+  actualOldRHSCompleteFineRawRead432 RF C.forest
+    (BT I0 cs0 p.1 p.2.1 p.2.2.1 p.2.2.2.1 (List.ofFn p.2.2.2.2)).completeRead
+    (c.val.biUnion globalRaw)
+local notation "branchPacket" => fun p:Branch k=>
+  actualOldRHSInheritedSymCompleteScl432 p.1 p.2.1 p.2.2.1
+    p.2.2.2.1 (List.ofFn p.2.2.2.2) k
+local notation "guardCoords" => fun p:Branch=>
+  actualOldUsedCoordinates432 A.w
+    (actualSelectedGuardLinksJan02 (fun e:E=>mult (.inl e))
+      (Recipe p.1 p.2.1 p.2.2.1 p.2.2.2.1 (List.ofFn p.2.2.2.2)) selE selK)
+
+/-- Additional actual original explicit endpoints not in the
+per-role packets are supplied by the same original base read
+record. Whole-color saturation adds only actual same-link colors. -/
+variable (baseExplicitZ:Finset Act)
+local notation "zSeed" => baseExplicitZ∪bkeep.biUnion guardCoords
+def actualStructuralRawRosterJan02:Finset (Link N.val):=
+  actualCompleteSelectedRawRosterJan02 bkeep c.val OwnersΓ OptΓ branchPacket
+    mandatoryPacket OPacket branchRaw (c.val.biUnion globalRaw)
+def actualStructuralZRosterJan02:Finset Act:=
+  actualCompleteSelectedZRosterJan02 bkeep c.val OwnersΓ OptΓ branchPacket
+    mandatoryPacket OPacket zSeed A.w
+
+/-- Malformed basis list rejection is not an independent input.
+The exact original outer length guard enforces it before the
+actual finite physical branch table. -/
+local notation "hAllowedLength" => fun j a b d bs h=>
+  ((actualExplicitFullComponentMask_iffJan02 I0 cs0 j a b d bs).mp h).1
+/-- These are the pregraph fixed structural union rosters transported
+to the actual A chart. The actual branch shape/label/read identities
+must prove this construction, not a post-hoc enlargement on observed
+numerical values. This receipt is after original structural population
+and before numerical PG/Rcopy. No PG proof occurs in branchRaw,
+branchPacket or guardCoords. -/
+variable (hPopulation:Sraw=actualStructuralRawRosterJan02∧
+  Zreads=actualStructuralZRosterJan02)
+local notation "activeE" j a b d bs=>if pAllowed I0 cs0 j a b d bs then selE else ∅
+local notation "activeK" j a b d bs=>if pAllowed I0 cs0 j a b d bs then selK else ∅
+/-- From the actual structural branch population/whole-color
+Used union, prove every selected role's original numeric guard
+coordinates. Rejected branch private numeric positions are empty;
+the structural BT and globally unselected metadata stay unchanged. -/
+theorem actualGuardUsedFromPopulationJan02 (j:Fin Lw.count)(a b:Bs)
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs))(i:Act)
+    (hi:(A.w.loc i).1∈actualSelectedGuardLinksJan02 (fun e:E=>mult (.inl e))
+      (Recipe j a b d bs) (activeE j a b d bs) (activeK j a b d bs)):i∈Used := by
+  classical
+  by_cases h:pAllowed I0 cs0 j a b d bs=true
+  · obtain ⟨v,hv⟩:=actualBasisListRepresented Roles.length bs
+      (hAllowedLength j a b d bs h)
+    let p:Branch:=⟨j,a,b,d,v⟩
+    have hp:p∈bkeep:=by
+      simp [actualStructuralBranchKeepJan02,p,hv,h]
+    have hgc:i∈guardCoords p:=by
+      apply (actualOldUsedCoordinates_mem432 A.w _ i).mpr
+      simpa [p,hv,h] using hi
+    have hSeed:i∈zSeed:=Finset.mem_union.mpr
+      (Or.inr (Finset.mem_biUnion.mpr ⟨p,hp,hgc⟩))
+    have hz:i∈actualStructuralZRosterJan02:=by
+      apply actualZSeed_in
+      unfold actualCompleteSelectedZSparseJan02
+      exact Finset.mem_union.mpr (Or.inl (Finset.mem_union.mpr
+        (Or.inl (Finset.mem_union.mpr (Or.inl hSeed))))))
+    change i∈actualOldComponentCoordinates432 A.w Sraw Zreads
+    apply Finset.mem_union.mpr
+    right
+    rw [hPopulation.2]
+    exact hz
+  · have hf:pAllowed I0 cs0 j a b d bs=false:=Bool.eq_false_of_not_eq_true h
+    simp [hf,actualSelectedGuardLinksJan02] at hi
+local notation "PG" => fun j a b d bs =>
+  certifySelectedPriorGuardJan02 (fun e:E=>mult (.inl e)) (Recipe j a b d bs)
+    (activeE j a b d bs) (activeK j a b d bs) A (actualGuardUsedFromPopulationJan02 j a b d bs)
+variable (tIn:ℝ)(χhard χint:Link N.val→ℝ→ℝ)
+variable (margin:∀j a b d bs e z,(PG j a b d bs).remote e=true→
+    actualOldOccupiedIntProduct432 A χint ((PG j a b d bs).Eint e) z≠0→
+    actualOldOccupiedIncomingGood432 (A.rawNative z) tIn ((PG j a b d bs).ESupport e)=true ∧
+    actualOldOccupiedHardProduct432 A χhard ((PG j a b d bs).Ehard e) z=1)
+local notation "Prior0"=>fun j a b d bs z=>actualOldOccupiedPhysicalGuardedPrior432 A
+  (fun e:E=>mult (.inl e)) (PG j a b d bs) tIn χhard χint (margin j a b d bs) P z
+/-- Original rare copies/args chosen on true selected structural
+branch. Numeric witness is populated only after Used union and
+uses exactly that structural argument list. Rejected branch
+private numeric representative roster is empty. -/
+variable (hRareSelected:∀j a b d bs,pAllowed I0 cs0 j a b d bs=true→
+  rareCopiesStructural j a b d bs⊆selE)
+local notation "rareCopies" => fun j a b d bs =>
+  if pAllowed I0 cs0 j a b d bs then rareCopiesStructural j a b d bs else ∅
+variable (Rcopy:∀j a b d bs,ActualOldRareSelectedRead432 A (O:=rareCopies j a b d bs))
+variable (hRareArgs:∀j a b d bs (h:pAllowed I0 cs0 j a b d bs=true)
+  (q:rareCopies j a b d bs),
+    (Rcopy j a b d bs).args q=
+      rareArgs j a b d bs ⟨q.val,by simpa [h] using q.property⟩)
+variable (hCompanion:∀j a b d bs e,e∈rareCopies j a b d bs→
+  (PG j a b d bs).variant e=.companion)
+variable (hCompanionZero:∀j a b d bs z (e:rareCopies j a b d bs) J,
+  actualOldRareJointProfile432 A (Rcopy j a b d bs) χrare z e≠0→
+    (Prior0 j a b d bs z).oldE e.val J=0)
+theorem actualOldCompanionRefinementComplementRHSDirectSymCompleteSclRead432
+    (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
+    (bs:List(Bs×Bs))(z:Used→ℝ)(e:rareCopies j a b d bs)(J:Finset Mark):
+    ((1-actualOldRareJointProfile432 A (Rcopy j a b d bs) χrare z e:ℝ):ℂ) •
+      (Prior0 j a b d bs z).oldE e.val J=(Prior0 j a b d bs z).oldE e.val J:=
+  actualOldRareExteriorComplementIdentity432 A χrare (rareCopies j a b d bs) (Rcopy j a b d bs)
+    z e _ (hCompanionZero j a b d bs z e J)
+local notation "PriorRare"=>fun j a b d bs z=>actualOldPriorRareSelected432 A χrare
+  (rareCopies j a b d bs) (Rcopy j a b d bs) (Prior0 j a b d bs z) z
+
+/-- Actual whole read closure on every accepted original
+provenance assignment. Raw physical negatives and repair closure
+are retained before the identical normalized local Used law.
+The original per-owner/optional/previous explicit Gaussian
+packets remain in their genuine coordinate types. These are
+source receipts to be established by the actual corrected
+selected read compiler, not inferred from numerical support. -/
+theorem actualBranchRawFromPopulationJan02
+    (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
+    (bs:List (Bs×Bs))(h:pAllowed I0 cs0 j a b d bs=true) :
+    actualOldRHSCompleteFineRawRead432 RF C.forest (BT I0 cs0 j a b d bs).completeRead
+      (c.val.biUnion globalRaw)⊆Sraw:=by
+  classical
+  obtain ⟨v,hv⟩:=actualBasisListRepresented Roles.length bs (hAllowedLength j a b d bs h)
+  let p:Branch:=⟨j,a,b,d,v⟩
+  have hp:p∈bkeep:=by simp [actualStructuralBranchKeepJan02,p,hv,h]
+  rw [hPopulation.1]
+  simpa [actualStructuralRawRosterJan02,p,hv] using
+    (actualBranchRaw_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket
+      branchRaw (c.val.biUnion globalRaw) p hp)
+
+theorem actualPriorPacketFromPopulationJan02
+    (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
+    (bs:List (Bs×Bs))(h:pAllowed I0 cs0 j a b d bs=true)(k:Key)(hk:k∈c.val):
+    (actualOldRHSInheritedSymCompleteScl432 j a b d bs k).raw⊆Sraw ∧
+    (actualOldRHSInheritedSymCompleteScl432 j a b d bs k).z⊆Zreads:=by
+  classical
+  obtain ⟨v,hv⟩:=actualBasisListRepresented Roles.length bs (hAllowedLength j a b d bs h)
+  let p:Branch:=⟨j,a,b,d,v⟩
+  have hp:p∈bkeep:=by simp [actualStructuralBranchKeepJan02,p,hv,h]
+  constructor
+  · rw [hPopulation.1]
+    simpa [actualStructuralRawRosterJan02,p,hv] using
+      (actualPriorRaw_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket
+        branchRaw (c.val.biUnion globalRaw) p hp k hk)
+  · rw [hPopulation.2]
+    simpa [actualStructuralZRosterJan02,p,hv] using
+      (actualPriorZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w p hp k hk)
+
+theorem actualOwnerPacketFromPopulationJan02 (o:Owner)(ho:o∈OwnersΓ):
+    (mandatoryPacket o).raw⊆Sraw∧(mandatoryPacket o).z⊆Zreads:=by
+  constructor
+  · rw [hPopulation.1]
+    exact actualOwnerRaw_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket
+      branchRaw (c.val.biUnion globalRaw) o ho
+  · rw [hPopulation.2]
+    exact actualOwnerZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w o ho
+
+theorem actualOptPacketFromPopulationJan02 (q:Optional)(hq:q∈OptΓ):
+    (OPacket q).raw⊆Sraw∧(OPacket q).z⊆Zreads:=by
+  constructor
+  · rw [hPopulation.1]
+    exact actualOptionalRaw_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket
+      branchRaw (c.val.biUnion globalRaw) q hq
+  · rw [hPopulation.2]
+    exact actualOptionalZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w q hq
+
+include hDefaultArgs hRareSelected hRareArgs hPriorMetric hForest hRegion hRegionComplete hDefaultZero hCompanion hCompanionZero
+  hPopulation in
+def actualExplicitTwoPhaseChronologicalOneUsedRawGroupJan02
+    (out:Finset (SignedSlot NS)):ℂ:=
+  actualOldLaterProvenanceConditional432 Dn.shape SLn.shape mult Roles W0 Wz agree
+    (fun z=>(RW z).physicalOpen) (fun z=>(RW z).physicalPair) Lw
+    (actualOldLaterProvenancePreMask432 W0 Lw) PriorRare pAllowed
+    A.w A.rows Sraw Zreads odd 1 y β Div Vg id
+    (actualOldReverseLocalOwnerScalarWeight432 OG OV OwnersΓ β Ratio Base (fun _=>1))
+    I0 cs0 out
+
+end Occupied
+end Step17Source.Occupied.ExplicitTwoPhaseDirectProvenanceJan02
+
+#print axioms Step17Source.Occupied.ExplicitTwoPhaseDirectProvenanceJan02.actualExplicitTwoPhaseChronologicalOneUsedRawGroupJan02
