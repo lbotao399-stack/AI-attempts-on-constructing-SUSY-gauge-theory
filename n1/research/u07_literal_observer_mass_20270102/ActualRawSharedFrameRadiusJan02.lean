@@ -134,5 +134,30 @@ theorem actualRawSharedFrameParentRadiusJan02(y:Site M.val)(e:Link N.val)
     · rw [he]
       exact ht.trans (by exact_mod_cast (show 4*B≤12*B+2 by omega))
 
+/-- Full raw bond read contains both complete endpoint frames
+and every actual connector alternative. Choose the genuine
+endpoint from which this read is reached; no independent
+candidate sampling or path truncation. -/
+theorem actualRawSharedBondParentRadiusJan02(bond:Link M.val)(e:Link N.val)
+    (he:e∈rawBondCompleteReads432 G bond):
+    ∃y:Site M.val,(y=bond.1∨y=advance bond.1 bond.2)∧
+      dist (toNativeSite y) (p e.1)≤(12*B+step.L+2:ℕ):=by
+  classical
+  simp only [rawBondCompleteReads432,Finset.mem_union] at he
+  rcases he with (hl|hr)|hc
+  · exact ⟨bond.1,Or.inl rfl,
+      (actualRawSharedFrameParentRadiusJan02 T axialDecode member decode δF δQ Cn B hB bond.1 e hl).trans
+        (by exact_mod_cast (show 12*B+2≤12*B+step.L+2 by omega))⟩
+  · exact ⟨advance bond.1 bond.2,Or.inr rfl,
+      (actualRawSharedFrameParentRadiusJan02 T axialDecode member decode δF δQ Cn B hB _ e hr).trans
+        (by exact_mod_cast (show 12*B+2≤12*B+step.L+2 by omega))⟩
+  · obtain ⟨b,_,hb⟩:=Finset.mem_biUnion.mp hc
+    have ht:=rawRouteFromSite (step:=step) (hNM:=hNM) bond.1 _ _ e (4*B)
+      (rawParentSite T axialDecode member decode δF δQ Cn B hB bond.1 (member bond b))
+      (List.mem_toFinset.mp hb)
+    exact ⟨bond.1,Or.inl rfl,ht.trans (by
+      rw [List.length_replicate]
+      exact_mod_cast (show 4*B+step.L≤12*B+step.L+2 by omega))⟩
+
 end
 end Step17Source.Occupied.Marked
