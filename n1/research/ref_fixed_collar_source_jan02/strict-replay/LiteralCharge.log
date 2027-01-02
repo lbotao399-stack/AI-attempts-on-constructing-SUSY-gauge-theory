@@ -1,0 +1,5 @@
+LiteralCharge.lean:19:78: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Paper.LiteralCharge.phase_raw_arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.LiteralCharge.phase_raw_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
