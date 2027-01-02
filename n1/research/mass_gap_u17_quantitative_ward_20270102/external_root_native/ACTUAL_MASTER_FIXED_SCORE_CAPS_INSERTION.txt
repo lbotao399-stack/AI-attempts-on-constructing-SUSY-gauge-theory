@@ -1,0 +1,43 @@
+-- Insert immediately after actualExplicitMasterLocalScoreFactorsJan02,
+-- before its product theorem. Import ActualCorrectedScoreFixedCapsJan02.
+-- Source candidate on exact current factor list. Do not redefine source
+-- price to the static cap or impose extra eligibility. Actual constants
+-- are from the same-label analytic primitive envelopes in the note.
+
+def actualExplicitMasterLocalStaticScoreCapsJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (cPrior:ActualOldComponentInheritedRole432 DMn.shape SLMn.shape mult→Finset Mark→Bs→ℝ)
+    (cW:ActualOldWickPrimitivePrice432 WMaster)
+    (cD:ActualPostGraphKey DMn.shape→ℝ)(cSL:ActualClosedScalarKey SLMn.shape→ℝ):List ℝ:=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor σ p
+  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor σ p
+  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
+    ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2))
+  let cS:=actualExplicitMasterLocalMarkChainJan02 anchor σ p
+  let bS:=actualExplicitMasterLocalBasisChainJan02 anchor σ p
+  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let key:=actualOldLaterInheritedThreeListKey432 A B
+  actualCorrectedChosenPriorStaticCapsJan02 ((LocalRoles σ).map cPrior) I cS A bS++
+    [actualExplicitMasterLocalRegionPriceJan02 σ p,
+      ‖actualOutputCoefficient B (actualComparisonCanonicalSymbol
+        (actualExplicitMasterLocalFixedComparisonRawJan02 σ p))‖,
+      ‖LocalDiv anchor σ‖]++
+    (globalOrder.filter (fun k=>k∈σ.members)).map (fun k=>
+      actualOldSelectedPostRoleTotalPrice432 (actualExplicitMasterClassPostGraphJan02 anchor σ)
+        (actualExplicitMasterClassPostScalarJan02 anchor σ) 1 cD cSL
+        (actualOldSelectedPostRoleOfKey432 (actualExplicitMasterClassPostGraphJan02 anchor σ)
+          (actualExplicitMasterClassPostScalarJan02 anchor σ) mult Bset Kset O k))++
+    actualCorrectedSelectedWickStaticCapsJan02 (fun i q=>cW.wo (key i) q.1 q.2)
+      (fun i j q=>cW.wp (key i) (key j) q) d
+
+-- The hScoreCaps list is
+--   (actualExplicitMasterLocalStaticScoreCapsJan02 anchor σ ls cPrior cW cD cSL).map (fun c=>(c,0))
+-- Its proof uses actualCorrectedFixedScoreCapsJan02, actualCorrectedFixedScoreBoundAppendJan02,
+-- actualCorrectedChosenPriorStaticCapsBoundJan02 on EXACT LocalRoles/chain,
+-- the three genuine nonnegative constants (hregion → actual regionPrice≥0),
+-- actualCorrectedFixedScoreBoundMapJan02 for exact globalOrder filter (case post role),
+-- actualCorrectedSelectedWickStaticCapsBoundJan02 for exact assignment.
+-- For actual previous prior input use only its grouped price bound on its actual guard;
+-- comparison structural role costs 1/0. No arbitrary old path callback. h=1 remains literal in this unweighted score.
