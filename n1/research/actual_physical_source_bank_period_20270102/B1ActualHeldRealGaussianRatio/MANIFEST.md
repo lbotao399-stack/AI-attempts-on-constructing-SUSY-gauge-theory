@@ -1,0 +1,2 @@
+# Original actual held real Gaussian ratio exponent
+Native Lean trust0 EXIT0, B7 independent ACCEPT. True same selected affine energy difference around the literal own mean and the original unscaled own active precision of Win.cov A. Actual g=(sqrt y)^-1, y>0, y*g²=1. Exact linear residual Gμ+j remains (no global stationary mean), actual C^-1−G quadratic. G,C PosDef and original loc/patch matching explicit. No complex source or all-depth product claimed in this packet; no new law or score.

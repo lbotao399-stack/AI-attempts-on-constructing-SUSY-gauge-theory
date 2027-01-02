@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.rawTopNativeLiftWindowCoversBall432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeLiftWindowOutsideFar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,20 @@
+Step05ActualNativePriorLeadingCoverSum432.lean:122:53: warning: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_zero,̵z̵e̵r̵o̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativePriorLeadingCoverSum432.lean:182:53: warning: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_zero,̵z̵e̵r̵o̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeActualC3PriorLeadingTensorMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeActualC4PriorLeadingTensorMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

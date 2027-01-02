@@ -1,0 +1,9 @@
+b1-resume/ActualOldNativeHeldGaussianRatioExponent432.lean:54:4: warning: 'change _ = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+b1-resume/ActualOldNativeHeldGaussianRatioExponent432.lean:43:9: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeHeldGaussianRatioExponent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,17 @@
+{
+  "directImportObjects": {
+    "ActualOldCompactGivenMinSameRaw432": "814b00e6f51ef90f90fd7eb93436512e89ef809180103a14b108c00cad966a2b",
+    "ActualOldLocalGaugeStoredTransportCore432": "8f3abf1bcdd921e39a1b944982442e862708cfd1d94aad030745759c97e219b8",
+    "ActualOldNativeSameDirectionInsertionAdd432": "46984ee88bf9eab0d77e89ea82ba745082b05e114094ab993e7d452544c8b43a",
+    "ActualOldNativeSinePathQuadraticCore432": "534120e946194c25308f0d8bfc857a412b35401651e5e842a701995f21607d76",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds": "682c06ea96436cb83c2bcf778c4eff240f4b920919b9c690cdfe7fe0625be450",
+    "OriginalActualNativeQuaternionChord851": "e35ac726037c6529e245a0fbaa7d65b36d4303a2dc0391e79f6ec62f024ff877",
+    "OriginalActualRepairPathCompatibility851": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de"
+  },
+  "exit": 0,
+  "logSHA256": "d234e501cb203481b2a8bbe46b6bfd5e41c1473504b5b6767ff97b2d2fbaa1e5",
+  "module": "ActualOldNativeAnnularPhysicalInsertionChord432",
+  "objectSHA256": "ff35f51f2123750e8c0927f717fc0d9f817fc1c08cb3fccd86117d3f282a73fc",
+  "sourceSHA256": "691286eae2fb237b0dbb3f8b94a79d6864a7bbac3d93542421f41f02c0de716f",
+  "wallSeconds": 17.680316437996225
+}

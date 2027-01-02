@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeFrameInsertionChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAnnularGaugeReadChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAnnularGaugePathChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeRawTransformedQChord432": "df3a1ff742816387a3748ed70f9763b9886313b23ef4f9743203ff4e9a60ccdb"
+  },
+  "exit": 0,
+  "logSHA256": "c1fc64dc344ed93edc2927d52f4d8cb1dd02c0dc785f4935582f88232343d406",
+  "module": "ActualOldNativeRawBondPassFromPathChord432",
+  "objectSHA256": "f4d422079b6d9935c20531f9a4a90cc54be1114ed4a2783b1950ed6713e1eed4",
+  "sourceSHA256": "b96caff8f7801eeb8361e0400bc3b53e181005a75a344f99ac0aded440c7d7df",
+  "wallSeconds": 16.4544921899942
+}

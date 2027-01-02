@@ -1,0 +1,16 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldLocalArcFromEq106432": "82cf84e3f860b16bec80bbc6fb35ec7ab41de5375256da4e27684f11dc15bbd4",
+    "ActualOldNativeCanonicalHeldLocalRelativeCopy432": "48edab175489d8e285b465d72545a990c15a1a4b5e43bfc1f3b589054c202dbc",
+    "ActualOldNativeHeldFrozenLocalComponentPrice432": "cbc75183661a42cc7ef7ee9e0005cd5c8da7dca10fff97a30f9c3b66c3df0b48",
+    "ActualOldNativeHeldFrozenPlateauLocalArc432": "5d13cd99db9ef2f545ad681616342d4d2b971fc8ffc267cc216045384ca817ac",
+    "ActualOldNativeHeldTreeOneUnified432": "7fb37423ec85eb0d34e6ea565569ea292442e868ce33dcbdcf399778d65998c3",
+    "ActualOldNativeTreeRelativeFinePlaquettesComplete432": "a6ae2b89abf3b68c5a25587753167e67cc4089515075a7b25cdc345246f7da87"
+  },
+  "exit": 0,
+  "logSHA256": "6482a3549414a6e5096d36b8b7979afb0503888e6f892f3f83f9f65e820309c2",
+  "module": "ActualOldNativeCanonicalHeldLocalArcFromEq106Broad432",
+  "objectSHA256": "ddbe42b48f072bba16d630684c37440c01fa5a825731bbf34dab8b1599f3d00a",
+  "sourceSHA256": "d331f45972427dec531a754e906ca62b4496b6c309c222365db439c06deedec6",
+  "wallSeconds": 13.558745928996359
+}
