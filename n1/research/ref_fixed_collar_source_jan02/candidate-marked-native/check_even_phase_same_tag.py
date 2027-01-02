@@ -90,3 +90,27 @@ for _ in range(100):
                                   for p,q in product(range(nf),repeat=2))
             assert X[j][i]==neg(X[i][j])
 print("PASS: 100 exact Gaussian-integer complete-wing substitution and skew recovery diagnostics")
+# Exact color-pairing transport checks in the native symmetric-square basis.
+one=(1,0);negone=(-1,0);ii=(0,1);mi=(0,-1)
+J=[[Z,Z,one],[Z,negone,Z],[one,Z,Z]]
+I3=[[one if i==j else Z for j in range(3)] for i in range(3)]
+D=[[ii,Z,Z],[Z,one,Z],[Z,Z,mi]]
+colors=[I3,J,D,sm(J,D),sm(D,J),sm(D,D)]
+dag=lambda A:trans(bar(A))
+for A in colors:
+    assert sm(sm(A,J),trans(A))==J
+    assert sm(dag(A),A)==I3 and sm(A,dag(A))==I3
+for _ in range(100):
+    G1,G2,H1,H2=[rng.choice(colors) for _ in range(4)]
+    A=[[randomGI() for j in range(3)] for i in range(3)]
+    B=[[randomGI() for j in range(3)] for i in range(3)]
+    K=[[randomGI() for j in range(3)] for i in range(3)]
+    KT=sm(sm(G1,K),trans(G2))
+    KF=sm(sm(bar(G1),K),dag(G2))
+    assert sm(KT,J)==sm(sm(G1,sm(K,J)),dag(G2))
+    assert sm(J,KF)==sm(sm(G1,sm(J,K)),dag(G2))
+    AA=sm(sm(G1,A),dag(H1));BB=sm(sm(G2,B),dag(H2))
+    Ltrue=sm(sm(dag(A),K),bar(B)); Lfalse=sm(sm(trans(A),K),B)
+    assert sm(sm(dag(AA),KT),bar(BB))==sm(sm(H1,Ltrue),trans(H2))
+    assert sm(sm(trans(AA),KF),BB)==sm(sm(bar(H1),Lfalse),dag(H2))
+print("PASS: 100 exact native color-pairing congruence and same-tag supported wing gauge diagnostics")
