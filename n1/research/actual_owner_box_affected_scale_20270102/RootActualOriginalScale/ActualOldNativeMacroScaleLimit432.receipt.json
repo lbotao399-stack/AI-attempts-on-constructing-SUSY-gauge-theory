@@ -1,0 +1,13 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeFinalMacroThreshold432": "9b68a02de344a2f640a8903047eb8c3220a557902fbca6c839f20d2cbfb4ef36",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics": "91c28e39072a7ba22bd4d44a0f4ff7aa6e21aa60d4a805b136c687046d7c0b01"
+  },
+  "exit": 0,
+  "logSHA256": "22d69387ce9be7830868f7035ccde0aaf1ba85bed319dd66506a07cee33039f9",
+  "module": "ActualOldNativeMacroScaleLimit432",
+  "objectSHA256": "638e7cd4801f27629c7fc003ff47ddd03a136ab330b948f5c27751c76fca4040",
+  "sourceSHA256": "dfeab45e4808559d839142361e45772fad3505e8037057536c57e3605657206d",
+  "wallSeconds": 8.071419188010623
+}

@@ -1,0 +1,7 @@
+ActualOldNativeAnnularHeldArcStageNumerics432.lean:1:0: warning: 
+'Mathlib.Data.Real.Sqrt' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.Real.Sqrt
+'Step17Source.Occupied.Marked.actualOldNativeAnnularHeldArcStageNumerics432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

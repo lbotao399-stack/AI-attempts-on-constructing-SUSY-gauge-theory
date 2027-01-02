@@ -1,0 +1,17 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelCopiedAffineRows432": "bc65255715e805d5a2d92e544c1148f0fbf164a6a1cb74d283148ff223e5bc42",
+    "ActualOldNativeAnnularSignedReadRestriction432": "b0d9c3816d05688eea0726f15504c841129e505b56b22206269f7c86b6de4673",
+    "ActualOldNativeSameBorelSelectedDQReadLocal432": "2bda25763b2e3693a213a20cd55092071a6a65f3c2fd9542b12787253a367e17",
+    "ActualOldNativeSignedAffineCoordinateInverse432": "2a8611142bf573c6ad872db9b693ac05d1ad2fa2edbddbacc7dcfd6722725279",
+    "ActualOldNativeSignedCopiedInputCLM432": "3a18046329279417560dbf8c158ec44b4868d0b87220b03a26be1e03a73ff1ac",
+    "ActualOldNativeSignedDQCoarseReadLocality432": "247c10cd999b388a042855cbf1bc23159e9ac798b05a7987ec7e5b38d2391669",
+    "ActualOldProtectedDQCompleteReadZeroRebound432": "292fd2822c9d131bdfb86edeedffe504ce78f6de4df4ef8f191f797d24a5b10f"
+  },
+  "exit": 0,
+  "logSHA256": "b82e58fb0a6d470c5eb11bc2b7cabf3477a3574588f53f339253a312340ca510",
+  "module": "ActualOldNativeAnnularNoiseAffineRestriction432",
+  "objectSHA256": "f9b990615a49563a4682a72b1897346fe066ca4a4e3d519ab3beea5b49ab4aa2",
+  "sourceSHA256": "cbd9eeb261b06c3ce9216835c70f4e26504c29ab3be34fce47b63d60e39dde39",
+  "wallSeconds": 12.947316313002375
+}

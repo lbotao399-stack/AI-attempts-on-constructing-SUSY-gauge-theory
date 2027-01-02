@@ -1,0 +1,25 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeCoarseBoxActualFrameAt432": "827751cc60393e54e010bdfd65da9c22d736fff434649635f210445cbba24203",
+    "ActualOldNativeFailedSiteOwnerLocalEligibility432": "5e686d757d5640dae353737d69b012aa424cddb6e3271287a9caa6b263e80468",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeOwnerSignedLocalBox432": "e83298d573e5a63b4f1b44d4d8fcced5c17a00a5e475b027c06a628e1c7bcb50",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13",
+    "ActualOldNativeSignedParentMetric432": "096e1cfc7d61f3378df02ce69c896f9dd33425a8c07448dc0e1539ba020cc385",
+    "ActualOldNativeSignedPhysicalBoxChord432": "3fb0a94c150c89a2cd2b1b97c5cad17893b966fefd4ca228c682df1667f2cd30",
+    "ActualOldNativeSignedPhysicalBoxDistance432": "fefa408e2c51b094f8d9cbfb8f5c9a978b9a19c2af3f54b2e2b452578925d651",
+    "ActualOldNativeWeakCutSupport432": "53837ca1ad28eadf4afed2135001c6be8ac7c8539b384b361ed37bcd7d3b425f",
+    "OriginalActualAffectedCoarseBoxPrice851": "7648460ce3563cb6faad87853d894aeb749c1db42ee119aba6960e2acc04b14a",
+    "OriginalActualAffectedNativeCoarseSource851": "024d97bd72c40fa135342730782de1c3fe804c3e9e0baead4906ffb3b6a0894c",
+    "OriginalActualCompleteFineReserve851": "b32a198b30435f72cb8825e1df21450bf801c8848368d8b951d1db59e3f467d4",
+    "OriginalActualNativeSelectorCut851": "d2562499fe096d3bca43bc340ac8a52c5d201c1bc43954685d4da82db215d63f"
+  },
+  "exit": 0,
+  "logSHA256": "98ed55d82fbdb1ef9be7d164514ca2c836d65b550ad17332d8c4f40f5c04e7b1",
+  "module": "ActualOldNativeOwnerSignedLocalBoxProvider432",
+  "objectSHA256": "02f499e867a3e9368ac71ea59e2202067ec98925f3b214aff34e025d02fd526a",
+  "sourceSHA256": "e6aa98cc6b22f327560639473b01bda0bcfd6fd754765a7fc59747bedec3bb08",
+  "wallSeconds": 59.24618592800107
+}

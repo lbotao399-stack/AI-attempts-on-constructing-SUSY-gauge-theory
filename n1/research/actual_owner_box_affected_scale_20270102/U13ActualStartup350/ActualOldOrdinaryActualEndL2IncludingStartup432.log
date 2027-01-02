@@ -1,0 +1,9 @@
+ActualOldOrdinaryActualEndL2IncludingStartup432.lean:80:6: warning: 'all_goals ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryActualEndL2IncludingStartup432.lean:80:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryActualEndL2IncludingStartup432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

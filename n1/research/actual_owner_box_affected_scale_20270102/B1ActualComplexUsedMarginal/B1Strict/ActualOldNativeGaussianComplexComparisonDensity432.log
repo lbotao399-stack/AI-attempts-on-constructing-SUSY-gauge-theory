@@ -1,0 +1,6 @@
+b1-resume/ActualOldNativeGaussianComplexComparisonDensity432.lean:22:4: warning: 'change (β.re / y) • C⁻¹ = β.re • (y⁻¹ • C⁻¹)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeGaussianComplexComparisonDensity432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-signed-mixed-rows-v3/ActualOldNativeCanonicalSignedMixedRowsSupport432.lean:45:15: warning: This simp argument is unused:
+  path
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵h̵,̵p̵a̵t̵h̵,̵h̵b̵]̵[̲h̲h̲,̲ ̲h̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeSignedRegisteredMfRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedSameCoefficientRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

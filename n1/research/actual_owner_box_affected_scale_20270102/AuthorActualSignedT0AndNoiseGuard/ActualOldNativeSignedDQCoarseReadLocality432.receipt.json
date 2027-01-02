@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelCopiedAffineRows432": "bc65255715e805d5a2d92e544c1148f0fbf164a6a1cb74d283148ff223e5bc42",
+    "ActualOldNativeSameBorelSelectedDQReadLocal432": "2bda25763b2e3693a213a20cd55092071a6a65f3c2fd9542b12787253a367e17",
+    "ActualOldNativeSignedAffineCoordinateInverse432": "2a8611142bf573c6ad872db9b693ac05d1ad2fa2edbddbacc7dcfd6722725279",
+    "ActualOldNativeSignedCopiedInputCLM432": "3a18046329279417560dbf8c158ec44b4868d0b87220b03a26be1e03a73ff1ac",
+    "ActualOldProtectedDQCompleteReadZeroRebound432": "292fd2822c9d131bdfb86edeedffe504ce78f6de4df4ef8f191f797d24a5b10f"
+  },
+  "exit": 0,
+  "logSHA256": "4782961a10d95ce5b3dc796c23d5e6a4179c1aeea1d2e84a9e80aa272c953d51",
+  "module": "ActualOldNativeSignedDQCoarseReadLocality432",
+  "objectSHA256": "247c10cd999b388a042855cbf1bc23159e9ac798b05a7987ec7e5b38d2391669",
+  "sourceSHA256": "c35fc4aee36bb7733cc1f4b51ee6f91032860c4b8c7d1cae1cbc6df2bfcd3aa8",
+  "wallSeconds": 15.015104179998161
+}

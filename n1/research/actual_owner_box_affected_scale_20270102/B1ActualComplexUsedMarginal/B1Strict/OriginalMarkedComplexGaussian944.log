@@ -1,0 +1,24 @@
+b1-resume/OriginalMarkedComplexGaussian944.lean:91:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+b1-resume/OriginalMarkedComplexGaussian944.lean:91:51: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+b1-resume/OriginalMarkedComplexGaussian944.lean:114:33: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+b1-resume/OriginalMarkedComplexGaussian944.lean:114:33: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+b1-resume/OriginalMarkedComplexGaussian944.lean:129:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+b1-resume/OriginalMarkedComplexGaussian944.lean:129:28: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'XuGap.originalComplexDensityMagnitude944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexCoverFactor944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCommonComplexChange944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexDiagonal944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexDiagonalNorm944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexPartitionCompare944' depends on axioms: [propext, Classical.choice, Quot.sound]

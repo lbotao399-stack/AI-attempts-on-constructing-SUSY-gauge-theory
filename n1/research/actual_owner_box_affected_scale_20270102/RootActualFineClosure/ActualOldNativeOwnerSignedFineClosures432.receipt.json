@@ -1,0 +1,19 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13",
+    "ActualOldNativeSignedParentMetric432": "096e1cfc7d61f3378df02ce69c896f9dd33425a8c07448dc0e1539ba020cc385",
+    "ActualOldNativeStrongFineAtInner432": "1a2578b08a3a9ab51575ca6b769be2e17359071a2b6d867d62780d8054d69382",
+    "ActualOldNativeWeakCutSupport432": "53837ca1ad28eadf4afed2135001c6be8ac7c8539b384b361ed37bcd7d3b425f",
+    "OriginalActualCompleteFineReserve851": "b32a198b30435f72cb8825e1df21450bf801c8848368d8b951d1db59e3f467d4",
+    "OriginalActualNativeSelectorCut851": "d2562499fe096d3bca43bc340ac8a52c5d201c1bc43954685d4da82db215d63f"
+  },
+  "exit": 0,
+  "logSHA256": "b1c26e9234d3b3647e761b36d4c6605cf5125983e4bbd1158b034498fbdb4476",
+  "module": "ActualOldNativeOwnerSignedFineClosures432",
+  "objectSHA256": "36ed097681883d42263ea268f4938703e70f2b57f8851be660795f60881fa98b",
+  "sourceSHA256": "496d634755b983fa8cb2737cb483c85f974f7eb8e4ae4ea291b54dc73db09360",
+  "wallSeconds": 61.07807237299858
+}

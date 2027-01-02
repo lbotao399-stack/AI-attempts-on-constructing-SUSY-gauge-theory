@@ -1,0 +1,15 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeMandatoryProfileAnchorDiameter432": "83face4c2ac840cd3b8c996f571fd52c87e8f46cc94e6a2ccb48db13110aa716",
+    "ActualOldNativeSignedFlagIncidenceOwn432": "92cdab22c6e313907fa05e07a3982c43ee57eb8170ab1320ed7db9fa620a56ce",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13",
+    "ActualOldNativeSignedPhysicalBoxCore432": "f6f1262106f7997395cc3f53b9b618addffcf83e48b4203e591aceb52e5bfef1"
+  },
+  "exit": 0,
+  "logSHA256": "47ff5c99121dc0426f373835221ff69591cb28b83187c4ca3242f984c4cc4073",
+  "module": "ActualOldNativeSignedPhysicalBoxDistance432",
+  "objectSHA256": "fefa408e2c51b094f8d9cbfb8f5c9a978b9a19c2af3f54b2e2b452578925d651",
+  "sourceSHA256": "3cbeb382524d2bc7ed3553eabb40794d9910707205395fb7b1257d155f27372f",
+  "wallSeconds": 9.732836650000536
+}
