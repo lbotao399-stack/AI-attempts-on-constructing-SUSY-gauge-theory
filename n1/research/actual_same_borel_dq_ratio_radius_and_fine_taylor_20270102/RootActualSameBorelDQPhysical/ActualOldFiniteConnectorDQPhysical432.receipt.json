@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldDirectDQColorGauge432": "7a336928fa1771de887debb6c8938a4f32a758a9617c529b16ec50137964a051",
+    "ActualOldFiniteConnectorPhysicalJet432": "d6e660ccf96c902e298ed477487b9addd05c1a564c8f8e68016a3facf568d21b",
+    "ActualOldPhysicalBasedBankJet432": "0295ae11a2ddb5a8fe35deb10607e00d56ff9681d8558b0530fc9b09531fd6c1"
+  },
+  "exit": 0,
+  "logSHA256": "ea23e993737842b645c995309e4eac87436e003d3f1aa29c1f667d0041e0cbda",
+  "module": "ActualOldFiniteConnectorDQPhysical432",
+  "objectSHA256": "84b5d196dec412bef386a7b6008e38838415c78231992940555bf9d20c5c8371",
+  "sourceSHA256": "1f9583225c56f5ccde21fd1c1651d646f2dd9d32b91f956e191c13ec9af25bae",
+  "wallSeconds": 14.535326005992829
+}

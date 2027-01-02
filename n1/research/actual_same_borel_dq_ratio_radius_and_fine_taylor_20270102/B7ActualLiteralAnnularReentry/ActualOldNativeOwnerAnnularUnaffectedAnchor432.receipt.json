@@ -1,0 +1,17 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeH200NearSeedInner432": "5c001b82e394e8bc4b2bd5c2060f67c4ae2f5bf878cb7cc52c92a90ea235271e",
+    "ActualOldNativeH200NearSeedInnerWide432": "17a8673040b4987c41063f00c9357099162074e6b47ec278e6ee2aba016d83ad",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13",
+    "ActualOldNativeUnaffectedAnchor432": "45d9274dc03aecdb3b78e0df3110fe37f3b880023cb7ccfc9fc44cdf2703db82",
+    "OriginalActualCompulsoryOwnerFinal851": "0a0f00a528e151e6159372ac31cfa88b35d17af50cb956c9454483a47bfd4cf4"
+  },
+  "exit": 0,
+  "logSHA256": "8cb068f9c2e3ee14683c6006225aa1a7fdc225c7bfa48d21b37d700f2baf7af5",
+  "module": "ActualOldNativeOwnerAnnularUnaffectedAnchor432",
+  "objectSHA256": "f6ae3c8a2cd55695124900e4ec6f90f80cd40cdd8d9e1e1480df01847ba64bf3",
+  "sourceSHA256": "c7a36e78e5ecf65f6f1fb6fe6164e8c86e95a4e7db58714d3c116dd871a19a33",
+  "wallSeconds": 83.15929365600459
+}

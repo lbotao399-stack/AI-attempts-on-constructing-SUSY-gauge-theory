@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldFrameExpGauge432": "779c1c2f54e218e3e04ce58ea4a14d61f94e31f05b417e3a499c3b25494283ed",
+    "ActualOldNativeAffineSignedWeakGauge432": "9f04ed66ec47f43a6a12e5db009b7c9df22f63c932419ce81f6d6c7dee1166e9",
+    "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+    "Mathlib.Topology.Algebra.Module.FiniteDimension": "f97f84756ad5c168b4d39dc43e74752a65cd0a2ec8d9ca22b7571fdbea29cab9"
+  },
+  "exit": 0,
+  "logSHA256": "ce19e83284541542e0540d613a90fe754e22dba1ac5f65150c00a2f3d18efb81",
+  "module": "ActualOldNativeSignedInputInsertionCore432",
+  "objectSHA256": "04e8f32f07764ae5c287a584b17ea9f9bdf5d845746a6453e500fdc521cae19b",
+  "planSHA256": "8a6e2974b4ee1f229a9a9f3c6f39d3554cea88db52a828c4378ead6f4cb59375",
+  "sourceSHA256": "d6d9ba785d2844aa1baf10b75f7e37389e476e2d3ee29f785a42d54f6c0947ea",
+  "wallSeconds": 7.265932837995933
+}

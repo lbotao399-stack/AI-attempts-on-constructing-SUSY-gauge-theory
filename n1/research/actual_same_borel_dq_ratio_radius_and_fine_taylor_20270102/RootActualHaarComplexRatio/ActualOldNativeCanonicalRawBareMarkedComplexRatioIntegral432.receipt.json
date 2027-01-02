@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCanonicalRawBareMarkedGaussianIntegral432": "d86f67b3d5c7f94dedb3b30137baee1eab84a8fbdccdf253a0351816bdb04f09",
+    "ActualOldNativeHeldComplexTiltedRatioProduct432": "030012a4bf15becad3a151b93e1d4b7479981513d4bba598fc50fc629078545a"
+  },
+  "exit": 0,
+  "logSHA256": "1b88889801586a06c3a5fee00ed8f11c45aa4f57acb34e45508c04abaf9cbb62",
+  "module": "ActualOldNativeCanonicalRawBareMarkedComplexRatioIntegral432",
+  "objectSHA256": "191bc456d2adc4ff0c6208dc19864974ee6985541cdf796c861969f0966a06f1",
+  "sourceSHA256": "95cc3ee3b8105ce3871c31a12e0df6a5eed9b8047b906bc7023a01100f9017e2",
+  "wallSeconds": 50.34454063999874
+}

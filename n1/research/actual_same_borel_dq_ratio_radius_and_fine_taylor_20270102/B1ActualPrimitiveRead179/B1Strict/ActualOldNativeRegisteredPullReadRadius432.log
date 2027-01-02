@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldNativeSignedCoarseStoredReadRadiusReal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredPullFineSignedReadRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeGoodCarrySignedAnchorRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredPullCoarseSignedReadRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

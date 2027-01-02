@@ -1,0 +1,2 @@
+Exact actual original signed coarse annular guard reentry on the same dependent seed roster. hBad equals actual OutputBad and hSites equals actual generated sites; substitute both into the exact original coarse-good theorem. No separately supplied coarse good callback. Same original physical coarse field/plaquette and outer owner mask.
+Native Lean 4.32 trust=0 exit0, one standard three-axiom report, source/log/object and exact direct imports pinned in receipt. No score.

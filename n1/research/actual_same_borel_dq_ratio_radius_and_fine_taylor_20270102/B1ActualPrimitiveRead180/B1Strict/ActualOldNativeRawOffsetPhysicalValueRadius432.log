@@ -1,0 +1,15 @@
+b1-resume/ActualOldNativeRawOffsetPhysicalValueRadius432.lean:45:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+b1-resume/ActualOldNativeRawOffsetPhysicalValueRadius432.lean:45:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+b1-resume/ActualOldNativeRawOffsetPhysicalValueRadius432.lean:75:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeRawOffsetEallReadRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawOffsetCoarseValueReadRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

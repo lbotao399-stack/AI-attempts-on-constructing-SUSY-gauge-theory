@@ -1,0 +1,9 @@
+ActualPortCenteredContactMap432.lean:57:17: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortCenteredContactMap432.lean:57:17: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Paper.actualPortCenteredTwoBlockWordIntegral432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortCenteredContactTermIntegral432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortCenteredContactWordIntegral432' depends on axioms: [propext, Classical.choice, Quot.sound]

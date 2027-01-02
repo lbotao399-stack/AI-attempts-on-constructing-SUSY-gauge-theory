@@ -1,0 +1,1 @@
+Actual original selected-seam reflected local PRE field and same fixed parity-preserving Z mixture exactly literal target θ on reflected raw links, phase -i for strength odd and 1 for bilinear even. Exact conjugated Z and actual same row parity. Two std3. No whole field reordering or fitted comparison.

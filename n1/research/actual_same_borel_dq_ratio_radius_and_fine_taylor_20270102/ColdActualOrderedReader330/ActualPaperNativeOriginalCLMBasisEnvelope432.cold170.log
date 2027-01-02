@@ -1,0 +1,15 @@
+ActualPaperNativeOriginalCLMBasisEnvelope432.lean:24:6: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `_root_.sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `_root_.sum_apply x`).
+ActualPaperNativeOriginalCLMBasisEnvelope432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPaperNativeOriginalCLMBasisExpand432`:
+  [MeasurableSpace E]
+  [BorelSpace E]
+  [SecondCountableTopology E]
+  [SecondCountableTopology (Ket n →L[ℂ] E)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace
+  E] [BorelSpace E] [SecondCountableTopology E] [SecondCountableTopology (Ket n →L[ℂ] E)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPaperNativeOriginalCLMBasisExpand432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalCLMBasisEnvelope432' depends on axioms: [propext, Classical.choice, Quot.sound]

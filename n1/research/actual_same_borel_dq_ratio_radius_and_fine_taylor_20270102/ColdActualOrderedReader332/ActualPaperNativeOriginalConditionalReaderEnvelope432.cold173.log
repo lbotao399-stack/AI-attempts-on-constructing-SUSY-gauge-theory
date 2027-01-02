@@ -1,0 +1,5 @@
+'Paper.actualPaperNativeOriginalReaderJointEnvelope432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalReaderEnvelope432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalReaderSectionIntegrable432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalReaderEvaluatedIntegrable432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalReaderEnvelopeNormalized432' depends on axioms: [propext, Classical.choice, Quot.sound]

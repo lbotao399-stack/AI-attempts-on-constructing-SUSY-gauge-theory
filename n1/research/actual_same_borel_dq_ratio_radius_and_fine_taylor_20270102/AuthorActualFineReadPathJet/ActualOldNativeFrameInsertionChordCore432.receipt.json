@@ -1,0 +1,17 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldCompactGivenMinSameRaw432": "814b00e6f51ef90f90fd7eb93436512e89ef809180103a14b108c00cad966a2b",
+    "ActualOldNativeSinePathQuadraticCore432": "534120e946194c25308f0d8bfc857a412b35401651e5e842a701995f21607d76",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds": "682c06ea96436cb83c2bcf778c4eff240f4b920919b9c690cdfe7fe0625be450",
+    "OriginalActualNativeQuaternionChord851": "e35ac726037c6529e245a0fbaa7d65b36d4303a2dc0391e79f6ec62f024ff877",
+    "OriginalActualRepairPathCompatibility851": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de"
+  },
+  "exit": 0,
+  "logSHA256": "bbeedb9cb771bdc03248e39b8c00d18abcc0b03f8665a8ea117dd9eb718d6879",
+  "module": "ActualOldNativeFrameInsertionChordCore432",
+  "objectSHA256": "805a1a13c9e85d77d52eea40f7940b608fbd31b6b1de4f81865b5bc6e392e248",
+  "planSHA256": "02af6fba90fc938a1cd23ce7f6bdd5fc4d2f9a14822d2140c957abca5ccb0b14",
+  "sourceSHA256": "25535b02eb00e9136a67425bf1e3250678799b57cdb7ebfece44e7b40c17258b",
+  "wallSeconds": 8.871384525002213
+}

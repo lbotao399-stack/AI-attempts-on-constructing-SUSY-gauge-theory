@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldFrameAllOrderInputReadRebound432": "9a1e148c2ab8c628e3f834efcfbfd853c244d04853a72156cbd78d312da29ba9",
+    "ActualOldPhysicalBankJetWeakBounds432": "072f402c970d43ddb56c8651af5283b35da13e789367805ac7fe1a3e6e33aec6",
+    "OriginalActualNativeAdjointPathLipschitz851": "b4ce996796bc564b350dc2a0d2719084859f1b19681e13537297f3707fa2dfbb"
+  },
+  "exit": 0,
+  "logSHA256": "06189f0af480a3677829a603c3d0961df47629f03a37dbda860d19ad8ed7a48a",
+  "module": "ActualOldActualDQWeakPathReads432",
+  "objectSHA256": "8221df6dc0ab0639ee04c67f5055eb828d9ffd431cb9fc5c0b036a8f46513eb0",
+  "sourceSHA256": "f3f0bc219fec45f4ef377c9f52b87e183b7a56e4a95495c77276f4c36ceebea2",
+  "wallSeconds": 8.43141612301406
+}

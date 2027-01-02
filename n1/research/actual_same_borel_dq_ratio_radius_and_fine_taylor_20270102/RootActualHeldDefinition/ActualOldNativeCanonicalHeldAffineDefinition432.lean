@@ -1,0 +1,7 @@
+import ActualOldNativeAllChannelHeldEnergyBank432
+namespace Step17Source.Occupied.Marked
+set_option quotPrecheck false
+set_option maxHeartbeats 1000000
+abbrev actualOldNativeCanonicalHeldAffineDefinition432 := @actualOldNativeCanonicalHeldAffine432.eq_def
+end Step17Source.Occupied.Marked
+#print axioms Step17Source.Occupied.Marked.actualOldNativeCanonicalHeldAffineDefinition432

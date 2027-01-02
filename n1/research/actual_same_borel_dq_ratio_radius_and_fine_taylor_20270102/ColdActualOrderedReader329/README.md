@@ -1,0 +1,1 @@
+Exact centered contact split parity, surviving even aux coefficients real for real a and b² even when b imaginary; shared split concatenation factorizes whole-half contact only under actual normalized auxiliary block reference factorization, preserves cross inversion signs. Seven std3. Actual physical half reference provider downstream; no carrier draw independence.

@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualFrameFlatSignedPathTangent432": "7b9080d54099453007652b7ae9f1628a48db205445e29e112d87091aac7e6ca5",
+    "ActualOldNativeLocalPathJetDeltaRebound432": "2209bc532c082115cc0ffbdc040273ff1a8740203d0d0f264c5ecafccd86b708",
+    "Mathlib.Analysis.CStarAlgebra.Classes": "e7a91e44370eeba50a4bddf41511781d69b9b014a09ac03e39576723c54a811c",
+    "Mathlib.Analysis.Calculus.Deriv.Add": "ae7c4feeeef181e87ce86414b11c701f91f03d634b3caf90828b91be75fef99d"
+  },
+  "exit": 0,
+  "logSHA256": "84fd4797e0cb3c0d0a9dfb859b72889a0dafd6902275b8c9e1de8c6a44680d4d",
+  "module": "ActualOldPhysicalPathJetReentry432",
+  "objectSHA256": "cc02b4b9a750621450559af8c34a2ca57df26a838c21b720354e57f0c6353d77",
+  "planSHA256": "8a6e2974b4ee1f229a9a9f3c6f39d3554cea88db52a828c4378ead6f4cb59375",
+  "sourceSHA256": "3f1520f1000e37d66061c16272cdde88c0dcb5b7e2dc93051ead41c1b3eaf0f1",
+  "wallSeconds": 8.01018950600701
+}

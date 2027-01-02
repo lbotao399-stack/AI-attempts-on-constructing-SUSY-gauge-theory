@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualFrameFlatSignedPathTangent432": "7b9080d54099453007652b7ae9f1628a48db205445e29e112d87091aac7e6ca5",
+    "ActualOldFrameFlatReverseSum432": "0538cfad84d27f962998de11abdea8e3121b98d17b3647e1d67eb883780b3b7f",
+    "ActualOldProtectedRootedFrameGauge432": "c4eb347a830e695ed4f00e699aa5dc353aaffb147e0d073f13aec392a799b0b5"
+  },
+  "exit": 0,
+  "logSHA256": "b26af241d6696c5e1b4a4ada36dc42d1f44e312b0b1baa34be44e169c775b068",
+  "module": "ActualOldFlatRootFrameTangent432",
+  "objectSHA256": "a8a6fba7bcd75750faaca3a0bb0eae56b36daa8fac7d148742ae4cb23d3372f4",
+  "sourceSHA256": "b728bd5720d6de323a789ffb960d1fa27b92c10d8a62304be70b389b66b3f2f0",
+  "wallSeconds": 10.827211541996803
+}

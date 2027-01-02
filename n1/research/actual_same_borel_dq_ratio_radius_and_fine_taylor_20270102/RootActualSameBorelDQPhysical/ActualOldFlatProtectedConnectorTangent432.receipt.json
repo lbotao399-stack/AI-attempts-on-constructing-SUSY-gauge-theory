@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldFlatMeanNormalizationTangent432": "87948858540e385d1e6ed1ca40ed53a7cb443ae5ccbc4e9c2af43685ca75ce84",
+    "ActualOldFlatRootFrameTangent432": "a8a6fba7bcd75750faaca3a0bb0eae56b36daa8fac7d148742ae4cb23d3372f4",
+    "ActualOldFrameFlatVelocity432": "13ca3cd1f597eebcf7d240af28225fb692df0d27d2fad867d98ccf0756e58e47",
+    "ActualProtectedRecordRootedLinearCore432": "ba459be316ba34c981d97752db4c3e808b1a8cc2813e9e0722f3a19eba0cf4ce"
+  },
+  "exit": 0,
+  "logSHA256": "7e3a27214874bc7442d1f7b44f9dc75700cf8b838aee079b2e0f605b3a5de1db",
+  "module": "ActualOldFlatProtectedConnectorTangent432",
+  "objectSHA256": "88ca90ea38d56c92e32e386b284806088ea976a6e6f9a1dc7fa8f3ee1552f86f",
+  "sourceSHA256": "e138e0f7f55d1c71e041b2e798ff181b8dbb554295724fa23f153bb4d07d20a8",
+  "wallSeconds": 9.171782236997387
+}

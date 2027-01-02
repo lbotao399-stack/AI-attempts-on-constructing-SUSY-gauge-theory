@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldFrameGradientJointSmooth432": "e618622b10f204104099b6b765237a6d109acedd9176c82d5288cce5209dcf02",
+    "ActualOldFrameOrderedSmoothRead432": "9c671f41bea9dd434dea25280e91b429ff5f059ffd039551dcdb4d30d48c72b9",
+    "ActualOldFrameVelocityGauge432": "b716e751c7607b77f80b95bdd209d6cd485a6949d702da4460440bd450e50b94"
+  },
+  "exit": 0,
+  "logSHA256": "62fbec073e33b619fcb1d48363ad5fdca42e8509f2a920660456e53ca2aad429",
+  "module": "ActualOldFrameVelocityGaugeFromSmooth432",
+  "objectSHA256": "e5953773b171ee26c729156bfdc91979990a6073de8747bd50984ac7fa3269dc",
+  "sourceSHA256": "c932ba709e5697b2980ab992738e6c91850455124676dff5edd845a06c5b468c",
+  "wallSeconds": 7.22072492200823
+}

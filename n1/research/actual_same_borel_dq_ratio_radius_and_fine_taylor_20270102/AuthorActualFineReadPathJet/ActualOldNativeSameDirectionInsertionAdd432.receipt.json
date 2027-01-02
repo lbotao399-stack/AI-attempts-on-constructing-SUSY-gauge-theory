@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+    "Mathlib.Analysis.Normed.Algebra.Exponential": "f5bffdfa260983ebedab327dd13f791905693ff73e85d0f681b60d564e1a7934",
+    "Step05ActualRawTopFrameExpMatrixSeries432Rebound": "4eeb5359b1ff12c957f0eb1504f603ae683a88d729d7a2f4dee595cbadf6ab04"
+  },
+  "exit": 0,
+  "logSHA256": "a706d352bc6074b61c801453758ee1e45597091f50ce57ab947e76a62f5d7919",
+  "module": "ActualOldNativeSameDirectionInsertionAdd432",
+  "objectSHA256": "41e0492a215d37519b772c4d64bdca41f9e26dfc6c42992106d0490a8af3a602",
+  "planSHA256": "02af6fba90fc938a1cd23ce7f6bdd5fc4d2f9a14822d2140c957abca5ccb0b14",
+  "sourceSHA256": "adcfffc4fd701484466e4489e451052bf7ebab784cd97742f684fab3d60b9ea2",
+  "wallSeconds": 7.46571226400556
+}

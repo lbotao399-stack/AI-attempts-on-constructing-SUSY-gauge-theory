@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic": "d25ced78f1836433bd3931751c3db6bf08d9918318271a022e3d456fe6c792d8",
+    "Mathlib.MeasureTheory.Constructions.BorelSpace.Complex": "25536cc89857ed109eb5569c5d901d1d29177804c0e373f119a1e8aa891ca23f",
+    "Mathlib.Topology.Instances.Matrix": "23c4beccf40de6851907e8648c581925ff13356b0164328e56c74363096888cf"
+  },
+  "exit": 0,
+  "logSHA256": "e7849cde2faa10871b881634f62f05d64b5bcfa64e5172bb531eb7d4a769f581",
+  "module": "ActualOldMatrixBorelInstances432",
+  "objectSHA256": "5801a4cce29da8dcc3ec6b7107b0502d309faf59af6344c9b4e27c30d1234517",
+  "sourceSHA256": "0fbeef934ed2e31b89aeb7e0507391e9d9d763f580620e2d00e1f62f5558068c",
+  "wallSeconds": 7.775353767996421
+}

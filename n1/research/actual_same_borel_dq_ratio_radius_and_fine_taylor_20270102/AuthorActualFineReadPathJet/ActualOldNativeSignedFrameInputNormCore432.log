@@ -1,0 +1,10 @@
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000/ActualOldNativeSignedFrameInputNormCore432.lean:20:53: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [actualOldNativeSignedFrameInput432, ̲hh,̵i̵f̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeSignedFrameInputNorm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

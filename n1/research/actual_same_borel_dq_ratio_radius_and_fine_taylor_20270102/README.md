@@ -1,0 +1,9 @@
+# Original physical selected DQ, ratio locality, fine Taylor and actual ordered carriers
+
+The complete source-native finite physical DQ chain (32 strict reentry modules) supplies a linear weak-to-flat price on the actual original protected path/record/velocity bank; the final selected same-Borel theorem retains the literal successful selected record and actual weak path/root/mean requirements. The original selected held affine has its exact generated equation, and the original raw marked Haar source admits the complete complex signed-ratio integral with actual same Gaussian mean/covariance, Haar sinc ratio and partition phase. The applicable fixed positivity, weak geometry, support and measurability hypotheses are explicit.
+
+The original signed physical four-edge curvature Taylor (96 times the squared norm, before the registered pull) and actual selected read geometry are independently strict: actual fine/secondary retained first jets, complete determining field sets, raw L/f radius, and same original complete RatioLabel coefficient on literal b-ball field equality. Actual same-site coarse guard and coherent direct literal annular mismatch/defect are exact; full held Taylor assembly and ancillary absorption remain separate.
+
+Cold actual ordered reflected local PRE/Z phases, exact original conditional reader and finite Fock basis envelope, normalized unequal-block auxiliary/contact factorization under the original hypotheses. U13 actual physical weighted corrector moments and raw sign/capped E path coefficients, literal archive geometry and ENNReal half-series. Step05 actual original A0/coarse Schur and signed root/pin/P4 native receipts. No claim of the measured-retained comparison, full fitted law, unconditional U1 or score closure.
+
+All included native source/log/receipt or exact frozen source archive manifests. Independent local scope review. No score change.
