@@ -10565,6 +10565,122 @@ theorem actualExplicitMasterTraceHeldRadiusLocalJan02(anchor:Key)(σ:Signature)
     simp [actualHeldCompletion,hu,h ⟨⟨i,hu⟩,hn⟩]
   · simp [actualHeldCoordinate,hi]
 
+/-- The true selected post hard source is not inferred from
+class-wide Used. Each original long/failed role contributes its
+literal raw arguments to this resolved trace itself. -/
+theorem actualExplicitMasterTracePostHardRawJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (k:Key)(hk:k∈σ.members):
+    actualExplicitMasterPostRawHardArgumentsJan02 k⊆actualExplicitMasterTraceRawJan02 anchor σ ls:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  intro e he
+  have h0:e∈(GlobalTable p).keyRaw k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalSuppliedRawJan02
+    · exact Finset.mem_union_right _ he
+    · exact (Finset.mem_filter.mp hp).2.1
+  exact Finset.mem_biUnion.mpr ⟨k,hk,h0⟩
+
+theorem actualExplicitMasterTracePostHardLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (k:Key)(hk:k∈σ.members):
+    actualExplicitMasterPostHardProfileJan02 anchor σ (postKey k) z=
+      actualExplicitMasterPostHardProfileJan02 anchor σ (postKey k) z':=by
+  unfold actualExplicitMasterPostHardProfileJan02 actualOldOccupiedHardProduct432
+  apply Finset.prod_congr rfl
+  intro e he
+  rw [actualExplicitMasterTraceHeldRadiusLocalJan02 anchor σ ls z z' h e
+    (actualExplicitMasterTracePostHardRawJan02 anchor σ ls k hk he)]
+
+/-- The same resolved trace, not an arbitrary enlarged chart,
+contains every fine coordinate of a genuine protected post
+role's physical radial argument. -/
+theorem actualExplicitMasterTracePostProtectedFineJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (k:Key)(hk:k∈σ.members)(hs:actualExplicitMasterPostLengthEligibleJan02 k=true):
+    (actualExplicitMasterPostHullRoleJan02 (postKey k)).fine⊆
+      actualExplicitMasterTraceRawJan02 anchor σ ls:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  intro e he
+  have hr:ActualOldPhysicalRead432.raw e∈actualExplicitMasterPostProtectedReadsJan02 k:=
+    List.mem_append_left _ (actualCorrectedPostFineArgsReadJan02 C.gaugeStep.L
+      (actualExplicitMasterPostHullRoleJan02 (postKey k))
+      (actualExplicitMasterPostExteriorSitesRoleJan02 (postKey k)) e he)
+  have h0:e∈(GlobalTable p).keyRaw k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalRawTokenJan02
+    · simp only [List.mem_append]
+      simp [hs,hr,List.mem_append]
+    · exact (Finset.mem_filter.mp hp).2.1
+  exact Finset.mem_biUnion.mpr ⟨k,hk,h0⟩
+
+/-- The actual held vector, not just its norm, is identical
+under same resolved-trace coordinates on a registered raw link. -/
+theorem actualExplicitMasterTraceHeldVectorLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (e:Link N.val)(he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls)(ca:Fin 3):
+    actualCOuterHeldA (Aσ anchor σ) z (e,ca)=actualCOuterHeldA (Aσ anchor σ) z' (e,ca):=by
+  unfold actualCOuterHeldA
+  by_cases hi:∃i:Act,wMaster.loc i=(e,ca)
+  · obtain ⟨i,hi⟩:=hi
+    have ht:i∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=by
+      unfold actualExplicitMasterTraceUsedJan02
+      apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
+      left
+      simpa [hi] using he
+    have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls ht
+    have hn:⟨i,hu⟩∈actualExplicitMasterTraceNestedUsedJan02 anchor σ ls:=
+      (actualExplicitMasterTraceNestedUsedMemJan02 anchor σ ls _).mpr ht
+    rw [←hi,actualHeldCoordinate_at,actualHeldCoordinate_at]
+    simp [actualHeldCompletion,hu,h ⟨⟨i,hu⟩,hn⟩]
+  · simp [actualHeldCoordinate,hi]
+
+/-- On a length-eligible selected actual post role, original
+axial coarse profile arguments are fixed by V; the rotated
+fine vectors depend only on this trace's true active coordinates.
+The positive coarse chart gate is unchanged. -/
+theorem actualExplicitMasterTracePostOuterLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (k:Key)(hk:k∈σ.members)(hs:actualExplicitMasterPostLengthEligibleJan02 k=true):
+    actualExplicitMasterPostOuterProfileJan02 anchor σ (postKey k) z=
+      actualExplicitMasterPostOuterProfileJan02 anchor σ (postKey k) z':=by
+  unfold actualExplicitMasterPostOuterProfileJan02 actualCOuterProductDirect
+  split
+  · congr 1
+    apply List.map_congr_left
+    intro a ha
+    have hA:∀c,actualCOuterArgumentValue (Aσ anchor σ)
+        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z a c=
+      actualCOuterArgumentValue (Aσ anchor σ)
+        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z' a c:=by
+      intro c
+      cases a with
+      | coarse e=>rfl
+      | fine e=>
+        have he:e∈(actualExplicitMasterPostHullRoleJan02 (postKey k)).fine:=by
+          simpa [actualCorrectedPostFreshArgsJan02,actualCFreshOuterArguments] using ha
+        unfold actualCOuterArgumentValue actualCOuterRotatedFineA
+        apply Finset.sum_congr rfl
+        intro d _
+        rw [actualExplicitMasterTraceHeldVectorLocalJan02 anchor σ ls z z' h e
+          (actualExplicitMasterTracePostProtectedFineJan02 anchor σ ls k hk hs he) d]
+    have hn:actualCOuterArgumentNorm (Aσ anchor σ)
+        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z a=
+      actualCOuterArgumentNorm (Aσ anchor σ)
+        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z' a:=by
+      unfold actualCOuterArgumentNorm
+      simp only [hA]
+    rw [hn]
+  · rfl
+
 /-- Literal actual E good/hard/interior guards all replay
 exactly on the same trace, before applying the original
 principal/raw/companion scalar coefficients. -/
@@ -10890,6 +11006,87 @@ theorem actualExplicitMasterTraceLiftRestrictJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ)(i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls):
     actualExplicitMasterTraceLiftJan02 anchor σ ls (fun j=>z j.val) i.val=z i.val:=by
   simp [actualExplicitMasterTraceLiftJan02,i.property]
+
+/-- Local current Mayer and rare product replay on the same
+original nonratio key roster, keeping the malformed-key zero
+branch total. No local ratio is inserted here. -/
+theorem actualExplicitMasterTraceBaseLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (hCurrent:∀q:LocalOpt anchor σ ls,
+      actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q z=
+        actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q z'):
+    actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare z=
+      actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare z':=by
+  unfold actualExplicitMasterLocalDirectBaseJan02 actualOldGammaNonRatioBase432
+  rw [actualExplicitMasterTraceRareProductLocalJan02 anchor σ ls z z' h]
+  congr 1
+  apply Finset.prod_congr rfl
+  intro q _
+  split
+  · exact hCurrent _
+  · rfl
+
+theorem actualExplicitMasterTraceOwnerBaseLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (hCurrent:∀q:LocalOpt anchor σ ls,
+      actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q z=
+        actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q z')
+    (hOwner:∀o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      actualOldReverseSelectedOwnerFactor432 OG
+        (actualExplicitMasterLocalOwnerValuesJan02 anchor σ) β o z=
+      actualOldReverseSelectedOwnerFactor432 OG
+        (actualExplicitMasterLocalOwnerValuesJan02 anchor σ) β o z'):
+    actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
+      (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare) (fun _=>1) z=
+    actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
+      (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare) (fun _=>1) z':=by
+  unfold actualExplicitMasterLocalOwnerRatioBaseWeightJan02 actualOldReverseLocalOwnerScalarWeight432
+  rw [actualExplicitMasterTraceBaseLocalJan02 anchor σ ls z z' h hCurrent]
+  have hO:(∏o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      actualOldReverseSelectedOwnerFactor432 OG (actualExplicitMasterLocalOwnerValuesJan02 anchor σ) β o z)=
+    (∏o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      actualOldReverseSelectedOwnerFactor432 OG (actualExplicitMasterLocalOwnerValuesJan02 anchor σ) β o z') :=
+    Finset.prod_congr rfl hOwner
+  have hR:(∏g:actualExplicitGlobalMasterLocalRatiosJan02 σ,
+      actualExplicitMasterLocalRatioMayerJan02 anchor σ ls g z)=
+    (∏g:actualExplicitGlobalMasterLocalRatiosJan02 σ,
+      actualExplicitMasterLocalRatioMayerJan02 anchor σ ls g z') :=
+    Finset.prod_congr rfl (fun g _=>actualExplicitMasterTraceRatioLocalJan02 anchor σ ls g z z' h)
+  rw [hO,hR]
+
+/-- Exact one numerator replay reduces to the actual owner,
+current nonratio, and original assigned exterior source.
+Existing ratio and rare replay are already derived. -/
+theorem actualExplicitMasterTraceWeightedLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (hCurrent:∀q:LocalOpt anchor σ ls,
+      actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q z=
+        actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q z')
+    (hOwner:∀o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      actualOldReverseSelectedOwnerFactor432 OG
+        (actualExplicitMasterLocalOwnerValuesJan02 anchor σ) β o z=
+      actualOldReverseSelectedOwnerFactor432 OG
+        (actualExplicitMasterLocalOwnerValuesJan02 anchor σ) β o z')
+    (hAssigned:let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+      let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+      let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+      actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χHard χInt
+        (allClassMargins anchor σ ls) odd out d z=
+      actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χHard χInt
+        (allClassMargins anchor σ ls) odd out d z'):
+    actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z=
+    actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z':=by
+  unfold actualExplicitMasterLocalWeightedAtJan02
+  rw [hAssigned,actualExplicitMasterTraceOwnerBaseLocalJan02 anchor σ ls z z' h hCurrent hOwner]
 
 /-- Exact same original signed normalized marginal reentry of
 one local resolved activity. The remaining hReplay is the true
