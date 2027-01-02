@@ -45,3 +45,23 @@ complete native coimport with original physical metadata; current
 joint positive-body/fit and full marked local source. This source
 is useful to remove free aggregate assumptions but does not supply
 these upstream inputs itself.
+
+## Explicit original affine extension
+
+The accompanying ActualNativeAnnularAffineExtensionJan02 source
+defines the proof-only arrays rather than requesting arbitrary ones:
+on the original selected fine/noise row use the *actual weighted*
+current divided by the same positive sqrt(w); on an unselected row
+use the true physical nonlinear residual of the actual X itself.
+The original selected current receipt is immediate. No numerical
+registration or derivative is changed. For an unselected row the
+original hFA/hBA follow from hFT/hBT and the hFE/hBE difference is
+zero. For a selected row the original hFA/hBA and hFE/hBE follow
+respectively from the actual weighted inequalities
+|current|≤sqrt(w) A and |sqrt(w) trueResidual-current|≤sqrt(w) E.
+These weighted inequalities must come from the original actual
+current and physical weak germ, not from algebraic reweighting
+alone; the genuine same-source proof and constants are in the
+annular and local owner packets. This explicit extension prevents
+a bogus all-row requirement on an inactive actual numerical
+coordinate. It is source-only pending native coimport.
