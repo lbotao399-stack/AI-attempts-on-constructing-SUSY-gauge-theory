@@ -1,0 +1,6 @@
+exact four spin pin, physical charge, bilinear and word reflection checks PASS
+scale 0.15 T 0.1 normalized kernel eigenvalues [0.01119402 0.01611561 2.97269037]
+scale 0.15 T 0.7 normalized kernel eigenvalues [0.16303542 0.21284802 2.62411656]
+scale 5e-05 T 0.1 normalized kernel eigenvalues [1.95246477e-09 2.36038939e-09 3.00000000e+00]
+scale 5e-05 T 0.7 normalized kernel eigenvalues [2.79334960e-08 3.22109704e-08 2.99999994e+00]
+literal glued heat scalar + determinant check PASS; numerical diagnostics only
