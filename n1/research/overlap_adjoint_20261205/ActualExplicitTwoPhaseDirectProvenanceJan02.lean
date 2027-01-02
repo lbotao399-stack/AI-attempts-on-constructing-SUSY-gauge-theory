@@ -49,6 +49,7 @@ import ActualCorrectedScoreFixedCapsJan02
 import ActualExplicitTraceNestedMarginalJan02
 import ActualExplicitSelectedComparisonPartitionJan02
 import ActualExplicitSelectedOutputCoefficientPartitionJan02
+import ActualExplicitSelectedOutputSupportJan02
 import ActualExplicitRHSPhysicalRepairCapJan02
 import ActualNativeDirectGeneratedOwnerNumericsFromEnergyJan02
 import ActualNativeAnnularAffineExtensionJan02
@@ -14165,6 +14166,57 @@ theorem actualExplicitMasterPostExteriorProjectedJan02(anchor:Key)(σ:Signature)
   apply actualExplicitMasterPostQueryProjectedJan02 anchor σ ls hNames k
   unfold actualExplicitMasterPostQuerySupportJan02 actualExplicitMasterPostQuerySupportRoleJan02
   exact Finset.mem_union_right _ (Finset.mem_image_of_mem _ hx)
+
+/-- Actual D exterior endpoint belongs to the genuine
+selected component (not merely its key's registered support). -/
+theorem actualExplicitMasterPostEndpointSupportJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (hNames:Function.Injective regionNames)(k:Key)(hk:k∈σ.members)
+    (x:Site M.val)(hx:x∈actualExplicitMasterPostExteriorSitesJan02 k):
+    toNativeSite x∈σ.support:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  have ha:=(Finset.mem_filter.mp hp).2.1
+  have h:=actualExplicitMasterPostExteriorProjectedJan02 anchor σ ls hNames k x hx
+  rw [actualExplicitReboundReadExactJan02 DMn SLMn mult sites r Kset O C.cutF globalOrder
+    (GlobalTable p) ha] at h
+  have hs:=(Finset.mem_filter.mp hp).2.2.2
+  rw [←hs] at hk ⊢
+  unfold actualExplicitGlobalComponentSignatureJan02 actualSelectedGasComponentSupport
+  exact Finset.mem_biUnion.mpr ⟨k,hk,h⟩
+
+/-- All possible surviving original output coordinates of
+this genuine component lie in its true full support. This
+is a proof-only slot set, NOT extra gauge/read data. -/
+def actualExplicitMasterComponentOutputSlotsJan02(σ:Signature):Finset (SignedSlot NS):=
+  Finset.univ.filter (fun o=>toNativeSite (actualOldComparisonUnderlyingCoord432 o).1∈σ.support)
+
+/-- The actual positive post basis envelope itself cannot
+create an outside output slot. All graph endpoints belong
+to the same actual selected component; scalar and identity
+have empty word. --/
+theorem actualExplicitMasterPostBasisOutsideSupportJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (hNames:Function.Injective regionNames)
+    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
+    (B:Finset (SignedSlot NS))(hB:¬B⊆actualExplicitMasterComponentOutputSlotsJan02 σ):
+    actualExplicitMasterPostBasisPriceJan02 anchor σ dp sp B=0:=by
+  unfold actualExplicitMasterPostBasisPriceJan02
+  apply actualSelectedPostBasisPriceOutsideSupportJan02 _ _ 1 dp sp _
+    (actualExplicitMasterComponentOutputSlotsJan02 σ) B _ hB
+  intro role hrole x hx
+  obtain ⟨k,hk,rfl⟩:=List.mem_map.mp hrole
+  have hmem:k∈σ.members:=(List.mem_filter.mp hk).2
+  have hsite:(actualOldComparisonUnderlyingCoord432 x).1∈
+      actualExplicitMasterPostExteriorSitesJan02 k:=by
+    unfold actualExplicitMasterPostExteriorSitesJan02 actualExplicitMasterPostExteriorSitesRoleJan02
+    rcases he:postKey k with _|⟨p|p⟩
+    · simp [actualExplicitSelectedPostWordJan02,he] at hx
+    · simp only [actualExplicitSelectedPostWordJan02,he,List.mem_cons,List.mem_singleton] at hx
+      rcases hx with rfl|rfl <;> simp [he,actualOldComparisonUnderlyingCoord432]
+    · simp [actualExplicitSelectedPostWordJan02,he] at hx
+  exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,
+    actualExplicitMasterPostEndpointSupportJan02 anchor σ ls hNames k hmem _ hsite⟩
 
 /-- The original complete remote failure carries a real
 mandatory owner in precisely this selected local component.

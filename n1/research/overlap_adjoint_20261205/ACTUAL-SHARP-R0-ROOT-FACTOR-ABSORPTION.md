@@ -166,3 +166,12 @@ at nonzero coefficient is supported on its own component. Its
 farthest-slot position weight is therefore paid by the genuine
 connected-cover diameter with a spare exponent, not by the
 cardinality of the ambient output basis.
+The original positive per-basis envelope also has an exact
+support-preservation source: original Wick selected open word
+canonical coefficient is zero outside that word, and the true
+positive exterior convolution cannot create a slot outside
+the union of supporting bases. The actual selected post basis
+product is likewise supported by its literal concatenated
+two-letter D/empty SL roles, with both actual endpoint sites
+inside the same selected graph signature. No output farthest
+slot position bound is taken over ambient unrelated modes.
