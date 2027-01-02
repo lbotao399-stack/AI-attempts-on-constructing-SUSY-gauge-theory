@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldFiniteConnectorDQPhysical432": "6006b8d4bb5157206b44d23d7ed400458ef483cebf4ac5546b829ff539403158",
+    "ActualOldFlatProtectedMeanTangent432": "b0bfcb005e801a6c6db50d2d4a1c8bc8e2b7828acc1b2b6db79749dc904f349b",
+    "ActualOldNativePathJetFlatRebound432": "02febe7efdb9e6e6781b7542ab1058530b44965005eebf3d0d8749daea6ad3b0"
+  },
+  "exit": 0,
+  "logSHA256": "8289452d6f602a5c25549d6a2ab9fac3b208bd3c7de6b5617b482e307d66c719",
+  "module": "ActualOldFiniteConnectorDQFlatRead432",
+  "objectSHA256": "80528efdf681a88114baa2c2bd9963913fe1c9db073ddb288d9dd4861fb33609",
+  "planSHA256": "1d282cc61a839fbc22c9088184a8b4c59a0d59e185bce920b640f9eb0ac88780",
+  "sourceSHA256": "cf5865681d2c1b6fe6b6ba6ace71b584ccdbbf7c23c0110d9f2a1c4b0225466e",
+  "status": "STRICT_PASS",
+  "wallSeconds": 11.506322390996502
+}

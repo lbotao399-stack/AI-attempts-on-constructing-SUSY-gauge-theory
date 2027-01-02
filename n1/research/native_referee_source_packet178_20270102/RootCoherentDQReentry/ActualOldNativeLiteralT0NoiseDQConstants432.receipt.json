@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularSameBorelDQAllColors432": "4fb045a4752ec95f0938ecef5e5b50060ee594cf12eaf064746f599bcec11791",
+    "ActualOldNativeLiteralCenteredT0432": "344a1b12bff34ea9cf9eb886ead1a031125956ccf87d34117e128312ade628f8"
+  },
+  "exit": 0,
+  "logSHA256": "585f60423aa5704e7f64af52179b37d29cd87a6c0695de55c2b43519fef55c5a",
+  "module": "ActualOldNativeLiteralT0NoiseDQConstants432",
+  "objectSHA256": "8377cff47dcb8deb46c6231679e21ee5d56858df44a942a6185208173896777c",
+  "planSHA256": "1d282cc61a839fbc22c9088184a8b4c59a0d59e185bce920b640f9eb0ac88780",
+  "sourceSHA256": "bc2b907fd1104353b5360875e2fe2fdfb0235e86a5c2b712cc85015841cb17b4",
+  "status": "STRICT_PASS",
+  "wallSeconds": 144.94995843501238
+}
