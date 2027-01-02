@@ -1,4 +1,4 @@
-import YM.CF.Vp929.Retag.Mint
+import YM.CF.Vp929.Retag.Arrival
 import ActualSmoothRegBudgetJan02
 
 /-! Actual fixed-cutoff scalar-only native top. Same original Used/tiles,
@@ -314,6 +314,59 @@ lemma smoothRegistryJan02 (V : Orbit n) (hv:Rue.FleetS b.threshold V.1) : fueled
     by_contra he; apply hi; refine smoothRepresentedJan02 b D h fun j hj=>?_ ; by_contra hj'; have hx:clamp b j (smoothScalarEntryJan02 c b k κ z A j) V=0:=by unfold clamp; split; exact if_neg hj'; rfl
     exact he (prod_eq_zero hj hx)
   rw [if_pos (show coverF b _ V.1 ∧ _ from ⟨(recorded b D i).1,(recorded b D i).2⟩),record,prod_image (record_inj b D i).injOn]; exact prod_congr rfl fun j _=> (unclamp b V hv j (i j) _).symm
+
+lemma smoothScalarEarnsJan02 (σ γ w : ℝ) (hk0 : Continuous k)
+    (H0:Decent c b) (hr:12 ≤ b.B) (H: TagRoom b (σ:=σ) (γ:=γ))
+    (hh : ∀ (D:Support (More n)) U,
+      |smoothScalarMintJan02 c b k κ z A D U| ≤ offer σ D) :
+    Dark Utrue (smoothScalarEntryJan02 (n:=n) c b k κ z A) b w (Real.exp γ-1) :=
+  ⟨⟨fun i=> quote b i σ,
+    fun i=> smoothScalarShapeJan02 c b k κ z A i σ hk0 H0 hr w (hh _),
+    fun x=> TagRoom.earns b H x⟩,
+    fun s _ M hs i V τ _ => smoothScalarShapeTurnJan02 c b k κ z A i s M hs V τ⟩
+
+abbrev smoothScalarTopTagJan02 (z:ℂ): Pair (Corr n):=
+ ((0,smoothScalarEntryJan02 c b k κ z Complex.reCLM),
+  (0,smoothScalarEntryJan02 c b k κ z Complex.imCLM))
+
+lemma smoothScalarTopRealJan02 (β:ℝ) :
+    (smoothScalarTopTagJan02 (n:=n) c b k κ β).2=0:=by
+  refine Prod.ext rfl ?_; funext i x; change smoothScalarEntryJan02 _ _ _ _ _ _ i x=0
+  unfold smoothScalarEntryJan02; split; swap; rfl
+  unfold smoothScalarMintJan02; split_ifs
+  rw [←Complex.ofReal_neg,←Complex.ofReal_mul,←Complex.ofReal_exp,←Complex.ofReal_mul,
+    show ∀ v:ℝ,Complex.imCLM (v:ℂ)=0 from fun _=>rfl,mul_zero,map_zero]
+  rw [mul_zero,map_zero]
+
+lemma smoothScalarTopHoloJan02 (Z:Set ℂ)(f:ℂ→ℂ)(H:IsOpen Z)
+    (h:DifferentiableOn ℂ f Z) :
+    HoloCorr (s:=n) Z (smoothScalarTopTagJan02 c b k κ ∘ f):=by
+  constructor
+  · intro i v; change Holo Z (fun _=> ((0:Cipher n),0)); exact ⟨differentiableOn_const _,differentiableOn_const _⟩
+  intro i v; let D:=marks i
+  let G(z:ℂ):= if Used b i ∧ D⊆flags b.threshold v.1 then
+     (((#(patch i):ℝ)⁻¹ * smoothCutOwnerJan02 b k κ D v.1:ℝ):ℂ) *
+        Complex.exp (-f z* tagEnergy c b b D v.1) else 0
+  have he(z:ℂ)(A:ℂ→L[ℝ]ℝ): smoothScalarEntryJan02 c b k κ (f z) A i v= (A (G z)) • 1:=by
+    unfold G smoothScalarEntryJan02 smoothScalarMintJan02
+    split_ifs <;>(try simp only [map_zero,mul_zero,zero_smul]) <;>
+      first | rfl | (rw [Complex.ofReal_mul,mul_assoc,
+        show ∀ (z:ℂ)(x:ℝ),(x:ℂ)*z=x • z from fun z x=> (Complex.real_smul ..).symm,map_smul]; rfl) | tauto
+  have hg:DifferentiableOn ℂ G Z:=by unfold G; split
+    exact DifferentiableOn.const_mul ((h.neg.mul (differentiableOn_const _)).cexp) _
+    exact differentiableOn_const _
+  change Holo Z (fun z=> (smoothScalarEntryJan02 _ _ _ _ (f z) _ i v,
+    smoothScalarEntryJan02 _ _ _ _ (f z) _ i v))
+  dsimp only [Holo,Pair.plus,Pair.minus,Complex.reCLM_apply,Complex.imCLM_apply]
+  simp_rw [he,Complex.reCLM_apply,Complex.imCLM_apply,← Complex.coe_smul,smul_smul,
+    ← add_smul,←sub_smul,mul_comm Complex.I,Complex.re_add_im]
+  constructor
+  · exact hg.smul (differentiableOn_const _)
+  have hp : DifferentiableOn ℂ (starRingEnd ℂ ∘ G ∘ starRingEnd ℂ) ((starRingEnd ℂ) ⁻¹' Z):=
+    fun z hz=> (differentiableAt_conj_conj_iff.mpr
+      ((hg _ hz).differentiableAt (H.mem_nhds hz))).differentiableWithinAt
+  apply (hp.smul (differentiableOn_const (1:Cipher n))).congr
+  intro y _; congr 1; apply Complex.ext <;> simp [Complex.mul_re,Complex.mul_im]
 
 end YM.CF.SplitFlag
 end

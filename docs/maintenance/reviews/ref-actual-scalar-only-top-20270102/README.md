@@ -220,3 +220,35 @@ Independent finite registration diagnostic `python check_scalar.py`:
 PASS 256 exact signed finite registration models (rational root powers and
 exponents, disjoint owner sums, zero cutoff factors and positive reserve).
 This is a finite algebraic model, not an actual 4D fitted source or Lean replay.
+
+## 5. Native source provenance and native timing correction
+
+The `Paper/Target.lean` statement is from public reference PR #1639 head
+886cfeabfa1d5407e5c06ebb1895c4e19ae4b608; `formal/upstream.json`
+SHA256 b4b48cf80cd5a8733a431c4c7e62391b80047e8546a6b28912d7cb7ef9aae678,
+formal digest 16b701f56d3a82e80876adf31e454241fdc7d846442bff9364124128b30f8e38.
+The native modules above are assembled locally from the ORIGINAL upstream
+yang-mills-group/OpenAI-chiral-20261115 commit
+986dd35e0c0c930b90b0cd5886fb066ff7126be0 plus the pinned #1639 overlay.
+The listed native identifiers are local Git blob hashes, NOT a claim that
+those blobs are accessible from Botao's repository. See SOURCE-PROVENANCE.md
+for actual extraction excerpts and raw SHA256. In particular the Entry.lean
+blob b660c3df... is the overlay (adds the actual neutrality field to shape).
+
+The stronger exact native timing bound comes directly from
+`SplitFlag.capacity` in Retag/Size.lean: writing Q=Timing.M(log y), the
+actual Location.Boot yields y*t²=Q², and `Timing.many` there gives
+(2B+2B+1)^4 ≤ Q/4. The existing native `buy_retag` in Arrival.lean uses
+Re ζ≥y/4, not the .53y bound from the earlier physical lane.
+Thus Re ζ * gain(b) ≥ share Q²/64, while our cutoff cost
+C(B+1)^4=O(Q). In fact choose the SAME original σ=3Q for the full scalar
+mint, without changing native TagRoom, quote, γ or dleaf.
+For all sufficiently late y this follows from Q→∞ and the explicit
+fixed cutoff constants. This supersedes the generic delay phrasing in §3
+for the actual native `Location.Boot`.
+The new `smoothScalarEarnsJan02`, `smoothScalarTopRealJan02` and
+`smoothScalarTopHoloJan02` source-candidate adapters keep original
+Dark, real slice, and exact complex parameter holomorphic pair. The cutoff
+factor has no z dependence and is constant on the fixed field.
+They have not been elaborated; full native startup and all later fitted
+source remain open.
