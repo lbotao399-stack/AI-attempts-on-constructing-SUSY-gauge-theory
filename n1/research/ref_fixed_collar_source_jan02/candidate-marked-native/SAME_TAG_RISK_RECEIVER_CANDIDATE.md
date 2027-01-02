@@ -214,3 +214,17 @@ pict_r. The J/complement partition is then just finite support sums.
 No original pure_G assumption survives in this full even split.
 This file is still an uncompiled candidate: tactical finite-sum
 reindexing and elaboration need native replay.
+
+**Mixed source preservation in full even celt.** Do not project the
+physical GramM: Girt.BaseL and Stake.StageP carry that actual full
+GramM. `ActualEvenMixedReceivers.lean` instead projects only the
+standalone coefficient callback passed to existing Haro.photon or
+SuitP.zip. For every mixed mask quarter phase weight is exactly 1,
+so raw mixed port, CharM, crib and lyric are identically unchanged
+at every physical field, including derivatives. A supplied original
+BedP price remains valid for phasePlus (either original crumb or
+identically zero). The genuine PressB projection has same support,
+gauge law, and price. Thus the existing mixed photon applies to
+the very same curved physical field and Risk, via this exact
+coefficient identity. No change to BaseL, StageP, board, or source
+normalization.
