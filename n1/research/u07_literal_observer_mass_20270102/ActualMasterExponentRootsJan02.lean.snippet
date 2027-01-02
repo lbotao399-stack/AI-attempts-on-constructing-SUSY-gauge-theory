@@ -1,0 +1,80 @@
+/- Insert after actualExplicitMasterTraceCompleteReadEqJan02 in
+fresh master with patch_actual_exponent_roots.py applied.
+Source-only direct tokens, exact original actual key graph.
+Actual physical priorQSupport and anchor are original emitter data. -/
+
+theorem actualExplicitMasterExponentReadInCompleteJan02(p:GB)(k:Key)(v:Read)
+    (hp:(GlobalTable p).table.admissible)(hv:v∈MasterExponentRootRead k)
+    (hNames:Function.Injective regionNames):
+    v∈(GlobalTable p).keyRead k:=by
+  have h0:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k h0 hm hNames]
+  unfold actualExplicitMasterTraceCompleteReadJan02
+  simp [hv]
+
+local notation "Ex" => ActualStageExponentKey DMn.shape SLMn.shape E
+local notation "copyKey" e i => actualIncomingCopyKey mult Bset Kset O e i
+theorem actualExplicitMasterPriorRootActualSupportJan02(e:E)(i:Fin(mult (.inl e))):
+    priorEAnchor e∈globalOriginalESupport (copyKey (.inl e) i) ():=by
+  simpa [actualExplicitMasterOriginalESupportJan02,actualIncomingCopyKey] using
+    priorEAnchorMem e (Nat.zero_lt_of_lt i.isLt)
+
+local notation "rootCompGraph" p =>
+  actualProjectedDecoratedComponents N M C.gaugeStep.L C.cutF
+    (fun k=>actualOldOrdinaryProjectedGraphAdapter432 C.cutF ((GlobalTable p).table.decorated k))
+
+theorem actualExplicitMasterSameExponentCopyJoinJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
+    (e:Ex)(i j:Fin(mult e)):
+    (rootCompGraph p).Reachable (copyKey e i) (copyKey e j):=by
+  classical
+  cases e with
+  | inl e=>
+    apply actualExplicitGlobalSharedFineSiteJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) hp _ _ (priorEAnchor e)
+    · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+        (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+    · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+        (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+  | inr e=>
+    cases e with
+    | inl d=>
+      apply actualExplicitGlobalSharedCoarseSiteJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) hp _ _ d.1.1
+      · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+      · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+    | inr s=>
+      apply actualExplicitGlobalSharedCoarseSiteJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) hp _ _ s.1.1
+      · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+      · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+
+theorem actualExplicitMasterExponentAllOrZeroJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
+    (anchor:Key)(e:Ex)(i j:Fin(mult e)):
+    copyKey e i∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor ↔
+      copyKey e j∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor:=by
+  have h:=actualExplicitMasterSameExponentCopyJoinJan02 p hp hNames e i j
+  unfold actualExplicitGlobalComponentKeysJan02 actualOldLaterBranchComponent432 actualPhysicalComponentOf
+  rw [actualSelectedGasComponent_mem,actualSelectedGasComponent_mem]
+  exact ⟨fun hi=>hi.trans h,fun hj=>hj.trans h.symm⟩
+
+/- Consequently the existing actualIncomingCountAt has all-or-zero
+value and the actual complete first exponent divisor product is
+exactly the global factorial. In the projected term LocalDiv,
+the local ordered-key count agrees with actualIncomingCountAt
+because globalOrder.Nodup and hAll give exactly one selected key
+for every member of the actual type of exponent copies of e.
+Do not import a second factorial or outer embedding multiplicity.
+-/
