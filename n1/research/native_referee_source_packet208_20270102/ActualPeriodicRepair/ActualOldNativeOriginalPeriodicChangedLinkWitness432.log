@@ -1,0 +1,6 @@
+'XuGap.ActualRepairRectCuts432.actualRepairBoxSitesSameBall432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRepairChangedLinkStrongWitness432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
