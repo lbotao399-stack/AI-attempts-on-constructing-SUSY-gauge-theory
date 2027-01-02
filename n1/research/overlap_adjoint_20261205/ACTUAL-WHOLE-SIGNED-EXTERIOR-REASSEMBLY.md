@@ -158,3 +158,16 @@ flag syntax sources; their exact historical emitter binding
 and true measured rooted cap remain explicit. The actual
 numbered E carrier is Sigma, so its selected grouped label
 projection is first field, not subtype-value projection.
+
+Historical thresholds are fixed by the actual original level
+ratio product and x_s reference before fitting, not trial β.
+The same chronological schedule constructs the ordinary-stage
+scalar record, with previous outgoing tc exactly current incoming
+t, and preserves the independently chosen bf/bc/rsel. The master
+has the explicit literal source receipt and exact reference
+increment/adjacent threshold theorem. This still has to be
+instantiated by the actual all-depth chronological stage producer,
+not inferred from an arbitrary existing fitted scalar record.
+The ordinary fresh stage legality now includes the literal
+historical-scale receipt before graph/fit, as a proposition
+only (no extra numerical factor or choice multiplicity).

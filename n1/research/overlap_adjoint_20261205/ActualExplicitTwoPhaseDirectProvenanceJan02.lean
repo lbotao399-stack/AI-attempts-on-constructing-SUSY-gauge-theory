@@ -34,6 +34,7 @@ import ActualEmittedWindowMaskQueriesJan02
 import ActualIntrinsicLocalPriorCompleteQueryJan02
 import ActualCurrentGroupedPriorStaticReceiverJan02
 import ActualHistoricalRestoredOwnerQFlagJan02
+import ActualHistoricalChronologicalThresholdJan02
 import ActualCorrectedUniformLabelMajorantJan02
 import ActualCorrectedStaticPriceIsoJan02
 import ActualCorrectedScoreFixedCapsJan02
@@ -2958,6 +2959,33 @@ local notation "actualGaugeScheduleLegal"=>
 theorem actualExplicitMasterGaugeScheduleLegalJan02:actualGaugeScheduleLegal:=
   ⟨hIncoming,gaugePlanReceipt.hAdmission,gaugePlanReceipt.hStepL,gaugePlanReceipt.hRow⟩
 
+/-- The actual reference schedule (not the fitted trial β)
+determines the original ordinary-stage thresholds. A fresh
+caller instantiates the scalar record by the literal constructor
+below before fitting, using the same original level ratios.
+This receipt is distinct from the stationary J/row plan. -/
+structure ActualExplicitMasterHistoricalScaleReceiptJan02 where
+  x0:ℝ
+  ratio:ℕ→ℕ
+  level:ℕ
+  base:ℕ→ActualPhysicalRowScalars
+  positive:∀s,0<ratio (s+1)
+  actualStep:ratio (level+1)=C.gaugeStep.L
+  actualY:y=actualHistoricalReferenceXJan02 x0 ratio (level+1)
+  actualScalars:v=actualHistoricalOrdinaryScalarsJan02 x0 ratio base level
+
+theorem actualExplicitMasterHistoricalScaleAdjacentJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y)):
+    (actualHistoricalOrdinaryScalarsJan02 H.x0 H.ratio H.base (H.level+1)).tc=v.t:=by
+  rw [H.actualScalars]
+  exact actualHistoricalOrdinaryScalarAdjacentJan02 H.x0 H.ratio H.base H.level
+
+theorem actualExplicitMasterHistoricalScaleIncrementJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y)):
+    y=actualHistoricalReferenceXJan02 H.x0 H.ratio H.level+
+      (11/(3*Real.pi^2))*Real.log (C.gaugeStep.L:ℝ):=by
+  rw [H.actualY,actualHistoricalReferenceXSuccJan02 H.x0 H.ratio H.positive,H.actualStep]
+
 variable (hκmin:0<κmin)
 /-- Actual scheduled finite-mesh physical row identity and
 before-L strict fine-plaquette price, on exactly C.row and
@@ -3057,7 +3085,8 @@ local notation "actualStageLegality"=>
   queryBase=actualExplicitMasterFreshRegionQueryBaseJan02 ∧
   (∀s∈(Finset.univ:Finset Seed),∀e∈declaredStencil s,
     actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF e⊆
-      originalFullSeedHalo851 sites (bRegion:ℝ) s)
+      originalFullSeedHalo851 sites (bRegion:ℝ) s) ∧
+  Nonempty (ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
 -- The original physical U raw arguments (not additional graph/outer
 -- measure metadata); complete prior emitted reads and chosen tensor
 -- geometric Wick argument lists are decoded below.
