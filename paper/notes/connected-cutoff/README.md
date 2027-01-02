@@ -88,9 +88,10 @@ permutation signs. [Paper/RetainedCumulants.lean](Paper/RetainedCumulants.lean)
 and [Paper/LatticeCumulants.lean](Paper/LatticeCumulants.lean) require
 Cauchy retained readings and explicit bounds for each connected subword.
 These hypotheses and the vanishing centered difference still need estimates
-on the actual fitted trajectory. The sharp gauge endpoint uses the target
-Berezin coefficients. Matching occupied-state coefficients, joint test
-bounds and the compensated vacuum limit are separate obligations.
+on the actual fitted trajectory. [Occupied.md](Occupied.md) derives the sharp endpoint directly from
+the native occupied ket, with the signs, mass orientation and ordered
+sources fixed. The remaining estimates concern the evolution of these
+insertions, joint test bounds and the compensated vacuum limit.
 
 ## Replay
 
@@ -104,6 +105,8 @@ export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
 cd "$work/project"
 lake build YM.CF.Lattice.Overlap YM.CF.Lattice.Local YM.CF.Index.Mod4 YM.CF.Matter.Rep
 lake build YM.Extra.WILSON_STARTUP.Design YM.CF.Reef.Pole YM.CF.Thera.Lawn
+lake build YM.CF.Fock.Salary YM.CF.Sedge.Craft YM.CF.Sedge.Pause YM.CF.Lattice.Reference
+lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake env python3 -I -B "$note/check.py" "$PWD"
 python3 -I -B "$note/flat_spectrum.py"
 ~~~

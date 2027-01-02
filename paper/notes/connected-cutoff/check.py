@@ -9,7 +9,8 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit"]
+ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
+         "MarkedPolynomial", "NativeDensity"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -20,6 +21,23 @@ EXTRA = {
     "Target": "Topology.Algebra.Group.Matrix",
 }
 AUDIT = {
+    "Paper.Occupied": """on_words integral_unique gaussian_inverse gaussian_top gaussian_unique gaussian_iff
+       right_contraction source_from_car mixed_linear raw_apply raw_anti raw_sq raw_vector
+       raw_mixed square_neg boundary_split boundary_mixed erasers_eq boundary_ket
+       boundary_bra slope_vector kernel_skew boundary_change sea_gaussian body_eq stage_eq
+       filled_norm filled_sea sea_scalar filled_neg sea_scalar_neg pair_row top_unique
+       top_scalar reverse_pairing top_on_filled oriented_sea physicalP_projection
+       physicalQ_projection physicalJ_skew physicalJ_orthogonal physicalJ_real
+       physicalJ_unitary physicalQ_intertwines physical_massless physical_kernel
+       physical_reference physicalP_intertwines physical_massive_kernel physicalQ_trace
+       physical_gluino_integral physical_fock_data physical_reading physical_vacuum
+       density_eq sea_integral sea_expectation sea_smooth sea_sharp colourBasis_turn
+       colourBasis_iso colourBasis_co colourBasis_pair colour_iso colour_co colour_transpose
+       colour_spin colour_pair colour_reference colour_projector colour_doubled
+       transport_inner transport_filled transport_reference transport_spectral common_vacuum
+       return_transport unseam_ref unseam_changeM guard_regular ad_links coordinates_ref
+       coordinates_changeM native_vacuum native_reading coordinates_smul mask_guard bare_eq
+       bare_integral bare_finite bare_expectation bare_correlation""",
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
@@ -39,7 +57,14 @@ AUDIT = {
        haarGram_small haarGram_identity haarGram_positive_type haarGram_smooth_matrix
        haarGram_wilson haarGram_eq_of_trace haarGram_trace_profile haarGram_trace_endpoint
        physicalBump_cutoff unitBump_gram unitBump_cutoff haarGram_exists
-       gram_regular gram_lattice""",
+       gram_regular gram_lattice
+       orientedPair_skew orientedPair_form gaussian_add gaussian_pair_difference
+       gaussian_pair_reversed gaussian_mixed_difference gaussian_span_iff
+       gaussian_even_reading gaussian_even_word gaussian_reading_ext marked_berezin_parity
+       marked_berezin_ext marked_lattice_word post_couple_eq openC_eq lick_zero tread_zero
+       cost_zero song_zero hum_zero candle_zero changeM_eq_sized shift_pairing
+       projector_pairing norm_filled_of_pairing occP_filled_norm changeM_eq_filled
+       cut_pairing changeM_vacuum""",
     "Paper.Reflection": """sign_heat_bound heat_weight_bound marked_lipschitz
        heat_kernel_bound heat_marked_bound fine_kernel_bound fine_marked_bound
        fine_weight_bound fine_word_bound column_continuous fine_field_bound
