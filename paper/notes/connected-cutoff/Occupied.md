@@ -481,3 +481,56 @@ renormalized fields, verify the uniform vacuum bound on the chosen fitted
 histories, and control the centered difference to the fixed smooth
 regulator in [RetunedLimit.lean](Paper/RetunedLimit.lean). The finite
 error inequality alone does not establish any of these three assertions.
+
+## 16. Relative convergence on all measurable events
+
+Fix a period and retained level and suppose the eventual penalty bound
+of §13 holds. The subsequence from that section works unchanged.
+For each $\varepsilon>0$, all sufficiently deep cutoffs obey both bounds
+
+$$
+\begin{aligned}
+\left|\langle f\rangle_n-\int f\,d\mu_i\right|
+ &\le\varepsilon\int |f|\,d\mathrm{Haar},\\
+|\mu_{n,i}(A)-\mu_i(A)|&\le\varepsilon\mu_i(A).
+\end{aligned}
+$$
+
+The first estimate is simultaneous for every bounded measurable complex
+$f$, with no common bound on the sup norms. The second is simultaneous
+for every measurable $A$. Both $A$ and $f$ can depend on $n$.
+Thus the projected probabilities converge in total variation, with
+relative control of the probabilities of shrinking events.
+The error is zero on null events.
+
+The proof uses the noise in a single native transition. With $s$ the
+signed coupling times the penalty, $a$ the reciprocal of the one-link
+normalization and $Q$ the predicted coarse links, the possible densities
+belong to the continuous image of a compact parameter space,
+
+$$
+(s,a,Q)\longmapsto
+\left[V\longmapsto\prod_e a\exp(-s\,\mathrm{price}(V_e Q_e^{-1}))\right],
+\qquad |s|\le b,\qquad 0\le a\le e^{2b}.
+$$
+
+[NoiseCompact.lean](NoiseCompact.lean) proves this independently of
+the fine lattice and the prediction rule. [NoiseProbe.lean](NoiseProbe.lean)
+pairs each density with $f$. On the Haar $L^1$ unit ball the resulting
+functions of the density vanish at zero and are 1-Lipschitz in the
+uniform norm. [CompactTests.lean](CompactTests.lean) uses two finite
+nets, first on the compact family of densities and then on the resulting
+vectors of complex values. [NoiseReading.lean](NoiseReading.lean) proves
+that the native sum over choices is a convex combination. Positivity
+and normalization at the next finer level preserve the net error.
+
+[MeshTV.lean](MeshTV.lean) therefore upgrades convergence of the
+finitely many representative tests to uniform convergence on the ball.
+[IntegralOscillation.lean](IntegralOscillation.lean) rescales by radii
+strictly above the integral norm to allow zero norm.
+[MeshRelative.lean](MeshRelative.lean) applies the lower Haar bound
+of §13 to the indicator estimate and proves both conclusions on a single
+subsequence for every indexed period and retained level. The threshold
+can depend on the period, level and tolerance. The comparison involves
+the projected gauge marginal. It supplies no control of the unprojected
+Grassmann residual of §15.

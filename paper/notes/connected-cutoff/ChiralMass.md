@@ -118,3 +118,67 @@ action and its massive comparisons. If $N\ge2$, $0<t\le1/2000$,
 $0\le K\le N$ and $0\le2 A\exp(1)\le N$, the site bound gives
 $Z(N^{-7})/Z(0)\le2$. Establishing the stated bound on the actual
 ordered products remains open.
+
+## Separated physical insertions
+
+At a fixed gauge field let $D$ denote the overlap operator with the
+specified cut. Use the same auxiliary Gaussian as in
+`Paper.fiber_bilinear`. [ShearPair.lean](ShearPair.lean) proves the
+one-pair formula in the presence of a preceding polynomial $Y$. Its
+derivatives in the auxiliary variables on the two relevant rows of $C$
+must vanish. Write $\langle\cdot\rangle$ for the unnormalized Berezin
+integral with block kernel $(-C)\oplus(CD)$. The exact sign is
+
+$$
+\langle Y(\xi_p+\lambda_p)(\xi_q+\lambda_q)\rangle
+=\langle Y\lambda_p\lambda_q\rangle
++C_{qp}\langle Y\rangle .
+$$
+
+The two mixed terms vanish by Gaussian integration by parts. In the
+term with two auxiliary variables the derivative of $Y\xi_p$ contributes
+$Y$ at the index $p$. The reversed order $qp$ in the contraction is
+essential. For either chirality the spin and color sum of this term is
+$-6\langle Y\rangle$.
+
+[ShearSupport.lean](ShearSupport.lean) verifies the derivative condition
+for all the other insertions at distinct sites and any polynomial in
+the physical variables. [ShearWord.lean](ShearWord.lean) removes the
+auxiliary field one site at a time. Each physical bilinear is even, so
+moving it past the other factors gives no additional sign. The auxiliary
+vacuum integral enters once for the whole word. It is nonzero and
+independent of the gauge field. At a regular background the physical
+Berezin integral can therefore be nonzero only when
+
+$$
+\operatorname{latticeIndex}=2\sum_j
+\begin{cases}
+1 & u_j=\mathrm{true},\\
+-1 & u_j=\mathrm{false}.
+\end{cases}
+$$
+
+This selection rule is for separated sites. Contact terms in the
+auxiliary mass expansion above remain in place.
+
+## Odd orders of the renormalized bilinears
+
+[OddPhysical.lean](OddPhysical.lean) obtains distinct sites from
+`Paper.TimeOrdered` whenever the sampled test is nonzero. The index
+theorem supplies $B_0$ and, for each $B\ge B_0$, a positive admissibility
+radius on lattices of side $M\cdot2\cdot B$ for every $M$.
+Within this radius the index is divisible by four. For odd order the
+charge sum is odd and the physical insertion vanishes pointwise on the
+support of the gauge law. [OddMixture.lean](OddMixture.lean) expands
+the mixing matrix without reordering the word. Either bilinear can mix
+with the other. The statistics condition in the target excludes mixing
+with the fermionic fields.
+
+[OddComparison.lean](OddComparison.lean) takes a single smooth
+`unitBump` inside that radius. For all positive sharp thresholds up to
+the chosen radius (also bounded by $1/2000$), both correlations and the
+entire centered comparison integral vanish at every finite cutoff,
+even for different mixing matrices and different couplings. The proof
+does not divide by a background-dependent Pfaffian. It says nothing
+about vanishing of even bilinear correlations or the general mixed
+supercurrent products.

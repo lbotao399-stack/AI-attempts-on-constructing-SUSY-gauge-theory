@@ -11,6 +11,10 @@ products, the mass derivative and the connected boundary estimate.
 
 [The chiral source](ChiralMass.md) treats all mass orders, the axial
 selection rule, and the unresolved uniform bounds.
+[OddComparison.lean](OddComparison.lean) proves exact equality to zero
+for the two regulators and their centered difference for every odd
+time-ordered product of renormalized chiral bilinears on the
+admissible lattices of the index theorem.
 
 [MeshLimit.lean](MeshLimit.lean) proves one common sharp cutoff
 subsequence for all countably indexed periods, each fixed observing
@@ -29,6 +33,11 @@ to integrable Fock operators under a uniform normalized vector bound.
 [MeshRecovery.lean](MeshRecovery.lean) gives the residual estimate
 still required to reconstruct the local fields. See
 [Occupied, §§14–15](Occupied.md#14-integrable-operators-on-the-tagged-fock-space).
+
+[MeshRelative.lean](MeshRelative.lean) upgrades the projected gauge
+limit to uniform relative control of all measurable events at each
+fixed period and level, including cutoff-dependent events of vanishing
+probability. The same subsequence works throughout.
 
 ## A heat comparison with the local action retained
 
@@ -168,6 +177,8 @@ lake build YM.CF.Fock.Salary YM.CF.Sedge.Craft YM.CF.Sedge.Pause YM.CF.Lattice.R
 lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake build YM.CF.Spire.City YM.CF.Tap.Gamin YM.CF.Skye.Snap YM.RG.Block
 lake build YM.CF.Scree.Locus YM.CF.Skye.Pine YM.RG.Masks
+lake build Mathlib.Topology.CompactOpen Mathlib.Topology.MetricSpace.Pseudo.Pi Mathlib.Data.Set.Finite.Range Mathlib.Tactic.Ring
+lake build Mathlib.MeasureTheory.Integral.Bochner.Set Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 lake build Mathlib.MeasureTheory.Measure.SeparableMeasure Mathlib.Analysis.Normed.Module.WeakDual Mathlib.Topology.MetricSpace.Cauchy
 lake build Mathlib.MeasureTheory.Function.ContinuousMapDense Mathlib.MeasureTheory.Measure.Prokhorov Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 lake build YM.CF.Vale.Basil YM.CF.Girt.Bridge YM.CF.Girt.Quay YM.CF.Skye.Bent YM.Push.SECTOR_MEASURE.Decompose YM.CF.Vale.Spur

@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -136,7 +136,19 @@ AUDIT = {
        retainedRatio_dist_le orbit_operator_varying approx_cauchySeq approx_limit
        approx_limit_error mesh_operator_limit gauge_operator_integrable
        mesh_operator_agreement mesh_operator_unital mesh_operator_norm_lower mesh_threshold
-       mesh_joint_error mesh_joint_limit signedPair_eq signedPair_sum signedPair_pow
+       mesh_joint_error mesh_joint_limit compact_test_net uniform_probe_limit
+       gauge_noise_compact noise_compact kernel_likelihood_sum noise_smul_integrable
+       scalarPull_noise_eq scalarPull_noise_le_of_integrable scalarPull_noise_le
+       noiseProbe_zero noiseProbe_integrable noiseProbe_dist_le noiseProbe_sub
+       mesh_reading_oscillation mesh_haar_L1_limit integral_oscillation event_oscillation
+       mesh_marginal_integral mesh_haar_error mesh_relative_error mesh_common_relative
+       pair_average_left shear_gluino second_gluino charge_row_deriv shear_pair_component
+       shear_pair shear_second_gen shear_first_gluino deriv_second_zero
+       shear_append_bilinear shear_support physical_bilinear_even physical_bilinear_commute
+       shear_commute shear_word fiber_word physical_axial_selection quarter_word
+       physical_odd_bilinears odd_bilinear_column ordered_sites_injective
+       ordered_bilinears_zero odd_bilinear_regulators odd_bilinear_limits
+       odd_bilinear_comparison signedPair_eq signedPair_sum signedPair_pow
        sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites sigmaMoment_site_growth
        massCoeff_of_sites mass_ratio_site_growth sharpLaw_sigmaMoment_sites
        sharpLaw_mass_ratio_sites
