@@ -228,3 +228,19 @@ gauge law, and price. Thus the existing mixed photon applies to
 the very same curved physical field and Risk, via this exact
 coefficient identity. No change to BaseL, StageP, board, or source
 normalization.
+
+`ActualEvenCelt.lean` finally aggregates the actual full even
+ordinary degree-two paid residual. The physical GramM and every
+original selected dependency remain fixed. The mixed proof uses
+its original Px/Canvas via coefficient-only neutral receiver, with
+old mixed scalar and mixed long/short prices. The same-tag proof
+uses the original actual same chart (a possibly separately chosen
+mathematical gauge witness, which is unrotated before evaluation),
+both charged owners and the genuine J/complement, with charged
+flat born terms subtracted once. The full price is original mixed
+PU plus same-tag long and same-tag short actual mask ledgers.
+The source identity used is winHEven, not old mixed pure_G.
+This is not yet a compiled actual producer: native prerequisites
+are absent and all candidate Lean scripts need normal replay.
+The next step is source-level binding of this new degree-two price
+to the original rateT/Strung output and full primitive bank.
