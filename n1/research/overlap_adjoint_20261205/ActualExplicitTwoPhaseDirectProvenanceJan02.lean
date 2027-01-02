@@ -35,6 +35,13 @@ import ActualIntrinsicLocalPriorCompleteQueryJan02
 import ActualCurrentGroupedPriorStaticReceiverJan02
 import ActualHistoricalRestoredOwnerQFlagJan02
 import ActualHistoricalChronologicalThresholdJan02
+import ActualHistoricalChronologicalResetReentryJan02
+import ActualHistoricalReferenceTauMonotoneJan02
+import ActualHistoricalEAnchorWeightedRootJan02
+import ActualHistoricalEAnchorToHitJan02
+import ActualHistoricalPhysicalCoverMetricJan02
+import ActualPresentIntrinsicPriorJan02
+import ActualExplicitSelectedRecordComponentSignJan02
 import ActualCorrectedUniformLabelMajorantJan02
 import ActualCorrectedStaticPriceIsoJan02
 import ActualCorrectedScoreFixedCapsJan02
@@ -816,6 +823,16 @@ variable (priorRaw:Config N.val→Q→Finset Mark→Finset (SignedSlot (Slot N.v
 variable (priorPrice:Config N.val→Q→Finset Mark→Finset (SignedSlot (Slot N.val))→ℝ)
 variable (priorPriceBound:∀U q,q∈priorShape.keys→∀I A,‖priorRaw U q I A‖≤priorPrice U q I A)
 local notation "P"=>actualExplicitPriorEmissionJan02 priorShape priorRaw priorPrice priorPriceBound
+
+/-- Actual previous structural E and K emitter labels. The
+grouped source may have many numbered q records for one label,
+but the norm enumerates that true grouped label once. -/
+def actualExplicitMasterPriorPresentEJan02:Finset E:=
+  (priorShape.keys.filterMap (fun q=>match priorShape.emission q with
+    | .inl e=>some e | .inr _=>none)).toFinset
+def actualExplicitMasterPriorPresentKJan02:Finset K:=
+  (priorShape.keys.filterMap (fun q=>match priorShape.emission q with
+    | .inl _=>none | .inr k=>some k)).toFinset
 local notation "Owner" => originalFullSeedComponent851 sites r
 local instance : DecidableEq Owner:=Classical.decEq _
 local notation "Bset" => actualOldGlobalFullOwnerRoster432 sites r
@@ -2294,6 +2311,10 @@ def actualExplicitMasterGroupedESupportJan02(e:E):Finset (Site N.val):=by
 -- emitted support. This is the required source receipt for the
 -- actual previous physical emitter, not a numerical survival test.
 variable (priorEAnchor:E→Site N.val)
+-- Exceptional coefficients keep their actual stored old anchor
+-- as well as their assigned support. The hit site is NOT this
+-- anchor in the original 119.5 slot weight.
+variable (priorKAnchor:K→Site N.val)
 variable (priorEAnchorMem:∀e:E,0<mult (.inl e)→
   priorEAnchor e∈actualExplicitMasterGroupedESupportJan02 priorQSupport e)
 def actualExplicitMasterOriginalESupportJan02(k:Key)(_q:IndependentSource k):Finset (Site N.val):=
@@ -3069,6 +3090,9 @@ local notation "actualStageLegality"=>
     actualExplicitMasterPostStencilJan02 k⊆actualExplicitMasterPostRectangleJan02 k∧
     0≤postRect*r∧10*postRect*r<(M.val:ℝ)) ∧
   (∀e:E,0<mult (.inl e)→priorEAnchor e∈actualExplicitMasterGroupedESupportJan02 priorQSupport e) ∧
+  (∀e∈actualExplicitMasterPriorPresentEJan02,
+    priorEAnchor e∈actualExplicitMasterGroupedESupportJan02 priorQSupport e) ∧
+  (∀k∈actualExplicitMasterPriorPresentKJan02,priorKAnchor k∈KPacking.original k) ∧
   HEq T (actualCorrectedLiteralT0ReferenceJan02 (hNM:=C.hNM) C.cutF V
     actualSampleFrameOrder literalT0Seam) ∧
   ratioSelected⊆ratioKeep ∧
@@ -14694,6 +14718,99 @@ def actualExplicitMasterHistoricalGroupedCapJan02:E⊕K→Finset Mark→Bs→ℝ
   actualHistoricalMinimalGroupedCapJan02 P
     (fun U=>actualCurrentPriorBadSetJan02 U v.t)
     actualExplicitMasterHistoricalPriorSupportJan02 KPacking.flags
+
+/-- The exact original current fine b(y) connected cover
+and farthest physical signed slot distance. These are
+computed on the true previous emitted support/current
+fine lattice, not an unrelated abstract metric or cover
+number callback. The same chronological reference gives
+the actual previous output cover at its adjacent level. -/
+def actualExplicitMasterPriorCoverAtJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (e:E⊕K):ℝ:=
+  actualHistoricalPhysicalCoverNumberJan02
+    (actualHistoricalFineCoverJan02 H.x0 H.ratio H.level)
+    (actualExplicitMasterHistoricalPriorSupportJan02 e)
+
+theorem actualExplicitMasterPriorCoverAdjacentJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))(e:E⊕K):
+    actualExplicitMasterPriorCoverAtJan02 H e=
+      (actualHistoricalPhysicalCoverNumberJan02
+        (actualHistoricalOutputCoverJan02 H.x0 H.ratio (H.level+1))
+        (actualExplicitMasterHistoricalPriorSupportJan02 e):ℝ):=by
+  rw [actualHistoricalCoverAdjacentJan02]; rfl
+
+/-- Distinguish the original regular anchor norm from the
+exceptional K physical support hit norm. Actual present
+emission label image is enumerated once. E cannot be
+changed to a support hit norm without the spare exponent. -/
+def actualExplicitMasterPriorEAnchorNormJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (cap:E⊕K→Finset Mark→Bs→ℝ)(root:Site N.val)(h:ℝ)(I:Finset Mark):ℝ:=
+  actualHistoricalEAnchorNormJan02 cap priorEAnchor actualExplicitMasterPriorPresentEJan02 root
+    (fun e=>actualExplicitMasterPriorCoverAtJan02 H (.inl e))
+    (fun o B=>(actualHistoricalFarthestSlotJan02 o B:ℝ)) h I
+
+def actualExplicitMasterPriorKHitNormJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (cap:E⊕K→Finset Mark→Bs→ℝ)(root:Site N.val)(h:ℝ)(I:Finset Mark):ℝ:=
+  ∑k∈actualExplicitMasterPriorPresentKJan02.filter (fun k=>root∈KPacking.original k),
+    Real.exp (actualExplicitMasterPriorCoverAtJan02 H (.inr k))*
+      ∑B:Bs,h^B.card*(1+(actualHistoricalFarthestSlotJan02 (priorKAnchor k) B:ℝ))^2*cap (.inr k) I B
+
+theorem actualExplicitMasterPriorKHitNormMonotoneJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (cap cap':E⊕K→Finset Mark→Bs→ℝ)(root:Site N.val)(h:ℝ)(hh:0≤h)(I:Finset Mark)
+    (hle:∀k B,cap (.inr k) I B≤cap' (.inr k) I B):
+    actualExplicitMasterPriorKHitNormJan02 H cap root h I≤
+      actualExplicitMasterPriorKHitNormJan02 H cap' root h I:=by
+  unfold actualExplicitMasterPriorKHitNormJan02
+  apply Finset.sum_le_sum
+  intro k _
+  apply mul_le_mul_of_nonneg_left _ (Real.exp_nonneg _)
+  apply Finset.sum_le_sum
+  intro B _
+  exact mul_le_mul_of_nonneg_left (hle k B) (mul_nonneg (pow_nonneg hh _) (sq_nonneg _))
+
+/-- Reenter the exact original old measured reset norm at
+the same chronological physical scale. E uses its actual
+anchor; K uses its support hit but stored anchor in its
+slot weight. Both compute the genuine current fine cover
+(which equals the actual previous output cover). The old
+fitted E derivative/value cap still genuinely supplies
+its historical norm, not inferred from this value receiver. -/
+theorem actualExplicitMasterHistoricalRootResetReentryJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (oldCap:E⊕K→Finset Mark→Bs→ℝ)(hOld0:∀e I B,0≤oldCap e I B)
+    (hOld:∀U e I B,actualHistoricalPriorDomainJan02
+      (fun U=>actualCurrentPriorBadSetJan02 U v.t)
+      actualExplicitMasterHistoricalPriorSupportJan02 KPacking.flags e U→
+      actualHistoricalPointGroupedPriceJan02 P U e I B≤oldCap e I B)
+    (root:Site N.val)(h:ℝ)(hh:0≤h)(I:Finset Mark)
+    (hx:0<actualHistoricalReferenceXJan02 H.x0 H.ratio H.level)
+    (hlog:16≤Real.log (actualHistoricalReferenceXJan02 H.x0 H.ratio H.level))
+    (hE:actualExplicitMasterPriorEAnchorNormJan02 H oldCap root h I≤
+      actualHistoricalOutputWeightJan02 H.x0 H.ratio (H.level+1)/1000)
+    (hK:actualExplicitMasterPriorKHitNormJan02 H oldCap root h I≤
+      actualHistoricalOutputWeightJan02 H.x0 H.ratio (H.level+1)/1000):
+    actualExplicitMasterPriorEAnchorNormJan02 H actualExplicitMasterHistoricalGroupedCapJan02 root h I≤
+      16*actualHistoricalOutputWeightJan02 H.x0 H.ratio H.level∧
+    actualExplicitMasterPriorKHitNormJan02 H actualExplicitMasterHistoricalGroupedCapJan02 root h I≤
+      16*actualHistoricalOutputWeightJan02 H.x0 H.ratio H.level:=by
+  have hbound:∀e J B,actualExplicitMasterHistoricalGroupedCapJan02 e J B≤oldCap e J B:=
+    actualHistoricalMinimalGroupedCapLeJan02 P
+      (fun U=>actualCurrentPriorBadSetJan02 U v.t)
+      actualExplicitMasterHistoricalPriorSupportJan02 KPacking.flags oldCap hOld0 hOld
+  have he0:actualExplicitMasterPriorEAnchorNormJan02 H actualExplicitMasterHistoricalGroupedCapJan02 root h I≤
+      actualExplicitMasterPriorEAnchorNormJan02 H oldCap root h I:=by
+    unfold actualExplicitMasterPriorEAnchorNormJan02
+    apply actualHistoricalEAnchorNormMonotoneJan02 _ _ _ _ _ _ _ _ hh _
+    exact fun e B=>hbound (.inl e) I B
+  have hk0:=actualExplicitMasterPriorKHitNormMonotoneJan02 H
+    actualExplicitMasterHistoricalGroupedCapJan02 oldCap root h hh I
+    (fun k B=>hbound (.inr k) I B)
+  exact actualHistoricalMeasuredResetReentryDelayedJan02 H.x0 H.ratio H.level
+    (fun j=>Nat.succ_le_of_lt (H.positive j)) hx hlog _ _ (he0.trans hE) (hk0.trans hK)
 
 /-- True previous fitted cap envelope and true missing-flag
 zero of its original restored q syntax suffice to construct

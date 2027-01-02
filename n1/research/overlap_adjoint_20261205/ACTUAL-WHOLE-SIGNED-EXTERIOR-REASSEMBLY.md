@@ -171,3 +171,44 @@ not inferred from an arbitrary existing fitted scalar record.
 The ordinary fresh stage legality now includes the literal
 historical-scale receipt before graph/fit, as a proposition
 only (no extra numerical factor or choice multiplicity).
+
+### Literal historical rooted weights
+
+The original November §7.1 cover number is the minimum number
+of periodic maximum-radius b balls covering X whose UNION is
+nearest-neighbor connected, not the site count, bounding volume,
+or path length. The direct source uses the original native
+periodic minimum-lift max metric, a true ±axis nearest-neighbor
+relation on the entire union, exact minimum center-set count,
+and a constructive full-torus connected-cover witness (finite
+coordinate runs). The farthest slot weight is the maximum of
+the same distance to actual signed slot initial sites (zero
+for empty basis). The direct master computes the true current
+fine b(y), equal to previous output b(x_prev) by exact level
+chronology, and collects only the image of the actual prior
+structural q emitter labels, not every conceivable label.
+
+Original (119.5) uses E own anchor o exactly; K is a support
+hit at z in X but its a_{o,X,J} slot weight STILL refers to
+the stored coefficient anchor o. Neither norm is a hit-relative
+substitute for the other. The direct current receiver therefore
+keeps both actual previous stored anchor projections and uses
+the actual K hit support with its own anchor's slot distance.
+Converting E to a hit norm, or K to a hit-relative slot
+distance, consumes the genuine spare cover exponent and
+placement estimate, not a free inequality. With the literal
+true previous measured root reset cap w_prev/1000, the actual
+minimal grouped value cap inherits <=16 w_current at the
+same reference scale, after the literal delayed monotonic
+threshold theorem (not by assuming fixed L or replacing trial
+beta). This is the direct prior value receiver; E derivatives
+through six still require the true previous measured source.
+For the fresh actual preceding emitter label subtype, both
+anchor fields come from its intrinsic prior record:
+actualPresentPriorEAnchorJan02 and actualPresentPriorKAnchorJan02
+(the latter is exactly stored k.val.anchor), with membership
+proofs from actual grouped support/flags. The current master
+structural legality requires these actual anchor sites in
+each present support independent of whether its current
+regular multiplicity is zero. This is a fresh stage source
+instantiation, not a numerical choice of K anchor at a hit.
