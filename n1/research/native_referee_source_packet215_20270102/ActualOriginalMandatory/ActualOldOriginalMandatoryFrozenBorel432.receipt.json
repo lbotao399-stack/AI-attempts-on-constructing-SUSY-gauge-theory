@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldOriginalMandatoryFrozenBorel432",
+  "sourceSHA256": "8049332503d88594f839005833e7f3ce0d7fdbe37eabf93f75dd6f0e6aec3900",
+  "logSHA256": "70ff7f35b2c4047eac1ad8b95f6c4961051cccaa2e0c5dd776b1da142a895371",
+  "objectSHA256": "c1b246d1e1d8a637c6f2c21abdc8fba12cc404410db95fba51781e6ae56b6b8c",
+  "directImportObjects": {
+    "OriginalActualGeneratedComponentIntegrated851": null,
+    "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic": null
+  },
+  "exit": 0,
+  "wallSeconds": 115.4945378880002
+}

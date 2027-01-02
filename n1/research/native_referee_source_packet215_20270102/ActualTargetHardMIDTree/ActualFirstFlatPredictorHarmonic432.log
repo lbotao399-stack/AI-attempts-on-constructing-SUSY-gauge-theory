@@ -1,0 +1,20 @@
+ActualFirstFlatPredictorHarmonic432.lean:39:42: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵e̵p̵V̵a̵l̵,̵a̵x̵i̵s̵R̵o̵u̵t̵e̵_̵n̵e̵t̵,̵m̵u̵l̵_̵i̵t̵e̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲s̲t̲e̲p̲V̲a̲l̲,̲ ̲a̲x̲i̲s̲R̲o̲u̲t̲e̲_̲n̲e̲t̲,̲ ̲m̲u̲l̲_̲i̲t̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstFlatPredictorHarmonic432.lean:42:42: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵e̵p̵V̵a̵l̵,̵a̵x̵i̵s̵R̵o̵u̵t̵e̵_̵n̵e̵t̵,̵m̵u̵l̵_̵i̵t̵e̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲s̲t̲e̲p̲V̲a̲l̲,̲ ̲a̲x̲i̲s̲R̲o̲u̲t̲e̲_̲n̲e̲t̲,̲ ̲m̲u̲l̲_̲i̲t̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualNativeSignedRootedPredictor851.actualSumSignedHarmonic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.actualRootedBondHarmonic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

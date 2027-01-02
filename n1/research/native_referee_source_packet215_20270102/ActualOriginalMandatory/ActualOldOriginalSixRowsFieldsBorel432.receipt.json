@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldOriginalSixRowsFieldsBorel432",
+  "sourceSHA256": "7ce34dc4e73eecdcf9500d196c6dc1fd447de54554af9e14f9901d232e35bca3",
+  "logSHA256": "78bed7dcff1b76fefbce0c125ee6567d7f40ebf129e0dbcb8865ca8f40137987",
+  "objectSHA256": "2abf53842dc77dd49f07aa4a501b2fcca5e0719e39bf8599fbfdee6838754796",
+  "directImportObjects": {
+    "OriginalActualEnergyOccurrence851": null,
+    "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic": null
+  },
+  "exit": 0,
+  "wallSeconds": 45.34607056099776
+}

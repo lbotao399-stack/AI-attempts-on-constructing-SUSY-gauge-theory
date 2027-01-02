@@ -1,0 +1,25 @@
+--- /workspace/scratch/8020d1d0ddba/step05-recovery-source/packet-resume308-actual-hard-mid-affine-and-original-tree-path-cost/ActualFirstNativeLinearPathEditGap432.lean.orig	2027-01-02 10:35:51.150162202 -0500
++++ /workspace/scratch/8020d1d0ddba/step05-recovery-source/packet-resume308-actual-hard-mid-affine-and-original-tree-path-cost/ActualFirstNativeLinearPathEditGap432.lean	2027-01-02 10:35:51.110162426 -0500
+@@ -57,8 +57,12 @@
+     have h1:advance (retreat (retreat x j) i) i=retreat x j:=advance_retreat _ _
+     have h2:advance (retreat (retreat x j) i) j=retreat x i:=by
+       rw [retreat_comm x j i,advance_retreat]
++    have h1':advance (retreat (retreat x i) j) i=retreat x j:=by
++      rw [retreat_comm x i j]
++      exact h1
++    have h2':advance (retreat (retreat x i) j) j=retreat x i:=advance_retreat _ _
+     simp [actualLinearSignedSquare432,actualLinearSquareBase432,
+-      actualLinearSquareAxis432,stepVal,stepEnd,curl,h1,h2,
++      actualLinearSquareAxis432,stepVal,stepEnd,curl,h1,h2,h1',h2',
+       retreat_comm x j i] <;> ring
+ 
+ theorem actualLinearReverseSteps432 (A:Cochain n)(x:Site n)(s:Step):
+@@ -113,7 +117,7 @@
+       _=|(sumSigned A x p-sumSigned A x q)+(sumSigned A x q-sumSigned A x r)|:=by
+         congr 1;ring
+       _≤|sumSigned A x p-sumSigned A x q|+|sumSigned A x q-sumSigned A x r|:=abs_add_le _ _
+-      _≤_:=by rw [actualLinearEditExact432 A x e];exact add_le_add_left ih _
++      _≤_:=by rw [actualLinearEditExact432 A x e];exact add_le_add (le_refl _) ih
+ 
+ /-- A local cap is on precisely the recorded finite edits. This is
+ weaker than a global all-link curvature hypothesis. On a true local

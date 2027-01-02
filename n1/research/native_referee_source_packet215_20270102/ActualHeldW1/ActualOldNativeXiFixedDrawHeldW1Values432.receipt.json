@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeXiFixedDrawHeldW1Values432",
+  "sourceSHA256": "7321af8068fffedc22f4d7c2a1cdc76548c212a3693c220ed0a53210f098562e",
+  "logSHA256": "b0cda5a891802e62c0afb489dcbef9d10221053e28ee2b5f1cb0fcdb8b2700c3",
+  "objectSHA256": "41c02e359a51600e15a6ac90fb47e6005d5f03aa702924972bc050b1703c9834",
+  "exit": 0,
+  "wallSeconds": 399.28286744100114,
+  "directImports": {
+    "ActualOldNativeXiPairMap432": "42e1268485a0bcf03b00d19a924adddd67920995a53a2c629ab2581619a7fcd8"
+  }
+}
