@@ -13,7 +13,7 @@ variable {n:ℕ}[NeZero n]
 /-- Original allowed signed nearest lift, with positive tie. If the
 actual selected history records a different tie, use its actual roster. -/
 def centeredAxisLift (root x:Site n)(j:Fin 4):ℤ :=
-  let d := (x j-root j).val
+  let d := ((coord x j).val+n-(coord root j).val)%n
   if 2*d≤n then (d:ℤ) else (d:ℤ)-(n:ℤ)
 
 def signedAxisRun (j:Fin 4)(d:ℤ):List Step :=
