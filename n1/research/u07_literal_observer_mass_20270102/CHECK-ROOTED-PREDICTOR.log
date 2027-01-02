@@ -1,0 +1,2 @@
+PASS 4020 exact noncommuting quaternion faces; 156 root-adjusted edges; 200 ordered patch pairs; 200 literal axial root/connector comparisons
+PASS 56 exact root sample weight and pre-L power checks
