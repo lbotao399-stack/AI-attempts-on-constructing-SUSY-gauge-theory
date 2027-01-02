@@ -1,0 +1,1 @@
+Actual original cue law has exact complex mass one; actual Pinning.cabin cue marginal minus one is bounded by 2ε under explicitly supplied uniform law-positive-support cabin bound ε≤1 and integrability. Does not establish such a bound for actual fitted cabin or claim cue-independent scalar. Strict Lean 4.32 trust0 EXIT0 both standard3.

@@ -1,0 +1,1 @@
+Exact original named Vale.ren/basicP, Nova.Calm/primal declaration prefix, literal source lines from Vale/Bob.lean, Nova/Era.lean and Nova/Rune.lean. Uses actual installed startup Design.bulk/residual and Reef.echo and RG.flags; not an alias to smooth pure Wilson action. No original full module import or normalization comparison. Lean 4.32 trust0 EXIT0 both named roots standard3.

@@ -1,0 +1,1 @@
+Actual doubled raw closed-past plaquette geometry: temporal/space link condition exactly target PastLink with the true displaced spatial endpoint and wrapped plane0; same actual signed four-edge face reads in true past including allowed boundary spatial links. Native Lean 4.32 trust0 EXIT0 three standard3. No scalar law split or fitted comparison.

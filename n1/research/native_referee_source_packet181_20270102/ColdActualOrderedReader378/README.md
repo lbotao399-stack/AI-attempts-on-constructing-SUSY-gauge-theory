@@ -1,0 +1,1 @@
+Exact actual original unmarked beam from the same projected physical carrier at Fine.one, literal subF unit and exact uniform nonempty original Forest mean. True original eligible forest/geometry and star Q explicit; no independent beam or partition normalization callback. Native Lean 4.32 trust0 EXIT0 standard3. No measured fitted discrepancy.

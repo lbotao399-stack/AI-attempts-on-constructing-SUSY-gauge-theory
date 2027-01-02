@@ -1,0 +1,1 @@
+Exact original named Heat.both and Heat.insertTop declaration prefix (Microscopic and Place), literal same diagonal original Mark and actual native Spark.crossL helix reindex. Native Lean 4.32 trust0 EXIT0 both standard3. No independent mark, no fitted comparison.

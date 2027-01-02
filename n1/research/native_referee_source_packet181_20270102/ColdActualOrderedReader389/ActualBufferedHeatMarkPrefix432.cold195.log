@@ -1,0 +1,2 @@
+'YM.CF.Buffered.Heat.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.Heat.insertTop' depends on axioms: [propext, Classical.choice, Quot.sound]

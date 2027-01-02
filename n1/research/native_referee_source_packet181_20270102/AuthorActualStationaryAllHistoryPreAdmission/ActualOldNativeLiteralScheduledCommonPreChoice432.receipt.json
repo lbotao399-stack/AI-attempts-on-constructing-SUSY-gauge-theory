@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeLiteralScheduledPreChoiceAtSelector432": "8f91e16d5489e6524a1989fa842502da28d86c1ed88869c763e49b7e65c8b062"
+  },
+  "exit": 0,
+  "logSHA256": "3468b6941ac6bde8a387f016ebddf7762ca6528ea3ce5682dd8f3a0da0432833",
+  "module": "ActualOldNativeLiteralScheduledCommonPreChoice432",
+  "objectSHA256": "72b4e3fb5d1906dccaf1b6815ab37f8b1a9c1a692166f98a1f9a84c21d25e76e",
+  "planSHA256": "7062c17e7eb2cca1835b16073165fe6308b729ff51e21c7206a33dc2047e033a",
+  "sourceSHA256": "65781a33cff5bd934db88dccf418c906c8732ee34e9c1bf214a4b474d747f0d8",
+  "wallSeconds": 11.213200569007313
+}

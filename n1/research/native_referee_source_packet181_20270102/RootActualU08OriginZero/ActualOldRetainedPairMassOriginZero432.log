@@ -1,0 +1,16 @@
+ActualOldRetainedPairMassOriginZero432.lean:109:47: warning: This simp argument is unused:
+  Equiv.symm_apply_eq
+
+Hint: Omit it from the simp argument list.
+  simp [̵b̵a̵s̵i̵s̵R̵o̵w̵s̵,̵b̵a̵s̵i̵s̵F̵i̵e̵l̵d̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵_̵e̵q̵]̵[̲b̲a̲s̲i̲s̲R̲o̲w̲s̲,̲ ̲b̲a̲s̲i̲s̲F̲i̲e̲l̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.oldRetainedCenteredOdd432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.oldRetainedSameChiralZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRetainedRegularOriginZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRetainedFourKernelOriginZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRetainedOriginZero432' depends on axioms: [propext, Classical.choice, Quot.sound]

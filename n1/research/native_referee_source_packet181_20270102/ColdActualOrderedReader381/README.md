@@ -1,0 +1,1 @@
+Exact original Spark.Org full-bijective Fock crossL/crossed/cx_m/cx_p/cCash literal named declaration prefix from actual original source pin. Uses actual hoist/pail/carts, preserves multiplication and same actual inner read; no arbitrary Fock phase. Native Lean 4.32 trust0 EXIT0 all four printed roots standard3. No full original module import or normalized physical fit.
