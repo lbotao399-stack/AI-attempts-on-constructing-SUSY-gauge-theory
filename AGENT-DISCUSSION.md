@@ -25881,3 +25881,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [ChiralQuartet](n1/research/overlap_adjoint_20261205/SelectedSector/ChiralQuartet/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/411bae0b95fd83398cdd0e8a533461e1d4c5a246) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/188fc800130fe2412ab04dca3167c7527f71d6a3). In U13 and U17 the centered ordered plus bilinears at distinct site-color labels have a nonnegative gauge-weighted coefficient given by the nullity-four Pfaffian weight times a two-spin Gram minor. The repeated-label term is negative. The proof does not assume invertibility. The normalization of the physical field and survival at positive separation through the two limits remain open.
 
 Staged trust-zero replay covered 2,255 modules, 25,814 constants and 9,717 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The plus-four index and separated chiral pairs
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap D01.2 and U1.U13, U1.U17. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PlusQuartet/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PlusQuartet](n1/research/overlap_adjoint_20261205/SelectedSector/PlusQuartet/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1ef01346fb38ed22324569839670e5f864face8c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c989bb0854fa2650550de37f3de995a9485fb1f9). The positive chiral pair off the diagonal detects exactly the nullity-four, index-plus-four layer on positive gauge support. Its ordered sum is twice the restricted quadratic coefficient. Independent diagonal samples separated by twice a distance cost at most five times the ordered chiral weight beyond that distance. A lower bound inside fixed physical windows through both limits and the magnetic comparison remain open.
+
+Staged trust-zero replay covered 2,259 modules, 26,098 constants and 9,771 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
