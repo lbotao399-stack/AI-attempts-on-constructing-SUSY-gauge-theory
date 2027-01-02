@@ -38,7 +38,7 @@ local notation "K"=>RegisteredComplement M.val
 local notation "Pr"=>ActualOldOwnerProfileKey432 F B N.val
 variable (X:Input (n:=N.val)(m:=M.val)(F:=F)(B:=B)(C:=C)(K:=K))
 variable (r:ℝ)(hr:1≤r)
-variable (hDelay:(12*P0+step.L+3:ℕ)≤4*r)
+variable (hDelay:((12*P0+step.L+3:ℕ):ℝ)≤4*r)
 variable (sites:Seed→Finset (NativeSite M.val))(covered:Site N.val→Bool)(active:Link N.val→Bool)
 local notation "anchors"=>actualOldOwnerProfileAnchors432 X step.L covered active
 local notation "Raw"=>actualOldCurrentDefaultRawReads432 G X
@@ -112,10 +112,10 @@ theorem actualMandatoryProfileHardBroadJan02
     actualIntrinsicBroadProfileKeyJan02 (F:=F)(B:=B) e∈
       originalFullMandatoryQueries851 sites r actualOldOwnerProfileKind432 anchors o:=by
   classical
-  obtain ⟨s,hs,x,hx,y,hy,hnear⟩:=
+  obtain ⟨s,hseed,x,hx,y,hy,hnear⟩:=
     (originalFullMandatoryQueryMem851 sites r actualOldOwnerProfileKind432 anchors o p).mp hp
   have hrad:=actualMandatoryProfileRawAnchorRadiusJan02 cutF V order hs
-    axialDecode member decode δF δQ Cn X r hr hDelay sites covered active p x hx e he
+    axialDecode member decode δF δQ Cn X r hr hDelay covered active p x hx e he
   have h300:dist x y≤300*r:=by
     rcases p with f|⟨b|⟨q|⟨l|l⟩⟩⟩
     · simpa [actualOldOwnerProfileKind432,OriginalShortMandatoryKind851.radius] using hnear
@@ -123,8 +123,9 @@ theorem actualMandatoryProfileHardBroadJan02
     · simpa [actualOldOwnerProfileKind432,OriginalShortMandatoryKind851.radius] using hnear
     · simp [actualOldCurrentDefaultRawReads432] at he
     · simp [actualOldCurrentDefaultRawReads432] at he
-  exact actualIntrinsicMandatoryBroadNearJan02 X step.L r covered active sites o e ha s hs y hy
-    ((dist_triangle _ x _).trans (by rw [dist_comm _ x];linarith))
+  exact actualIntrinsicMandatoryBroadNearJan02 X step.L r covered active sites o e ha s hseed y hy
+    ((dist_triangle (nativeCenteredParent (m:=M.val) step.L e.1) x y).trans (by
+      rw [dist_comm (nativeCenteredParent (m:=M.val) step.L e.1) x];linarith))
 
 end
 end Step17Source.Occupied.Marked
