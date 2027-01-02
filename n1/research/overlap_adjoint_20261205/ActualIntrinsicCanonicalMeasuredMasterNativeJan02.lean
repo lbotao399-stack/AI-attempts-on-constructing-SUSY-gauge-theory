@@ -1629,6 +1629,95 @@ theorem actualIntrinsicCanonicalFinalOwnerFootprintJan02
     rw [(Rfinal j).decoratedExact ha k] at hOut
     exact Finset.subset_union_left.trans hOut
 
+/-- Every actual typed joining query on the independently
+reconstructed local final graph retains its incident sites.
+The owner boundary is read through the actual picked region
+word (identity included), prior through its exact mask
+packet, C/post through literal coarse-site tokens, and the
+own-window query from the original skeleton. No outside GB. -/
+theorem actualIntrinsicCanonicalFinalJoiningSeedSiteJan02
+    (j:Fin Lw.count)
+    (hf:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal)
+    (hPicked:∀k:Key,∀o:originalFullSeedComponent851 sites (b:ℝ),k.val=.inl o→
+      ∃p∈picked,rawOwnerAt p.1=rawOwn o)
+    (s:RawSeed)(hs:s∈H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+      actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) ((S0 j).keyRaw k) ((S0 j).keyZ k)))
+    (x:NativeSite M.val)(hx:x∈actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id s):x∈Xout:=by
+  classical
+  have ha:(Rfinal j).table.admissible:=by
+    obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=hf
+    exact hA.1
+  obtain ⟨k,hk,hs⟩:=Finset.mem_biUnion.mp hs
+  have hOut:=actualIntrinsicFinalLocalOutputSupportJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+    (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal hf k
+  have hBase:priorSupport k⊆Xout:=by
+    have hB:priorSupport k∪(actualOldPhysicalLinkEndpoints432 (priorPacket k).held).image toNativeSite⊆
+        ((Rfinal j).keyBase k).outputSupport:=by
+      unfold actualIntrinsicCanonicalLocalFinalBranchJan02
+      apply actualIntrinsicFinalLocalBranchPriorFootprintJan02
+      exact ha
+    rw [(Rfinal j).decoratedExact ha k] at hOut
+    exact Finset.subset_union_left.trans (hB.trans (Finset.subset_union_left.trans hOut))
+  have hRead:∀e∈(expRead k++Creads k++postExtra k++optionalRoot k++geomReads k++orbitReads k)++
+      (actualEmittedWindowMaskSupportJan02 T0 cut wMaster X (b:ℝ)
+        ((S0 j).keyRaw k) ((S0 j).keyZ k)).toList.map
+          (fun u=>ActualOldPhysicalRead432.coarseSite (fromNativeSite u)),e∈(Rfinal j).keyRead k:=by
+    unfold actualIntrinsicCanonicalLocalFinalBranchJan02
+    apply actualIntrinsicFinalLocalGlobalAndMaskReadsJan02
+    exact ha
+  have hCoarse:∀u,(.coarseSite (fromNativeSite u):Read)∈(Rfinal j).keyRead k→u∈Xout:=
+    fun u hu=>actualIntrinsicFinalLocalCoarseQueryJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal hf k u hu
+  simp only [Finset.mem_union] at hs
+  rcases hs with (((((ho|hc)|hp)|hq)|hr)|hw)
+  · rcases hk0:k.val with o|⟨_|⟨_|_⟩⟩ <;> simp [hk0] at ho
+    obtain ⟨p,hp,he⟩:=hPicked k o hk0
+    have hQ:actualOwnerBoundaryQueryJan02 (actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id) (b:ℝ)) (rawOwn o)⊆ARquery k:=by
+      apply actualIntrinsicCanonicalOwnerBoundaryInARJan02 (p:=p) (k:=k) (o:=o) <;> assumption
+    exact hBase (Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨s,hQ ho,hx⟩))
+  · have hC:x∈optionalSupport k:=by
+      rcases hk0:k.val with o|⟨q|⟨q|a⟩⟩ <;> simp [hk0] at hc ⊢
+      split at hc ⊢
+      · unfold actualIntrinsicCurrentSelectedCJoinQueriesJan02 at hc
+        unfold actualIntrinsicCurrentSelectedQuerySupportJan02 actualIntrinsicCurrentCQuerySupportJan02
+        split at hc ⊢
+        all_goals try contradiction
+        exact Finset.mem_union_left _ (Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨s,hc,hx⟩))
+      · contradiction
+    apply hCoarse x
+    apply hRead
+    have hm:(.coarseSite (fromNativeSite x):Read)∈Creads k:=
+      List.mem_map.mpr ⟨x,Finset.mem_toList.mpr hC,rfl⟩
+    simp only [List.mem_append]
+    aesop
+  · have hP:x∈actualIntrinsicCanonicalPostQuerySupportRoleJan02 (postKey k):=by
+      unfold actualIntrinsicCanonicalPostQuerySupportRoleJan02
+      exact Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_union_left _
+        (Finset.mem_union_left _ (Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨s,hp,hx⟩)))))
+    apply hCoarse x
+    apply hRead
+    have hm:(.coarseSite (fromNativeSite x):Read)∈actualIntrinsicCanonicalPostQueryReadsRoleJan02 (postKey k):=
+      List.mem_append_left _ (List.mem_map.mpr ⟨x,Finset.mem_toList.mpr hP,rfl⟩)
+    simp only [List.mem_append]
+    aesop
+  · have hQ:x∈actualIntrinsicPriorQuerySupportJan02 C.gaugeStep X
+        (actualIntrinsicLocalPriorMaskQueryJan02 DP SP mult S sites (b:ℝ) BK KK OO Rremote FullRaw OrbitRaw KRaw k).1
+        (actualIntrinsicLocalPriorMaskQueryJan02 DP SP mult S sites (b:ℝ) BK KK OO Rremote FullRaw OrbitRaw KRaw k).2:=
+      actualIntrinsicPriorQuerySeedSitesIncludedJan02 C.gaugeStep X _ _ s hq hx
+    apply hBase
+    apply Finset.mem_union_left
+    unfold actualIntrinsicLocalCompletePriorSupportJan02
+    aesop
+  · exact hBase (Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨s,hr,hx⟩))
+  · have hm:x∈actualEmittedWindowMaskSupportJan02 T0 cut wMaster X (b:ℝ)
+        ((S0 j).keyRaw k) ((S0 j).keyZ k):=by
+      unfold actualEmittedWindowMaskSupportJan02
+      exact Finset.mem_union_left _ (Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨s,hw,hx⟩))
+    exact hCoarse x (hRead _ (List.mem_append_right _ (List.mem_map.mpr
+      ⟨x,Finset.mem_toList.mpr hm,rfl⟩)))
+
 /- Actual all-Config local selection on one fixed static
 trace and measured auxiliary sample. The exact native
 header, prior source, actual regional picks and whole-site

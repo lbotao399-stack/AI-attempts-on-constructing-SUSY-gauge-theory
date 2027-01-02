@@ -142,6 +142,23 @@ theorem actualIntrinsicFinalLocalOwnerHullJan02
     (actualIntrinsicFinalLocalOutputSupportJan02 D SLog mult sites r Bset Kset O keys R w
       L cutN X reads raw held colored h k)
 
+/-- An actual coarse-site query token on any original
+final local key determines physical membership in X, without
+global admission. This is precisely the original graph read
+adapter, not equality of arbitrary numerical supports. -/
+theorem actualIntrinsicFinalLocalCoarseQueryJan02
+    (h:actualIntrinsicFinalLocalRegistryPresentJan02 D SLog mult sites r Bset Kset O keys R w
+      L cutN X reads raw held colored)(k:Key)(x:NativeSite M.val)
+    (hx:(.coarseSite (fromNativeSite x):Read)∈R.keyRead k):x∈X:=by
+  have ha:R.table.admissible:=by
+    obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=h
+    exact hA.1
+  apply actualIntrinsicFinalLocalProjectedSupportJan02 D SLog mult sites r Bset Kset O keys R w
+    L cutN X reads raw held colored h k
+  rw [actualOldOrdinaryProjectedGraphAdapter_support432,R.decoratedExact ha k]
+  simpa using actualOldOrdinaryDecorateOwnerCoarseSite432 (R.keyBase k)
+    (R.keyRead k) (R.keyRaw k) (R.keyCoarse k) L (fromNativeSite x) hx
+
 /-- Direct exact structural field equality suffices for the
 native final registry condition. Locality of these fields is
 the actual original physical read/role/guard replay upstream;

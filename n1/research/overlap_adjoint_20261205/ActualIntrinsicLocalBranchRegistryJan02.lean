@@ -277,6 +277,33 @@ def actualIntrinsicCompleteLocalBranchJan02
       fun h=>False.elim h,fun h=>False.elim h,fun h=>False.elim h,fun h=>False.elim h⟩
 
 
+/-- No original base physical read list is lost when the
+actual local path assignments append their own reads. -/
+theorem actualIntrinsicCompleteLocalGlobalReadIncludedJan02
+    (I0:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (k:Key)
+    (ha:(actualIntrinsicCompleteLocalBranchJan02 D SLog mult sites r Bset Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w rD rS
+      globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).table.admissible):
+    ∀e∈globalReads k,e∈
+      (actualIntrinsicCompleteLocalBranchJan02 D SLog mult sites r Bset Kset O L cutN read0 keys
+        W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w rD rS
+        globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+        admitted I0 cs j A C d bs).keyRead k:=by
+  classical
+  intro e he
+  unfold actualIntrinsicCompleteLocalBranchJan02 at ha ⊢
+  split at ha
+  · rename_i h
+    rw [dif_pos h]
+    dsimp only
+    unfold actualOldProvenanceKeyCompleteRead432 actualIntrinsicLocalBranchBaseReadsJan02
+    simp only [List.mem_append]
+    aesop
+  · exact False.elim ha
+
 /-- The complete local skeleton and FINAL augmented graph use
 the same original role roster, same actual selected owner
 geometry and same physical table. The only operation between
@@ -312,6 +339,32 @@ def actualIntrinsicFinalLocalBranchJan02
     globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
     admitted I0 cs j A C d bs
 
+
+/-- Both the old key list and the actual one-shot
+window seed mask support tokens remain in the literal final
+local pregraph read list. No guess from final numeric Raw. -/
+theorem actualIntrinsicFinalLocalGlobalAndMaskReadsJan02
+    (I0:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (k:Key)
+    (ha:(actualIntrinsicFinalLocalBranchJan02 D SLog mult sites r Bset Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w rD rS
+      globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted T cutC cut tree tc rsel Xseed I0 cs j A C d bs).table.admissible):
+    let S0:=actualIntrinsicCompleteLocalBranchJan02 D SLog mult sites r Bset Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w rD rS
+      globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs
+    let masks:=actualEmittedWindowMaskSupportJan02 T cut w Xseed r (S0.keyRaw k) (S0.keyZ k)
+    ∀e∈globalReads k++masks.toList.map (fun y=>ActualOldPhysicalRead432.coarseSite (fromNativeSite y)),
+      e∈(actualIntrinsicFinalLocalBranchJan02 D SLog mult sites r Bset Kset O L cutN read0 keys
+        W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w rD rS
+        globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+        admitted T cutC cut tree tc rsel Xseed I0 cs j A C d bs).keyRead k:=by
+  dsimp only
+  unfold actualIntrinsicFinalLocalBranchJan02
+  apply actualIntrinsicCompleteLocalGlobalReadIncludedJan02
+  exact ha
 
 /-- Exact prior footprint inclusion after the actual single
 own-window closure. The final constructor only unions the
