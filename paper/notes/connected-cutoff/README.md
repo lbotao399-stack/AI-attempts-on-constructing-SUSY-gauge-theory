@@ -1,0 +1,107 @@
+# Finite comparisons for Steps 05 and 14
+
+[Referee branch](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639)
+at 886cfeabfa1d5407e5c06ebb1895c4e19ae4b608, issue #305.
+Operator Li Botao. Derivations and code by OpenAI Codex, internal AI work.
+The comparisons use the target two-link adjoint transport. No physical mass gap
+is assumed. Both steps remain open.
+
+## A heat comparison with the local action retained
+
+For regular links the Hermitian Wilson kernel $H$ obeys $H^2\ge 1/2$.
+This is a one-particle cutoff estimate. [TargetHeat.lean](TargetHeat.lean)
+bounds the additive-mass kernel error by $|m|+\exp(-u\sqrt{1/2})$.
+The marked Berezin estimate uses polynomial coefficients even at zero modes.
+Its Lipschitz constant is finite at fixed lattice size and can depend on the word and size.
+
+[LocalTrace.lean](LocalTrace.lean) uses the port's polynomial projector
+$P_k$ and proves locality of $H(2P_k-1)$ with radius $2+2k$ on gluino links.
+Write $L$ for half the trace of $\log\cosh(uH/2)$. Uniformly in regular fields and cuts,
+
+$$
+\begin{aligned}
+L_k&=\tfrac u4\operatorname{ReTr}[H(2P_k-1)]-6N^4\log 2,\\
+|L-L_k|&\le 6N^4\left(e^{-u\sqrt{1/2}}+4096u(511/512)^k\right).
+\end{aligned}
+$$
+
+[HeatAllOrders.lean](HeatAllOrders.lean) chooses $u=8(\log N)^2$ and
+$k=\lceil3072(\log N)^2\rceil$ once for all words. Then $(2+2k)/N\to 0$.
+For $p\in\mathbb N$ and $\log N\ge p+7$, $|L-L_k|\le196614/N^{p+1}$.
+
+[MarkedLimit.lean](MarkedLimit.lean) applies to integrable marked and
+oriented vacuum densities $F,V$ **already containing the local factor**
+$e^{L_k}$, with $V\ge0$ and $\int V>0$. For $r=\exp(L-L_k)$, it proves
+
+$$
+\left|\frac{\int rF}{\int rV}-\frac{\int F}{\int V}\right|
+\le \left(e^{393228/N^{p+1}}-1\right)\frac{\int |F|}{\int V}.
+$$
+
+The measure may vary with $N$ and must give full measure to regular backgrounds.
+Tilted integrability follows from continuity on that set and the uniform bound.
+If the last ratio is bounded by $C N^p$, the right side is at most
+$786456C/N$ for $N\ge786456$ and the preceding logarithmic threshold.
+Proving that growth bound for physical marks and matching the retained term
+under the flow remain open. The two flat backgrounds in
+[FlatHolonomy.md](FlatHolonomy.md) exclude deleting the heat factor by
+pointwise scalar and plaquette retuning alone.
+
+## Comparison on ordered words
+
+[TargetCutoff.lean](TargetCutoff.lean) proves nonvanishing of the oriented
+vacuum integral restricted to any neighborhood of the trivial field.
+[ConnectedCutoff.lean](ConnectedCutoff.lean) telescopes nested restrictions
+using the smaller-domain mean and the larger-domain denominator.
+[Retuned.lean](Retuned.lean) separately permits different couplings and
+full field mixing matrices. For marked densities $F,G$ with vacuum
+densities $V,W$ and $q=\int G/\int W$, the error is
+
+$$
+\frac{\int F}{\int V}-q=\frac{\int[(F-G)-q(V-W)]}{\int V}.
+$$
+
+The formula keeps the interior weight difference. Every ordered word is
+allowed, with repetitions, coincident positions and the original test.
+The sharp constraint has $0<t\le 1/2000$. A smooth plateau is used only
+to show existence of its integral. [PositiveType.lean](PositiveType.lean)
+proves the three-point obstruction to using a plateau as the physical
+positive-type factor. [PositiveCutoff.md](PositiveCutoff.md) gives a
+smooth positive-type choice and the real trace extension analytically.
+
+[Paper/RetunedLimit.lean](Paper/RetunedLimit.lean) gives the exact whole-test
+comparison criterion, then transfers a product limit on a single sequence.
+[Paper/OrderedCumulants.lean](Paper/OrderedCumulants.lean) tracks fermion
+permutation signs. [Paper/RetainedCumulants.lean](Paper/RetainedCumulants.lean)
+and [Paper/LatticeCumulants.lean](Paper/LatticeCumulants.lean) require
+Cauchy retained readings and explicit bounds for each connected subword.
+These hypotheses and the vanishing centered difference still need estimates
+on the actual fitted trajectory. The sharp Wilson endpoint uses the target
+Berezin coefficients. Matching occupied-state coefficients, joint test
+bounds and the compensated vacuum limit are separate obligations.
+
+## Replay
+
+Start in the repository root with a fresh work directory outside this tree.
+
+~~~sh
+work="$(mktemp -d)"
+note="$PWD/paper/notes/connected-cutoff"
+sh formal/setup.sh "$work"
+export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
+cd "$work/project"
+lake build YM.CF.Lattice.Overlap YM.CF.Lattice.Local YM.CF.Index.Mod4 YM.CF.Matter.Rep
+lake env python3 -I -B "$note/check.py" "$PWD"
+python3 -I -B "$note/flat_spectrum.py"
+~~~
+
+The spectrum check needs SymPy. The Lean replay uses the pins in
+[upstream.json](../../../formal/upstream.json), rebuilds the relevant Paper
+sources in a temporary directory and uses the plain compiler with
+`--trust=0 -DautoImplicit=false`. To reduce memory, it replaces the umbrella
+Mathlib imports with [mathlib.txt](mathlib.txt) and the module-specific imports
+listed in [check.py](check.py). It preserves the definitions and proofs.
+Pass --normal-imports to keep the original imports. The last Lean invocation
+checks all listed names with #print axioms, allowing only propext,
+Classical.choice and Quot.sound. This is a component replay. The
+project-wide score uses [receipt.py](../../../formal/receipt.py) separately.
