@@ -55,3 +55,43 @@ The file is candidate Lean source, not strict native replay. The
 remaining complete actual trial-uniform market/ordinary+forced
 canon prices and the relevant/irrelevant coupled mass fit cannot
 be inferred solely from pair holomorphy. No score claim.
+
+## Actual complete selected ordinary and force analytic coordinates
+
+ActualEvenPreamble now explicitly defines Pre_TEven and Pre_AEven,
+with the original prePhiEven on the actual selected chart, original
+slipCC, and exact Tpp/arch for every placement, cash and noncash term.
+They read, component by component,
+
+    R = writP(Placement actualPhi) + Cash.earn(actualSlip)
+          + radixLinEven(pennies(input.reg)),
+    K = Cash.owe(actualSlip) + roseLinEven(pennies(input.reg)).
+
+There is no extra scalar normalization, free fitted mass term or
+replacement forced source. The complete real and reflected complex
+Phi branches are those of the same native selected Cellar/Climate.
+
+For both actually supported SpiritEven components at each trial,
+the already constructed PMBillEven yields both actual Harvest
+receipts. YoungEven applied to each actual SpiritEven.seed supplies
+the original burnQ root bounds for noteD. The original Fair.audit
+gives the same half-input condition as in the neutral market.
+Then actualEvenMarket uses giveShowsEven and the original
+veilG_chart to establish Census for slipCC itself. The analytic
+market now uses both full charged sources, while the scalar return
+still uses the original Cash.on_claim/on_lit projections.
+
+The philosophicalEven candidate attaches the genuine unique
+prePhiEven Sees; obtains both actual nonlinear Cash branches;
+uses original veilP_chart/census_writ for placement; and applies
+the actual finite-dimensional Form.piForm to raw pennies at gauge 1.
+The two noncash probes are precisely radixLinEven and roseLinEven,
+not the old mixed maps. This establishes the source-level analog
+of the original analytic Preamble, with the requisite both actual
+SpiritEven premises exposed (original actual prosperousEven source
+can provide these on its selected chart). It is not a derivative
+of a mere gross tariff, but the actual returned coordinate functions.
+The complete complex-to-real deterministic output equality and
+quantitative four-block Cauchy transfers still require the actual
+rooted HeartScope and physical canonical mass extraction receipts.
+No native compile or score claimed.
