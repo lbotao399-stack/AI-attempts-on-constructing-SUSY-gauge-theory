@@ -21,6 +21,15 @@ spatial/graph/numeric labels. Corrected f3ab09fc3f535c66717b7cd9a8a9bdd18992c03f
 09b37d2fb422941b04d58a61142d8e6576617573. This structural counterexample does not assert that any given
 selected physical trace realizes the one-color pattern.
 
+3. Global OwnerTrace stores Evariant=some(remoteComplete,
+representative ordinal). Remote principal is (true,none).
+The canonical rare decoder incorrectly required (false,none)
+for the principal guard, rejecting every valid remote principal
+and accepting that invalid stale code. Corrected 18b5d51752742262439570e7fb368a5e71d91fe6,
+blob3acb34ee1efd0b47a6550878afccbb3143d99395. Exact 24 structural
+cases: old2 erroneous, new0. Raw false/none and companion
+true/some ordinal preserved.
+
 ## Exact original numerical roles
 
 - Same actual global trace nested Gaussian, not whole global class:
@@ -79,6 +88,39 @@ global nonratio base deletes the ratio image. These are algebraically
 the same after exact selected-role correspondence. One original signed
 Gaussian and one original auxiliary reference measure; no extra
 conditioning, cutoff, observation, or mass-gap hypothesis.
+
+## Actual standalone global completion and regular smoothness caution
+
+Canonical structural header already includes all actual Bad(V) in
+its full physical Seed/regionOf/assigned/W0/DP/SP source; only its
+mandatory B key roster is the local owner subset. Adding outside
+B owners changes no inherited role (projection none), no numbered
+exponent or K/O, and independent source is literal Unit. Under the
+one fixed pre-sector physical rank the original global key order
+restricts to local, therefore original first basis/mark chain
+unchanged. Source b2e6fcb569776ad87057882ab81a32bc2fecdb6d,
+direct actual original BaseGB 62448a74f532f49bb6929c084f2201e0a69a1665.
+Outside identity region choices are literal original generated
+empty raw words with original owner guard. Actual compatible
+global admission still needs complete geometry, local same-source
+guard/rare choices, and original read closure.
+
+The hard outside-B compatibility predicate is not implied by
+Bad(V) intersection with the unaugmented output support being
+empty. Physical counterexample in a large four-torus: output support
+singleton origin, one altered positive coarse bond at distance
+100r (axis0), all remaining links identity. Exactly six incident
+plaquettes cross tc with all fourteen vertices outside support;
+their actual Bad flag H500 footprint intersects support. Hence
+hard external no-hit can flip while original support remains good.
+No claim that an actual selected regular value jumps. Source
+proposal from construction: after fixed current graph and connected
+log, enlarge emitted support by literal badRead sites for each
+regular Option-guarded leaf (its queried Bad positives empty), and
+prove exact zero outside enlarged good domain. True local analytic
+extension and enlarged cover price remain separate; never
+differentiate Boolean Option. Explicit reset terms need their own
+support/guards, not this argument unless derived.
 
 ## Unclosed
 
