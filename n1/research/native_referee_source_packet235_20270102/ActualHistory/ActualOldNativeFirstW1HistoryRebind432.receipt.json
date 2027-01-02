@@ -1,0 +1,14 @@
+{
+  "module": "ActualOldNativeFirstW1HistoryRebind432",
+  "sourceSHA256": "90d9d856dd0d5f8c3a692cfa4bef901617b7cabb98c2445a1761b5a9bea97205",
+  "logSHA256": "08f14a55ab38149a6b7d8bf96824d976ae7161351c8e433aab2e4febd02d3faf",
+  "objectSHA256": "3699f2ad06f59e37df171de9c36b24c954067a57b0e3dc648f5250a3a5e85e8d",
+  "directImportObjects": {
+    "ActualOldNativeFreeCellCompression432": "def9c8c04c1bf314dc43d9b3f0d31e13dfbf289a4dcf10d900210f8fff9e28f9",
+    "ActualOldNativeFirstAlignedSharpFreeCore432": "01b76a23a516438e39af7f40dc2f834150d156b0037daeb72685e1821e8761b9",
+    "ActualOldOrdinaryHistoryPhysicalEndLiteral432": "1f9209f16a2b7b447c06fe15e7bc245939c7f0574ef7211a24c46e830eb6c31a",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "wallSeconds": 6.919575725001778
+}

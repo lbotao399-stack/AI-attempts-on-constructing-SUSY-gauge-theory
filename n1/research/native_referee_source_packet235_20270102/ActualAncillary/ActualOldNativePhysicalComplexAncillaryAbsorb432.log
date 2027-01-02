@@ -1,0 +1,2 @@
+'XuGap.actualOldNativePhysicalComplexGCap432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldNativePhysicalComplexAncillaryAbsorb432' depends on axioms: [propext, Classical.choice, Quot.sound]

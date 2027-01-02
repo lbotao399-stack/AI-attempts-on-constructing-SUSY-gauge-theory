@@ -1,0 +1,6 @@
+'XuGap.ActualOwnerAncillaryCount851.actualFineOwnerLinksCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOwnerAncillaryCount851.actualFineOwnerColorCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
