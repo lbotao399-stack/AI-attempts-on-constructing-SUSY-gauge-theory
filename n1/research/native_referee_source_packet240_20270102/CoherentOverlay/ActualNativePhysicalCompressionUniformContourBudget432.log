@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualNativeGramContourPointUpper432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualNativePhysicalStrongJetBudget432.monoContour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePhysicalCompressionProductStrengthenedUniformJet432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+{
+  "module": "ActualNativeLocalRawProductBeforePeriodSupplier432",
+  "sourceSHA256": "f8fe0430daffdb67ae2393f3a9df352c7f2197464bbea3a1d7e07bcf92ac6a60",
+  "logSHA256": "a870e4edc6057c9a9456a50f780279d8ab456a9701f1d333b361d21a9e3cb5dc",
+  "objectSHA256": "ae643b0f19fd204629bf6d9189557740099d43fcec13d7a0180ff8d7504820fc",
+  "directImportObjects": {
+    "ActualNativePhysicalBareProjectionOneStrongFieldBeforePeriod432": "274f14da4e08291a636e4deadeffa7f6aadcb14dcb761cff9d668196d255658c",
+    "ActualNativeLocalPhysicalRawProductJetFromSuppliers432": "9be36834c687ab397dd6d7cb61c95a9034c6cc7c7afcb7748e56df0af810d3c9",
+    "ActualNativeLocalSmoothCorrectorContourSupplier432": "5d6d276cbb5927d92b3d80941ab87d27bc60ea52ae9f1cff96abfd2100dab064",
+    "ActualNativeLocalRawProductStrongBudget432": "0005afbca16eea8f9387a0ea530eda7c5c2677c531b3057392f01ae9c6190d5f",
+    "ActualNativePhysicalUniformDiskContourFinite432": "57615b6cb2a7c8de6d5fa1fa88d190b32753b850f3ac416c595838137622d2d3"
+  },
+  "exit": 0,
+  "wallSeconds": 46.46649264900043
+}

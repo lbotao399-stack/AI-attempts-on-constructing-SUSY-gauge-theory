@@ -1,0 +1,10 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativePhysicalUniformDiskContourPrice432.lean:32:3: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativePhysicalUniformDiskContourPrice432.lean:32:52: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativePhysicalUniformDiskContourPrice432.lean:32:101: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+'Step17Source.Occupied.Marked.actualNativeExpHalfNormCap432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePhysicalGramBudgetDiskLe432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePhysicalCompressionUniformDiskContourBudgetLe432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

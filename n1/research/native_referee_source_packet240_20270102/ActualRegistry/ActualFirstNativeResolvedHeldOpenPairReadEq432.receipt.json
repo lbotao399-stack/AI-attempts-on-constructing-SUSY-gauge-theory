@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeResolvedHeldOpenPairReadEq432",
+  "sourceSHA256": "1106d8e429f2a4542370d6419c85213d9215afe6d4b4354d1b3240fc7b39b09e",
+  "logSHA256": "9ba2643d6e1b1b21b31595a7814e71bc6e8192a2ea1806b4b54e9ae6e2c63e27",
+  "objectSHA256": "8231173c1273a8ecc38ba8ff77cf3fe0998998a8fcded5f1f3e7cbc77bfc783d",
+  "directImportObjects": {
+    "ActualFirstNativeHeldPairReadEq432": "86a0e2ca66017c2989b4d42e90a7594c80662ad65d03931e0c2157442de4baad",
+    "ActualFirstNativeResolvedHeldBankReadEq432": "83858346bc141a08baf35e65eeeba76bd311a0fe2b87362e9c6bf38f6b1d405c"
+  },
+  "exit": 0,
+  "wallSeconds": 15.157679504001862
+}
