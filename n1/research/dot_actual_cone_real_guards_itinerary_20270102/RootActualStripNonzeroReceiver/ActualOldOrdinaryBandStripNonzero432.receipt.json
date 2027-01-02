@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryBandStripSchwarz432": "f99e8c08bb7592c06767d00edb6f46602288b6635961fafd628b34f8bbd8c743",
+    "ActualOldOrdinaryVariableBandGraphBlocks432": "317713b59f5ed01f384d2ecf624f5db45c136d0afd5c484b6334d5432ce19aaa"
+  },
+  "exit": 0,
+  "logSHA256": "5a524b311d5c160ee6a5bf1f396e379dfc3e356b2a35ea972704e43f0df7e693",
+  "module": "ActualOldOrdinaryBandStripNonzero432",
+  "objectSHA256": "07f8e8dc0ad2b0632714f50a1e12817e59b4840b3feaf7a25579dac2b13b5516",
+  "planSHA256": "bfeb24c0ecd20666c6238eb64d19dd895eddcb074bc9eb4176ea21625918afe8",
+  "sourceSHA256": "80e89f159141c213e28315d81e6b5d15cd289a46403f7d134cf051da6718ea50",
+  "wallSeconds": 499.63706011499744
+}

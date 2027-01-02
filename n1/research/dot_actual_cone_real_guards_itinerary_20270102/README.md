@@ -1,0 +1,3 @@
+# Actual cone analyticity, punctured real guards and selected source receipts
+
+This source checkpoint contains the exact native strict generic explicit nonvanishing-strip receiver (analytic cap, real cone and origin premises), actual literal pole-cancelled Hden differentiability from genuine Wilson cone without a principal denominator inverse, actual real punctured D/Hden and every centered alias nonzero, authentic E6 ordered itinerary support with both endpoint apertures, and exact finite strict-base local weak pair neighborhood by continuity. The actual integrated uniform complex strip, full real Gram composition, physical Eq5/Eq6, and original full stage primitive bank remain separate. No old-vs-doubled physical equality or score change is claimed.
