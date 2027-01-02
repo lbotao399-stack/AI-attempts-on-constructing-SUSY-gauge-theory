@@ -68,7 +68,24 @@ def catalog():
     return items, scope
 
 
-def evaluate(items, reviews, root=ROOT, bind=()):
+SU3_PIN = '1ff24982e50a0fb19217a612acbeb74d65baaef3bbdadff5147dc3f9c4442dd0'
+
+
+def octet(items, scope):
+    file = ROOT / 'su3-migration.tsv'
+    check(sha256(file.read_bytes()).hexdigest() == SU3_PIN, 'changed SU(3) clauses')
+    with file.open(encoding='utf-8', newline='') as f:
+        entries = list(csv.reader(f, delimiter='\t'))[1:]
+    check([r[0] for r in entries] == list(dict.fromkeys(k.split('.')[0] for k in items)),
+          'wrong SU(3) parent order')
+    for name, budget, clause in entries:
+        children = [k for k in items if k.split('.')[0] == name]
+        check(sum(items[k]['weight'] for k in children) == Fraction(budget), name)
+        for k in children:
+            scope[k][0]['migration'] = clause
+
+
+def evaluate(items, reviews, root=ROOT, bind=(), su3=False):
     """Bind only the explicitly selected self-review rows, including their prerequisites."""
     check(set(bind) <= reviews.keys() <= items.keys(), 'unknown gate')
     active, seen, accepted = set(), set(), {}
@@ -98,6 +115,9 @@ def evaluate(items, reviews, root=ROOT, bind=()):
                 proofs[section] = sha256(data).hexdigest()
             record = [LOCKS, key, row['grounds'], row['status'], proofs,
                       [(p, accepted[p]) for p in deps]]
+            if su3:
+                check('octet.md#' in row['files'], f'missing SU(3) specialization {key}')
+                record += ['SU(3) specialization', SU3_PIN]
             pin = sha256(json.dumps(record, sort_keys=True).encode()).hexdigest()
             if key in bind:
                 row['receipt'] = pin
@@ -117,14 +137,17 @@ def points(value):
     return format(out,'f')
 
 
-def report(items, reviews):
-    accepted = evaluate(items, reviews)
+def report(items, reviews, su3=False):
+    accepted = evaluate(items, reviews, su3=su3)
     count = len(accepted)
     total = sum((items[k]['weight'] for k in accepted), Fraction())
-    out = ['# Author score for compact gauge groups', '',
+    title = 'SU(3)' if su3 else 'compact gauge groups'
+    evidence = 'su3.tsv' if su3 else 'reviews.tsv'
+    out = ['# Author score for ' + title, '',
            f'**{points(total)}/100** · {count}/103 obligations · {LABEL}', '',
            'The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).',
-           'See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).', '',
+           f'See [the evidence and reasons]({evidence}) and [prerequisites](gates.tsv).', '',
+           ('This specialization includes the [octet requirements](su3-migration.tsv) and [regulator calculation](proofs/octet.md). See the [general score](SCORE.md).' if su3 else 'See also the [separate SU(3) assessment](SU3.md).'), '',
            '| Part | Earned | Budget | Leaves accepted |', '|---|---:|---:|---:|']
     for cat,limit in LIMITS.items():
         keys = [k for k in items if k[0] == cat]
@@ -150,31 +173,34 @@ def main():
     mode.add_argument('--baseline',action='store_true')
     mode.add_argument('--gate')
     mode.add_argument('--bind',nargs='+',help='explicitly accept only these authored review records')
+    args.add_argument('--su3',action='store_true',help='use the separate octet assessment')
     opts = args.parse_args()
     items, scope = catalog()
+    if opts.su3:
+        octet(items, scope)
     check(not opts.gate or opts.gate in items, 'unknown gate')
     if opts.gate:
         for node in scope[opts.gate]:
             print(node['id'], node['title'])
             for line in node['acceptance'] + node.get('route_acceptance',{}).get('adjoint_overlap',[]):
                 print('-', line)
-            for field in ('scope_boundary','common_witness_rule','credit_conjunction'):
+            for field in ('scope_note','scope_boundary','common_witness_rule','credit_conjunction','credit_refinement_conjunction','migration'):
                 if field in node:
                     print(node[field])
         return
-    ledger = ROOT/'reviews.tsv'
+    ledger = ROOT/('su3.tsv' if opts.su3 else 'reviews.tsv')
     reviews = {} if opts.baseline else rows(ledger)
     if opts.bind:
-        evaluate(items, reviews, bind=opts.bind)
+        evaluate(items, reviews, bind=opts.bind, su3=opts.su3)
         with ledger.open('w',newline='',encoding='utf-8') as f:
             w = csv.DictWriter(f,fieldnames=['gate','files','grounds','status','receipt'],
                                delimiter='\t',lineterminator='\n')
             w.writeheader()
             w.writerows(reviews[k] for k in items if k in reviews)
-    result = report(items,reviews)
-    target = ROOT/'SCORE.md'
+    result = report(items,reviews,opts.su3)
+    target = ROOT/('SU3.md' if opts.su3 else 'SCORE.md')
     if opts.check:
-        check(target.read_text(encoding='utf-8') == result, 'stale SCORE.md')
+        check(target.read_text(encoding='utf-8') == result, f'stale {target.name}')
     if opts.bind:
         target.write_text(result,encoding='utf-8')
     print(result.splitlines()[2])
