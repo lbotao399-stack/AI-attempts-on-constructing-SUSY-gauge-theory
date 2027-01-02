@@ -25609,3 +25609,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [PhysicalComparison](n1/research/overlap_adjoint_20261205/SelectedSector/PhysicalComparison/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/19136339480bea8a69e710ec997bc10138ead248) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/83dd3775d5ede3bf9f80078badd3e6de11fbae09). Counted the physical lift and noise multiplicities, built the comparison rows for odd L and proved regional square estimates uniform in side and volume. Next integrate on the same tagged Wilson kernel and derive the literal tree-link estimate.
 
 Staged trust-zero replay covered 1,913 modules, 16,836 constants and 7,412 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Wilson partition ratios and integrated regional tails on the actual T0 transition
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WilsonMoment/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WilsonMoment](n1/research/overlap_adjoint_20261205/SelectedSector/WilsonMoment/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e6b6fcfad71505e64b5b72f5e653d7ba142167a8) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/346fdee7b60b1afe78ad620637db5c2b05573693). Integrated the physical Wilson fluctuation and T0 mixture on the chosen region, with a coupling-uniform ratio and the conditional exponential tail. Carry the regional estimate through the same microscopic signed and vacuum laws.
+
+Staged trust-zero replay covered 1,933 modules, 17,021 constants and 7,495 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
