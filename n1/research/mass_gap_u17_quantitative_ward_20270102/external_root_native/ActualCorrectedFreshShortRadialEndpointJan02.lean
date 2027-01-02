@@ -142,5 +142,29 @@ theorem actualCorrectedRadialEndpointRowsJan02
           actualExplicitSelectedRowsQJan02,hAf,ha,hs]
     · simp [actualCorrectedRadialShortRowsJan02,actualCorrectedShortAffineRowsJan02,ha]
 
+
+/-- Actual endpoint current on the same A, from the literal
+whole-row endpoint identity above. -/
+theorem actualCorrectedRadialEndpointCurrentJan02
+    (z:A.used→ℝ)(h:H)(p:InputRow (RegisteredFace N.val) (RegisteredBond M.val))
+    (hR:actualCorrectedRadialShortRowsJan02 P A v cut select localRows V T Qone=
+      actualCorrectedShortAffineRowsJan02 A Dcopy select localRows):
+    actualCorrectedRadialShortCurrentJan02
+      (actualCorrectedRadialShortRowsJan02 P A v cut select localRows V T Qone)
+      (actualCorrectedShortAffineCoordinateJan02 A Dcopy select localRows z) 1 h p=
+      actualCorrectedShortAffineCurrentJan02 A Dcopy select localRows z h p:=by
+  rw [hR]
+  simp [actualCorrectedRadialShortCurrentJan02,actualCorrectedShortAffineCurrentJan02]
+
+theorem actualCorrectedRadialEndpointMeanJan02
+    (h:H)(p:InputRow (RegisteredFace N.val) (RegisteredBond M.val))
+    (hR:actualCorrectedRadialShortRowsJan02 P A v cut select localRows V T Qone=
+      actualCorrectedShortAffineRowsJan02 A Dcopy select localRows):
+    actualCorrectedRadialShortMeanJan02 A
+      (actualCorrectedRadialShortRowsJan02 P A v cut select localRows V T Qone) h p=
+      actualCorrectedShortAffineMeanJan02 A Dcopy select localRows h p:=by
+  rw [hR]
+  rfl
+
 end
 end Step17Source.Occupied.Marked
