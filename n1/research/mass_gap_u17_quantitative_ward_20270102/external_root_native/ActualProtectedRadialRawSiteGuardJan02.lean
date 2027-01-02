@@ -94,5 +94,106 @@ theorem actualRawSiteOKFromLocalFrameChordJan02
   exact (h2.trans (by linarith [h1,hi,hj,hp])).trans_lt (hBudget i j o σ)
 
 end RawSite
+section ActualAllOrder
+open XuGap.ActualNativeCanonicalLiftPath851
+
+/-- True ordered integer lift length, before periodic
+evaluation. This counts the actual path, not a shortest route. -/
+theorem actualProtectedOrderedRouteLengthJan02(σ:FrameOrder)(v:LiftVector):
+    (actualOrderedLiftRoute σ v).length=∑i:Fin 4,(v i).natAbs:=by
+  calc
+    _=∑i:Fin 4,(v (σ i)).natAbs:=by
+      simp [actualOrderedLiftRoute,axisRoute,Fin.sum_univ_four,Nat.add_assoc]
+    _=_:=Equiv.sum_comp σ (fun i=>(v i).natAbs)
+
+variable {J:Type*}[Fintype J]
+/-- Complete original all-order frame test on the true common
+lift. Every required stored read is in the actual original
+all-order read roster by its own native route theorem. The
+actual original root and pair endpoint identities cancel the
+fixed frame exactly, and the true route-length sum is <=16H.
+For the actual radial fine cap D=12R the literal weak budget
+is 192 H R < delta, after the original physical delay. -/
+theorem actualAllOrderFrameGuardLocalChordJan02
+    (U:Config n)(g:Site n→SU2)(root:Site n)(lift:J→LiftVector)
+    (H:ℕ)(D δ:ℝ)(hD:0≤D)
+    (hLift:∀i j,(lift i j).natAbs≤H)
+    (hRead:∀e∈actualFrameAllOrderTestReads root lift,
+      XuGap.ActualNativeCurvatureChord851.chord (gaugeFrame g U e)≤D)
+    (hBudget:16*(H:ℝ)*D<δ):
+    actualAllOrderFrameGuard U root lift δ:=by
+  intro σ π i j
+  let p:=actualOrderedLiftRoute σ (lift i)
+  let q:=actualOrderedLiftRoute π (lift j-lift i)
+  let r:=actualOrderedLiftRoute σ (lift j)
+  let xi:=endSigned root (canonicalRoute (lift i))
+  let xj:=endSigned root (canonicalRoute (lift j))
+  let W:=gaugeFrame g U
+  have hP:(p.length:ℝ)≤4*(H:ℝ):=by
+    have hh:p.length≤4*H:=by
+      rw [p,actualProtectedOrderedRouteLengthJan02]
+      calc
+        _≤∑a:Fin 4,H:=Finset.sum_le_sum fun a _=>hLift i a
+        _=_:=by simp
+    exact_mod_cast hh
+  have hR:(r.length:ℝ)≤4*(H:ℝ):=by
+    have hh:r.length≤4*H:=by
+      rw [r,actualProtectedOrderedRouteLengthJan02]
+      calc
+        _≤∑a:Fin 4,H:=Finset.sum_le_sum fun a _=>hLift j a
+        _=_:=by simp
+    exact_mod_cast hh
+  have hQ:(q.length:ℝ)≤8*(H:ℝ):=by
+    have hh:q.length≤8*H:=by
+      rw [q,actualProtectedOrderedRouteLengthJan02]
+      calc
+        _≤∑a:Fin 4,2*H:=Finset.sum_le_sum fun a _=>by
+          change (lift j a-lift i a).natAbs≤2*H
+          have h:=Int.natAbs_add_le (lift j a) (-(lift i a))
+          rw [Int.natAbs_neg] at h
+          exact (by simpa [sub_eq_add_neg] using h).trans
+            (by omega : (lift j a).natAbs+(lift i a).natAbs≤2*H)
+        _=_:=by simp;ring
+    exact_mod_cast hh
+  have hp:XuGap.ActualNativeCurvatureChord851.chord (signedTransport W root p)≤
+      (p.length:ℝ)*D:=actualLocalSignedRouteChordCapJan02 W _ _ D
+    (fun e he=>hRead e (actualAllOrderPreliminaryLinkMem root lift i σ e he))
+  have hq:XuGap.ActualNativeCurvatureChord851.chord (signedTransport W xi q)≤
+      (q.length:ℝ)*D:=actualLocalSignedRouteChordCapJan02 W _ _ D
+    (fun e he=>hRead e (actualAllOrderPairLinkMem root lift i j π e he))
+  have hr:XuGap.ActualNativeCurvatureChord851.chord (signedTransport W root r)≤
+      (r.length:ℝ)*D:=actualLocalSignedRouteChordCapJan02 W _ _ D
+    (fun e he=>hRead e (actualAllOrderPreliminaryLinkMem root lift j σ e he))
+  have ep:endSigned root p=xi:=actualOrderedRouteEndpoint root σ (lift i)
+  have eq:endSigned xi q=xj:=actualOrderedRelativeEndpoint root π (lift i) (lift j)
+  have er:endSigned root r=xj:=actualOrderedRouteEndpoint root σ (lift j)
+  have he:signedTransport W root p*signedTransport W xi q*(signedTransport W root r)⁻¹=
+      g root*(signedTransport U root p*signedTransport U xi q*(signedTransport U root r)⁻¹)*(g root)⁻¹:=by
+    unfold W
+    rw [gaugeFrameRoute,gaugeFrameRoute,gaugeFrameRoute,ep,eq,er]
+    group
+  change XuGap.ActualNativeCurvatureChord851.chord
+    (signedTransport U root p*signedTransport U xi q*(signedTransport U root r)⁻¹)<δ
+  have hc:XuGap.ActualNativeCurvatureChord851.chord
+      (signedTransport W root p*signedTransport W xi q*(signedTransport W root r)⁻¹)=
+      XuGap.ActualNativeCurvatureChord851.chord
+      (signedTransport U root p*signedTransport U xi q*(signedTransport U root r)⁻¹):=by
+    rw [he,chordConj]
+  rw [←hc]
+  have h1:=nativeChordMul (signedTransport W root p) (signedTransport W xi q)
+  have h2:=nativeChordMul (signedTransport W root p*signedTransport W xi q)
+    (signedTransport W root r)⁻¹
+  rw [chordInv] at h2
+  refine h2.trans_lt ?_
+  calc
+    _≤(p.length:ℝ)*D+(q.length:ℝ)*D+(r.length:ℝ)*D:=by linarith
+    _≤4*(H:ℝ)*D+8*(H:ℝ)*D+4*(H:ℝ)*D:=
+      add_le_add (add_le_add (mul_le_mul_of_nonneg_right hP hD)
+        (mul_le_mul_of_nonneg_right hQ hD)) (mul_le_mul_of_nonneg_right hR hD)
+    _=16*(H:ℝ)*D:=by ring
+    _<δ:=hBudget
+
+end ActualAllOrder
+
 end
 end Step17Source.Occupied.Marked
