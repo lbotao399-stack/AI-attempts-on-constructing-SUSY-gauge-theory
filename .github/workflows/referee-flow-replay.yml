@@ -1,0 +1,83 @@
+name: Plain Lean replay for the RG steps
+on:
+  push:
+    branches: [work/referee-flow-replay-20270102]
+    paths:
+      - .github/workflows/referee-flow-replay.yml
+      - paper/reviews/flow-replay.patch
+      - paper/reviews/replay_flow.py
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    outputs:
+      resume: ${{ steps.proof.outputs.resume }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check source and set up the pinned build
+        run: |
+          set -eu
+          python3 -I -B paper/score.py --check
+          git apply --check paper/reviews/flow-replay.patch
+          git apply paper/reviews/flow-replay.patch
+          df -h "$RUNNER_TEMP"
+          sh formal/setup.sh "$RUNNER_TEMP/rg"
+          df -h "$RUNNER_TEMP"
+      - name: Run plain Lean and check its receipt
+        id: proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=0
+          THREADS=3 timeout --kill-after=60s 295m python3 -I -B paper/reviews/replay_flow.py "$RUNNER_TEMP/rg" > "$RUNNER_TEMP/log" 2>&1 || status=$?
+          grep -E '^(error:|✖ |[0-9]+ local oleans)' "$RUNNER_TEMP/log" | tail -n 40 || true
+          tail -n 60 "$RUNNER_TEMP/log"
+          if [ "$status" = 124 ]; then
+            echo "resume=yes" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$status" != 0 ]; then exit "$status"; fi
+          cat formal/receipt.json paper/STATUS.md paper/status_table.tex
+      - name: Keep this run's intermediate compiler outputs only if needed
+        if: steps.proof.outputs.resume == 'yes'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/rg/project/.lake/build
+          key: flow-${{ github.run_id }}-${{ github.run_attempt }}-${{ github.sha }}
+
+  finish:
+    needs: check
+    if: needs.check.outputs.resume == 'yes'
+    timeout-minutes: 355
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Reassemble the same sources
+        run: |
+          set -eu
+          git apply paper/reviews/flow-replay.patch
+          sh formal/setup.sh "$RUNNER_TEMP/rg"
+      - name: Restore only this run's first batch
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/rg/project/.lake/build
+          key: flow-${{ github.run_id }}-${{ github.run_attempt }}-${{ github.sha }}
+          fail-on-cache-miss: true
+      - name: Finish the build and check the receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=0
+          THREADS=3 python3 -I -B paper/reviews/replay_flow.py "$RUNNER_TEMP/rg" > "$RUNNER_TEMP/log" 2>&1 || status=$?
+          grep -E '^(error:|✖ |[0-9]+ local oleans)' "$RUNNER_TEMP/log" | tail -n 40 || true
+          tail -n 60 "$RUNNER_TEMP/log"
+          if [ "$status" != 0 ]; then exit "$status"; fi
+          cat formal/receipt.json paper/STATUS.md paper/status_table.tex
