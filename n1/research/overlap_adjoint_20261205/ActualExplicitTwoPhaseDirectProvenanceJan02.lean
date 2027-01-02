@@ -2603,6 +2603,82 @@ theorem actualCrossPrimaryMasterOptionalValidJan02(ticket:O↪GlobalTicket)
   exact ⟨actualCrossPrimaryMasterTicketJan02 (ticket ⟨q,hO⟩),
     by simp [actualCrossPrimaryMasterKeyJan02,hk,hO]⟩
 
+/-- Decoding a physical original mandatory owner code is injective
+on the actual Bset, since each true owner has a selected seed.
+This proof uses the original generated quotient, not a symmetric
+choice of local raw labels. -/
+theorem actualIntrinsicRawOwnerSelectedInjJan02(o p:Owner)
+    (ho:o∈Bset)(he:actualIntrinsicRawOwnerJan02 seedIso o=actualIntrinsicRawOwnerJan02 seedIso p):o=p:=by
+  classical
+  unfold actualOldGlobalFullOwnerRoster432 at ho
+  obtain ⟨s,_,hs⟩:=Finset.mem_image.mp ho
+  have hm:(seedIso s).val∈actualIntrinsicRawOwnerJan02 seedIso o:=by
+    unfold actualIntrinsicRawOwnerJan02
+    exact Finset.mem_image.mpr ⟨s,Finset.mem_filter.mpr ⟨Finset.mem_univ _,hs⟩,rfl⟩
+  rw [he] at hm
+  unfold actualIntrinsicRawOwnerJan02 at hm
+  obtain ⟨t,ht,hts⟩:=Finset.mem_image.mp hm
+  have h:t=s:=seedIso.injective (Subtype.ext hts)
+  subst t
+  exact hs.symm.trans (Finset.mem_filter.mp ht).2
+
+/-- The same actual regional author's closed-path shape is preserved
+by physical owner-key encoding. Different native regional ordinals
+cannot collapse because the actual original full owner is unique. -/
+theorem actualIntrinsicMasterScalarKeyInjJan02
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ)):
+    Function.Injective (actualIntrinsicMasterScalarKeyJan02 seedIso regionNameIso):=by
+  intro a b h
+  cases a with
+  | mk i p=>
+    cases b with
+    | mk j q=>
+      have hij:i=j:=congrArg Sigma.fst h
+      subst j
+      simp only [actualIntrinsicMasterScalarKeyJan02] at h
+      rcases p with p|⟨u,p⟩ <;> rcases q with q|⟨v,q⟩ <;>
+        simp at h ⊢
+      · exact h
+      · have huv:u=v:=actualIntrinsicRegionalOwnerKeyInjJan02 seedIso regionNameIso hNames hr h.1
+        subst v
+        exact h.2
+
+theorem actualIntrinsicMasterExponentInjJan02
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ)):
+    Function.Injective (actualIntrinsicMasterExponentJan02 seedIso regionNameIso):=by
+  intro a b h
+  rcases a with a|⟨a|a⟩ <;> rcases b with b|⟨b|b⟩ <;>
+    simp [actualIntrinsicMasterExponentJan02] at h ⊢
+  · exact h
+  · exact h
+  · exact actualIntrinsicMasterScalarKeyInjJan02 seedIso regionNameIso hNames hr h
+
+/-- One fixed-rank original physical key encoding is injective
+on the actual complete selected native gas bank. Numbered
+multiplicity copies keep their ordinal; genuine current
+optional keys decode to their exact SOME physical ticket. -/
+theorem actualCrossPrimaryMasterSelectedKeyInjJan02(ticket:O↪GlobalTicket)
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ)):
+    Function.Injective (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso ticket):=by
+  classical
+  intro a b h
+  apply Subtype.ext
+  rcases ha:a.val with o|⟨k|⟨t|⟨e,i⟩⟩⟩ <;>
+    rcases hb:b.val with p|⟨k'|⟨t'|⟨e',i'⟩⟩⟩ <;>
+    simp [actualCrossPrimaryMasterKeyJan02,ha,hb] at h ⊢
+  · have ho:o∈Bset:=by simpa [ha,actualGasSelectedBank,actualOccupiedSelectedBank] using a.property
+    exact actualIntrinsicRawOwnerSelectedInjJan02 seedIso o p ho h
+  · exact h
+  · have ht:t∈O:=by simpa [ha,actualGasSelectedBank,actualOccupiedSelectedBank] using a.property
+    have ht':t'∈O:=by simpa [hb,actualGasSelectedBank,actualOccupiedSelectedBank] using b.property
+    have hTicket:actualCrossPrimaryMasterTicketJan02 (ticket ⟨t,ht⟩)=
+        actualCrossPrimaryMasterTicketJan02 (ticket ⟨t',ht'⟩):=by
+      simpa only [dif_pos ht,dif_pos ht',Option.some.injEq] using h
+    exact congrArg Subtype.val (ticket.injective (actualCrossPrimaryMasterTicketInjJan02 hTicket))
+  · have he:e=e':=actualIntrinsicMasterExponentInjJan02 seedIso regionNameIso hNames hr h.1
+    subst e'
+    exact Fin.ext h.2
+
 -- Choose ONE intrinsic physical key rank on the full original
 -- finite cutoff roster, before selecting mult/K/O or primary
 -- completion. The fresh actual ordering is its restriction.
