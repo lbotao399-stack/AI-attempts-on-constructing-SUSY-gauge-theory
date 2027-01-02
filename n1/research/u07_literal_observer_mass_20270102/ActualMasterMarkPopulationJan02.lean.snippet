@@ -1,0 +1,102 @@
+/- Actual master context (c56a357f..., after the direct resolved
+emission snippet). Source candidate. Eliminate the explicit pairwise
+markedInput premise using the actual original filtered branch. -/
+
+theorem actualExplicitValidMarkFirstPairwiseJan02 {A:Finset Mark}
+    {bs:List (Finset Mark×Finset Mark)}
+    (h:ActualExplicitProvenanceChainFiberJan02.valid A bs):
+    (bs.map Prod.fst).Pairwise Disjoint:=by
+  induction bs generalizing A with
+  | nil=>simp
+  | cons bc bs ih=>
+    obtain ⟨b,c⟩:=bc
+    obtain ⟨hd,_,ht⟩:=h
+    simp only [List.map_cons,List.pairwise_cons]
+    refine ⟨?_,ih ht⟩
+    intro a ha
+    have haC:a⊆c:=by
+      intro x hx
+      rw [←ActualExplicitProvenanceChainFiberJan02.validFirstProjection ht,
+        ActualExplicitProvenanceChainFiberJan02.mem_basisUnion]
+      exact ⟨a,ha,hx⟩
+    exact hd.mono_right haC
+
+theorem actualExplicitMasterActualGlobalMarksDistinctJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)
+    (i j:Fin GlobalRoles.length)(hij:i≠j):
+    Disjoint (p.1.2.2 i).1 (p.1.2.2 j).1:=by
+  classical
+  have hall:p∈allGlobal:=(Finset.mem_filter.mp hp).1
+  have hvalid:ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p):=
+    (Finset.mem_filter.mp hall).2
+  have h:=actualExplicitValidMarkFirstPairwiseJan02 hvalid
+  rw [List.map_ofFn,List.pairwise_ofFn] at h
+  rcases lt_or_gt_of_ne hij with hij|hji
+  · exact h hij
+  · exact (h hji).symm
+
+theorem actualExplicitMasterLocalMarksPairwiseJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ):
+    ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map
+      (fun t=>t.2.2)).Pairwise Disjoint:=by
+  classical
+  let f (k:Key):= (List.finRange GlobalRoles.length).filterMap (fun i=>
+    if actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=
+        some (GlobalRoles.get i)
+    then some (i.val,(p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1) else none)
+  let L:=globalOrder.filter (fun k=>k∈σ.members)
+  have hL:L.Nodup:=hOrder.filter _
+  have hflat:(L.flatMap f).Pairwise (fun t u=>Disjoint t.2.2 u.2.2):=by
+    rw [List.pairwise_flatMap]
+    constructor
+    · intro k _
+      apply (List.nodup_finRange GlobalRoles.length).filterMap
+      intro i j hij a ha b hb
+      unfold f at ha hb
+      split at ha <;> split at hb
+      next _ _=> exact (Option.some.inj ha) ▸ (Option.some.inj hb) ▸
+        actualExplicitMasterActualGlobalMarksDistinctJan02 anchor σ p hp i j hij
+      all_goals contradiction
+    · apply hL.imp
+      intro k l hkl a ha b hb
+      obtain ⟨i,_,hi⟩:=List.mem_filterMap.mp ha
+      obtain ⟨j,_,hj⟩:=List.mem_filterMap.mp hb
+      split at hi <;> split at hj
+      next hki hlj=>
+        have hij:i≠j:=by
+          intro h
+          subst j
+          exact hkl ((actualOldPregraphIndexedRoleGasKey_unique432 DMn.shape SLMn.shape
+            mult Bset Kset O globalOrder i k hki).symm.trans
+            (actualOldPregraphIndexedRoleGasKey_unique432 DMn.shape SLMn.shape
+              mult Bset Kset O globalOrder i l hlj))
+        exact (Option.some.inj hi) ▸ (Option.some.inj hj) ▸
+          actualExplicitMasterActualGlobalMarksDistinctJan02 anchor σ p hp i j hij
+      all_goals contradiction
+  have hs:= (List.mergeSort_perm (L.flatMap f) (fun a b=>a.1≤b.1)).symm.pairwise
+    hflat (fun h=>h.symm)
+  have htrace:actualExplicitMasterLocalFirstTraceJan02 anchor σ p=
+      (L.flatMap f).mergeSort (fun a b=>a.1≤b.1):=by
+    unfold actualExplicitMasterLocalFirstTraceJan02 actualExplicitLocalSourceProjectionJan02
+    simp only [List.flatMap_map,Function.comp_def]
+    congr 1
+    apply List.flatMap_congr_left
+    intro k hk
+    simp [f,actualExplicitGlobalOwnerTraceJan02,actualExplicitMasterPriorFirstRecordsJan02,List.get_ofFn]
+  rw [htrace]
+  exact hs.map (fun t=>t.2.2) (fun _ _ h=>h)
+
+theorem actualExplicitMasterResolvedFirstMarksDisjointJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):
+    (actualExplicitMasterResolvedFirstMarksJan02 anchor σ ls).Pairwise Disjoint:=by
+  unfold actualExplicitMasterResolvedFirstMarksJan02
+  exact (actualExplicitMasterLocalMarksPairwiseJan02 anchor σ
+    (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)
+    (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls)).filter _
+
+/- Replace the last explicit hdis argument of
+actualExplicitMasterResolvedActivityJan02 by this theorem.
+The all-global branch membership supplies actual valid, and
+the same original representative supplies all first subsets.
+No assumption that local trace coefficient or marks are nonzero.
+-/
