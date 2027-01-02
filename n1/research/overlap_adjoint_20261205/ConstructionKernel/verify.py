@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Blocking"
+ENTRY = "Su2Construction.Iteration"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -90,12 +90,33 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Block.Events",
          "Su2Block.Physical",
          "Su2Block.Statement",
-         "Su2Construction.BlockingStatement")
-LOCK = "a3c9f339620ec794a6d5c627aece9831e5b43442da3c4a7e4cdb7e5877a372ff"
-REPLAY = "6d94fdba5f3fd92c1f6dcd6ec4f23f1fc27849cefcfad58f73588d1f2923b9d5"
+         "Su2Construction.BlockingStatement",
+         "Su2Iteration.Levels",
+         "Su2Iteration.History",
+         "Su2Iteration.Paths",
+         "Su2Iteration.Left",
+         "Su2Iteration.Variation",
+         "Su2Iteration.Response",
+         "Su2Iteration.Bilinear",
+         "Su2Iteration.Microscopic",
+         "Su2Iteration.Accumulate",
+         "Su2Iteration.Entries",
+         "Su2Iteration.Marks",
+         "Su2Iteration.Images",
+         "Su2Iteration.Mixed",
+         "Su2Iteration.Regular",
+         "Su2Iteration.WardBorel",
+         "Su2Iteration.Conditional",
+         "Su2Iteration.Divergence",
+         "Su2Iteration.Remainder",
+         "Su2Iteration.Transported",
+         "Su2Iteration.Statement",
+         "Su2Construction.IterationStatement")
+LOCK = "cbbe8156313398480555645c93de5fdc7029f1290b5bb650700cf50e47d74be8"
+REPLAY = "b4d6c68abd2203e460edae7bf739d22919dd0c602422c6ba85dde9eb40bc08e9"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.blocking_construction"
-GOAL = "XuGap.Su2Construction.BlockingConstruction"
+TARGET = "XuGap.Su2Construction.iteration_construction"
+GOAL = "XuGap.Su2Construction.IterationConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -153,7 +174,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -203,7 +224,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 

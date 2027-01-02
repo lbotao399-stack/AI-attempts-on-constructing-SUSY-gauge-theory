@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.blocking_construction
-def entry := `Su2Construction.Blocking
-def statement := `XuGap.Su2Construction.BlockingConstruction
+def theoremName := `XuGap.Su2Construction.iteration_construction
+def entry := `Su2Construction.Iteration
+def statement := `XuGap.Su2Construction.IterationConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -229,7 +229,28 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Block.Events,
   `Su2Block.Physical,
   `Su2Block.Statement,
-  `Su2Construction.BlockingStatement]
+  `Su2Construction.BlockingStatement,
+  `Su2Iteration.Levels,
+  `Su2Iteration.History,
+  `Su2Iteration.Paths,
+  `Su2Iteration.Left,
+  `Su2Iteration.Variation,
+  `Su2Iteration.Response,
+  `Su2Iteration.Bilinear,
+  `Su2Iteration.Microscopic,
+  `Su2Iteration.Accumulate,
+  `Su2Iteration.Entries,
+  `Su2Iteration.Marks,
+  `Su2Iteration.Images,
+  `Su2Iteration.Mixed,
+  `Su2Iteration.Regular,
+  `Su2Iteration.WardBorel,
+  `Su2Iteration.Conditional,
+  `Su2Iteration.Divergence,
+  `Su2Iteration.Remainder,
+  `Su2Iteration.Transported,
+  `Su2Iteration.Statement,
+  `Su2Construction.IterationStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -333,7 +354,52 @@ def suppliers := [
   (`XuGap.Su2Construction.Block.image_sources, `Su2Block.Physical),
   (`XuGap.Su2Construction.Block.image_measured, `Su2Block.Physical),
   (`XuGap.Su2Construction.Block.saturated_image, `Su2Block.Detection),
-  (`XuGap.Su2Construction.proveBlockingLaw, `Su2Construction.Blocking)]
+  (`XuGap.Su2Construction.proveBlockingLaw, `Su2Construction.Blocking),
+  (`XuGap.Su2Construction.blocking_construction, `Su2Construction.Blocking),
+  (`XuGap.Su2Construction.Block.provePathLaw, `Su2Iteration.Proof),
+  (`XuGap.Su2Construction.Block.proveDilationLaw, `Su2Iteration.Proof),
+  (`XuGap.Su2Construction.Block.proveCompositionLaw, `Su2Iteration.Proof),
+  (`XuGap.Su2Construction.Block.proveRetainedLaw, `Su2Iteration.Proof),
+  (`XuGap.Su2Construction.Block.proveTransportLaw, `Su2Iteration.Proof),
+  (`XuGap.Su2Construction.Block.edges_walk, `Su2Iteration.Paths),
+  (`XuGap.Su2Construction.Block.edges_path, `Su2Iteration.Paths),
+  (`XuGap.Su2Construction.Block.edges_sign, `Su2Iteration.Paths),
+  (`XuGap.Su2Construction.Block.hierarchical_orthogonal, `Su2Iteration.Products),
+  (`XuGap.Su2Construction.Block.hierarchical_charge, `Su2Iteration.Products),
+  (`XuGap.Su2Construction.Block.dilation_scale, `Su2Iteration.Products),
+  (`XuGap.Su2Construction.Block.hierarchical_entry, `Su2Iteration.Entries),
+  (`XuGap.Su2Construction.Block.dilation_gauge, `Su2Iteration.Entries),
+  (`XuGap.Su2Construction.Block.compose_pull, `Su2Iteration.Compose),
+  (`XuGap.Su2Construction.Block.chain_pull, `Su2Iteration.Accumulate),
+  (`XuGap.Su2Construction.Block.chain_translation, `Su2Iteration.Accumulate),
+  (`XuGap.Su2Construction.Block.chain_normalization, `Su2Iteration.Accumulate),
+  (`XuGap.Su2Construction.Block.chain_centered, `Su2Iteration.Accumulate),
+  (`XuGap.Su2Construction.Block.split_kernel, `Su2Iteration.Mixed),
+  (`XuGap.Su2Construction.Block.mixed_pair, `Su2Iteration.Mixed),
+  (`XuGap.Su2Construction.Block.mixed_reverse, `Su2Iteration.Mixed),
+  (`XuGap.Su2Construction.Block.split_image, `Su2Iteration.Split),
+  (`XuGap.Su2Construction.Block.split_links, `Su2Iteration.Split),
+  (`XuGap.Su2Construction.Block.split_average, `Su2Iteration.Split),
+  (`XuGap.Su2Construction.Block.History.entries, `Su2Iteration.Fibers),
+  (`XuGap.Su2Construction.Block.nested_integral, `Su2Iteration.Fibers),
+  (`XuGap.Su2Construction.Block.iterated_physical, `Su2Iteration.Images),
+  (`XuGap.Su2Construction.Block.iterated_event, `Su2Iteration.Images),
+  (`XuGap.Su2Construction.Block.inserted_fiber, `Su2Iteration.Marks),
+  (`XuGap.Su2Construction.Block.inserted_integral, `Su2Iteration.Marks),
+  (`XuGap.Su2Construction.Block.trace_identity, `Su2Iteration.Variation),
+  (`XuGap.Su2Construction.Block.actual_bilinear, `Su2Iteration.Bilinear),
+  (`XuGap.Su2Construction.Block.microscopic_ward, `Su2Iteration.Microscopic),
+  (`XuGap.Su2Construction.Block.microscopic_change, `Su2Iteration.Microscopic),
+  (`XuGap.Su2Construction.Block.current_identity, `Su2Iteration.Current),
+  (`XuGap.Su2Construction.Block.chain_variation, `Su2Iteration.Current),
+  (`XuGap.Su2Construction.Block.conditional_change, `Su2Iteration.Conditional),
+  (`XuGap.Su2Construction.Block.conditional_ward, `Su2Iteration.Conditional),
+  (`XuGap.Su2Construction.Block.current_read, `Su2Iteration.Remainder),
+  (`XuGap.Su2Construction.Block.divergence, `Su2Iteration.Divergence),
+  (`XuGap.Su2Construction.Block.marked_change, `Su2Iteration.Transported),
+  (`XuGap.Su2Construction.Block.marked_ward, `Su2Iteration.Transported),
+  (`XuGap.Su2Construction.Block.final_ward, `Su2Iteration.Transported),
+  (`XuGap.Su2Construction.proveIterationLaw, `Su2Construction.Iteration)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -414,10 +480,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.BlockingStatement &&
+  unless s.origin[statement]? == some `Su2Construction.IterationStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

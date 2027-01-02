@@ -18,9 +18,10 @@ the [joint expansion](Su2Construction/SpatialStatement.lean), the [fixed-period 
 the [rectangular theorem](Su2Construction/ThermalStatement.lean), the [limiting laws](Su2Spatial/Statement.lean),
 the [iterated limit](Su2Construction/ThermodynamicStatement.lean), the [mass endpoint](Su2Mass/Statement.lean),
 the [exact block](Su2Block/Statement.lean),
-the [combined statement](Su2Construction/BlockingStatement.lean), its [joint proof](Su2Construction/Blocking.lean)
+the [repeated block](Su2Iteration/Statement.lean),
+the [combined statement](Su2Construction/IterationStatement.lean), its [joint proof](Su2Construction/Iteration.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.blocking_construction : BlockingConstruction` takes no inputs.
+`XuGap.Su2Construction.iteration_construction : IterationConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -309,6 +310,34 @@ Its total returns all the original tests, including arbitrary fine
 Borel events and [saturated readings](Su2Block/Detection.lean).
 This step supplies no uniform bound on an iteration of physical images.
 
+### Repeated blocking and the axial change
+
+[C06](../uv20_exact_blocking.md) holds at every finite depth $j$.
+[The paths](Su2Iteration/Paths.lean) have $3^j$ consecutive links.
+[The product of Haar coordinates](Su2Iteration/History.lean) parametrizes
+each full fiber. The coefficient at each fine site in the
+[hierarchical average](Su2Iteration/Entries.lean) is $9^{-j}$ times its
+actual adjoint transport. With $b=3^j$, the physical mean matrix is
+$b^{-1/2}Q_b$ and the covariance is $-c_b C^{-1}$ with
+$c_b=(1-b^{-1})/2$. For $j>0$ the [ordered Gaussian](Su2Iteration/Accumulate.lean)
+has precision $C/c_b$ and prefactor $c_b^{6N^4}$ at final period $N$.
+
+* [Splitting at any depth](Su2Iteration/Split.lean) gives the same link
+  map, average and full density. [Two retained rows](Su2Iteration/Mixed.lean)
+  have the exact mixed contact with both field orders. [All intermediate
+  insertions](Su2Iteration/Marks.lean) are allowed together, including odd
+  spectators, before gauge integration. There is no vacuum denominator.
+* [The left field equation](Su2Iteration/Left.lean) gives the
+  [trace identity](Su2Iteration/Variation.lean) on every polynomial.
+  [Skew symmetrization](Su2Iteration/Bilinear.lean) gives the original
+  massive insertion with coefficient $m$. The tested [divergence](Su2Iteration/Divergence.lean)
+  keeps the fine overlap [remainder](Su2Iteration/Remainder.lean).
+* With marks present at every step, the [integrated identities](Su2Iteration/Transported.lean)
+  include both the spectator variation and the transformed kernel.
+  The original finite inverse determinant remains inside the gauge
+  integral. No bare coarse Dirac operator or gain uniform in the
+  physical cutoff follows from these equalities.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -326,7 +355,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 80 covered clause slots include
+settles the choice in clause 1 through clause 2. The 83 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -348,11 +377,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{403}{120}+\frac{9}{2}+6+0=\frac{1663}{120}.
+\frac{415}{120}+\frac{24}{5}+\frac{32}{5}+0=\frac{1759}{120}.
 $$
 
-[Current table](score.tsv) · fourteen gates A01–A08, B01, B04–B06, C05 and C08 of combined weight 15.
-The joint replay covers these fourteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
+[Current table](score.tsv) · fifteen gates A01–A08, B01, B04–B06, C05–C06 and C08 of combined weight 16.
+The joint replay covers these fifteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -368,11 +397,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 596 project modules
+[Verification log](receipt.txt). The full command rebuilt 625 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 54,556 constants from 4,462 modules through an empty kernel environment.
+sent 54,860 constants from 4,491 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the
