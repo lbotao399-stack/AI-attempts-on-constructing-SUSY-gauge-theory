@@ -1,0 +1,8 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeOwnerProfileValueCore432.lean:78:0: warning: automatically included section variable(s) unused in theorem `XuGap.actualOldNativeOwnerProfileValueReadEq432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.actualOldOwnerHaarSincRatioBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldNativeOwnerProfileValueReadEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
