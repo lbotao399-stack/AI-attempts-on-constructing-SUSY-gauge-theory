@@ -182,3 +182,36 @@ even for different mixing matrices and different couplings. The proof
 does not divide by a background-dependent Pfaffian. It says nothing
 about vanishing of even bilinear correlations or the general mixed
 supercurrent products.
+
+## Statistics and the connected expansion
+
+[StatisticsSelection.lean](StatisticsSelection.lean) counts the
+fermionic letters $F_{\rho\sigma}\lambda_\alpha$ in the actual ordered
+word. If this count is odd, the product changes sign under
+$\lambda\mapsto-\lambda$. The Gaussian and the Berezin measure stay
+fixed, so the integrand is zero at each gauge field, including singular
+backgrounds and coincident sites. This argument needs no restriction
+on the test function. With the chiral result it proves the full
+one-point comparison for the target.
+
+For products of single-site test functions $u_i$, require that two
+distinct $u_i$ never be nonzero at the same position. Also require
+the regularity and index property on the support of the gauge weight,
+as supplied by `supported_index_four` for sufficiently small support.
+[MomentSelection.lean](MomentSelection.lean) proves the two selection
+rules on each increasing subword.
+
+In the connected recursion an odd total charge forces at least one
+block of odd charge. Applying the recursion to that smaller block
+removes the entire term. The parity used for this argument is separate
+from the Koszul sign. [ConnectedSector.lean](ConnectedSector.lean)
+proves this for any additive charge on the ordered set of positions.
+
+[ConnectedPhysical.lean](ConnectedPhysical.lean) applies the argument
+to a mixed moment. In its exact partition expansion every surviving
+block has at least two letters and an even number of fermionic letters.
+A block containing only bilinears also has even length. This last
+condition concerns the subword of that block, regardless of the other
+blocks in the partition. For example a block with two fermionic
+letters and one bilinear still needs an estimate. Every retained term
+uses the original sign in `Paper.OrderedCumulants.sign`.

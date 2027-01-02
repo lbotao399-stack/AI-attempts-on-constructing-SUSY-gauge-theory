@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -147,11 +147,16 @@ AUDIT = {
        shear_append_bilinear shear_support physical_bilinear_even physical_bilinear_commute
        shear_commute shear_word fiber_word physical_axial_selection quarter_word
        physical_odd_bilinears odd_bilinear_column ordered_sites_injective
-       ordered_bilinears_zero odd_bilinear_regulators odd_bilinear_limits
-       odd_bilinear_comparison signedPair_eq signedPair_sum signedPair_pow
-       sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites sigmaMoment_site_growth
-       massCoeff_of_sites mass_ratio_site_growth sharpLaw_sigmaMoment_sites
-       sharpLaw_mass_ratio_sites
+       separated_bilinears_zero ordered_bilinears_zero supported_index_four
+       odd_bilinear_regulators odd_bilinear_limits odd_bilinear_comparison
+       productParity_count column_odd_statistics lattice_odd_statistics
+       centered_odd_statistics one_point_comparison subword_statistics moment_odd_statistics
+       moment_odd_chiral connected_sector partition_sector expand_sector connected_eq_sector
+       connected_restrict connected_odd_statistics connected_odd_chiral
+       connected_physical_support lattice_physical_sectors signedPair_eq signedPair_sum
+       signedPair_pow sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites
+       sigmaMoment_site_growth massCoeff_of_sites mass_ratio_site_growth
+       sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root

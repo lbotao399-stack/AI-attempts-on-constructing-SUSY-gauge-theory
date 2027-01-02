@@ -177,7 +177,7 @@ lake build YM.CF.Fock.Salary YM.CF.Sedge.Craft YM.CF.Sedge.Pause YM.CF.Lattice.R
 lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake build YM.CF.Spire.City YM.CF.Tap.Gamin YM.CF.Skye.Snap YM.RG.Block
 lake build YM.CF.Scree.Locus YM.CF.Skye.Pine YM.RG.Masks
-lake build Mathlib.Topology.CompactOpen Mathlib.Topology.MetricSpace.Pseudo.Pi Mathlib.Data.Set.Finite.Range Mathlib.Tactic.Ring
+lake build Mathlib.Algebra.Ring.Parity Mathlib.Topology.CompactOpen Mathlib.Topology.MetricSpace.Pseudo.Pi Mathlib.Data.Set.Finite.Range Mathlib.Tactic.Ring
 lake build Mathlib.MeasureTheory.Integral.Bochner.Set Mathlib.MeasureTheory.Constructions.BorelSpace.Complex
 lake build Mathlib.MeasureTheory.Measure.SeparableMeasure Mathlib.Analysis.Normed.Module.WeakDual Mathlib.Topology.MetricSpace.Cauchy
 lake build Mathlib.MeasureTheory.Function.ContinuousMapDense Mathlib.MeasureTheory.Measure.Prokhorov Mathlib.MeasureTheory.Measure.LevyProkhorovMetric

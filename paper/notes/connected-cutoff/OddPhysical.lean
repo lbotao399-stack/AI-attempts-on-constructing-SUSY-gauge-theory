@@ -18,17 +18,18 @@ theorem ordered_sites_injective (a : ℝ) (x : Fin r → Lattice N)
   intro i j e
   exact h.injective (congrArg (fun z => position a z 3) e)
 
-theorem ordered_bilinears_zero (β : ℝ) (w : SU2 → ℝ)
+theorem separated_bilinears_zero (β : ℝ) (w : SU2 → ℝ)
     (h : ∀ U : GaugeField (N*2), wilsonWeight β w U ≠ 0 →
       Regular (fermionLinks U) ∧ ∃ k : ℤ, latticeIndex (opposite N) (fermionLinks U) = 4*k)
     (a : ℝ) (Z : Matrix Field Field ℂ)
     (hZ : ∀ b i j α, Z (.bilinear b) (.strength i j α) = 0)
-    (hr : Odd r) (u : Fin r → Bool) (f : 𝓢(Fin r → Space,ℂ)) (hf : TimeOrdered f) :
+    (hr : Odd r) (u : Fin r → Bool) (f : (Fin r → Space) → ℂ)
+    (hf : ∀ x : Fin r → Lattice N, f (fun j => position a (x j)) ≠ 0 → Function.Injective x) :
     latticeCorrelation (N:=N) a β w Z (fun j => .bilinear (u j)) f = 0 := by
   refine Finset.sum_eq_zero fun x _ => ?_
   by_cases hx : f (fun j => position a (x j)) = 0
   · rw [hx,mul_zero,zero_mul]
-  have hn := List.nodup_ofFn_ofInjective (ordered_sites_injective a x f hf hx)
+  have hn := List.nodup_ofFn_ofInjective (hf x hx)
   refine mul_eq_zero_of_right _ ?_
   change latticeIntegral β w (column x (fun j => .bilinear (u j)) Z) /
     latticeIntegral (N:=N) β w (fun _ => 1) = 0
@@ -43,19 +44,24 @@ theorem ordered_bilinears_zero (β : ℝ) (w : SU2 → ℝ)
   have he : v.length = r := by simpa using congrArg List.length hv
   exact physical_odd_bilinears _ _ hreg hk U v (hv.symm ▸ hn) (he.symm ▸ hr)
 
-/-- The index theorem provides the admissibility radius. Both regulators can use it.
-The estimate is exact even before taking limits and allows different mixing matrices. -/
-theorem odd_bilinear_regulators :
+theorem ordered_bilinears_zero (β : ℝ) (w : SU2 → ℝ)
+    (h : ∀ U : GaugeField (N*2), wilsonWeight β w U ≠ 0 →
+      Regular (fermionLinks U) ∧ ∃ k : ℤ, latticeIndex (opposite N) (fermionLinks U) = 4*k)
+    (a : ℝ) (Z : Matrix Field Field ℂ)
+    (hZ : ∀ b i j α, Z (.bilinear b) (.strength i j α) = 0)
+    (hr : Odd r) (u : Fin r → Bool) (f : 𝓢(Fin r → Space,ℂ)) (hf : TimeOrdered f) :
+    latticeCorrelation (N:=N) a β w Z (fun j => .bilinear (u j)) f = 0 :=
+  separated_bilinears_zero β w h a Z hZ hr u f (fun x => ordered_sites_injective a x f hf)
+
+theorem supported_index_four :
     ∃ B₀ : ℕ, ∀ B : ℕ+, B₀ ≤ B → ∃ ε > (0:ℝ),
-      ∀ (M : ℕ+) (a β : ℝ) (w : SU2 → ℝ), (∀ g, w g ≠ 0 → size g ≤ ε) →
-      ∀ (Z : Matrix Field Field ℂ), (∀ b i j α, Z (.bilinear b) (.strength i j α) = 0) →
-      ∀ {k : ℕ}, Odd k → ∀ (u : Fin k → Bool) (f : 𝓢(Fin k → Space,ℂ)), TimeOrdered f →
-        latticeCorrelation (N:=M*2*B) a β w Z (fun j => .bilinear (u j)) f = 0 := by
+      ∀ (M : ℕ+) (β : ℝ) (w : SU2 → ℝ), (∀ g, w g ≠ 0 → size g ≤ ε) →
+      ∀ U : GaugeField (M*2*B*2), wilsonWeight β w U ≠ 0 →
+      Regular (fermionLinks U) ∧ ∃ k : ℤ, latticeIndex (opposite (M*2*B)) (fermionLinks U) = 4*k := by
   obtain ⟨B₀,hB⟩ := index_multiple
   refine ⟨B₀,fun B h => ?_⟩
   obtain ⟨ε,he,hi⟩ := hB B h
-  refine ⟨ε,he,fun M a β w hw Z hZ k hk u f hf =>
-    ordered_bilinears_zero β w ?_ a Z hZ hk u f hf⟩
+  refine ⟨ε,he,fun M β w hw => ?_⟩
   intro U hu
   apply hi M (opposite _) U
   have hp : ∀ y (i j : Fin 4), i < j → size (plaquette U y i j) ≤ ε := by
@@ -68,6 +74,20 @@ theorem odd_bilinear_regulators :
   · exact hp y i j hlt
   · rw [plaquette_flip]
     exact (size_inv _).le.trans (hp y j i hgt)
+
+/-- The index theorem provides the admissibility radius. Both regulators can use it.
+The estimate is exact even before taking limits and allows different mixing matrices. -/
+theorem odd_bilinear_regulators :
+    ∃ B₀ : ℕ, ∀ B : ℕ+, B₀ ≤ B → ∃ ε > (0:ℝ),
+      ∀ (M : ℕ+) (a β : ℝ) (w : SU2 → ℝ), (∀ g, w g ≠ 0 → size g ≤ ε) →
+      ∀ (Z : Matrix Field Field ℂ), (∀ b i j α, Z (.bilinear b) (.strength i j α) = 0) →
+      ∀ {k : ℕ}, Odd k → ∀ (u : Fin k → Bool) (f : 𝓢(Fin k → Space,ℂ)), TimeOrdered f →
+        latticeCorrelation (N:=M*2*B) a β w Z (fun j => .bilinear (u j)) f = 0 := by
+  obtain ⟨B₀,hB⟩ := supported_index_four
+  refine ⟨B₀,fun B h => ?_⟩
+  obtain ⟨ε,he,hi⟩ := hB B h
+  refine ⟨ε,he,fun M a β w hw Z hZ k hk u f hf =>
+    ordered_bilinears_zero β w (hi M β w hw) a Z hZ hk u f hf⟩
 
 theorem odd_bilinear_limits :
     ∃ B₀ : ℕ, ∀ B : ℕ+, B₀ ≤ B → ∃ ε > (0:ℝ),
