@@ -1,0 +1,36 @@
+name: Retuned Wilson scalar bounds
+on:
+  push:
+    branches: [work/susy-retuned-rate-20270102]
+    paths:
+      - .github/workflows/retuned-rate.yml
+      - paper/notes/retuned-wilson/PriceRates.lean
+      - paper/notes/retuned-wilson/replay.py
+permissions:
+  contents: read
+jobs:
+  rates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      LEAN_NUM_THREADS: 3
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Assemble the pinned sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -I -B paper/score.py --check
+          sh formal/setup.sh "$RUNNER_TEMP/rg" > "$RUNNER_TEMP/setup.log" 2>&1 || {
+            tail -c 3500 "$RUNNER_TEMP/setup.log"
+            exit 1
+          }
+      - name: Compile the inequalities and inspect every public theorem
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum paper/notes/retuned-wilson/PriceRates.lean
+          python3 -I -B paper/notes/retuned-wilson/replay.py "$RUNNER_TEMP/rg" --rates-only
+          git diff --exit-code -- formal paper/claims.json paper/score.py paper/STATUS.md paper/status_table.tex

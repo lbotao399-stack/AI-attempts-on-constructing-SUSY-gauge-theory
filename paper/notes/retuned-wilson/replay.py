@@ -15,21 +15,22 @@ sys.path.insert(0, str(REPO / "formal"))
 import receipt
 
 EXPECTED = """
-    priceScalar_ofReal priceScalar_plus priceRail_exp pricePhase_complex
-    pricePhase_entire pricePhase_conjugate priceInk_affine priceInk_complex
-    priceInk_entire priceInk_conjugate price_mesh_ratio price_charged
-    price_charged_force priceInk_sub priceInk_im price_matched_pair
-    priceCorrPair_real price_step_charged priceForcePair_real priceStart_real
-    priceStart_im_zero priceBranch_real price_depth_grows price_cap
-    priceFilm_pair priceFilm price_bon price_branch_top
-    price_partition_top price_retuned price_quarter_sum priceTail_step
-    priceTail_top priceTail_nonneg price_quarter_scale price_quarter_run
-    price_quarter_native price_quarter_sharp_top price_course_solutions price_ratio_error
-    price_course_lower price_sharp_family price_family
+    price_quarter_sum priceTail_step priceTail_top priceTail_nonneg
+    price_quarter_scale price_ratio_error price_triangle price_convolution
+    price_path_limit priceScalar_ofReal priceScalar_plus priceRail_exp
+    pricePhase_complex pricePhase_entire pricePhase_conjugate priceInk_affine
+    priceInk_complex priceInk_entire priceInk_conjugate price_mesh_ratio
+    price_charged price_charged_force priceInk_sub priceInk_im
+    price_matched_pair priceCorrPair_real price_step_charged priceForcePair_real
+    priceStart_real priceStart_im_zero priceBranch_real price_depth_grows
+    price_cap priceFilm_pair priceFilm price_bon
+    price_branch_top price_partition_top price_retuned price_quarter_run
+    price_quarter_native price_quarter_sharp_top price_course_solutions price_course_lower
+    price_sharp_family price_family
 """.split()
 
 
-def main(work):
+def main(work, rates_only=False):
     project = work / "project"
     pin = json.loads((REPO / "formal/upstream.json").read_text())
     differ = receipt.same_tree(work)
@@ -60,13 +61,21 @@ def main(work):
             sources[module] = path
         pending.remove(module)
 
-    visit("PriceFamily")
-    if {p for p in sources.values() if p.parent == HERE} != set(HERE.glob("*.lean")):
+    root = "PriceRates" if rates_only else "PriceFamily"
+    visit(root)
+    if rates_only and set(sources) != {root}:
+        raise SystemExit("The rate calculation must stand alone")
+    expected_sources = {HERE / "PriceRates.lean"} if rates_only else set(HERE.glob("*.lean"))
+    if {p for p in sources.values() if p.parent == HERE} != expected_sources:
         raise SystemExit("Some local modules were not imported")
     public = [name for p in HERE.glob("*.lean")
               for name in re.findall(r"^(?:theorem|lemma) (\w+)", p.read_text(), re.M)]
     if sorted(public) != sorted(EXPECTED):
         raise SystemExit("The public theorem inventory changed")
+    if rates_only:
+        if external != {"Mathlib"}:
+            raise SystemExit("Unexpected import in the rate calculation")
+        print("Checking only the analytic inequalities, not the lattice application.", flush=True)
     subprocess.run(["lake", "build", *sorted(external)], env=env, cwd=project, check=True)
     search = subprocess.check_output(["lake", "env", "printenv", "LEAN_PATH"],
                                      env=env, cwd=project, text=True).strip()
@@ -82,8 +91,13 @@ def main(work):
             print("Checking", module, flush=True)
             subprocess.run([*cli, "-o", rel.with_suffix(".olean"), rel], env=env,
                            cwd=tmp, check=True)
-        names = {"Paper.Occupied." + name for name in EXPECTED}
-        audit = "import PriceFamily\n" + "".join(
+        selected = EXPECTED
+        if rates_only:
+            selected = re.findall(r"^(?:theorem|lemma) (\w+)", sources[root].read_text(), re.M)
+            if not selected or len(selected) != len(set(selected)):
+                raise SystemExit("Empty or repeated rate declarations")
+        names = {"Paper.Occupied." + name for name in selected}
+        audit = f"import {root}\n" + "".join(
             f"#print axioms {name}\n" for name in sorted(names))
         (Path(tmp) / "Audit.lean").write_text(audit)
         result = subprocess.run([*cli, "Audit.lean"], env=env, cwd=tmp,
@@ -100,6 +114,6 @@ def main(work):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("Usage: python3 -I -B replay.py DIRECTORY_CREATED_BY_FORMAL_SETUP")
-    main(Path(sys.argv[1]).resolve(strict=True))
+    if len(sys.argv) < 2 or sys.argv[2:] not in ([], ["--rates-only"]):
+        raise SystemExit("Usage: python3 -I -B replay.py WORK [--rates-only]")
+    main(Path(sys.argv[1]).resolve(strict=True), len(sys.argv) == 3)

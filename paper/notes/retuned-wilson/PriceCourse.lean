@@ -1,3 +1,4 @@
+import PriceRates
 import PriceRetune
 import Paper.Flow
 
@@ -55,21 +56,6 @@ theorem price_course_solutions (Y : Preparation.Course P F) {w : SU2 → ℝ}
     have hA := ((Y.voyage i).paths (k+1)).paid
     obtain ⟨hB,b',hb',h0,hm,_,_,_,hz,ho⟩ := hn k (Nat.le_of_succ_le_succ hl) (Y.ir i) A hA
     exact ⟨hB,b',hb',h0,hm,hz,ho⟩
-
-theorem price_ratio_error {E : Type*} [NormedAddCommGroup E] [NormedSpace ℂ E]
-    {z z' : ℂ} {u u' : E} {a ε M : ℝ} (hz : z ≠ 0) (ha : 0 < a) (hs : a ≤ ‖z'‖)
-    (hF : ‖u - u'‖ ≤ ε) (he : ‖z - z'‖ ≤ ε) (hm : ‖z⁻¹ • u‖ ≤ M) :
-    ‖z⁻¹ • u - z'⁻¹ • u'‖ ≤ ε * (1 + M) / a := by
-  have hz' : z' ≠ 0 := norm_pos_iff.mp (ha.trans_le hs)
-  have hv : z' • (z⁻¹ • u - z'⁻¹ • u') = (u-u') - (z-z') • (z⁻¹ • u) := by
-    simp only [smul_sub,sub_smul,smul_smul,mul_inv_cancel₀ hz,mul_inv_cancel₀ hz',one_smul]
-    abel
-  rw [le_div_iff₀ ha,mul_comm]
-  refine (mul_le_mul_of_nonneg_right hs (norm_nonneg _)).trans ?_
-  rw [← norm_smul,hv]
-  refine (norm_sub_le _ _).trans ?_
-  rw [norm_smul,mul_add,mul_one]
-  exact add_le_add hF (mul_le_mul he hm (norm_nonneg _) ((norm_nonneg _).trans he))
 
 /-- No new sharp solution is chosen. The denominator estimate is for one
 fixed elected period and level, and for every paired solution at that depth.

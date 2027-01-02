@@ -1,3 +1,4 @@
+import PriceRates
 import PriceCap
 import YM.CF.Vp929.Stage.Real
 
@@ -13,84 +14,6 @@ set_option maxRecDepth 7000
 noncomputable section
 namespace Paper.Occupied
 open Finset
-
-/-- After multiplication by 4^(k-i), use 3 R - B to telescope. -/
-theorem price_quarter_sum (k : ℕ) (R B a : ℕ → ℝ)
-    (h0 : B 0 = 0) (hr : 0 ≤ R 0) (hb : ∀ i ≤ k, 0 ≤ B i)
-    (ha : ∀ i < k, 0 ≤ a i) (hs : ∑ i ∈ range k, a i ≤ 1/4)
-    (hR : ∀ i < k, R i = R (i+1) + B (i+1))
-    (hB : ∀ i < k, B (i+1) ≤ B i / 4 + a i * R i) :
-    (3 - 4 * ∑ i ∈ range k, a i) * R 0 + B k ≤ 3 * R k ∧
-      ∀ i ≤ k, R i + B i ≤ 3/2 * R k := by
-  have hle (i : ℕ) (hi : i ≤ k) : R i + B i ≤ R 0 := by
-    induction i with
-    | zero => simp [h0]
-    | succ j ih =>
-      rw [← hR j hi]
-      exact (le_add_of_nonneg_right (hb j (by omega))).trans (ih (by omega))
-  have hpot (i : ℕ) (hi : i ≤ k) :
-      (3 - 4 * ∑ j ∈ range i, a j) * R 0 + B i ≤ 3 * R i := by
-    induction i with
-    | zero => simp [h0]
-    | succ j ih =>
-      have hj : R j ≤ R 0 :=
-        (le_add_of_nonneg_right (hb j (by omega))).trans (hle j (by omega))
-      rw [sum_range_succ]
-      linarith only [ih (by omega),hR j hi,hB j hi,
-        mul_le_mul_of_nonneg_left hj (ha j hi)]
-  have hend := hpot k le_rfl
-  refine ⟨hend,fun i hi => (hle i hi).trans ?_⟩
-  linarith only [hend,hb k le_rfl,mul_le_mul_of_nonneg_right hs hr]
-
-def priceTail (k : ℕ) (p : ℕ → ℝ) (t : ℝ) (i : ℕ) : ℝ :=
-  if _ : i < k then (priceTail k p t (i+1) + p (i+1))/4 else t
-termination_by k-i
-
-theorem priceTail_step {k i : ℕ} {p : ℕ → ℝ} {t : ℝ} (hi : i < k) :
-    priceTail k p t i = (priceTail k p t (i+1) + p (i+1))/4 := by
-  rw [priceTail.eq_1,dif_pos hi]
-
-theorem priceTail_top (k : ℕ) (p : ℕ → ℝ) (t : ℝ) : priceTail k p t k = t := by
-  rw [priceTail.eq_1,dif_neg (lt_irrefl _)]
-
-theorem priceTail_nonneg {k : ℕ} {p : ℕ → ℝ} {t : ℝ}
-    (hp : ∀ i, 0 ≤ p i) (ht : 0 ≤ t) (i : ℕ) (hi : i ≤ k) : 0 ≤ priceTail k p t i := by
-  refine Nat.decreasingInduction (motive:=fun j _ => 0 ≤ priceTail k p t j) ?_ ?_ hi
-  · intro j hj ih
-    rw [priceTail_step hj]
-    exact div_nonneg (add_nonneg ih (hp _)) (by norm_num)
-  · rwa [priceTail_top]
-
-theorem price_quarter_scale (k : ℕ) (p a : ℕ → ℝ) {t : ℝ}
-    (hp : ∀ i, 0 ≤ p i) (ht : 0 ≤ t) (h0 : p 0 = 0)
-    (ha : ∀ i < k, 0 ≤ a i) (hs : ∑ i ∈ range k, a i ≤ 1/4)
-    (hstep : ∀ i < k, p (i+1) ≤ p i +
-      a i * (priceTail k p t (i+1) + p (i+1))) :
-    ∀ i ≤ k, 4^(k-i) * (priceTail k p t i + p i) ≤ 3/2 * t := by
-  let R (i : ℕ) := 4^(k-i) * priceTail k p t i
-  let B (i : ℕ) := 4^(k-i) * p i
-  have he (i : ℕ) (hi : i < k) :
-      (4:ℝ)^(k-i) = 4^(k-(i+1))*4 := by
-    rw [← pow_succ,show k-(i+1)+1 = k-i by omega]
-  have hR (i : ℕ) (hi : i < k) : R i = R (i+1) + B (i+1) := by
-    dsimp only [R,B]
-    rw [he i hi,priceTail_step hi]
-    ring
-  have hB (i : ℕ) (hi : i < k) : B (i+1) ≤ B i / 4 + a i * R i := by
-    dsimp only [B,R]
-    rw [he i hi,priceTail_step hi]
-    exact (mul_le_mul_of_nonneg_left (hstep i hi)
-      (show (0:ℝ) ≤ 4^(k-(i+1)) by positivity)).trans_eq (by ring)
-  have H := (price_quarter_sum k R B a (by simp [B,h0])
-    (show 0 ≤ R 0 from mul_nonneg (pow_nonneg (by norm_num : (0:ℝ) ≤ 4) _)
-      (priceTail_nonneg hp ht 0 (Nat.zero_le k)))
-    (fun i _ => mul_nonneg (pow_nonneg (by norm_num : (0:ℝ) ≤ 4) _) (hp i)) ha hs hR hB).2
-  intro i hi
-  rw [mul_add]
-  have h := H i hi
-  have htop : R k = t := by simp [R,priceTail_top]
-  rw [htop] at h
-  exact h
 
 open YM YM.CF YM.Lattice YM.Wilson YM.RG
 open YM.CF.Cube YM.CF.Skye YM.CF.Scree YM.CF.Tulip YM.CF.Ione

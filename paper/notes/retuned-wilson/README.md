@@ -96,6 +96,11 @@ sh formal/setup.sh "$work"
 python3 -I -B paper/notes/retuned-wilson/replay.py "$work"
 ~~~
 
+For a short check of [PriceRates](PriceRates.lean) alone, add
+`--rates-only` to the replay command. It covers the scalar recurrence,
+finite summation and the norm estimate for division. The full replay
+additionally requires the paired lattice trajectories and their application.
+
 The script checks the assembled tree against the port, builds the external
 dependencies, compiles the needed note modules in a temporary directory
 using the original imports and plain Lean, and checks the axiom lists.
