@@ -1,0 +1,50 @@
+# Independently compilable proofs
+
+Each file imports Mathlib alone. Compile any listed file from CompactGauge
+in the matching prebuilt Lake environment. Use the actual Lean executable
+and that environment's package search path. For example, with the absolute
+path to CompactGauge in `C`, run inside the Lake project
+
+```sh
+LEAN="$(lake env which lean)" LEAN_PATH="$(lake env printenv LEAN_PATH)" \
+  python3 -I -B "$C/lean/check.py" Coercivity
+```
+
+Omit the last argument to check every module. The driver compiles into
+a fresh directory with trust zero, implicit parameters disabled and warnings
+as errors. A separate Lean process imports that output and prints the
+axioms of each listed theorem. The allowed set is `propext`,
+`Classical.choice`, `Quot.sound`. Both local environments passed.
+
+| Lean | Mathlib commit |
+|---|---|
+| 4.19.0 | c44e0c8ee63ca166450922a373c7409c5d26b00b |
+| 4.32.0 | 81a5d257c8e410db227a6665ed08f64fea08e997 |
+
+The check uses the installed Mathlib objects and checks its Git revision.
+It leaves the external packages and compiler as trusted inputs.
+There is no independent kernel replay or credit on the SU(2) readiness
+score. These proofs can be used without the large flow import graph.
+All declarations are in `CompactGauge`. Status **缺乏交叉检验**.
+
+## First lifted matrix
+
+[Coercivity](Coercivity.lean) implements the first section of
+[the lifted inverse](../proofs/lift.md) in homogeneous form.
+For a test vector $v$, use $n=\|v\|$, $q=\|Qv\|$,
+$d=\|Dv\|$, $s=\|Sv\|$, $y=\langle v,Sv\rangle$,
+$w=\langle v,Wv\rangle$ and $e$ the direct-sum internal edge norm.
+The real inner product is the real part of the complex one.
+
+* `centered_gap` derives $n^2/95\le d^2+q^2$ from the transported
+  cell, edge energy, spectral interval and polar estimates. It handles
+  $e\le15n/16$ by controlling the cross term and uses the edge
+  estimate directly in the other case.
+* `inverse_of_form` derives the two-sided inverse and its bound from
+  the form bound on a finite real inner product space, including
+  dimension zero.
+* `lifted_inverses` combines them at every nonnegative mass for the
+  lift and its adjoint. Its remaining inputs are the microscopic
+  estimates above, the contraction of $D$, the real mass identity
+  and adjointness. Instantiation on the lattice requires proving
+  those hypotheses for the actual link matrices and paths in Lean.
