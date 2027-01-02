@@ -371,3 +371,16 @@ flat return. Every original term, fitted, measurable, gauge and
 worth/direct tariff receipt is retained. Only the old false
 Neutral proof (Salt.neutral_step and Shrine.calm) is removed.
 No charge-two term of the physical output is projected away.
+
+The actual local ordinary producer is carried to the complete
+per-rock/root bank through `ActualEvenPost.lean`
+(existing root rent earns_b with puffEven), `ActualEvenPack.lean`
+(actual payEven of qX), `ActualEvenKnow.lean` (ReconEven:
+actual Shrine→EvenShrine and actual PressB→EvenPressB on the
+same physical Wel-Tp−flat gate, genuine inactive-owner zero and
+same tumor/root bound) and `ActualEvenTorus.lean` (KnotEven,
+full sum over actual Roc and Palot leaf, original selected Voice
+per root, same mass/tariff aggregate and true rare field price).
+The existing actual GramM, BaseL, selected measure and denominator
+are untouched. These are candidate Lean declarations, not a
+strict replay or a closure of the reference-read mathematical gate.
