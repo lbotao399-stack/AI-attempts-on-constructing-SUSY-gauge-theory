@@ -1,0 +1,24 @@
+Original #1639 author-distribution assembled source file SHA256 (local extracted source, not a claim of GitHub blob identity):
+```
+885287b4f2aa9246a4e251a76c8af603bf019488e0dc394a2f66791832cf78fb  YM/CF/Vp929/Match/Page.lean
+8d9f84b629ae249c8529f104a7aa1d4406523fc3ead8a424b6298543d849bc11  YM/CF/Vp929/Match/Caboose.lean
+22e4dd70384cb07788a762d047d7f981d14de0b2cfdb7849bb37acf3c804b73b  YM/CF/Vp929/Match/Mood.lean
+bcb10ff192619eba40cde5aea8123d9a9095f41b6407374b125ce6972fadde7e  YM/CF/Vp929/Phase/Teller.lean
+da05410aa03853b2a904fc6bdb233f12ddfc809cb0623680e37642e3e224d88e  YM/CF/Vp929/Phase/Purse.lean
+ac5dd509e54c99029c87b85fe5435a4204f75c68f138b798280dd4d32f655dd8  YM/CF/Vp929/Stage/Sole.lean
+f61e8565a5cf5ff91983db8b83a1f4c83a3cc9bb093d0698db809aae7286c424  YM/CF/Cadre/Pawn.lean
+d13c6ba955fd7338070c994bb06f6920c0d2d29cda29e47d5b6dbbbbfc41f815  YM/CF/Cadre/Gear.lean
+529d82d12458b1e1b7bba48f5aebaea0b10d9edb541867d0017742587ff4355f  YM/CF/Song/Beat.lean
+cde468285481e66382a224c3a66e68ae5a97df4333aff0eebd9fc21b5c1ca1bd  YM/CF/Song/Crest.lean
+e3d1bfa1cfac11826fd8a15243341c4834a8cfaea10b90043330162a54096225  YM/CF/Wray/Intake.lean
+a404c42ec218a0247ff7edb5c036becce301bbe1cee72d63be4834ca67b96ec2  YM/CF/Wray/Elm.lean
+38f14a8d3d5ec80cc387e9d9ad30a428a02f63f02088010841da47a90656777f  YM/CF/Vow/Year.lean
+0e9c8955a9c1bda2c390b95fc58bf9cda5822d6f1532c4505e226468f8a8ae60  YM/CF/Vow/Move.lean
+e895a2bcce020e9a1281cc94c23e70a379ae71c34c7e6344d233dd0ac2f7b54a  YM/CF/Vp929/Budget/Correction.lean
+b8ea576759ae4afc4edb637d751fbcfcca38776859cb26c07c91b15f142d24f7  YM/CF/Vp929/Pre/Currency.lean
+3c6982445a4c7b16631c9e46e76c821fedb36ec5bf6e395f4b8fc172ebf59faf  YM/CF/Bake/Pep.lean
+3d0ccbb3c7ee001d2ef6e396fcb0ee6233dc4bdecd30bb1a178987544f770c38  YM/CF/Ione/Lean.lean
+b0208f5505c1b9ecea21d890d4bd4b6b6371a5dcfbdfbe4606e1e09b0d0fd980  YM/CF/Vow/Law.lean
+5a644c385b3cbef9a7544dbdf54628fe0ef970ea20caa62886eaf79de0397862  YM/CF/Pith/Fable.lean
+```
+The exact diagnostics evaluate finite mask union and reserve clearing identities (809672 checks), not the full infinite native construction.
