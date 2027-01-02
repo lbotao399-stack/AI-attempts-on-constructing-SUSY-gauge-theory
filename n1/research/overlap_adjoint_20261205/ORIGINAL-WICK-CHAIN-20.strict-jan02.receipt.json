@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "scope": "Exact tracked original 20-module ordered Wick chain (original fixed native source, no full actual corrected master or physical analytic row bounds).",
+  "compiler": "Lean 4.32.0",
+  "modules": [
+    {
+      "module": "OriginalActualWickOrderedRecords851",
+      "source_blob": "0ad1bde19691bfb6c90c55bd9a0b1219690b33e9",
+      "log_file": "OriginalActualWickOrderedRecords851.strict-jan02.log",
+      "log_blob": "1e0c04f97548a4c026b43069c021712ad26bd028",
+      "receipt_blob": "f66ebc479702d718ee42c98bcfe187fe44fe8008",
+      "reports": 11,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualWickRecordCoverage851",
+      "source_blob": "bc42a5bc1dcf0a02038845d483897b6741e44463",
+      "log_file": "OriginalActualWickRecordCoverage851.strict-jan02.log",
+      "log_blob": "e3ae2140b45c75bffb941a25df4e6472b2b4153b",
+      "receipt_blob": "6d002cbe088a045fd594a5b0946d254d6ddbd054",
+      "reports": 8,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualJoinedMatchingReproved432",
+      "source_blob": "17ce76ecb39abb08450a7b679651f13c8d17f836",
+      "log_file": "OriginalActualJoinedMatchingReproved432.strict-jan02.log",
+      "log_blob": "9d19149c5f57d03707a0d16e5753c119785c3a0a",
+      "receipt_blob": "9923165a3b256ac8ae9399d35202b402d2357e1b",
+      "reports": 2,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualWickRecordDecoration851",
+      "source_blob": "152634061e0a441a3103b6f2fed7adfac97c2cb5",
+      "log_file": "OriginalActualWickRecordDecoration851.strict-jan02.log",
+      "log_blob": "504f3d4027dd65e01bff73ba8930ca42956f77b5",
+      "receipt_blob": "20dd93194bfb73505e23d3fff909f905c0e91ca2",
+      "reports": 9,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualCanonicalOpenWord851",
+      "source_blob": "39b0ba8f9453e2313e31abbcc16d893910fa1482",
+      "log_file": "OriginalActualCanonicalOpenWord851.strict-jan02.log",
+      "log_blob": "285d425dc10fcd2394625c5f14f096a14f0e29fd",
+      "receipt_blob": "0d93a0dab724a232b2e1ce335b7c45c769384d61",
+      "reports": 6,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualWickUniqueness851",
+      "source_blob": "8e71329bad7f5b2aac8862a9609155d5436314ea",
+      "log_file": "OriginalActualWickUniqueness851.log",
+      "log_blob": "280a9514321ebb35334089d542267dca228b1628",
+      "receipt_blob": "b93175e89e22e2bcfaac4effe97cc124e982bbef",
+      "reports": 13,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualOrderedPathProduct851",
+      "source_blob": "f135718ade0cdbb7f7b9345cf009dca86da5200f",
+      "log_file": "OriginalActualOrderedPathProduct851.log",
+      "log_blob": "f48f2746020bed9cbb4d674b2043c15e01679baf",
+      "receipt_blob": "94af8e7bcbf25091a2f0e99e16227613d5818ceb",
+      "reports": 3,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualWickDecorationLists851",
+      "source_blob": "69e6635779a0d7630e0ec97a5926c21d1deee88b",
+      "log_file": "OriginalActualWickDecorationLists851.log",
+      "log_blob": "d7f262525cf361711d565cbd80bcf7913fe9b4a7",
+      "receipt_blob": "dd73349c699a33c34c45021cdc0473086f6a8aaa",
+      "reports": 7,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualExteriorCoefficientRead851",
+      "source_blob": "623ab2691bdc44c0e795f17f4de65dce85fb0106",
+      "log_file": "OriginalActualExteriorCoefficientRead851.log",
+      "log_blob": "8912f9879760bf7eb0c3f1fa46f518c0885fcdd7",
+      "receipt_blob": "69041747246219348c5e859281f27f4f04a4765f",
+      "reports": 3,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalOffcapInheritedThreeListPair948",
+      "source_blob": "16d991d8a13876d9fd1040f2511ddb31155aaf94",
+      "log_file": "OriginalOffcapInheritedThreeListPair948.log",
+      "log_blob": "e64bd592cb810aeb47d05030190284c8875a0233",
+      "receipt_blob": "a33323da0eb4b2ec8d19d74743b4c4a5165a74ae",
+      "reports": 7,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualRectangularThreeListContraction948",
+      "source_blob": "3179676e7d00cf19a4e6b7ac5694b2cfaa56b34d",
+      "log_file": "OriginalActualRectangularThreeListContraction948.log",
+      "log_blob": "8ebd6ba0201755c37d666ea72cbceb4a01ab8c31",
+      "receipt_blob": "e5228c41e7c3db252f2f307b02e675c229766ff9",
+      "reports": 8,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualThreeListArgumentMatrices948",
+      "source_blob": "bea7b8104edfca554ddd3551b614544a94445170",
+      "log_file": "OriginalActualThreeListArgumentMatrices948.log",
+      "log_blob": "5d672b51b5b209470989da52dd6cfb16161d64a6",
+      "receipt_blob": "fdf738078be7add212a5be99e212328d77c66bd5",
+      "reports": 10,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualWholeMatchingAggregate851Port",
+      "source_blob": "5cdf4bd9b7cc23a25b6f64cbbcfff0df5ab49578",
+      "log_file": "OriginalActualWholeMatchingAggregate851Port.strict-jan02.log",
+      "log_blob": "d4a91add94393463a8df20338631403e10ff0126",
+      "receipt_blob": "9926193171a840c244b3682263497f5f6c2ef949",
+      "reports": 6,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualWickPathPayload851",
+      "source_blob": "45848724e3ff39c2d16803d7be8c1942649232a1",
+      "log_file": "OriginalActualWickPathPayload851.strict-jan02.log",
+      "log_blob": "df04b2d744669eb946bbdb0978ed7ffbf192e9dd",
+      "receipt_blob": "95426a92b4bd9b6c671983ca7cdf97f88283ef1a",
+      "reports": 3,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualWickLiteralPathExpansion851",
+      "source_blob": "ea7b4fd317301682faf9427534f89af825015605",
+      "log_file": "OriginalActualWickLiteralPathExpansion851.strict-jan02.log",
+      "log_blob": "a78d3a246b4a2d56a7c8821c45d4314005e286c3",
+      "receipt_blob": "c68211d7a1f1ee56c9db8113a687cc44fb2bfecd",
+      "reports": 4,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualWickCoefficientRead851",
+      "source_blob": "47de3abf3cf5b8eb8c009bd3cc7311cad0f6a787",
+      "log_file": "OriginalActualWickCoefficientRead851.strict-jan02.log",
+      "log_blob": "3239d905e9f13ac74812963bde8d2fa8dd5a6239",
+      "receipt_blob": "76a90d78e466ce438e40638ba46733c89c80ad54",
+      "reports": 2,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualGeneratedPathRow851",
+      "source_blob": "feb7df1860b1068168fefe7afbc2946f14208bc4",
+      "log_file": "OriginalActualGeneratedPathRow851.strict-jan02.log",
+      "log_blob": "a4975fd2510c2b18c25534f7218c5539c77e966c",
+      "receipt_blob": "a69f9351270a29c017a7ca9978e6bf21b14c19ca",
+      "reports": 4,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualRecordPathAssignments851",
+      "source_blob": "e7cc150e32f7293c20ab7ea2d2cc3c9da2c36404",
+      "log_file": "OriginalActualRecordPathAssignments851.strict-jan02.log",
+      "log_blob": "fba720b8301e9aee01182afb85340b198ebaf2f9",
+      "receipt_blob": "be4029e1717b212a524847303702c9fb8e52586c",
+      "reports": 4,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualSignedWickAssignmentRead851",
+      "source_blob": "a997c4543c26287067626793b90f8fe07e99523e",
+      "log_file": "OriginalActualSignedWickAssignmentRead851.strict-jan02.log",
+      "log_blob": "e8bcef05fd2835559d769bbdfa7b327037cd2b1c",
+      "receipt_blob": "a2fc3d81d42012658a098b034b9de01944d80e0b",
+      "reports": 3,
+      "warnings": 0
+    },
+    {
+      "module": "OriginalActualWickGeneratedBase851",
+      "source_blob": "c0280205710d20728ac4ef9e2c8b2849c8234cf3",
+      "log_file": "OriginalActualWickGeneratedBase851.strict-jan02.log",
+      "log_blob": "14c1b70445fba064b0257639e7394a769c33c4f8",
+      "receipt_blob": "c0f821dc125833fedafcc7b5804e6ecf4c0cb5f0",
+      "reports": 6,
+      "warnings": 0
+    }
+  ],
+  "module_count": 20,
+  "standard_axiom_reports": 119,
+  "warnings": 0,
+  "nonstandard_axioms": false
+}

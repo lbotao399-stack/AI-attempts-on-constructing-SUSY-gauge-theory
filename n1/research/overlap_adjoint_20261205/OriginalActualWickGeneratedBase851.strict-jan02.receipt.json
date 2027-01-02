@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualWickGeneratedBase851.lean",
+  "tracked_source_git_blob": "c0280205710d20728ac4ef9e2c8b2849c8234cf3",
+  "scope": "Exact original finite base equality to full ordered generated Wick assignments, exact structural mismatch zero, unique matched record positive term and original finite path-row bound. Final original20 sequential actual native replay, not full actual compiler.",
+  "source_sha256": "a8c176489abc12dc6e1e168fc4153a715d3665363fd21200a1a735f903bf074d",
+  "log_sha256": "8b2e77d15fca10c9c09fe02eae562741e26ecec205bbc00a507de5bacd7b021a",
+  "axiom_reports": 6,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
