@@ -1,0 +1,66 @@
+# Actual first mixed selected β response on fixed physical coordinates, including hard flags
+
+This supplies a β-direction integration estimate for the full **actual first component integrand** on a genuinely fixed selected physical roster/held chart, including original B and startup K values and new heat repair rows. Unlike a same-standardized-draw comparison, it does not differentiate any raw failed predicate, repair map, source path choice or physical raw field. It is not a full all-coordinate/different-geometry hIso theorem or all-depth recurrence.
+
+Exact sources: actual compound one Gaussian (source §11.2) and first scalar roster in `n1/research/native_referee_source_packet147_20261231/target-hard-two-compound-first-actual-scalar-factor-roster-sec11-dec31.md` §§2–5; actual same-window mean and ratio from `n1/research/actual_T12_affine_window_and_finite_stress_source_20261231/actual-first-pure-gauge-affine-window-comparison.md` §§4,6; actual one-selected-role derivative/root source `n1/research/dot_actual_old_physical_gram_and_hardtwo_analytic_donors_20270101/Step05/Step05-actual-first-selected-assignment-component-derivative-root-price-jan01.md`; original startup blob 71c4234fcddd2237c65bbe7ace0651e1700e4e4d §§1–4; original current chronological role source and exact all-role pre-sum reserve (main 4bdfc2e66e84f2767eaf084ee90b821a5eedc810). The source has one actual physical raw hard fine a, and one soft noise; no independent hard-two or MID Gaussian.
+
+## 1. Same actual selected physical chart, fixed a rather than fixed Z
+
+Fix actual first output W, actual sector/tag/repair/owner selection record, frozen held U and the actual copied chart Wbar, first selected affine rows L,f, precision F, affine source j, true principal-window covariance C and mean ā. Fix all other fitted inputs, including letter weight h, bare centered mass coefficient, wave, stationary scalar fits and metric. The β comparison is restricted to its original real compact band [y/2,2y] with physical cutoffs and all selection thresholds fixed by comparison y. All these fixed physical rows and coordinate sets are identical along this β slice: see the explicit actual (11.2) and same-window construction. At a physical a, U=exp(a)Wbar is the SAME raw fine link, and so are V=Q_h U, raw/repair provenance, encoded Wick branch and actual stored path coefficient. No analytic motion of a is used.
+
+On the actual Used coordinate set I of a true selected component Γ, the normalized positive Gaussian physical-coordinate marginal is
+```
+dν_β(a_I) = (β/2π)^(d/2) det(C_I)^(-1/2)
+             exp[-β (a_I−ā_I)^T C_I^(-1)(a_I−ā_I)/2] da_I,
+C_I=C[I,I],     d=|I|.
+```
+This is the actual principal covariance, not the inverse of a principal precision. In particular even for cut windows C is the original symmetric-column covariance and ā is the original transpose-column affine mean. The outer actual Haar/frozen/tag factors and the one selected component's exact ratio remain in the component integrand, not in a second Gaussian law. Changing from standardized Z=(a−ā)/g to physical a changes the Jacobian exactly into this density; the original extracted full flat scalar compensation is still outside the connected coefficient.
+
+Differentiating only this density at fixed physical a gives the exact normalized score
+```
+S_β(a) = β ∂_β log ν_β(a)
+       = [d−β (a_I−ā_I)^T C_I^-1(a_I−ā_I)]/2.
+```
+The whitened vector √β C_I^-1/2(a_I−ā_I) has exactly identity normal covariance under ν_β. Thus E_ν S_β=0 and E_ν S_β²=d/2 exactly (dimension zero gives zero). Every fixed higher moment is bounded by a constant times a fixed polynomial in d, uniformly in β/C_I on the actual positive chart. This can be seen directly by summing independent squared centered standard normal variables, or by the exact chi-square generating function; it is not an independence assumption on the original physical coordinates. In the actual source d≤C_L (1+b)^4 sizeΓ, with each genuine occurrence assigned positive support cost as in the original derivative/root source. The score therefore has the allowed fixed component/root polynomial price.
+
+## 2. Exact fixed-physical-coordinate derivative of actual scalar factors
+
+Write the true selected numerical coefficient integrand for one actual branch/assignment as F_Γ(β,a_I) after all retained fixed outer reads are specified. Use the full actual original scalar factor list, canonical sign, incidence divisor, whole raw/old/comparison and ordered graph/log factors. Every Borel selection or failed predicate is a function of the SAME a_I and fixed actual completion, tags and thresholds; its β derivative at fixed a is zero. Raw physical field, repaired raw input and fixed heat/rotation tensors are likewise the SAME numerical coefficients when all non-β fit inputs above are held fixed. This is why old K can remain value-only in physical field directions.
+
+The original actual remaining explicit β dependences on this slice are:
+- completed bare Wilson E exponent coefficient c=β e(U), since the actual flat cutoff has no historical κ on good chart. β∂_β c=c; for the separately chosen Mayer representation exp(c)−1 use c exp(c), once. The original C3/C4 conversion and strong rooted price belong to the genuine completed E, not arbitrary individual path term cancellation.
+- physical selected classical/compulsory exponents β R(U,W), at fixed actual clipped/analytic branches and original signed weights, β∂_β exponent equals exponent. Unscaled Haar, smooth/failed cutoff factor c, profiles eligibility and tag/reference factors have no explicit β derivative at fixed chart. Never take log of a zero cutoff factor.
+- true actual (11.2) ratio exponent on this same a is
+```
+r_β(a)=−β(F ā+j)·(a−ā)
+        +(β/2)(a−ā)^T(C^-1−F)(a−ā).
+```
+This is the original whole-label identity (actual ordered linear/quadratic correction); at fixed physical a, β∂_β r_β=r_β. Its actual individual ordered labels are also linear in β with their same incidence and positive source prices. Thus the variation of a full product of selected ratio factors is a sum of actual ordered distinguished strikes, not a new independent ratio-law product. A different presentation in Z has an explicit √β linear term and β g²=1 quadratic term; that presentation's β derivative at fixed Z is *not* used here. The two coordinate methods must not be added.
+- Original full actual scalar extraction with β-dependent prefactor is carried by its original normalization ledger, not charged per emitted activity. Any explicit physical field/wave rescaling not held fixed above needs its separate actual numerical derivative.
+
+For original regular short labels their same positive degree/root radius, and for long ratio/row labels their actual exp-small price, consequently majorize the fixed-a β strike as well (for Mayer factors use their actual exp multiplier with a strict ordinary reserve). No division by a potentially vanishing coefficient is used.
+
+For an original forced component with m≥1 true distinct seed flags, its raw physical coefficient includes the original energy reserve and complete original K residue. On the actual compact group/link chart the clipped Wilson per-plaquette residual and adjoint-path row value are bounded by fixed C_L times a polynomial in the true short support/number of rows (all actual long tails retain their own reserved absolute sums). Therefore each distinguished β strike on an original hard exponent has value loss at most C y P(b) times a fixed power of original sizeΓ, while the undifferentiated same original coefficient has the genuine exp(−c S_y² m) source reserve. The cutoff may vanish; the derivative still contains its same zero cutoff factor. This upper polynomial y loss is absorbable using a fixed fraction of that ONE reserve because log y=o(S_y²). Any fixed sizeΓ polynomial is paid by the original strict strengthened connected support reserve, not by multiplying a new probability; no m-dependent constant is hidden. The same argument applies to an actual regular component whose source contains a true discharged seed/K attachment as classified in the original catalogue; do not reclassify it.
+
+The newly added forced heat generator has physical coefficient independent of β at fixed a (heat time b and original tags fixed); its value multiplier exp(C_h |S|e^(−cb)) and scalar failed heat exp(CsP(b)m) remain in the same actual old seed reserve. It introduces **no extra β strike**. All actual physical odd/even Wick assignment numerical paths and signs remain fixed on this slice, except separately identified explicit coupling factors already counted. The whole-branch coefficient may be large if its source has many letters; use its original positive pre-sum envelope at the same h, not a supremum of a signed integrated coefficient.
+
+## 3. One actual component integral derivative, including rough
+
+Let I_Γ(β)=∫ F_Γ(β,a)dν_β(a), with the exact original outer fixed-record factors attached once. The physical-domain gate inside F is Borel and does not depend explicitly on β at fixed a. On a compact β interval, differentiation under this finite-dimensional integral follows from the Gaussian quadratic envelope, bounded actual selected coefficients on their complete protected/forced chart and their actual ratio/score integrability. Equivalently first use finite numerical occurrence and path keeps, then use the original countable positive source majorants at a slightly strengthened radius for the actual limit. Exact identity:
+```
+β dI_Γ/dβ
+ = E_ν[ β ∂_β F_Γ ] + E_ν[ F_Γ S_β ].
+```
+The first term differentiates each explicit actual scalar occurrence once, retaining all original signs and numbered copies; its Leibniz sum has at most one distinguished factor. The second is the **one** global physical Gaussian score for its true Used marginal, not one score per path, flag, factor or coordinate. Actual outer tag/held integrations are still the original single shared reference and weights. If the relationship between this complete component and a purported smaller marginal is not proved by the true read roster, do not split it.
+
+Apply the actual original (12.9) bound to each of these two derivatives. The one-law Hölder allocation uses the original ratio fourth moment, distinct actual large-event fourth-root saving, and the true scalar Gaussian polynomial/score in second moment. For the extra score, E S_β²=d/2; for a previous fixed-order source score or polynomial, use its fixed higher moment together with the higher moment of S_β, so the entire combined factor has a bounded L² norm polynomial in actual d, b and sizeΓ. No extra independence or change of exponent allocation for rare events is needed. Fixed hard exponent strikes retain the fraction of the true existing seed reserve from §2. For regular components every distinguished source strike keeps its own original local grade and positive label price. A β derivative never introduces a new marker slot, new physical anchor or altered root cover; all source incidence is identical at fixed a. Thus, at the source-level stage where the original complete registered positive component/root estimates (12.9) and their strict reserve hold for the undifferentiated numerical emitter, this β derivative has the SAME root order, with only allowed fixed polynomial enlargement and retained genuine seed saving. Integrate dβ/β along the actual common real band to obtain the component/root β difference ≤C |β_A−β_B|/y times that enlarged original single-law price.
+
+Unlike a β derivative at a=ā+gZ along a fixed Z path, this proof applies also to a Borel hard selector on the actual raw physical chart and the original K contribution at fixed a. It is therefore a one-coordinate actual mixed emitter supplier that does not demand physical derivatives of hard fields. It does not prove the undifferentiated original all-role hCost/hIso emitter or its missing structural source registrations: those same true conditions are necessary for the original (12.9) application. If a different fitted metric/mean/tag/geometry/held frozen value, wave or mass is changed simultaneously, use its distinct derivative or actual changed-structure comparison; do not infer that from this fixed β slice. Complex trial β variation requires the original true complex selected density/ratio extension; the present Gaussian norm proof is for real positive β.
+
+## 4. Diagnostic
+
+Exact symbolic checks verify the β log-density score, its Gaussian moments, and that a hard indicator integral can be differentiated by this fixed-physical-coordinate score without differentiating its boundary. A small correlated multivariate Gaussian check uses a true principal covariance, not the inverse principal precision. These are finite checks of the displayed identity, not a native replay or full uniform proof.
+
+No score change, mass gap, or claim of unconditional Step05.
+
+Evidence handoff: task T05/referee-read (Botao Li, human research owner; OpenAI Dot/Codex research author). Executed python verify.py locally with exit 0. The exact source facts and scoped analytic arguments in this note are distinct from its finite tests. Same-provider root peer check requested; no independent human or cross-model acceptance and no score change are claimed.
