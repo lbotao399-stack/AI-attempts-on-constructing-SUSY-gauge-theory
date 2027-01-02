@@ -1,0 +1,68 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T21:03:24+08:00
+Input main ecc9f38161370afff3ba14a400d876117d5806f4 plus the 171 preceding thin modules at 68fce003e304b082a1e0566e82afbf15a0371c9e
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1794 upstream sources and verified object files, all direct dependency lists checked
+43 new modules, 1 import and query file, two separate output directories
+119 theorems, 35 definitions and 2 abbreviations
+156 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 891afe12db9d6ecf97cdc67fea231325e9ea6ee37a63457286c8d640070a70f5
+bdf09acb5a19cd41bb9375b05a8f4eb7cbb50c16c7609d00678c0eee9c13dda8 MODULES.sha256
+25d91822316e6b5f5a4c0b0c8401fa87c2b31b29190391171cb4a54f924729cd declarations.tsv
+b2bd61329899ef5f489996c854bb5e89a2b331d5ccc052ae5563bc6412fb0a1d upstream.tsv
+f4d3d087c767f9adf02e7f19f8847d1b688810baa8618e1e065819129363a132 outputs.sha256
+8a8fc4cf110d30f0abb2bb33243a391d7e8c7e0d50ad8ec419b0d2d8f84da68a upstream-objects.sha256
+343079505baf880a697d1a9f7dafafc31e30a20da3ead597a42fbe498c3abec9 axioms.json
+e38736a6f745ee4efbaf0aed388a4ee788a795a7eeae460a1b2cf2eb542f3c06 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinPolynomials/Budget 2027-01-02T21:03:29+08:00
+ok TargetThinPolynomials/Algebra 2027-01-02T21:03:32+08:00
+ok TargetThinPolynomials/Atoms 2027-01-02T21:03:36+08:00
+ok TargetThinPolynomials/Combination 2027-01-02T21:03:39+08:00
+ok TargetThinPolynomials/Original 2027-01-02T21:03:42+08:00
+ok TargetThinPolynomials/Dictionary 2027-01-02T21:03:45+08:00
+ok TargetThinPolynomials/Faces 2027-01-02T21:03:49+08:00
+ok TargetThinPolynomials/Bilinear 2027-01-02T21:03:52+08:00
+ok TargetThinPolynomials/Strength 2027-01-02T21:03:55+08:00
+ok TargetThinPolynomials/Target 2027-01-02T21:03:58+08:00
+ok TargetThinPolynomials/Framed 2027-01-02T21:04:02+08:00
+ok TargetThinPolynomials/Clear 2027-01-02T21:04:05+08:00
+ok TargetThinPolynomials/Ordered 2027-01-02T21:04:08+08:00
+ok TargetThinPolynomials/Parity 2027-01-02T21:04:11+08:00
+ok TargetThinPolynomials/Slow 2027-01-02T21:04:14+08:00
+ok TargetThinPolynomials/DualGrowth 2027-01-02T21:04:17+08:00
+ok TargetThinPolynomials/FiniteGrowth 2027-01-02T21:04:21+08:00
+ok TargetThinPolynomials/Sites 2027-01-02T21:04:24+08:00
+ok TargetThinPolynomials/Weights 2027-01-02T21:04:27+08:00
+ok TargetThinPolynomials/CostsOfSums 2027-01-02T21:04:30+08:00
+ok TargetThinPolynomials/Evaluation 2027-01-02T21:04:35+08:00
+ok TargetThinPolynomials/Fit 2027-01-02T21:04:38+08:00
+ok TargetThinPolynomials/FullSum 2027-01-02T21:04:41+08:00
+ok TargetThinPolynomials/Options 2027-01-02T21:04:44+08:00
+ok TargetThinPolynomials/Insertion 2027-01-02T21:04:47+08:00
+ok TargetThinPolynomials/Shell 2027-01-02T21:04:51+08:00
+ok TargetThinPolynomials/Peel 2027-01-02T21:04:54+08:00
+ok TargetThinPolynomials/SiteGeometry 2027-01-02T21:04:57+08:00
+ok TargetThinPolynomials/BoxSum 2027-01-02T21:05:00+08:00
+ok TargetThinPolynomials/Picks 2027-01-02T21:05:04+08:00
+ok TargetThinPolynomials/Lift 2027-01-02T21:05:07+08:00
+ok TargetThinPolynomials/Live 2027-01-02T21:05:10+08:00
+ok TargetThinPolynomials/Schwartz 2027-01-02T21:05:13+08:00
+ok TargetThinPolynomials/Smeared 2027-01-02T21:05:16+08:00
+ok TargetThinPolynomials/Parities 2027-01-02T21:05:20+08:00
+ok TargetThinPolynomials/UniformLoad 2027-01-02T21:05:23+08:00
+ok TargetThinPolynomials/Labels 2027-01-02T21:05:26+08:00
+ok TargetThinPolynomials/Margin 2027-01-02T21:05:30+08:00
+ok TargetThinPolynomials/Exponent 2027-01-02T21:05:33+08:00
+ok TargetThinPolynomials/AllSlots 2027-01-02T21:05:36+08:00
+ok TargetThinPolynomials/Contact 2027-01-02T21:05:40+08:00
+ok TargetThinPolynomials/Consequences 2027-01-02T21:05:43+08:00
+ok TargetThinPolynomials/Replace 2027-01-02T21:05:46+08:00
+ok CheckThinPolynomials 2027-01-02T21:05:49+08:00
+byte-exact
+Cold verification finished 2027-01-02T21:05:51+08:00
+Independent process, leanchecker -v --fresh CheckThinPolynomials
+replaying CheckThinPolynomials with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:37.46
+Maximum resident set size (kbytes): 8954796
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T21:25:49+08:00
