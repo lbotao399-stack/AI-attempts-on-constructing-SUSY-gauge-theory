@@ -74,3 +74,28 @@ C3/C4 envelope above, and source-complete generated stationary arrays.
 The geometry of the four actual scalar branches is now explicit; the
 generic original Scl `weight:K→ℝ` cannot establish the price without
 those receipts. No score claim.
+
+## Direct fresh Scl geometric weight
+
+The updated candidate provides actualCorrectedSclDirectLengthJan02 and
+actualCorrectedSclDirectWeightJan02, with exp(a times exact direct
+numeric occurrence length in fine units). Both the raw and analytic
+Scl banks can use this same deterministic positive weight with the same
+selected physical key, before the fresh fit. This eliminates the free
+geometric weight callback for Scl in that fresh construction. The
+weight is used only as positive analytic price, never multiplying the
+physical coefficient. Rooted finite summability follows from the
+original stronger ell Fourier and C3/C4 rooted radius at half the
+actual path exponent and the fixed plaquette overhead as above;
+choosing that strict rate remains a before-selection receipt on the
+actual history, not an adjustment of an already selected law.
+
+A matching source candidate ActualCorrectedJDirectConnectedWeightJan02
+defines the actual J direct weight from its exact same physical
+signed unit-read decoder with singleton geometric-token callbacks.
+The complete numerical coefficient and Path subtype are unchanged
+definitionally. This is a prospective new geometric price for the fresh
+source, not a claim that the old hidden weight has this formula. The
+same stronger Fourier strip must certify the two based route lengths
+with the constant plaquette overhead; in particular the numerical
+coefficient cap cannot be concluded from this definition alone.

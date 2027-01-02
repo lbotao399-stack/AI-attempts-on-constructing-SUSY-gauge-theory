@@ -69,6 +69,21 @@ def actualCorrectedSclDirectNumericLinksJan02:K→List (Link M.val)
         (actualFirstHardFineTopBased432 (R.route j) (R.plane j)))).flatten).map
         (fun e=>((siteEquiv M C.cutC).symm e.1,e.2))
 
+/-- Fresh deterministic absolute weight from the exact numbered
+scalar route list. This is only an analytic price, not a new
+coefficient or a numerical support filter. Use the same chosen
+weight in the raw/analytic bank and the master before selecting
+the fresh physical fit. -/
+def actualCorrectedSclDirectLengthJan02(k:K):ℕ:=
+  C.gaugeStep.L*(actualCorrectedSclDirectNumericLinksJan02 S meshes k).length
+
+def actualCorrectedSclDirectWeightJan02(a:ℝ)(k:K):ℝ:=
+  Real.exp (a*actualCorrectedSclDirectLengthJan02 S meshes k)
+
+theorem actualCorrectedSclDirectWeight_nonnegJan02(a:ℝ)(k:K):
+    0≤actualCorrectedSclDirectWeightJan02 S meshes a k:=
+  (Real.exp_pos _).le
+
 variable (X3:(ActualClassicalC3CoverKey432 M×ActualStationaryHChannel)→Finset (Paper.Lattice M))
 variable (X4:(ActualClassicalC4CoverKey432 M×ActualStationaryHChannel)→Finset (Paper.Lattice M))
 variable (keep:Finset K)(weight:K→ℝ)(hw:∀k,0≤weight k)
