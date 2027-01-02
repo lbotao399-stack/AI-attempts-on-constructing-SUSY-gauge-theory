@@ -26,6 +26,15 @@ variable (T:ActualOldOrdinaryStationaryPhysicalTemplate N M Read Key I)
 variable (prior:ExplicitGraphState N)(W0:ActualOldResolvedWick432 N M Read)
 variable (D SLog:PathMatrix NS NS)
 local notation "Exp"=>ActualStageExponentKey D SLog E
+local instance : Fintype (ActualPostGraphKey D):=by
+  letI:∀i j:NS,Fintype (D.Path i j):=D.finite i j
+  infer_instance
+local instance : Fintype (ActualClosedScalarKey SLog):=by
+  letI:∀i:NS,Fintype (SLog.Path i i):=fun i=>SLog.finite i i
+  infer_instance
+local instance : DecidableEq (ActualPostGraphKey D):=Classical.decEq _
+local instance : DecidableEq (ActualClosedScalarKey SLog):=Classical.decEq _
+local instance : DecidableEq RawSeed:=Classical.decEq _
 variable (cut:Exp→ℕ)(Kall:Finset K)(Tall:Finset Ticket)
 variable (R d ad bare tail:ℕ)
 local notation "slotRef"=>actualOldCenteredFineSlotEquiv432 N T.common.spinStep.L T.common.cutF
@@ -61,6 +70,14 @@ structure ActualIntrinsicNativeLeafInputJan02 where
   heldCurrent heldEmitted:Finset (Link M.val)
   colored:Finset (Link N.val×Fin 3)
   seedQueries:Finset RawSeed
+
+/-- The fixed physical cutoff rank is defined ONCE on the
+reference label universe. Fintype.equivFin is not natural
+under arbitrary equivalences. A sector reentry therefore
+pulls back this actual rank, never computes another rank on
+its isomorphic numerical label universe. -/
+def actualIntrinsicNativeLeafFixedRankJan02(k:Code):ℕ:=
+  actualPhysicalRank (actualPhysicalCutoffRoster cut Kall Tall (Seed:=RawSeed)) k
 
 variable (l:Leaf)
 local notation "order"=>actualStaticIntrinsicKeyOrder cut Kall Tall Regions l
