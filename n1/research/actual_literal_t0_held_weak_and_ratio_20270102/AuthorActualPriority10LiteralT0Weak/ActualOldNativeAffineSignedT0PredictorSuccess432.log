@@ -1,0 +1,15 @@
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929/ActualOldNativeAffineSignedT0PredictorSuccess432.lean:70:25: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929/ActualOldNativeAffineSignedT0PredictorSuccess432.lean:73:24: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929/ActualOldNativeAffineSignedT0PredictorSuccess432.lean:70:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929/ActualOldNativeAffineSignedT0PredictorSuccess432.lean:73:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedT0PredictorSuccess432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,17 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCenteredForestCoordinateCore432": "e32bea6c87bfe74d8c67c128ae2dfa47464c69b6c916c116324430adad9b48bd",
+    "ActualOldNativeSignedAffineCoordinates432": "e78a36d7e638f83f76c13632a4824579195e129ea4f0fa13999f0f297d5a31cf",
+    "OriginalActualReplicaPlaquetteRebound851": "cca31170df6565bd665fe7d8fed86e69f9ce1fc7d22b082b27707f0a956d6502"
+  },
+  "exit": 0,
+  "logSHA256": "a5c241815b864a1b385ef38778febe8f2869e900c142e4ea098b15c8ee03dd08",
+  "module": "ActualOldNativeAffineSignedCenteredParent432",
+  "objectSHA256": "6e2d67d6b748cdd6bafdc4b8d9a1b961332145c05d602a0fbb2928e090fca7b7",
+  "source": "step05-signed-parent-thin/ActualOldNativeAffineSignedCenteredParent432.lean",
+  "sourcePlanSHA256": "ef4d3d1fb2acd84c411869fbc8b26f30919da280b620c140dfa6141a09591523",
+  "sourceRoot": "lane",
+  "sourceSHA256": "1710093c5f2b09edd6b115b4b737c18a3d10516a9f8a840d23cf0d6d5b1ab969",
+  "wallSeconds": 16.666905473000952
+}

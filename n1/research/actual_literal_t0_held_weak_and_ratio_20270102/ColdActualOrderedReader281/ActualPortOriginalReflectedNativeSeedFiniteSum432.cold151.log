@@ -1,0 +1,5 @@
+ActualPortOriginalReflectedNativeSeedFiniteSum432.lean:21:0: warning: Definition `actualPortOriginalReflectedNativeSeedFiniteSum432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Paper.actualPortFiniteWeightedEqSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalReflectedNativeSeedFiniteSum432' depends on axioms: [propext, Classical.choice, Quot.sound]

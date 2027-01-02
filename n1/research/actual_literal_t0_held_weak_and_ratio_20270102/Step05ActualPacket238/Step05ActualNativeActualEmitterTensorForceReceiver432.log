@@ -1,0 +1,43 @@
+Step05ActualNativeActualEmitterTensorForceReceiver432.lean:61:121: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵O̵r̵i̵g̵i̵n̵a̵l̵A̵l̵l̵S̵t̵r̵i̵k̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵A̵l̵l̵R̵e̵a̵d̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵S̵t̵r̵i̵k̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵J̵o̵i̵n̵t̵F̵i̵n̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵J̵o̵i̵n̵t̵F̵r̵a̵m̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵T̵a̵n̵g̵e̵n̵t̵S̵l̵o̵t̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵N̵a̵t̵i̵v̵e̵U̵n̵i̵t̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲O̲r̲i̲g̲i̲n̲a̲l̲A̲l̲l̲S̲t̲r̲i̲k̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲A̲l̲l̲R̲e̲a̲d̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲S̲t̲r̲i̲k̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲J̲o̲i̲n̲t̲F̲i̲n̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲J̲o̲i̲n̲t̲F̲r̲a̲m̲e̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲T̲a̲n̲g̲e̲n̲t̲S̲l̲o̲t̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲N̲a̲t̲i̲v̲e̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeActualEmitterTensorForceReceiver432.lean:64:123: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵O̵r̵i̵g̵i̵n̵a̵l̵A̵l̵l̵S̵t̵r̵i̵k̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵A̵l̵l̵R̵e̵a̵d̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵S̵t̵r̵i̵k̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵J̵o̵i̵n̵t̵F̵i̵n̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵J̵o̵i̵n̵t̵F̵r̵a̵m̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵T̵a̵n̵g̵e̵n̵t̵S̵l̵o̵t̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵N̵a̵t̵i̵v̵e̵U̵n̵i̵t̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲O̲r̲i̲g̲i̲n̲a̲l̲A̲l̲l̲S̲t̲r̲i̲k̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲A̲l̲l̲R̲e̲a̲d̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲S̲t̲r̲i̲k̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲J̲o̲i̲n̲t̲F̲i̲n̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲J̲o̲i̲n̲t̲F̲r̲a̲m̲e̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲T̲a̲n̲g̲e̲n̲t̲S̲l̲o̲t̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲N̲a̲t̲i̲v̲e̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeActualEmitterTensorForceReceiver432.lean:66:123: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵O̵r̵i̵g̵i̵n̵a̵l̵A̵l̵l̵S̵t̵r̵i̵k̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵A̵l̵l̵R̵e̵a̵d̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵S̵t̵r̵i̵k̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵J̵o̵i̵n̵t̵F̵i̵n̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵J̵o̵i̵n̵t̵F̵r̵a̵m̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵T̵a̵n̵g̵e̵n̵t̵S̵l̵o̵t̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵N̵a̵t̵i̵v̵e̵U̵n̵i̵t̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲O̲r̲i̲g̲i̲n̲a̲l̲A̲l̲l̲S̲t̲r̲i̲k̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲A̲l̲l̲R̲e̲a̲d̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲S̲t̲r̲i̲k̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲J̲o̲i̲n̲t̲F̲i̲n̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲J̲o̲i̲n̲t̲F̲r̲a̲m̲e̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲T̲a̲n̲g̲e̲n̲t̲S̲l̲o̲t̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲N̲a̲t̲i̲v̲e̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeActualEmitterTensorForceReceiver432.lean:70:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeActualEmitterTensorForceReceiver432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.rawTopNativeOriginalAllStrikeUnit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeActualEmitterTensorForceReceiver432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

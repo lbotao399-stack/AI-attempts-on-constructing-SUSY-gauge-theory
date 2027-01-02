@@ -1,0 +1,20 @@
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929/ActualOldNativeAffineSignedT0BondCost432.lean:72:15: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵i̵,̵Bool.false_eq_true, ̲if_false, ̲relativeChordInv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929/ActualOldNativeAffineSignedT0BondCost432.lean:73:15: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵i,̵i̵f_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeRawPushObjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedT0BondCost432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

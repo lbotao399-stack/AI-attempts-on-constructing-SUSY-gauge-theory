@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramSingleSliceNorm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramDiagPrincipalSplit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramDownSingleSlice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramPrincipalRecovery432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

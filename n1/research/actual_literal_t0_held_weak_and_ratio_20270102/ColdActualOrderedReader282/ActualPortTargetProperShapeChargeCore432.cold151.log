@@ -1,0 +1,21 @@
+ActualPortTargetProperShapeChargeCore432.lean:32:30: warning: This simp argument is unused:
+  Equiv.refl_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵E̵q̵u̵i̵v̵.̵t̵r̵a̵n̵s̵_̵r̵e̵f̵l̵,̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵e̵l̵f̵_̵t̵r̵a̵n̵s̵_̵s̵y̵m̵m̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵_̵a̵p̵p̵l̵y̵]̵[̲E̲q̲u̲i̲v̲.̲t̲r̲a̲n̲s̲_̲r̲e̲f̲l̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲e̲l̲f̲_̲t̲r̲a̲n̲s̲_̲s̲y̲m̲m̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲a̲p̲p̲l̲y̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetProperShapeChargeCore432.lean:36:58: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.transpose_smul, ̲← ̲Matrix.kroneckerMap_transpose, ̲Matrix.transpose_one,
+      Matrix.smul_mul, ̲Matrix.mul_smul, ̲smul_smul, ̲op_kron_mul,o̵n̵e̵_̵ ̲mul,̵m̵u̵l̵_one,
+      actualPortNativeProperSpinCharge432 a.s S h, ̲a.reflex, ̲one_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortJumpTranspose432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeShapeReindexCharge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeSeamCharge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeSeamStar432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetShapeCharge432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "OriginalActualLocalOwnerClosureRawSeed851": "dd39030ca16cce88e76bdd493987057fe98932969145ac905a1d08d67ffc1328"
+  },
+  "exit": 0,
+  "logSHA256": "39ba5efa79c13d21587d363621e6f5b1f6b162468408c6301512f2f489dde5e2",
+  "module": "ActualOldNativeOwnerCarryStage432",
+  "objectSHA256": "7bbb7cc3883fff762d6e308bde097f6b15df5a58ce4824ff6f019bcee02e7923",
+  "sourceSHA256": "1473dfa75e24362e94a8accc35aa562954f8cf5ac77d968e3278a11e4e396292",
+  "wallSeconds": 10.339795631996822
+}
