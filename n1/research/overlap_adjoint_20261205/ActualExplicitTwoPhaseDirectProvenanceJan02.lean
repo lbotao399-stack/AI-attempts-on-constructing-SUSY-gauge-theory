@@ -3,6 +3,9 @@ import ActualLemma11ReferenceComponentArrays432
 import OriginalMarkedComplexReindex944
 import ActualCorrectedSymSharpPriceReadJan02
 import ActualExplicitIntrinsicStageRosterJan02
+import ActualIntrinsicStaticNativeCarrierJan02
+import ActualIntrinsicStaticLeafDecodeJan02
+import ActualIntrinsicOriginalRegionStaticInclusionJan02
 import ActualAssignedFixedRegionWordReplayJan02
 import ActualAssignedMeasuredGraphTriangleJan02
 import ActualAssignedScalarPairReplayJan02
@@ -2182,6 +2185,55 @@ local notation "globalPhysicalKeyRoster"=>
     globalPhysicalOptionalKeep:Finset ActualCrossPrimaryMasterKeyJan02)
 local notation "globalPhysicalKeyRank"=>Step17Source.Occupied.IntrinsicStageJan02.actualPhysicalRank
   globalPhysicalKeyRoster
+
+/-- Literal fixed finite potential local trace species on
+the actual stage structural W/D/SL path atoms, the same
+full physical key rank and original complete finite region
+grammar. No GB, primary sector admission, realized image or
+numerical coefficient is an index of this carrier. The local
+physical recompiler must transport the current actual fields
+to the common original stage path shape and reproduce all
+source fields exactly before presence. -/
+abbrev ActualExplicitMasterPotentialLeafJan02:Type:=
+  ActualIntrinsicStaticNativeLeafJan02 (Mark:=Mark) m prior WMaster DMn.shape SLMn.shape
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep
+    regionLength regionPower regionAd regionBareDegree regionTailDegree
+
+/-- All finite potential labels rooted at the requested
+physical output site. A label without a legal local physical
+source contributes zero by its true local presence check;
+this roster itself never removes uncompletable global labels. -/
+def actualExplicitMasterPotentialRootRosterJan02(root:NativeSite M.val):
+    Finset ActualExplicitMasterPotentialLeafJan02:=by
+  classical
+  exact Finset.univ.filter (fun l=>root∈l.2.2.2.1)
+
+theorem actualExplicitMasterPotentialRootRosterExactJan02(root:NativeSite M.val)
+    (l:ActualExplicitMasterPotentialLeafJan02):
+    l∈actualExplicitMasterPotentialRootRosterJan02 root↔root∈l.2.2.2.1:=by
+  classical
+  simp [actualExplicitMasterPotentialRootRosterJan02]
+
+/-- Immutable purely structural local shape, still before
+decoding any actual primary field. It checks nonempty
+support, assigned D subset and true original disjoint mark
+groups; actual physical local legality/presence is stronger. -/
+def actualExplicitMasterPotentialShapeLegalJan02(l:ActualExplicitMasterPotentialLeafJan02):Prop:=
+  Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicShapeLegal
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep _ l
+
+def actualExplicitMasterPotentialShapeRootRosterJan02(root:NativeSite M.val):
+    Finset ActualExplicitMasterPotentialLeafJan02:=by
+  classical
+  exact (actualExplicitMasterPotentialRootRosterJan02 root).filter
+    actualExplicitMasterPotentialShapeLegalJan02
+
+theorem actualExplicitMasterPotentialShapeRootRosterExactJan02(root:NativeSite M.val)
+    (l:ActualExplicitMasterPotentialLeafJan02):
+    l∈actualExplicitMasterPotentialShapeRootRosterJan02 root↔
+      root∈l.2.2.2.1∧actualExplicitMasterPotentialShapeLegalJan02 l:=by
+  classical
+  simp [actualExplicitMasterPotentialShapeRootRosterJan02,actualExplicitMasterPotentialRootRosterExactJan02]
 
 local notation "GlobalRareDefault"=>actualExplicitMasterGlobalDefaultKeysJan02
   (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
@@ -4678,6 +4730,21 @@ def actualOutsideFreeMasterEntryJan02(ticket:O↪GlobalTicket)(k:ActualExplicitL
 def actualOutsideFreeMasterTraceJan02(ticket:O↪GlobalTicket)(p:GB)(σ:Signature):
     List ActualOutsideFreeMasterTraceJan02:=
   (MasterProjection p σ).map (actualOutsideFreeMasterEntryJan02 seedIso regionNameIso ticket)
+
+/-- Every actual realized intrinsic local trace key already
+belongs to the same static potential full cutoff roster.
+No primary/global label is introduced by this projection.
+The remaining finite code equality must likewise recover
+guard/path/read/source data from its true local recompiler,
+not from an arbitrary outside completion. -/
+theorem actualOutsideFreeMasterTracePotentialKeysJan02(p:GB)(σ:Signature)
+    (hRank:∀k:Key,actualCrossPrimaryMasterKeyJan02 seedIso globalTicket.val k∈globalPhysicalKeyRoster)
+    (v:ActualOutsideFreeMasterTraceJan02)
+    (hv:v∈actualOutsideFreeMasterTraceJan02 seedIso regionNameIso globalTicket.val p σ):
+    v.key∈globalPhysicalKeyRoster:=by
+  unfold actualOutsideFreeMasterTraceJan02 at hv
+  obtain ⟨k,_,rfl⟩:=List.mem_map.mp hv
+  exact hRank k.key
 
 /-- Every global ordinal retained in a genuine numbered first
 trace is in range. Thus the Option decoder above retains
