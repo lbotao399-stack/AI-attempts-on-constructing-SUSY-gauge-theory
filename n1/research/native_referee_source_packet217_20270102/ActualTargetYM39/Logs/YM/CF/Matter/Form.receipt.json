@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Matter.Form",
+  "sourceSHA256": "d54d77816086af9c8d864f5e4756356ff1cee2005d222af4415aa9537b267d22",
+  "logSHA256": "3ec6820c025f051d86a50bd28a8ddc9539708491e32397d7de8fe16bc940a792",
+  "objectSHA256": "9a3277a0044ce76ba4d08af252d4f48a15208215c96d4d438aa34f46a6797012",
+  "exit": 0,
+  "wallSeconds": 86.0653180440022,
+  "directImports": {
+    "YM.CF.Matter.Rep": "76f06ac1575931068c84596a1c9a0d8d4eaed63d727932caa361a24ba52055ff"
+  }
+}

@@ -1,0 +1,37 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Parts.lean:52:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Parts.lean:57:55: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵n̵O̵n̵e̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵p̵r̵o̵d̵_̵t̵y̵p̵e̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵,̵s̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲i̲n̲O̲n̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲s̲u̲m̲_̲p̲r̲o̲d̲_̲t̲y̲p̲e̲,̲ ̲s̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Parts.lean:68:115: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵n̵A̵d̵,̵i̵n̵O̵n̵e̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵p̵r̵o̵d̵_̵t̵y̵p̵e̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵s̵u̵c̵c̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵o̵p̵t̵i̵o̵n̵,̵f̵i̵n̵P̵r̵o̵d̵F̵i̵n̵E̵q̵u̵i̵v̵,̵s̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲i̲n̲A̲d̲,̲ ̲i̲n̲O̲n̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲s̲u̲m̲_̲p̲r̲o̲d̲_̲t̲y̲p̲e̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲s̲u̲m̲_̲o̲p̲t̲i̲o̲n̲,̲ ̲f̲i̲n̲P̲r̲o̲d̲F̲i̲n̲E̲q̲u̲i̲v̲,̲ ̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Parts.lean:69:37: warning: 'linear_combination h' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Parts.lean:69:60: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Parts.lean:69:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Parts.lean:69:60: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Parts.lean:73:52: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵n̵F̵,̵e̵p̵s̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲i̲n̲F̲,̲ ̲e̲p̲s̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲t̲w̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

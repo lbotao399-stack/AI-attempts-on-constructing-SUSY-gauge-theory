@@ -1,0 +1,13 @@
+{
+  "module": "YM.CF.Cubes.Refine",
+  "sourceSHA256": "da6cbc9e3d13223efa7e4212f6b038a37d66bc6db47b8457ca328c25cb0ba2db",
+  "logSHA256": "a775e8e4f69ac45622ab2a51e5d522a69cf94ea590961bf0878f37ee90f36699",
+  "objectSHA256": "ab0d42348b3023a02fa0be6bf50713326e6c4a326cd30e34c99bc17fd7704ea3",
+  "exit": 0,
+  "wallSeconds": 28.119607239001198,
+  "directImports": {
+    "YM.CF.Cubes.Transport": "43e91ca374b93cc7cc9bd0640c8a61f263eda98e07cebde9335faf5eebea1fd3",
+    "YM.CF.Lattice.Joint": "73eb706e019fb4018889dc88b6253dc1485880d53696ec9f66969c14e4e58527",
+    "YM.Lattice.Subdivision": "90f71e3912c79a5fac361cda759e013ee13dcd4ada7c571ecc4fadc5a263ce9f"
+  }
+}

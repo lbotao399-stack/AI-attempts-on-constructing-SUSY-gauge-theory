@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeDirectBareHTDSmooth432",
+  "sourceSHA256": "cb8c44c62279ca1a5a712b6e2ee88eebea75f64fe48e24cc50b0428aa8d13487",
+  "logSHA256": "6cf89e9679c13082622dbe192f81a244c159d25373ff80183ddd47884e54c494",
+  "objectSHA256": "43f862968125f48a5798c4f1c7d3e1ed3ec8fdd486fd96878c7040a943cc77d1",
+  "directImportObjects": {
+    "ActualOldNativeDirectSignedWordExpSmooth432": "1d369829529e76790baf9900fb8b6bfeab542526c1ffd7f8a41a8e616701d08f",
+    "ActualOldNativeBareCappedBlockQuarter432": null,
+    "Mathlib.Analysis.SpecialFunctions.SmoothTransition": null
+  },
+  "exit": 0,
+  "wallSeconds": 7.601887015000102
+}

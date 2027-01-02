@@ -1,0 +1,11 @@
+{
+  "module": "YM.Lattice.Foliation",
+  "sourceSHA256": "006c29cf037e7601f65cee9234e7054367b4ce1f2dc11698e1a5e7b663d10c4b",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "7ff0eef5281e54575b68c8afac7a4e2d4ac996a275bef450c332977f627ff7c3",
+  "exit": 0,
+  "wallSeconds": 22.75950665200071,
+  "directImports": {
+    "YM.Lattice.Route": "f6ea5f877c784da23d807ced87a1a0881ee85b16572800ec8326c0213cea32d2"
+  }
+}

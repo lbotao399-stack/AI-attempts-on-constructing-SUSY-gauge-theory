@@ -1,0 +1,18 @@
+ActualNativeLineHessianOperatorPrice432.lean:41:43: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+ActualNativeLineHessianOperatorPrice432.lean:42:6: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+ActualNativeLineHessianOperatorPrice432.lean:42:37: warning: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+'Step17Source.Occupied.Marked.actualNativeSymmetricDiagonalOperatorPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeLocalRealLineFDeriv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeLocalLineToFDerivPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

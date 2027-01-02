@@ -1,0 +1,12 @@
+{
+  "module": "YM.CF.Cubes.Slide",
+  "sourceSHA256": "082b95b00911928e9c7faedef9379e32d25535c64c991634fd56a6797cdcaac1",
+  "logSHA256": "63e987c292bf68a2c7c37ebd4d6202873bfb4e509f6a8f05dbaa1e61023bf12d",
+  "objectSHA256": "f5383faf31a1c85f213108a13327fc125889d26b760ff86626cf2cb02017cc75",
+  "exit": 0,
+  "wallSeconds": 8.138446335997287,
+  "directImports": {
+    "YM.CF.Lattice.Frame": "3010d03e9f27415e9d3bc67c3bad23c59b49e25ff7c6fa4897c2f0af92c84aaa",
+    "YM.Lattice.Foliation": "7ff0eef5281e54575b68c8afac7a4e2d4ac996a275bef450c332977f627ff7c3"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Cubes.Vote",
+  "sourceSHA256": "3ae9816f86bf1467bc32f7a0fe4dcf00cc6cebeb28d8a32dc751f221ed724c1e",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "804e72e9317ee82d6dd8f7ba4000754e53b717c826320dd42b0cfb3e2f389c53",
+  "exit": 0,
+  "wallSeconds": 111.72873659199831,
+  "directImports": {
+    "YM.CF.Cubes.Axis": "a693619c362c62778b43f85321d9c3310428f8eece1a8b0b1ba8454ca2c51e56"
+  }
+}

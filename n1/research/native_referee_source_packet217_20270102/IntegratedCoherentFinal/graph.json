@@ -1,0 +1,31 @@
+{
+  "ActualFullSelectedAssignmentPreSumIntegrated432": {
+    "sourceSHA256": "8ead141917d9829fa9350841a7e4dab81f426833e69786c8c5f5175701d6f670",
+    "imports": [
+      "ActualFullSelectedAssignmentPreSum432",
+      "OriginalActualFullSelectedFlagReserveIntegrated851"
+    ]
+  },
+  "ActualFullSelectedAssignmentIntegratedOwnerSubtype432": {
+    "sourceSHA256": "1cfa783e8ef6aebccc4019e7f92f6eee8e8acac99f7b38c8b08dc696de604c81",
+    "imports": [
+      "ActualFullSelectedAssignmentPreSumIntegrated432"
+    ]
+  },
+  "ActualOldNativeXiHeldFullPayloadBorel432": {
+    "sourceSHA256": "7839b16433b1b20ee86ed832d5cc0b36d754e82d9947db86c1f0537f21f4390f",
+    "imports": [
+      "ActualOldNativeXiFixedDrawHeldW1Values432",
+      "ActualOldFullSelectedAssignmentPayloadMeasurable432",
+      "ActualOldOriginalMandatoryFrozenBorel432",
+      "ActualOldOriginalSixRowsFieldsBorel432"
+    ]
+  },
+  "ActualOldNativeXiLiteralGaussianHeldAssignmentBorel432": {
+    "sourceSHA256": "2f39b0ef89ac1d60a8240140f27fd69a9c17a6fd82d76048e1a24f1937f73872",
+    "imports": [
+      "ActualOldNativeXiHeldFullPayloadBorel432",
+      "ActualOldNativeHeldRawFieldBorel432"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldNativeHeldRawFieldBorel432",
+  "sourceSHA256": "92996718ee65f173fbfb9c8f9f4f9377c1beb1889a69f0bd33f514f7d33d67ab",
+  "logSHA256": "4a7734b4d164d2f3ed2ed6f97cbca7b43ac78781a16820eadb4509ad79f06690",
+  "objectSHA256": "da242ff9366f2f7f3eed1bc2ce8c39e176a0c61713e7048ddaf128ed4f4a2b09",
+  "exit": 0,
+  "wallSeconds": 8.049163504001626,
+  "directImports": {}
+}

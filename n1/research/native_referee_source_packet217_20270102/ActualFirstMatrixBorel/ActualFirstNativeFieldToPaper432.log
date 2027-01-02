@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Reindex.actualFirstNativeLinkSourceInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Reindex.actualFirstNativeLinkPaperInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Reindex.actualFirstNativeFieldSourceInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Reindex.actualFirstNativeFieldPaperInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

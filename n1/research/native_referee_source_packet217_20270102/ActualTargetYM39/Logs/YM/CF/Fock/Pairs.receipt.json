@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Fock.Pairs",
+  "sourceSHA256": "71bd4cf8df418f83f5362f0bba4e255ddfd4f7a6b93fd89d5e11d036b5b3321b",
+  "logSHA256": "1c45597cff58ed1401d909169d247f1b9f29ace3851802068ea61f9ef3093e13",
+  "objectSHA256": "8cf52f69df01bd7aaa2abefe5917fe206e7fa52c6184b21b5e5389cf8daf1881",
+  "exit": 0,
+  "wallSeconds": 162.56278971400025,
+  "directImports": {
+    "YM.CF.Fock.Rows": "7d90309d11fed85ace8415c8ad0878c27e666f7a0391f924980f4ea3dfd595eb"
+  }
+}

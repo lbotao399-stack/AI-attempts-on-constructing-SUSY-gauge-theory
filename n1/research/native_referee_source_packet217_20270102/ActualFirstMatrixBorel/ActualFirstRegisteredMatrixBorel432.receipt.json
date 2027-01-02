@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstRegisteredMatrixBorel432",
+  "sourceSHA256": "c9d6b62c0cef9ddeb02b454054225a23851a2e7bcc20eb2e4254d0a3092e29b0",
+  "logSHA256": "d2bdd0c9984624e8dee2ecd9049461542e3062e15f93bb7c0f8ebdf862b11cf1",
+  "objectSHA256": "12a2d6140858a8400942d9b2b7a65936dd5f1e513a4bf45995fb0c454092f370",
+  "exit": 0,
+  "wallSeconds": 15.896055191002233,
+  "directImports": {
+    "ActualFirstPhysicalRowMatrixRegistrationReentry432": "3475ec6ba09277f908d88c422ab738b4357aa8cd6c285555a4c3aced0a8e34f9"
+  }
+}
