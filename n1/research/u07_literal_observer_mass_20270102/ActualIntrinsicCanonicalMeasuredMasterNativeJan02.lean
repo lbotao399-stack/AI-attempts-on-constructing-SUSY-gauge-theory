@@ -2,6 +2,7 @@ import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicTracePhysicalChartJan02
 import ActualIntrinsicCompleteTraceIntegralJan02
 import ActualIntrinsicCanonicalRegionPriceReentryJan02
+import ActualIntrinsicRegionCompactPrimitiveFactoryJan02
 import ActualIntrinsicHeaderAssignedReplayJan02
 import ActualIntrinsicAbsoluteLabelTransportJan02
 import ActualIntrinsicLocalOuterLegalJan02
@@ -1715,11 +1716,13 @@ local notation "nFc"=>fun z:An.used→ℝ=>centeredFineOfOriginal N C.gaugeStep.
   (maskFrozenFine C.gaugeStep.L nUs (An.rawNative z) (nVs z) assigned F0 d0 χ)
 local notation "nVsc"=>fun z:An.used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (nVs z)
 local notation "ChosenRanks"=>picked.toFinset.image (fun p=>p.1)
-variable (regionPrimitiveReceipt:∀j:↥ChosenRanks,
-    ActualIntrinsicCanonicalRegionPrimitiveReceiptJan02 T prior Fm Vm regionOf rF rVs query j.val
-      (sel j.val) nFc nVsc)
-local notation "priceReceipt" p=>regionPrimitiveReceipt
-  ⟨p.val.1,Finset.mem_image.mpr ⟨p.val,p.property,rfl⟩⟩
+-- Uniform compact original path envelope from actual sign
+-- and explicit preceding graph. No arbitrary price source
+-- for the finite numerical integral. The sharp rooted
+-- weighted price is a separate genuine multiscale proof.
+variable (hη:0<C.η)(hK:0<C.K)
+local notation "priceReceipt" p=>actualIntrinsicRegionCompactPrimitiveReceiptJan02 T prior
+  Fm Vm regionOf rF rVs query p.val.1 (sel p.val.1) nFc nVsc hη hK
 local notation "wordPrice" p=>actualIntrinsicCanonicalRegionPrimitiveWordPriceJan02 T prior
   Fm Vm regionOf rF rVs query p.val.1 (sel p.val.1) (priceReceipt p) p.val.2
 local notation "wordCap" p=>actualIntrinsicCanonicalRegionPhysicalWordCapJan02 T prior
@@ -1777,8 +1780,9 @@ sample's UF/site/bond values, same selected physical bank,
 actual current C geometry, deterministic original guards,
 previous rooted q emitter and complete one-Gaussian
 coefficient. No arbitrary separate present/value callback.
-The genuine prior margin and the four selected regional
-primitive path bounds remain analytic source hypotheses; the dependent native
+The genuine prior margin and actual positive stage
+parameters remain analytic source hypotheses; the four
+regional compact primitive bounds are constructed directly. the dependent native
 coimport still requires replay. -/
 def actualIntrinsicCanonicalCompleteLocalOptionJan02:Option (CoeffExt (Out:=SignedSlot NS)):=
   actualIntrinsicCompleteLocalTraceOptionJan02 S V T0 v cut Qcopy bits (b:ℝ)
