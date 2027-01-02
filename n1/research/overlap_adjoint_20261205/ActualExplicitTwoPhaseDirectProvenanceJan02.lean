@@ -8889,14 +8889,135 @@ local notation "χRare"=>actualCorrectedDefaultRareProfileJan02 (n:=N.val) χown
 -- the recorded original scalar χowner consumes squared radius.
 -- Its zero for u²≥4 gives the exact 2*rout collar.
 local notation "χOut"=>fun u:ℝ=>χowner (u^2)
-variable (allClassMargins:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ),
-    ∀e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
-      actualOldOccupiedIntProduct432 (Aσ anchor σ) χInt
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e) z≠0→
-      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e)=true∧
-      actualOldOccupiedHardProduct432 (Aσ anchor σ) χHard
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e) z=1)
+/-- Every regular complete raw/test input of the numbered E
+has the same original hard and interior argument set. -/
+theorem actualExplicitMasterLocalEHardIntEqJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(e:Copy):
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e=
+      (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e:=by
+  simp [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
+    actualLocalNumericRecipeJan02,explicitWholeSiteRecipeJan02]
+
+/-- Exact nonzero interior product gives each original
+physical standardized color radius bound, not a bound on all
+unused or purely geometric U/mean dependencies. -/
+theorem actualExplicitMasterLocalENoiseRadiusJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(e:Copy)
+    (z:(Aσ anchor σ).used→ℝ)
+    (hIntScale:0<δInt*standardScale/8)(hzero:∀x:ℝ,4≤x→χowner x=0)
+    (h:actualOldOccupiedIntProduct432 (Aσ anchor σ) χInt
+      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e) z≠0)
+    (l:Link N.val)(hl:l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e):
+    actualOldOccupiedUsedNoiseRadius432 (Aσ anchor σ) z l≤δInt*standardScale/4:=by
+  have hh:smallProfile χowner (δInt*standardScale/8)
+      (actualOldOccupiedUsedNoiseRadius432 (Aσ anchor σ) z l)≠0:=by
+    intro hz
+    apply h
+    unfold actualOldOccupiedIntProduct432
+    exact Finset.prod_eq_zero hl hz
+  have hr:=actualSmallProfileUpper χowner _ _ hIntScale hzero hh
+  linarith
+
+/-- Existing exact four-letter group comparison, restricted to
+the actual positive stored links (including inverse uses).
+No assumption about the raw field outside this physical face. -/
+theorem actualExplicitMasterPriorFaceRelativeCapJan02(U R:Config N.val)
+    (p:RegisteredFace N.val)(d ε:ℝ)(hε:0≤ε)
+    (hR:chord (plaquetteGroup R p.1 (orderedFaceAxis p.2 0) (orderedFaceAxis p.2 1))≤d)
+    (hU:∀l∈actualOldIncomingFaceLinks432 p,chord (U l*(R l)⁻¹)≤ε):
+    chord (plaquetteGroup U p.1 (orderedFaceAxis p.2 0) (orderedFaceAxis p.2 1))≤d+4*ε:=by
+  let W:Config N.val:=fun l=>if l∈actualOldIncomingFaceLinks432 p then U l else R l
+  have hw:∀l,chord (W l*(R l)⁻¹)≤2*(ε/2):=by
+    intro l
+    by_cases hl:l∈actualOldIncomingFaceLinks432 p
+    · simpa [W,hl] using hU l hl
+    · have hz:chord (1:SU2)=0:=by rw [←chordEuclidean,sub_self,norm_zero]
+      simp only [W,if_neg hl,mul_inv_cancel,hz]
+      linarith
+  have hp:=actualRepairedPlaquetteCap W R p.1 (orderedFaceAxis p.2 0)
+    (orderedFaceAxis p.2 1) (ε/2) d hw hR
+  have he:plaquetteGroup W p.1 (orderedFaceAxis p.2 0) (orderedFaceAxis p.2 1)=
+      plaquetteGroup U p.1 (orderedFaceAxis p.2 0) (orderedFaceAxis p.2 1):=by
+    unfold plaquetteGroup
+    simp [W,actualOldIncomingFaceLinks432]
+  rw [he] at hp
+  linarith
+
+-- Primitive strict same-stage stationary comparison inputs.
+-- They are fixed actual ideal fields at the given outer
+-- sample (one local lifted chart per true incident face is
+-- permitted); no chosen Gaussian representative is averaged.
+variable (Eideal:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ),
+  Copy→RegisteredFace N.val→Config N.val)
+variable (EidealFine EmeanError:ℝ)
+variable (hEStageProfile:0<δInt*standardScale/8∧0<cchart*v.t∧
+  0≤EmeanError∧EidealFine+4*EmeanError≤v.t)
+variable (hEProfileZero:∀a:ℝ,4≤a→χowner a=0)
+variable (hEProfileOne:∀a:ℝ,0≤a→a≤1→χowner a=1)
+variable (hEIdealFine:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (e:Copy)(f:RegisteredFace N.val),
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
+    (∃x∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e,
+      x∈actualOldIncomingFaceVertices432 f)→
+    chord (plaquetteGroup (Eideal anchor σ ls e f) f.1
+      (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1))≤EidealFine)
+variable (hEActualMeanLink:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (e:Copy)(z:(Aσ anchor σ).used→ℝ)(f:RegisteredFace N.val),
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
+    (∀l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e,
+      actualOldOccupiedUsedNoiseRadius432 (Aσ anchor σ) z l≤δInt*standardScale/4)→
+    (∃x∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e,
+      x∈actualOldIncomingFaceVertices432 f)→
+    ∀l∈actualOldIncomingFaceLinks432 f,
+      chord ((Aσ anchor σ).rawNative z l*((Eideal anchor σ ls e f) l)⁻¹)≤EmeanError)
+variable (hEActualBroadMean:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (e:Copy)(z:(Aσ anchor σ).used→ℝ),
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
+    (∀l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e,
+      actualOldOccupiedUsedNoiseRadius432 (Aσ anchor σ) z l≤δInt*standardScale/4)→
+    ∀l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e,
+      actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z l≤2*(cchart*v.t))
+
+/-- The actual E margin is derived from those concrete
+physical fine/mean bounds and the exact original complete
+finite profile/test lists. No aggregate good/hard callback. -/
+theorem actualExplicitMasterLocalEGuardMarginJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(e:Copy)
+    (z:(Aσ anchor σ).used→ℝ)
+    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true)
+    (hi:actualOldOccupiedIntProduct432 (Aσ anchor σ) χInt
+      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e) z≠0):
+    actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
+      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e)=true∧
+    actualOldOccupiedHardProduct432 (Aσ anchor σ) χHard
+      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e) z=1:=by
+  have hN:=fun l hl=>actualExplicitMasterLocalENoiseRadiusJan02 anchor σ ls e z
+    hEStageProfile.1 hEProfileZero hi l hl
+  constructor
+  · unfold actualOldOccupiedIncomingGood432
+    apply decide_eq_true
+    intro x hx
+    unfold actualOldIncomingFlagBad432
+    apply decide_eq_false
+    rintro ⟨f,hf,hbad⟩
+    have hface:=actualExplicitMasterPriorFaceRelativeCapJan02 ((Aσ anchor σ).rawNative z)
+      (Eideal anchor σ ls e f) f EidealFine EmeanError hEStageProfile.2.2.1
+      (hEIdealFine anchor σ ls e f hr ⟨x,hx,hf⟩)
+      (hEActualMeanLink anchor σ ls e z f hr hN ⟨x,hx,hf⟩)
+    exact (not_lt_of_ge (hface.trans hEStageProfile.2.2.2)) hbad
+  · unfold actualOldOccupiedHardProduct432
+    apply Finset.prod_eq_one
+    intro l hl
+    have hR:=hEActualBroadMean anchor σ ls e z hr hN l hl
+    have hnon:0≤actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z l:=Real.sqrt_nonneg _
+    have hdiv:actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z l/
+      (2*(cchart*v.t))≤1:=(div_le_iff₀ (by linarith [hEStageProfile.2.1])).2 (by simpa using hR)
+    have hdiv0:0≤actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z l/
+      (2*(cchart*v.t)):=div_nonneg hnon (by linarith [hEStageProfile.2.1])
+    exact hEProfileOne _ (sq_nonneg _) (by nlinarith)
+local notation "allClassMargins"=>actualExplicitMasterLocalEGuardMarginJan02 Eideal EidealFine
+  EmeanError hEStageProfile hEProfileZero hEProfileOne hEIdealFine hEActualMeanLink hEActualBroadMean
+
 def actualExplicitMasterLocalWeightedSumJan02(anchor:Key)(σ:Signature)
     (odd:Mark→Bool)(out:Finset (SignedSlot NS))
     (z:(Aσ anchor σ).used→ℝ):ℂ:=
