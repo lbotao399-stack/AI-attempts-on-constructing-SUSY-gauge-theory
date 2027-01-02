@@ -408,3 +408,22 @@ $$
 limit. Neither the slope test on the tilted vacuum nor the response
 estimate for the physical families has been established here. Proving
 them, or a direct comparison along the retained flow, is essential.
+
+## A finite family with renormalizations and both parities
+
+Take length at most $k$, coefficient sum at most $AN^e$ in absolute
+value, and row sums of the mixing matrix at most $RN^a$, $R\ge1$.
+[FieldCost](FieldCost.lean) pays $12RN^a/m$ per field on either side.
+[FieldSign](FieldSign.lean) therefore uses the preceding estimate with
+$A$ replaced by $(A(12R)^k)^2$ and $p=2(e+(a+d)k)$.
+[FieldUniform](FieldUniform.lean) gives a common threshold for each
+precision, without assuming convergence of the original moments.
+
+[FieldParity](FieldParity.lean) kills the cross terms between different
+fermion parities already in the Berezin integral. For the sum of the two
+diagonal forms [ParityUniform](ParityUniform.lean) uses half the tolerance
+on each block, with the slope test shared and the response bound checked
+for each block separately. It also gives the exact finite sum for
+`Paper.latticeCorrelation`. The absolute coefficient sum for spacing
+$a$ and period $D=Na$ is bounded by $D^{4k}$ times the largest absolute
+test value on the finite lattice. This estimate concerns fixed period.

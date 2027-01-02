@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -117,6 +117,7 @@ AUDIT = {
        cost_zero song_zero hum_zero candle_zero changeM_eq_sized shift_pairing
        projector_pairing norm_filled_of_pairing occP_filled_norm changeM_eq_filled
        cut_pairing changeM_vacuum""",
+    "Paper.Reflection.GrassParity": """one zero scale mul sum berezin_zero cross_zero""",
     "Paper.Reflection": """sign_heat_bound heat_weight_bound marked_lipschitz
        heat_kernel_bound heat_marked_bound fine_kernel_bound fine_marked_bound
        fine_weight_bound fine_word_bound column_continuous fine_field_bound
@@ -213,6 +214,19 @@ AUDIT = {
        heat_field_products_nonneg latticeField_tame reflectedField_tame mixedField_tame
        reflectedMixedField_tame fieldProduct_tame reflectedFieldProduct_tame
        fieldProductsPair_tame sign_comparison sign_heat_error sign_centered sign_criterion
+       reflectedField_word_bound reflectedMixedField_word_bound fieldProduct_word_bound
+       reflectedFieldProduct_word_bound fieldProduct_bound reflectedFieldProduct_bound
+       fieldProducts_cross_bound fieldProductsPair_bound fieldSum_cost fieldProducts_cost
+       fieldProducts_sign fieldProducts_sign_uniform
+        latticeField_parity reflectedField_parity mixedField_parity
+       reflectedMixedField_parity fieldProduct_parity reflectedFieldProduct_parity
+       expectation_cross_zero fieldProduct_cross_zero fieldSum_parity
+       reflectedFieldSum_parity fieldSum_cross_zero parityBlock_mem
+       gradedFieldProductsPair_tame gradedFieldProductsPair_split
+       gradedFieldProductsPair_berezin gradedFieldProductsPair_expectation
+       gradedFieldProducts_sign_uniform latticeCoefficient_bound latticeCoefficient_sup
+       fieldSum_const_expectation latticeCorrelation_fieldSum
+       latticeCorrelation_fieldSum_restrict
        weightLaw_regular weightLaw_integral weightLaw_vacuum strip_weightLaw_vacuum
        weightLaw_lattice weightLaw_expectation thermal_integral transferMoment_vacuum
        transferMoment_quotient""",
