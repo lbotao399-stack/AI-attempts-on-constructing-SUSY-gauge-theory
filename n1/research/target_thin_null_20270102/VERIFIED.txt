@@ -1,0 +1,72 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T11:11:08+08:00
+Input commit 8ae8e07d0dd28b01896eccbd492724a0e856de3a
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1524 upstream sources and verified object files, all direct dependency lists checked
+47 new modules, 1 import and query file, two separate output directories
+77 theorems, 26 definitions and 1 abbreviation
+104 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 8a0b3cc739a3e41550ce9779ed1ec43fd3c9248c9f3bea7ee700fdf1a512a3c0
+63db478bee52a97d1aa24ef52343acd3034f35f5b60fa8d5f1473c037b37de96 MODULES.sha256
+1b90b888b317569130b2a559a4b80222b3fcfcfc034022547635e3f621b45d8e declarations.tsv
+2c5040c3ad1112618d5b68c08bdd7a27c58b04ec6acb5181eaa2252e8ca9408c upstream.tsv
+282de22fcd7815f25a7928ad39da4232d21d107a2b16945d11f7c3a65ad203e5 outputs.sha256
+e5e327ba354f6509a3d3ac2ec00b78c72135084b04044680d9fecde857142cc0 upstream-objects.sha256
+67d2a1c4931415ec3a9d8207d88d5c88032010f92b434512b371707c866e1b16 axioms.json
+91978dca621d5eb7736baef056073ed3f6424524b4f566a8372866b836e57f53 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinNull/First 2027-01-02T11:11:13+08:00
+ok TargetThinNull/Number 2027-01-02T11:11:16+08:00
+ok TargetThinNull/Replace 2027-01-02T11:11:19+08:00
+ok TargetThinNull/Order 2027-01-02T11:11:22+08:00
+ok TargetThinNull/Side 2027-01-02T11:11:25+08:00
+ok TargetThinNull/Connected 2027-01-02T11:11:28+08:00
+ok TargetThinNull/Linear 2027-01-02T11:11:31+08:00
+ok TargetThinNull/Coordinates 2027-01-02T11:11:34+08:00
+ok TargetThinNull/Density 2027-01-02T11:11:38+08:00
+ok TargetThinNull/Word 2027-01-02T11:11:41+08:00
+ok TargetThinNull/Pack 2027-01-02T11:11:44+08:00
+ok TargetThinNull/Right 2027-01-02T11:11:47+08:00
+ok TargetThinNull/Residual 2027-01-02T11:11:50+08:00
+ok TargetThinNull/Identity 2027-01-02T11:11:54+08:00
+ok TargetThinNull/Responses 2027-01-02T11:11:57+08:00
+ok TargetThinNull/Powers 2027-01-02T11:12:00+08:00
+ok TargetThinNull/Estimates 2027-01-02T11:12:03+08:00
+ok TargetThinNull/Test 2027-01-02T11:12:06+08:00
+ok TargetThinNull/Selection 2027-01-02T11:12:09+08:00
+ok TargetThinNull/Optimal 2027-01-02T11:12:12+08:00
+ok TargetThinNull/Moving 2027-01-02T11:12:16+08:00
+ok TargetThinNull/Stability 2027-01-02T11:12:19+08:00
+ok TargetThinNull/Eliminate 2027-01-02T11:12:22+08:00
+ok TargetThinNull/Equivalent 2027-01-02T11:12:25+08:00
+ok TargetThinNull/Images 2027-01-02T11:12:28+08:00
+ok TargetThinNull/FrontRow 2027-01-02T11:12:31+08:00
+ok TargetThinNull/Polynomial 2027-01-02T11:12:34+08:00
+ok TargetThinNull/Equation 2027-01-02T11:12:37+08:00
+ok TargetThinNull/Measured 2027-01-02T11:12:41+08:00
+ok TargetThinNull/Slots 2027-01-02T11:12:44+08:00
+ok TargetThinNull/Partial 2027-01-02T11:12:47+08:00
+ok TargetThinNull/Pieces 2027-01-02T11:12:50+08:00
+ok TargetThinNull/Assemble 2027-01-02T11:12:53+08:00
+ok TargetThinNull/Weights 2027-01-02T11:12:56+08:00
+ok TargetThinNull/Board 2027-01-02T11:13:00+08:00
+ok TargetThinNull/Directions 2027-01-02T11:13:03+08:00
+ok TargetThinNull/Relative 2027-01-02T11:13:06+08:00
+ok TargetThinNull/Lift 2027-01-02T11:13:10+08:00
+ok TargetThinNull/Coherent 2027-01-02T11:13:13+08:00
+ok TargetThinNull/Top 2027-01-02T11:13:17+08:00
+ok TargetThinNull/Columns 2027-01-02T11:13:20+08:00
+ok TargetThinNull/Basis 2027-01-02T11:13:24+08:00
+ok TargetThinNull/Levels 2027-01-02T11:13:27+08:00
+ok TargetThinNull/Supply 2027-01-02T11:13:31+08:00
+ok TargetThinNull/Diagonal 2027-01-02T11:13:35+08:00
+ok TargetThinNull/Sparse 2027-01-02T11:13:39+08:00
+ok TargetThinNull/Root 2027-01-02T11:13:43+08:00
+ok CheckThinNull 2027-01-02T11:13:46+08:00
+byte-exact
+Cold verification finished 2027-01-02T11:13:47+08:00
+Independent process, leanchecker -v --fresh CheckThinNull
+replaying CheckThinNull with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:03.06
+Maximum resident set size (kbytes): 8929208
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T11:31:55+08:00
