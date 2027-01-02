@@ -6723,6 +6723,76 @@ theorem actualExplicitMasterClassScalarReadsJan02(anchor:Key)(σ:Signature)
 
 /-- Original physical scalar values on the exact original kept
 master labels, never numeric identity-master coefficients. -/
+/-- One direct full physical graph/contour on the same actual
+full Aintact draw and original same wave. Every retained
+master label keeps its original actual finite path. -/
+local notation "BFull" z=>actualExplicitMeasuredMaskedBank m prior (Aintact.rawNative z)
+    (FullVs z) Us assigned F0 d0 χ raw repaired assignment colRead incoming coarse ω
+local notation "GraphFullDirect" z=>actualExplicitMasterGraphJan02 m prior (fun _=>1)
+    (Aintact.rawNative z) (fun _=>1) (FullVs z) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "ContourFullDirect" z=>actualExplicitMasterContourJan02 m prior (fun _=>1)
+    (Aintact.rawNative z) (fun _=>1) (FullVs z) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "gFull" z=>explicitIncomingBank prior C.spinStep
+    (FullFc z) (actualCenteredFineCut N C.gaugeStep.L C.cutF) rFc C.a
+local notation "flatCLFull" z=>ordinaryMaskedSymmetricTrialFlatContour N M C.gaugeStep
+    C.spinHs C.spinStep assigned F0 C.cutF C.cutC C.η C.K C.a
+    raw repaired assignment colRead coarse (gFull z) ω
+local notation "pairCLFull" z=>ordinaryMaskedSymmetricTrialFlatShape N M C.gaugeStep
+    C.spinHs C.spinStep (Aintact.rawNative z) (FullVs z) Us assigned F0 d0 χ
+    C.cutF C.cutC C.η C.K C.a raw repaired assignment colRead incoming coarse
+    (gFull z) g1 ω
+local notation "RootFullIso" z=>(Equiv.sigmaCongrRight (fun i=>(ContourFullDirect z).atZero.shape i i):
+    ActualPhysicalContourRootKey BM.contour≃ActualPhysicalContourRootKey (BFull z).contour)
+local notation "keepFullLog" z=>keepLogMaster.map (RootFullIso z).toEmbedding
+
+def actualExplicitMasterFullContourKeepEqJan02(z:Aintact.used→ℝ):
+    keepLogMaster≃keepFullLog z:=by
+  classical
+  let e:=RootFullIso z
+  refine ⟨fun p=>⟨e p.val,Finset.mem_map.mpr ⟨p.val,p.property,rfl⟩⟩,
+    fun q=>⟨e.symm q.val,?_⟩,?_,?_⟩
+  · obtain ⟨p,hp,he⟩:=Finset.mem_map.mp q.property
+    simpa [←he] using hp
+  · intro p;apply Subtype.ext;simp
+  · intro q;apply Subtype.ext;simp
+
+local notation "LogFull" z=>actualPhysicalContourScalarFiniteBank
+    (BFull z).contour (flatCLFull z) (pairCLFull z) C.gaugeStep.L C.cutC lo hi (keepFullLog z)
+def actualExplicitMasterFullLogShapeJan02(z:Aintact.used→ℝ)(i j:PS):
+    LogM.Path i j≃(LogFull z).Path i j:=
+  (actualExplicitMasterFullContourKeepEqJan02 z).subtypeEquiv (fun p=>by rfl)
+
+local notation "oldFFull" z=>centeredCoarseOfOriginal N C.cutF
+  (maskFrozenFine C.gaugeStep.L Us (Aintact.rawNative z) (FullVs z) assigned F0 d0 χ)
+local notation "IfineFull" z=>explicitIBank Rin (oldFFull z)
+  keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ
+local notation "IinFull" z=>explicitScalarParentBank (IfineFull z) C.spinStep C.cutF C.cutC
+local notation "SLbaseFull" z=>explicitPositiveScalarBank C.a C.spinStep C.cutC
+  (BFull z).contour (flatCLFull z) (pairCLFull z)
+  (keepFullLog z) Scl0 (IinFull z)
+  Rout Rfield keepRo keepJo (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+local notation "SLregionFull" z=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarBank
+  Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ C.spinStep C.cutF C.cutC
+  (FullFc z) (FullVsc z) regionOf
+local notation "SLbankFull" z=>addPath (SLbaseFull z) (SLregionFull z)
+local notation "SLshapeFull" z i j=>(Equiv.sumCongr (Equiv.sumCongr
+  (Equiv.sumCongr (Equiv.sumCongr (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _))
+    (actualExplicitMasterFullLogShapeJan02 z i j)) (Equiv.refl _)) (Equiv.refl _)) (Equiv.refl _):
+  SLmaster.Path i j≃(SLbankFull z).Path i j)
+
+def actualExplicitMasterFullPhysicalScalarJan02:=
+  actualOldNativeCoarseHeldPath432 M C.cutC
+    ({shape:=SLmaster,coeff:=fun z i j p=>
+      (SLbankFull z).coef i j (SLshapeFull z i j p)}:
+      ActualHeldPathFamily (Aintact.used→ℝ) PS PS)
+
+def actualExplicitMasterFullPhysicalGraphJan02:=
+  actualOldNativeCoarseHeldPath432 M C.cutC
+    ({shape:=DM0.bank,coeff:=fun z i j p=>
+      (actualOldResolvedColorChartPath432 BM.graph (BFull z).graph
+        (GraphFullDirect z).shape keepG masterSlot masterSlot).bank.coef i j p}:
+      ActualHeldPathFamily (Aintact.used→ℝ) PS PS)
+
 def actualExplicitMasterClassPhysicalScalarJan02(anchor:Key)(σ:Signature):=
   actualOldNativeCoarseHeldPath432 M C.cutC
     ({shape:=SLmaster,coeff:=fun z i j p=>
@@ -6992,6 +7062,12 @@ def actualExplicitMasterClassPostScalarRawJan02(anchor:Key)(σ:Signature):
     ActualHeldPathFamily ((Aσ anchor σ).used→ℝ) NS NS:=
   ⟨SLMn.shape,fun z i j p=>
     (actualExplicitMasterClassPhysicalScalarJan02 anchor σ).coeff z i j p⟩
+
+def actualExplicitMasterFullPostGraphRawJan02:ActualHeldPathFamily (Aintact.used→ℝ) NS NS:=
+  ⟨DMn.shape,fun z i j p=>actualExplicitMasterFullPhysicalGraphJan02.coeff z i j p⟩
+
+def actualExplicitMasterFullPostScalarRawJan02:ActualHeldPathFamily (Aintact.used→ℝ) NS NS:=
+  ⟨SLMn.shape,fun z i j p=>actualExplicitMasterFullPhysicalScalarJan02.coeff z i j p⟩
 
 /-- Exact raw positive price of ONE literal selected native
 post label, never absolute of a previously signed sum over
@@ -7685,6 +7761,41 @@ def actualExplicitMasterLocalPhysicalPostJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ):OldInheritedExt432 M.val:=
   actualExplicitProjectedPostProductJan02
     (actualExplicitMasterClassPostGraphJan02 anchor σ) (actualExplicitMasterClassPostScalarJan02 anchor σ)
+    mult Bset Kset O globalOrder σ.members z
+
+def actualExplicitMasterFullPostGraphGradedJan02(ζ:ℂ):
+    ActualHeldPathFamily (Aintact.used→ℝ) NS NS:=
+  ⟨DMn.shape,fun z i j p=>
+    let u:PostRole:=some (.inl ⟨i,j,p⟩)
+    let raw:=(actualExplicitMasterFullPostGraphRawJan02).coeff z i j p
+    if actualExplicitMasterPostShortRoleJan02 u then
+      actualCorrectedPostShortGradeJan02 (actualExplicitMasterPostGraphRadialEntryFullJan02 i j p z)
+        (actualExplicitMasterPostOuterProfileFullJan02 u z) ω ζ
+    else (actualExplicitMasterPostHardProfileFullJan02 u z:ℂ)*raw⟩
+
+def actualExplicitMasterFullPostScalarGradedJan02(ζ:ℂ):
+    ActualHeldPathFamily (Aintact.used→ℝ) NS NS:=
+  ⟨SLMn.shape,fun z i j p=>
+    let raw:=(actualExplicitMasterFullPostScalarRawJan02).coeff z i j p
+    if h:i=j then
+      let p':SLMn.shape.Path i i:=cast (congrArg (SLMn.shape.Path i) h.symm) p
+      let u:PostRole:=some (.inr ⟨i,p'⟩)
+      if actualExplicitMasterPostRegularCandidateRoleJan02 u=false then raw
+      else if actualExplicitMasterPostShortRoleJan02 u then
+        actualCorrectedPostShortGradeJan02 (actualExplicitMasterPostScalarRadialEntryFullJan02 i p' z)
+          (actualExplicitMasterPostOuterProfileFullJan02 u z) ω ζ
+      else (actualExplicitMasterPostHardProfileFullJan02 u z:ℂ)*raw
+    else raw⟩
+
+def actualExplicitMasterFullPostGraphJan02:=
+  actualExplicitMasterFullPostGraphGradedJan02 1
+def actualExplicitMasterFullPostScalarJan02:=
+  actualExplicitMasterFullPostScalarGradedJan02 1
+
+def actualExplicitMasterFullPhysicalPostJan02(σ:Signature)
+    (z:Aintact.used→ℝ):OldInheritedExt432 M.val:=
+  actualExplicitProjectedPostProductJan02
+    (actualExplicitMasterFullPostGraphJan02) (actualExplicitMasterFullPostScalarJan02)
     mult Bset Kset O globalOrder σ.members z
 
 /-- Actual physical sector intact receipts. The common
@@ -17997,6 +18108,103 @@ theorem actualExplicitMasterClassContourTriangleJan02(anchor:Key)(σ:Signature)
     (hRawBetweenσ anchor σ z z') (hRepairBetweenσ anchor σ z z') (hRepairBetweenσ anchor σ z z') (fun _ _=>rfl)
     (hRawσ anchor σ z') (hRepairσ anchor σ z') (hRepairσ anchor σ z') (fun _ _=>rfl) ω
 
+local notation "GraphClassDirect" anchor σ z=>actualExplicitMasterGraphJan02 m prior (fun _=>1)
+    ((Aσ anchor σ).rawNative z) (fun _=>1) (Vsσ anchor σ z) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "ContourClassDirect" anchor σ z=>actualExplicitMasterContourJan02 m prior (fun _=>1)
+    ((Aσ anchor σ).rawNative z) (fun _=>1) (Vsσ anchor σ z) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "HgraphClassFull" anchor σ z=>actualExplicitMeasuredSymmetricGraphRead m prior
+    ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z)) (Aintact.rawNative z)
+    (Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)) (FullVs z) Us Us
+    assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (hRawClassFull anchor σ z) (hRepairClassFull anchor σ z) (hRepairClassFull anchor σ z) (fun _ _=>rfl) ω
+local notation "HCLClassFull" anchor σ z=>actualExplicitMeasuredSymmetricContourRead m prior
+    ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z)) (Aintact.rawNative z)
+    (Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)) (FullVs z) Us Us
+    assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (hRawClassFull anchor σ z) (hRepairClassFull anchor σ z) (hRepairClassFull anchor σ z) (fun _ _=>rfl) ω
+
+theorem actualExplicitMasterClassDirectGraphTriangleJan02(anchor:Key)(σ:Signature)(z:(Aσ anchor σ).used→ℝ):
+    ∀i j p,(Hgraphσ anchor σ z).shape i j ((Mgraphσ anchor σ).shape i j p)=
+      (GraphClassDirect anchor σ z).shape i j p:=
+  actualExplicitMeasuredSymmetricGraphTriangleJan02 m prior
+    (fun _=>1) ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+    (fun _=>1) (Vsσ anchor σ 0) (Vsσ anchor σ z) (fun _=>1) Us Us
+    assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (a12:=fun _=>False) (a13:=fun _=>False)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp)))
+    (hRawσ anchor σ z) (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp))) ω
+
+theorem actualExplicitMasterClassFullDirectGraphTriangleJan02(anchor:Key)(σ:Signature)(z:Aintact.used→ℝ):
+    ∀i j p,(HgraphClassFull anchor σ z).shape i j
+      ((GraphClassDirect anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).shape i j p)=
+      (GraphFullDirect z).shape i j p:=
+  actualExplicitMeasuredSymmetricGraphTriangleJan02 m prior
+    (fun _=>1) ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z))
+    (Aintact.rawNative z)
+    (fun _=>1) (Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)) (FullVs z)
+    (fun _=>1) Us Us assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (a12:=fun _=>False) (a13:=fun _=>False)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp)))
+    (hRawClassFull anchor σ z) (hRepairClassFull anchor σ z) (hRepairClassFull anchor σ z) (fun _ _=>rfl)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp))) ω
+
+theorem actualExplicitMasterClassDirectContourTriangleJan02(anchor:Key)(σ:Signature)(z:(Aσ anchor σ).used→ℝ):
+    ∀i j p,(HCLσ anchor σ z).atZero.shape i j ((MCLσ anchor σ).atZero.shape i j p)=
+      (ContourClassDirect anchor σ z).atZero.shape i j p:=
+  actualExplicitMeasuredSymmetricContourTriangleJan02 m prior
+    (fun _=>1) ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+    (fun _=>1) (Vsσ anchor σ 0) (Vsσ anchor σ z) (fun _=>1) Us Us
+    assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (a12:=fun _=>False) (a13:=fun _=>False)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp)))
+    (hRawσ anchor σ z) (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp))) ω
+
+theorem actualExplicitMasterClassFullDirectContourTriangleJan02(anchor:Key)(σ:Signature)(z:Aintact.used→ℝ):
+    ∀i j p,(HCLClassFull anchor σ z).atZero.shape i j
+      ((ContourClassDirect anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).atZero.shape i j p)=
+      (ContourFullDirect z).atZero.shape i j p:=
+  actualExplicitMeasuredSymmetricContourTriangleJan02 m prior
+    (fun _=>1) ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z))
+    (Aintact.rawNative z)
+    (fun _=>1) (Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)) (FullVs z)
+    (fun _=>1) Us Us assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (a12:=fun _=>False) (a13:=fun _=>False)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp)))
+    (hRawClassFull anchor σ z) (hRepairClassFull anchor σ z) (hRepairClassFull anchor σ z) (fun _ _=>rfl)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp))) ω
+
 theorem actualExplicitMasterTracePostGraphRawLocalJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (z z':(Aσ anchor σ).used→ℝ)
@@ -18437,6 +18645,164 @@ theorem actualExplicitMasterTracePointLwFullJan02(anchor:Key)(σ:Signature)
   intro i hi
   rw [actualExplicitMasterTraceSelectedRegionWordFullJan02 anchor σ ls z hNames i
     (List.mem_filter.mp hi).2]
+
+/-- Exact original selected full raw post argument reads
+are in the actual retained local key; use their full raw
+closure (not a protected short worker). -/
+theorem actualExplicitMasterTracePostReadFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(hNames:Function.Injective regionNames)(k:Key)(hk:k∈σ.members)
+    (t:Read)(ht:t∈actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster (postKey k)):
+    agreeClassFull anchor σ z t:=by
+  apply actualExplicitMasterTraceFullRoleAgreeJan02 anchor σ ls z k hk t
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=(Finset.mem_filter.mp (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls)).2.1
+  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames]
+  unfold actualExplicitMasterTraceCompleteReadJan02
+  simp [ht]
+
+theorem actualExplicitMasterTracePostGraphRawFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(hNames:Function.Injective regionNames)(k:Key)(hk:k∈σ.members)
+    (i j:NS)(p:DMn.shape.Path i j)(hkey:postKey k=some (.inl ⟨i,j,p⟩)):
+    (actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff
+      (actualExplicitFullIntactRestrictJan02 anchor σ z) i j p=
+      actualExplicitMasterFullPostGraphRawJan02.coeff z i j p:=by
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let a:=actualOldNativeAuthorCoarseSlot432 M C.cutC i
+  let b:=actualOldNativeAuthorCoarseSlot432 M C.cutC j
+  let MC:=actualExplicitMasterComposedReadJan02 (Mgraphσ anchor σ) (Hgraphσ anchor σ zc)
+  let MD:=GraphFullDirect z
+  have ht:∀i j p,(HgraphClassFull anchor σ z).shape i j (MC.shape i j p)=MD.shape i j p:=by
+    intro i j p
+    change (HgraphClassFull anchor σ z).shape i j
+      ((Hgraphσ anchor σ zc).shape i j ((Mgraphσ anchor σ).shape i j p))=_
+    rw [actualExplicitMasterClassDirectGraphTriangleJan02 anchor σ zc]
+    exact actualExplicitMasterClassFullDirectGraphTriangleJan02 anchor σ z i j p
+  let H:=actualExplicitMasterDirectFiniteReadJan02 (HgraphClassFull anchor σ z)
+    MC MD keepG masterSlot masterSlot ht
+  apply H.coeff a b p
+  intro t hread
+  apply actualExplicitMasterTracePostReadFullJan02 anchor σ ls z hNames k hk t
+  rw [hkey]
+  change t∈DM0.reads a b p++_
+  exact List.mem_append.mpr (Or.inl ((actualOldResolvedColorChartReads432 MC keepG masterSlot masterSlot a b p).symm ▸ hread))
+
+/-- The physical class root label selected through its inverse
+self base map is exactly the direct master→class-draw root
+label. This explicitly uses the self shape identity, not
+a numerical field equality at the chart's base. -/
+theorem actualExplicitMasterClassLogRootDirectJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(i j:PS)(p:LogM.Path i j):
+    let p0:=actualExplicitMasterClassLogBaseShapeJan02 anchor σ i j p
+    let root:=p0.val.val.1
+    let r0:=((HCLσ anchor σ 0).atZero.shape root root).symm p0.val.val.2
+    (HCLσ anchor σ z).atZero.shape root root r0=
+      (ContourClassDirect anchor σ z).atZero.shape root root p.val.val.2:=by
+  classical
+  intro p0 root r0
+  have hroot:root=p.val.val.1:=rfl
+  have hp0:p0.val.val.2=(MCLσ anchor σ).atZero.shape root root p.val.val.2:=rfl
+  have hself:(HCLσ anchor σ 0).atZero.shape root root
+      ((MCLσ anchor σ).atZero.shape root root p.val.val.2)=
+      (MCLσ anchor σ).atZero.shape root root p.val.val.2:=
+    actualExplicitMasterClassDirectContourTriangleJan02 anchor σ 0 root root p.val.val.2
+  have hr:r0=(MCLσ anchor σ).atZero.shape root root p.val.val.2:=by
+    unfold r0
+    rw [hp0,←hself]
+    exact Equiv.symm_apply_apply _ _
+  rw [hr]
+  exact actualExplicitMasterClassDirectContourTriangleJan02 anchor σ z root root p.val.val.2
+
+theorem actualExplicitMasterTracePostLogFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(hNames:Function.Injective regionNames)(k:Key)(hk:k∈σ.members)
+    (i:NS)(p:LogM.Path (actualOldNativeAuthorCoarseSlot432 M C.cutC i)
+      (actualOldNativeAuthorCoarseSlot432 M C.cutC i))
+    (hkey:postKey k=some (.inr ⟨i,.inl (.inl (.inl (.inr p)))⟩)):
+    (Logσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).coef _ _
+      (LogShapeσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z) _ _ p)=
+      (LogFull z).coef _ _ (actualExplicitMasterFullLogShapeJan02 z _ _ p):=by
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let a:=actualOldNativeAuthorCoarseSlot432 M C.cutC i
+  let p0:=actualExplicitMasterClassLogBaseShapeJan02 anchor σ a a p
+  let root:=p0.val.val.1
+  let r0:=((HCLσ anchor σ 0).atZero.shape root root).symm p0.val.val.2
+  let rz:=(HCLσ anchor σ zc).atZero.shape root root r0
+  let rf:=(ContourFullDirect z).atZero.shape root root p.val.val.2
+  have ht:(HCLClassFull anchor σ z).atZero.shape root root rz=rf:=by
+    rw [show rz=(ContourClassDirect anchor σ zc).atZero.shape root root p.val.val.2 from
+      actualExplicitMasterClassLogRootDirectJan02 anchor σ zc a a p]
+    exact actualExplicitMasterClassFullDirectContourTriangleJan02 anchor σ z root root p.val.val.2
+  have hz:∀t∈((Bσ anchor σ zc).contour.bank 0).reads root root rz,agreeClassFull anchor σ z t:=by
+    intro t ht'
+    apply actualExplicitMasterTracePostReadFullJan02 anchor σ ls z hNames k hk t
+    rw [hkey]
+    change t∈SLmasterReads a a (.inl (.inl (.inl (.inr p))))
+    have hr:=actualExplicitMasterClassScalarReadsJan02 anchor σ zc a a (.inl (.inl (.inl (.inr p))))
+    rw [←hr]
+    exact List.mem_append.mpr (Or.inl ht')
+  have hp:=actualExplicitMeasuredSymmetricRootLogReadEq m prior
+    ((Aσ anchor σ).rawNative zc) (Aintact.rawNative z)
+    (Vsσ anchor σ zc) (FullVs z) Us Us assigned F0 d0 χ
+    raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (hRawClassFull anchor σ z) (hRepairClassFull anchor σ z)
+    (hRepairClassFull anchor σ z) (fun _ _=>rfl) ω lo hi root rz hz
+  rw [ht] at hp
+  exact hp
+
+theorem actualExplicitMasterOldOwnFineFullJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ)(e:ActualStationaryLink N)
+    (h:∀t∈oldRead e,agreeClassFull anchor σ z t):
+    oldFσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z) e=oldFFull z e:=by
+  unfold oldFσ oldFFull
+  rw [correctedOldOwnScalarFieldEq,correctedOldOwnScalarFieldEq]
+  apply actualExplicitMasterFullClassRegionalFineJan02 anchor σ z
+  rw [←correctedOldOwnScalarReadEq]
+  exact h
+
+theorem actualExplicitMasterTracePostScalarRawFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (hNames:Function.Injective regionNames)(k:Key)(hk:k∈σ.members)
+    (i:NS)(p:SLMn.shape.Path i i)(hkey:postKey k=some (.inr ⟨i,p⟩)):
+    (actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff (actualExplicitFullIntactRestrictJan02 anchor σ z) i i p=
+      actualExplicitMasterFullPostScalarRawJan02.coeff z i i p:=by
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let a:=actualOldNativeAuthorCoarseSlot432 M C.cutC i
+  have hreads:∀t∈SLreadsσ anchor σ zc a a (SLshapeσ anchor σ zc a a p),
+      agreeClassFull anchor σ z t:=by
+    rw [actualExplicitMasterClassScalarReadsJan02]
+    intro t ht
+    apply actualExplicitMasterTracePostReadFullJan02 anchor σ ls z hNames k hk t
+    rw [hkey]
+    exact ht
+  unfold actualExplicitMasterClassPostScalarRawJan02 actualExplicitMasterClassPhysicalScalarJan02
+    actualExplicitMasterFullPostScalarRawJan02 actualExplicitMasterFullPhysicalScalarJan02
+    actualOldNativeCoarseHeldPath432
+  rcases p with p|p
+  · rcases p with (((p|p)|p)|p)|p
+    · rfl
+    · rfl
+    · exact actualExplicitMasterTracePostLogFullJan02 anchor σ ls z hNames k hk i p hkey
+    · rfl
+    · -- incoming actual old-own parent, same true R/J label
+      apply congrArg (-(1:ℂ)* ·)
+      exact actualExplicitIScalarCoeffReplayJan02 (oldFσ anchor σ zc) (oldFFull z) oldRead
+        (actualExplicitMasterOldOwnFineFullJan02 anchor σ z) Rin keepRi keepJi C.cutF 1 C.a
+        C.gaugeHs priorScalar.σ _ _ p.2 hreads
+  · exact actualRegionalScalarCoeffReplayJan02 Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+      C.spinStep C.cutF C.cutC (Fcσ anchor σ zc) (FullFc z)
+      (Vscσ anchor σ zc) (FullVsc z) regionOf rFc rVsc query
+      (actualExplicitMasterFullClassRegionalFineJan02 anchor σ z)
+      (actualExplicitMasterFullClassRegionalRepairJan02 anchor σ z) a a p hreads
 
 theorem actualExplicitMasterTraceOpenPathFullJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
@@ -20378,6 +20744,92 @@ theorem actualExplicitMasterTracePostScalarShortFullJan02(anchor:Key)(σ:Signatu
       (actualExplicitMasterPostOuterProfileFullJan02 (postKey k) z) ω ζ:=by
   rw [actualExplicitMasterTracePostScalarRadialFullJan02 anchor σ ls z k hk i p hkey hs,
     actualExplicitMasterTracePostOuterFullJan02 anchor σ ls z k hk hs]
+
+theorem actualExplicitMasterTracePostGraphGradeFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(hNames:Function.Injective regionNames)
+    (k:Key)(hk:k∈σ.members)(i j:NS)(p:DMn.shape.Path i j)
+    (hkey:postKey k=some (.inl ⟨i,j,p⟩))
+ :
+    (actualExplicitMasterClassPostGraphJan02 anchor σ).coeff (actualExplicitFullIntactRestrictJan02 anchor σ z) i j p=
+      actualExplicitMasterFullPostGraphJan02.coeff z i j p:=by
+  unfold actualExplicitMasterClassPostGraphJan02 actualExplicitMasterClassPostGraphGradedJan02
+    actualExplicitMasterFullPostGraphJan02 actualExplicitMasterFullPostGraphGradedJan02
+  by_cases hs:actualExplicitMasterPostShortRoleJan02 (postKey k)=true
+  · have hl:=actualExplicitMasterTracePostShortLengthJan02 k hs
+    have hr:=actualExplicitMasterTracePostGraphRadialFullJan02 anchor σ ls z k hk i j p hkey hl
+    have hp:=actualExplicitMasterTracePostOuterFullJan02 anchor σ ls z k hk hl
+    rw [hkey] at hs hp
+    simp only [hs,if_true]
+    rw [hr,hp]
+  · have hr:=actualExplicitMasterTracePostGraphRawFullJan02 anchor σ ls z hNames k hk i j p hkey
+    have hp:=actualExplicitMasterTracePostHardFullJan02 anchor σ ls z k hk
+    rw [hkey] at hs hp
+    simp only [hs,if_false]
+    rw [hp,hr]
+
+theorem actualExplicitMasterTracePostScalarGradeFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(hNames:Function.Injective regionNames)
+    (k:Key)(hk:k∈σ.members)(i:NS)(p:SLMn.shape.Path i i)
+    (hkey:postKey k=some (.inr ⟨i,p⟩))
+ :
+    (actualExplicitMasterClassPostScalarJan02 anchor σ).coeff (actualExplicitFullIntactRestrictJan02 anchor σ z) i i p=
+      actualExplicitMasterFullPostScalarJan02.coeff z i i p:=by
+  unfold actualExplicitMasterClassPostScalarJan02 actualExplicitMasterClassPostScalarGradedJan02
+    actualExplicitMasterFullPostScalarJan02 actualExplicitMasterFullPostScalarGradedJan02
+  simp only [dif_pos rfl,cast_eq]
+  by_cases hc:actualExplicitMasterPostRegularCandidateRoleJan02 (postKey k)=false
+  · have hr:=actualExplicitMasterTracePostScalarRawFullJan02 anchor σ ls z hNames k hk i p hkey
+    rw [hkey] at hc
+    simp only [hc,if_true]
+    exact hr
+  · by_cases hs:actualExplicitMasterPostShortRoleJan02 (postKey k)=true
+    · have hl:=actualExplicitMasterTracePostShortLengthJan02 k hs
+      have hr:=actualExplicitMasterTracePostScalarRadialFullJan02 anchor σ ls z k hk i p hkey hl
+      have hp:=actualExplicitMasterTracePostOuterFullJan02 anchor σ ls z k hk hl
+      rw [hkey] at hc hs hp
+      simp only [hc,if_false,hs,if_true]
+      rw [hr,hp]
+    · have hr:=actualExplicitMasterTracePostScalarRawFullJan02 anchor σ ls z hNames k hk i p hkey
+      have hp:=actualExplicitMasterTracePostHardFullJan02 anchor σ ls z k hk
+      rw [hkey] at hc hs hp
+      simp only [hc,if_false,hs]
+      rw [hp,hr]
+
+/-- Exact original ordered D/SL exterior product. Only long/failed
+or original regional raw path coefficient comparisons remain;
+short equality above is supplied by the whole fixed-hull fill. -/
+theorem actualExplicitMasterTracePostProductFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(hNames:Function.Injective regionNames)
+ :
+    actualExplicitMasterLocalPhysicalPostJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterFullPhysicalPostJan02 σ z:=by
+  unfold actualExplicitMasterLocalPhysicalPostJan02 actualExplicitMasterFullPhysicalPostJan02 actualExplicitProjectedPostProductJan02
+  rw [List.map_map,List.map_map]
+  apply congrArg List.prod
+  apply List.map_congr_left
+  intro k hk
+  have hmem:k∈σ.members:=(List.mem_filter.mp hk).2
+  change actualOldSelectedPostRoleValue432 _ _ 1 (actualExplicitFullIntactRestrictJan02 anchor σ z) (postKey k)=
+    actualOldSelectedPostRoleValue432 _ _ 1 z (postKey k)
+  cases hp:postKey k with
+  | none=>rfl
+  | some r=>
+    cases r with
+    | inl p=>
+      rcases p with ⟨i,j,p⟩
+      have he:=actualExplicitMasterTracePostGraphGradeFullJan02 anchor σ ls z hNames
+        k hmem i j p hp
+      simp [actualOldSelectedPostRoleValue432,actualPostGraphWeightedOccurrence,
+        ActualHeldPathFamily.at,he]
+    | inr p=>
+      rcases p with ⟨i,p⟩
+      have he:=actualExplicitMasterTracePostScalarGradeFullJan02 anchor σ ls z hNames
+        k hmem i p hp
+      simp [actualOldSelectedPostRoleValue432,actualClosedScalarOccurrence,
+        ActualHeldPathFamily.at,he]
 
 theorem actualExplicitMasterTraceOwnerFactorFullJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)

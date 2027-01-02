@@ -26,3 +26,32 @@ Source-only. This proves the protected short numerical replay, not
 the distinctly required raw/long/failed and regional post coefficient
 replay; these must retain their actual original values and genuine
 seed/long reserves. No new chart, numerical post branch, or score.
+
+The remaining full numerical raw bank is now also constructed from
+the actual full repaired original field and same literal master
+finite keeps. The raw graph replay uses two actual physical shape
+triangles exactly as the earlier full/class Wick replay, so the
+original selected raw label is compared at its actual true complete
+physical reads. The full scalar contour uses the direct actual
+master→full root shape, literal finite root keep, and original
+same-wave raw/flat pair. The class root map originally goes through
+an inverse self map at its base; the actual identity→base→base
+triangle cancels this self map on that exact master label, then
+identity→base→class draw identifies the direct class root, and the
+actual class→full triangle reaches the full root. Thus the original
+paired root log read theorem compares the same raw/flat label on
+the actual complete registered reads. R_out/J_out/Scl stay at the
+same original fixed coarse evaluation; Iin and the regional signed
+scalar are replayed on their actual old-own/Vstar fields and
+complete original physical endpoint read lists.
+
+The exact original full D/SL graded dispatch uses these raw workers
+on long/failed branches (and the original raw regional branch),
+the previously direct full radial worker on protected short, and
+the same real hard/outer factors. For every selected actual numbered
+post role, its full coefficient equals its actual local coefficient
+on restriction. The original whole ordered selected post local
+product therefore equals its evaluation with the actual full D/SL
+banks at the selected genuine member list. No numeric hGraph/hScalar
+callback or independent post scalar remains in this source receiver.
+The global exterior regrouping and all-depth cap remain separate.
