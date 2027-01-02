@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeCommonLabelDifferenceBudget432",
+  "sourceSHA256": "1b6a8d7ea9805b2a0b460ef48db9af24b9374d63db32b038a90cf3705696abc8",
+  "logSHA256": "a54601a3bc1e332f0063f883dc733c38019687eaaf7cf55ee56afea945060078",
+  "objectSHA256": "8fb8a45d1f810e08bbddf1efc042e387ffd584cd01559e3df37e310bd233654d",
+  "exit": 0,
+  "wallSeconds": 32.99711011399995,
+  "directImports": {
+    "ActualNativeCommonFieldLabelSlope432": "3c45e18923fa4df2e9fc7ba1a8cab724f22ee189571b744594d33440e7c987d8",
+    "ActualNativeCommonFieldJetAddScale432": "39a26759553ae8a5677e7528b13af29d8318aa3f621baf50eea2a6de4956dafc"
+  }
+}

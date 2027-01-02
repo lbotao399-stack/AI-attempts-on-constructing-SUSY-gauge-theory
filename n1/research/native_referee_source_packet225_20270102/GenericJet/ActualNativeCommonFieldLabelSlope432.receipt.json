@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeCommonFieldLabelSlope432",
+  "sourceSHA256": "6cb3a744cab019cf82676d7ebe0f9b4df5796fd77dfee4c997245599c4faa304",
+  "logSHA256": "e8cc108ee989905e70e4372fd0e22aa5b56ea5a418d58fe9e6c8fef1984bec7a",
+  "objectSHA256": "3c45e18923fa4df2e9fc7ba1a8cab724f22ee189571b744594d33440e7c987d8",
+  "exit": 0,
+  "wallSeconds": 44.89356334799959,
+  "directImports": {
+    "ActualNativeCommonPathEvaluatedDerivativeBudget432": "7aeefba3bd8388399b5d7570c475e0d9be935ec21566c2294c37892fd03258fb",
+    "Mathlib.Analysis.Calculus.MeanValue": "95dcb0d3b9771455903187704d4a2fe145277af13382ec260cf0c2c2f47937fd"
+  }
+}

@@ -1,0 +1,31 @@
+ActualFirstPermittedCompoundTreeUltra432.lean:56:49: warning: This simp argument is unused:
+  actualOccupiedPaperEnd
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵o̵u̵n̵d̵E̵x̵i̵t̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵H̵a̵r̵d̵E̵n̵t̵r̵y̵B̵i̵t̵s̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵H̵a̵r̵d̵C̵e̵l̵l̵E̵n̵c̵o̵d̵e̵Z̵e̵r̵o̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵O̵c̵c̵u̵p̵i̵e̵d̵P̵a̵p̵e̵r̵P̵o̵s̵i̵t̵i̵v̵e̵R̵e̵a̵d̵,̵s̵e̵c̵o̵n̵d̵L̵i̵n̵k̵,̵a̵c̵t̵u̵a̵l̵O̵c̵c̵u̵p̵i̵e̵d̵P̵a̵p̵e̵r̵E̵n̵d̵]̵[̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲o̲u̲n̲d̲E̲x̲i̲t̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲a̲r̲d̲E̲n̲t̲r̲y̲B̲i̲t̲s̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲a̲r̲d̲C̲e̲l̲l̲E̲n̲c̲o̲d̲e̲Z̲e̲r̲o̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲c̲c̲u̲p̲i̲e̲d̲P̲a̲p̲e̲r̲P̲o̲s̲i̲t̲i̲v̲e̲R̲e̲a̲d̲,̲ ̲s̲e̲c̲o̲n̲d̲L̲i̲n̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstPermittedCompoundTreeUltra432.lean:60:4: warning: 'congr 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualFirstPermittedCompoundTreeUltra432.lean:160:12: warning: This simp argument is unused:
+  List.take_append_of_le_length hk
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵t̵a̵k̵e̵_̵a̵p̵p̵e̵n̵d̵_̵o̵f̵_̵l̵e̵_̵l̵e̵n̵g̵t̵h̵ ̵h̵k̵,̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵o̵u̵n̵d̵F̵u̵l̵l̵R̵o̵u̵t̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵o̵u̵n̵d̵T̵h̵r̵o̵u̵g̵h̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵c̵c̵u̵p̵i̵e̵d̵P̵a̵p̵e̵r̵R̵o̵u̵t̵e̵E̵n̵d̵,̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵o̵u̵n̵d̵E̵n̵d̵E̵n̵t̵r̵y̵4̵3̵2̵,̵x̵,̵a̵,̵h̵.̵2̵]̵[̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲o̲u̲n̲d̲F̲u̲l̲l̲R̲o̲u̲t̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲o̲u̲n̲d̲T̲h̲r̲o̲u̲g̲h̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲c̲c̲u̲p̲i̲e̲d̲P̲a̲p̲e̲r̲R̲o̲u̲t̲e̲E̲n̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲o̲u̲n̲d̲E̲n̲d̲E̲n̲t̲r̲y̲4̲3̲2̲,̲ ̲x̲,̲ ̲a̲,̲ ̲h̲.̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualCompoundSecondCrossRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualCompoundFullRouteEnd432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualCompoundFullRoutePrefixDecomp432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualPermittedCompoundForest432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

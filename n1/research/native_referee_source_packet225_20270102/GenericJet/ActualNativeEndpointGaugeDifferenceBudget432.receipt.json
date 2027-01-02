@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeEndpointGaugeDifferenceBudget432",
+  "sourceSHA256": "0fdcaa5525cfa371741b7ea99269cf14cb9cf39593218631479c51e2fc924f7a",
+  "logSHA256": "55dcd2f377025cf69de6ceaad46323fd092336eb20daf6e6566649440ac6cf54",
+  "objectSHA256": "21204cf919c781547da5e8559fdc62efce5dca72be155a3609361d79224393c8",
+  "exit": 0,
+  "wallSeconds": 126.83284904799802,
+  "directImports": {
+    "ActualNativeGaugeMassBudget432": "5fd3f93a856471fd5883b11e472d94d08ca40814d54b79253aac755c4f7860eb"
+  }
+}
