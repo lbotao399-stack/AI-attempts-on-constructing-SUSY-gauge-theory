@@ -312,8 +312,10 @@ the native schedules. The smooth inverse coupling differs from the
 prescribed hard one by a single constant fixed by the trace profile.
 [PriceMonth.lean](PriceMonth.lean) bounds the full six orders of native
 left derivatives of the healthy-face correction in the same comparison.
-The moving wall and the sum of the connected responses over the lattice
-remain to be controlled.
+[PriceSchedule.lean](PriceSchedule.lean) gives a gauge activity
+representation valid on either side of the wall. Both per-site activity
+budgets are arbitrarily small compared with the preceding mesh allowance
+at late levels. Coupled source estimates and propagation remain open.
 
 ## Replay
 
@@ -344,7 +346,7 @@ lake build Mathlib.MeasureTheory.Integral.Bochner.Set Mathlib.MeasureTheory.Cons
 lake build Mathlib.MeasureTheory.Measure.SeparableMeasure Mathlib.Analysis.Normed.Module.WeakDual Mathlib.Topology.MetricSpace.Cauchy
 lake build Mathlib.MeasureTheory.Function.ContinuousMapDense Mathlib.MeasureTheory.Measure.Prokhorov Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 lake build Mathlib.Analysis.MeanInequalities Mathlib.MeasureTheory.Integral.Prod Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-lake build YM.Extra.WILSON_STARTUP.Ink YM.Extra.WILSON_STARTUP.Face YM.Extra.WILSON_STARTUP.Residual
+lake build YM.Extra.WILSON_STARTUP.Clock YM.Extra.WILSON_STARTUP.Ink YM.Extra.WILSON_STARTUP.Face YM.Extra.WILSON_STARTUP.Residual
 lake build YM.Gauge.Size Mathlib.Analysis.Calculus.ContDiff.Deriv Mathlib.Analysis.Calculus.Deriv.MeanValue
 lake build Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 lake build YM.CF.Continuum.Block YM.CF.Vale.Sail YM.CF.Vale.Archer YM.SectorNext.LARGE_FIELD_REMAINDERS.Delay

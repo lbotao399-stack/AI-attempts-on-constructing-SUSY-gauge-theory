@@ -121,7 +121,60 @@ and $x/2\le b\le 2x$, the cost divided by that smallness is bounded
 eventually by $A x^{-2/3} + 2B x^{-1/12}$. This holds for every fixed
 smooth cutoff, without analyticity at the identity.
 
-These estimates apply to the smooth germ in the small-field region.
-They leave the probability of crossing the moving hard wall and the
-propagation of connected marked responses through the sequence of
-block maps to be treated separately.
+## The full gauge factor across the wall
+
+[PriceSchedule](PriceSchedule.lean) compares three explicit gauge
+activities using the same path, clip, budget point and hard coefficient
+$b$. At every sufficiently late level the construction works for all
+periods and all matched $b$. The vacuum prefactor of the smooth law is
+$(e^{b-d}w(1))^{6(2N)^4}$ on the doubled lattice. It multiplies both
+smooth readouts below.
+
+| Weight before removing the prefactor | Regular entries | Forced entries |
+| --- | --- | --- |
+| Hard gauge law, prefactor 1 | Zero | Zero |
+| Smooth law on the closed collar | Signed log correction | Zero |
+| Unrestricted smooth law | Same signed log correction | Wilson packets with the incident factors below |
+
+The [regular entries](PriceSheet.lean) use the negative of the face log
+correction divided by the number of signed frames. The sign is fixed by
+the subtraction in `RG.Rep.exponent`. Each frame permutes the positive
+faces. The [sum](PriceOrbit.lean) counts each exactly once after
+averaging. For a uniform face cost $C$, [PriceMass](PriceMass.lean)
+bounds the sum of exponential support costs at each anchor by
+$6\exp(5^4 a.\mathrm{supportExponent}) C$. This includes all
+dormant labels. [PriceSigned](PriceSigned.lean) checks whole-label
+covariance, regularity and the zero Hessian.
+
+The [channel identity](PriceAction.lean) holds without a small-field
+restriction. A healthy footprint contributes $F_0(s)$ to the exponent
+after cancellation of the Wilson residual. A face meeting the flag set
+instead contributes the unlogged factor
+$$
+r(s)=\exp(ds/2)\,w(g)/w(1).
+$$
+[PriceAttach](PriceAttach.lean) assigns it to exactly one connected
+component of flags. If a footprint met two distinct components their
+padded regions would intersect. This assignment includes faces below
+threshold that touch a flagged site. The packet may vanish. The
+[gas identity](PriceGas.lean) factors the product without dividing by
+any of its entries. The result in [PriceEval](PriceEval.lean) is a
+pointwise identity on the entire configuration space.
+
+Choose $M\ge 0$ with $|r|\le e^M$ on the physical chord range.
+[PriceCount](PriceCount.lean) bounds the number of distinct faces touching
+a flag component $D$ by $24|D|$, using the four corners and six planes.
+The estimate includes periods with coincident corners. Hence
+[PriceCash](PriceCash.lean) charges at most $24M$ per inventory site
+against the original suppression. [PriceLoan](PriceLoan.lean) proves
+that this fits the prescribed schedule and bounds the weighted sum
+over all the packets through a fixed site. For each $\varepsilon>0$,
+both the regular and the forced budgets are at most
+$\varepsilon\,\mathrm{meshSmallness}(i)$ at level $i+1$ eventually.
+
+[PriceOutside](PriceOutside.lean) also bounds a single normalized smooth
+factor by one everywhere and by $x^{-m}$ outside the collar, eventually
+for each fixed $m$. The packet argument avoids summing this latter bound
+over the volume. Small activities per site are consistent with separation
+of the full microscopic laws. The remaining comparison must control
+fermionic insertions and the propagation of connected responses.

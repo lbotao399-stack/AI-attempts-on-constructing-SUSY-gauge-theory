@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -237,7 +237,21 @@ AUDIT = {
        priceFace_regular priceFace_four priceFace_hessian price_edge_directions
        priceFace_budget priceCorrection_regular priceCorrection_left priceCorrection_flat
        priceCorrection_budget priceCorrection_ratio price_decay price_matchedShift
-       meshSmallness_lower price_month sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
+       meshSmallness_lower price_month price_face_count price_wilson_faces
+       price_core_product priceCorrection_product price_wilson_collar price_wilson_indicator
+       priceCorrection_oriented priceKey_sum priceCorrection_sum priceEntry_null
+       priceSheet_regular priceSheet_forced priceSheet_no_cost priceEntry_oriented
+       priceSheet_moves priceSheet_valid priceSheet_additive priceSheet_unmasked
+       priceSheet_gas_off priceSheet_sum priceSheet_budget priceSheet_split price_action
+       price_no_flags price_channels price_profile price_profile_product price_outside
+       price_uniform priceAttach_gauge priceAttach_continuous priceAttach_measurable
+       priceAttach_oriented priceAttach_touched priceAttach_local priceAttach_final
+       priceAttach_parts priceAttach_count priceAttach_bound pricePackets_forced
+       pricePackets_moves price_packet_decay price_loan price_loan_month
+       priceAttach_registry pricePackets_occurrence pricePackets_gas price_cash_shift
+       pricePackets_money pricePackets_bound price_join price_eval price_sheet_eval
+       price_hard_eval price_valid_mono price_hard_valid pricePackets_valid price_schedule
+       sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
