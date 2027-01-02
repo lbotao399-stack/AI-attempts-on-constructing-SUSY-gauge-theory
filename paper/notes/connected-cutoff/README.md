@@ -31,6 +31,12 @@ using [positivity of each signed product](ChiralMass.md#positivity-for-every-ind
 [WindowLaws.lean](WindowLaws.lean) extracts one common subsequence for
 both bilinear sectors under [localized bounds](ChiralMass.md#a-common-subsequence-on-separated-windows).
 
+[WindowRows.lean](WindowRows.lean) and [WindowComparison.lean](WindowComparison.lean)
+reduce this comparison to [one probe per window and countably many tests](ChiralMass.md#recovering-the-variation-with-one-test).
+[MassOverlap.lean](MassOverlap.lean) and [OverlapPath.lean](OverlapPath.lean)
+bound the mass ratio using [the common mass of both gauge densities](ChiralMass.md#common-mass-of-the-two-gauge-densities)
+and the second coefficient. The required reverse conditional estimates remain open.
+
 [MeshLimit.lean](MeshLimit.lean) proves one common sharp cutoff
 subsequence for all countably indexed periods, each fixed observing
 level and every continuous gauge test pulled to the fine lattice. See
@@ -193,6 +199,7 @@ lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake build YM.CF.Spire.City YM.CF.Tap.Gamin YM.CF.Skye.Snap YM.RG.Block
 lake build YM.CF.Scree.Locus YM.CF.Skye.Pine YM.RG.Masks
 lake build Mathlib.Algebra.BigOperators.NatAntidiagonal Mathlib.Algebra.Polynomial.BigOperators Mathlib.Algebra.Polynomial.Degree.Lemmas
+lake build Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension YM.RG.Push
 lake build Mathlib.Topology.ContinuousMap.Compact Mathlib.Topology.ContinuousMap.SecondCountableSpace Mathlib.Topology.MetricSpace.ProperSpace
 lake build Mathlib.Algebra.BigOperators.Group.Finset.Sigma Mathlib.Data.Fintype.Perm Mathlib.Order.WellFounded Mathlib.Analysis.Complex.Basic
 lake build Mathlib.Data.Nat.Choose.Cast Mathlib.Algebra.Ring.Subring.Basic Mathlib.Data.List.OfFn Mathlib.Data.List.FinRange Mathlib.Tactic.Abel

@@ -493,3 +493,96 @@ The theorem leaves three distinct tasks for Step 14. The bounds need
 proof on the fitted families. The two resulting limits must agree.
 Products involving field strength and a gluino still require separate
 estimates.
+
+## Recovering the variation with one test
+
+[WindowProbe.lean](WindowProbe.lean) constructs a real Schwartz function
+$f$ for each order and window. It takes values in $[0,1]$, equals one
+on window $r$, and has closed support inside window $r+1$. The numerator
+is positive exactly on the interior of the larger window. Adding a
+function positive exactly off the smaller window makes the denominator
+strictly positive everywhere.
+
+Let $D$ bound the moduli of the two-by-two bilinear block of $Z$.
+Assume the rows have zero strength entries and take complex numbers
+$w_u$ satisfying
+$$
+\sum_{u=\pm}w_u Z_{ud}=D \qquad(d=\pm).
+$$
+This only tests membership of the equal-weight direction in the row
+space. [WindowTotal.lean](WindowTotal.lean) expresses the real part of the
+measurement with row $(D,D)$ as the sum of the positive signed weights,
+multiplied by $|a|^{4j}(2D)^j f$. There are no coincident sites on its
+support. [WindowRows.lean](WindowRows.lean) expands the comparison row
+back into the original rows. Writing $C_Z(u,f)$ for the correlation,
+$$
+|a|^{4j}(2D)^j V_{j,r}
+\le \sum_{u\in\{\pm\}^j}\Big(\prod_i|w_{u_i}|\Big)|C_Z(u,f)|
+\le (|w_+|+|w_-|)^j \max_u |C_Z(u,f)|.
+$$
+Thus bounded weights and bounded measurements of this one test for
+each order and window give the local bounds used in the common
+subsequence theorem. These are still estimates to prove along the flow.
+
+[DenseTests.lean](DenseTests.lean) selects a countable family from
+the image of actual test functions in each closed ball and lifts its
+members to original tests with the same support restriction.
+[WindowComparison.lean](WindowComparison.lean) proves that under the two
+eventual local bounds, convergence of the regulator difference to zero
+on this countable family implies the same for **every** time-ordered
+Schwartz test. The selection is independent of both regulator sequences.
+The proof uses operator norms on each ball and permits different lattice
+spacings and volumes. Agreement on that family is still required.
+
+## Common mass of the two gauge densities
+
+Use $P=P_U$ for the oriented polynomial, $Z(m)=\int P(m)\,d\mu$
+and $a_j=[m^j]Z$. [MassSecond.lean](MassSecond.lean) proves, for any
+regular field and $m\ge0$,
+$$
+ P(0)(P(m)-P(0))\le m^2 P(m)[X^2]P .
+$$
+For a factor $X$ the left side vanishes. Multiplication of a remaining
+polynomial $T$ by $d+(1-d)X^2$ multiplies its previous slack by $d^2$
+and adds
+$$
+ (1-d)m^4T(m)\big(d[X^2]T+(1-d)T(0)\big)\ge0.
+$$
+This argument survives zero modes and involves no spectral gap.
+
+For $Z(0)>0$ write $p=P(0),q=P(m),A=Z(0),B=Z(m)$ and
+$r=\min(p/A,q/B)$. Since $p\le q$ and $A\le B$,
+$$
+ p/B\le r,\qquad
+ rq=rp+r(q-p)\le qp/B+p(q-p)/A\le qp/B+m^2q[X^2]P/A .
+$$
+Treating $q=0$ separately and integrating gives
+[MassOverlap.lean](MassOverlap.lean)'s comparison
+$$
+ 0\le\int r\,d\mu-A/B\le m^2a_2/A.
+$$
+If the common mass is at least $\eta>0$ and $2m^2a_2\le\eta A$,
+then $B/A\le2/\eta$. For $m>0$ the integrated polynomial has no
+zero in $2|z|\le\eta m$.
+
+[ReverseOverlap.lean](ReverseOverlap.lean) compares one RG step on
+densities $p,q$ relative to Haar. Put $A=Tp(V),B=Tq(V)$. A sufficient
+conditional bound at $V$ is
+$$
+ a A B\le T[\min(Bp,Aq)](V).
+$$
+When either push vanishes the comparison follows from positivity.
+Otherwise dividing by $\max(A,B)$ gives
+$a\min(A,B)\le T[\min(p,q)](V)$. The weighted version integrates
+this estimate for a factor with integrable weighted product.
+[OverlapPath.lean](OverlapPath.lean) uses the actual mesh kernels at
+arbitrary depth $k>0$, preserving both masses. With nonnegative
+per-step bounds $a_i$ and terminal penalty bound $b$, the fine common
+mass is at least
+$$
+ \left(\prod_{i<k}a_i\right)
+ e^{-2b|E_0|}\min\left(\int p,\int q\right).
+$$
+Here $E_0$ is the coarse edge set. The kernel gives the terminal factor.
+Bounding the reverse factors for the two vacuum densities and bounding
+the second coefficient relative to the vacuum remain open.

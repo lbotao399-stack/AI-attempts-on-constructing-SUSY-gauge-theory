@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -182,10 +182,20 @@ AUDIT = {
        smooth_ordered_bound sharp_ordered_bound orderedWindow_time orderedWindow_tsupport
        orderedWindow_support chiralWindow_mem chiralVariation_nonneg chiralVariation_le
        chiralWindow_bound window_separable windowFunctional_eval windowFunctional_norm
-       window_subsequence chiral_window_subsequence signedPair_eq signedPair_sum
-       signedPair_pow sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites
-       sigmaMoment_site_growth massCoeff_of_sites mass_ratio_site_growth
-       sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
+       window_subsequence chiral_window_subsequence massPoly_second massValue_mono
+       massPartition_ge_zero_mass massOverlap_integrable massOverlap_bounds
+       massRatio_of_overlap massDisk_of_overlap reverse_overlap_slice
+       reverse_overlap_weighted reverse_overlap_step push_overlap_lower overlapPush_self
+       overlapPush_step overlapPush_law reverse_overlap_path mesh_reverse_overlap
+       orderedWindow_closed orderedWindow_compact orderedWindow_interior
+       orderedWindow_cutoff orderedWindow_probe totalBilinear_site totalBilinear_reading
+       totalBilinear_window totalBilinear_row_product totalBilinear_site_rows
+       totalBilinear_rows totalBilinear_rows_norm totalBilinear_rows_bound
+       totalBilinear_window_rows chiralWindow_rows_bound dense_measurements
+       chiralFunctional_eval chiralFunctional_bound chiral_dense_comparison signedPair_eq
+       signedPair_sum signedPair_pow sigma_fiber_integrable sigmaMoment_sites
+       sigmaMoment_of_sites sigmaMoment_site_growth massCoeff_of_sites
+       mass_ratio_site_growth sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
