@@ -1,3 +1,4 @@
+import ActualCanonicalR0RealProductJan02
 import ActualFiniteWeightedJointIntegrabilityJan02
 import ActualLemma11UsedComponentGaussian432
 import ActualLemma11ReferenceComponentArrays432
@@ -18398,6 +18399,63 @@ def actualExplicitMasterCanonicalResolvedRootPriceJan02(anchor:Key)(σ:Signature
       ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ))))^(1/4:ℝ)*
     (ENNReal.ofReal (Sc^2*Real.exp (3/4)))^(1/2:ℝ)
   (ENNReal.ofReal ((‖β‖/β.re)^((Fintype.card A.used:ℝ)/2))*price).toReal
+
+/-- Exact literal real factorization of the k=0 canonical
+physical R0. The original single Gaussian ratio fourth root
+costs the product of x once, and its exponent is (2+8Kc)Σx.
+The rare reserve and true owner product remain once. This
+is the algebra needed by the actual rooted positive sum. -/
+theorem actualExplicitMasterCanonicalRootRealProductJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ρ c Kc ac:ℝ)(hBandη:0<C.η)(hBandK:0<C.K)
+    (hβ:0<β.re)
+    (hV:∀q,0≤actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χHard χOut CLout dOut q)
+    (hSc:0≤(actualExplicitMasterLocalWeightedStaticScoreCapsJan02 anchor σ ls ρ
+      (actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02)
+      (actualExplicitMasterStaticNineCapJan02 anchor σ
+        (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
+      (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
+      (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod):
+    let A:=Aσ anchor σ
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
+    let Sc:=(actualExplicitMasterLocalWeightedStaticScoreCapsJan02 anchor σ ls ρ
+      (actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02)
+      (actualExplicitMasterStaticNineCapJan02 anchor σ
+        (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
+      (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
+      (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod
+    let vprice:=actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χHard χOut CLout dOut
+    let B:=(∏owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      Real.exp (-β.re*c*v.t^2*(nativeOwnerCount OG.sites OG.r owner:ℝ)/2))*
+        actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice
+    actualExplicitMasterCanonicalResolvedRootPriceJan02 anchor σ ls ρ c Kc ac hBandη hBandK=
+      (‖β‖/β.re)^((Fintype.card A.used:ℝ)/2)*B*(∏g,x g)*
+      Real.exp ((2+8*Kc)*(∑g,x g))*
+      Real.exp ((2*ac*Kc*(3:ℝ)-ac*(δRare*standardScale/2)^2)*
+        ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ)/4)*Sc*Real.exp (3/8):=by
+  classical
+  intro A p x Sc vprice B
+  have hB:0≤B:=by
+    dsimp [B]
+    apply mul_nonneg (Finset.prod_nonneg fun _ _=>Real.exp_nonneg _)
+    unfold actualExplicitMasterLocalBasePriceJan02
+    apply Finset.prod_nonneg
+    intro q _
+    split
+    · exact hV _
+    · exact le_rfl
+  have hx:0≤∏g,x g:=by
+    apply Finset.prod_nonneg
+    intro g _
+    dsimp [x,actualExplicitMasterLocalRatioXJan02,actualOldOneUsedRatioX432,ratioPrice]
+    positivity
+  unfold actualExplicitMasterCanonicalResolvedRootPriceJan02
+  dsimp only
+  rw [actualCanonicalR0RealProductJan02 _ _ _ _ _ _
+    (Real.rpow_nonneg (div_nonneg (norm_nonneg _) hβ.le) _) hB hx hSc]
+  have hExp:((8+16*Kc*(2:ℝ))*(∑g,x g))/4=(2+8*Kc)*(∑g,x g):=by ring
+  simpa only [hExp]
 
 /-- Actual same-law weighted R0 at its literal canonical price.
 The current-ticket price is the true one-label uniform supremum
