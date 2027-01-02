@@ -293,3 +293,32 @@ charged input mask just as the mixed input. Summing mixed + half
 both charged over true rock supports uses allInputPrice and the
 single original full T_ coefficient budget. This provides the
 candidate original wageD output bound without inflation.
+
+The actual generic degree≥4, scalar and exponential-tail pathways
+are now explicitly extended by the source candidates
+`ActualEvenHeight.lean`, `ActualEvenKiln.lean`,
+`ActualEvenJet.lean`, `ActualEvenRocket.lean`.
+Source audit: original Feu/Height.beam_v uses only PressB.fitted
+(the exact full even Flour still holds), Feu/Kiln.strength uses the
+same scalar Acceptance and original physical selected short chart,
+and Feu/Stuck lampT/jetPay/jetQty use ready_t (only PressB.term)
+and beam_v. Original all-degree ScoreU and higher mask tally bounds
+already use the actual full even Wool mask (not Neutral), and all
+original tallyZ, tallyIX, tallyN, tribune, royal_p are kept unchanged.
+Hence the same rocket cost and original full vessel, with only
+complete degree-two lump subtracted, is available to the even celt
+without treating higher charge-two masks as zero.
+
+`ActualEvenHeat.lean` is the candidate original Muse/Cora.heatX
+producer with complete ordinary even degree-two subtraction. It
+combines the genuine generic rocketEven vessel and high/scalar
+residual with celtEven and wageDEven, at the exact same selected
+PlanS/Cp, actual original Vmove and physical Y. Both mixed and
+same-tag transported flat born terms are now present once in the
+short subtracted gate, and their genuine full combined owner price
+is bounded by the original WZ. No alternative physical measure or
+increased WZ is introduced. The full un-subtracted vessel remains
+the original one. Remaining upstream work: use this full gate in
+the actual Corona/ReconB flat-return/noncash ledger, extend the
+forced producer and complete charge-inclusive canonical fit.
+All these files are still uncompiled source candidates.
