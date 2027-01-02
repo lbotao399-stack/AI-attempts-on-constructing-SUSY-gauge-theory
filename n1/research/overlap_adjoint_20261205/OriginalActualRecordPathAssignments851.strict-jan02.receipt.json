@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualRecordPathAssignments851.lean",
+  "tracked_source_git_blob": "e7cc150e32f7293c20ab7ea2d2cc3c9da2c36404",
+  "scope": "Exact original complete ordered physical Wick record per-slot open/pair/accept path assignment expansion. Sequential actual native module replay, not full actual compiler.",
+  "source_sha256": "41a2cfad58d80716f566b94c2f174f43ff581101dc8823796ffac16111c2d4c7",
+  "log_sha256": "5f322eeee6f490ba2a3fc5e0139154169edc1d56771d1fa317f97ae0c57213bb",
+  "axiom_reports": 4,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
