@@ -31,6 +31,8 @@ import ActualFreshSmoothProfileJan02
 import ActualPresectorFiniteRealR0ProductCapJan02
 import ActualIntrinsicNativeSaturatedCoordinateReplayJan02
 import ActualIntrinsicCompatibleFamilySeedReplayJan02
+import ActualIntrinsicFamilyLiteralMultiplicityJan02
+import ActualIntrinsicStaticFamilyCopyPrefixJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicEmittedBankReplayJan02
@@ -2662,6 +2664,32 @@ theorem actualExplicitMasterPotentialShapeRootRosterExactJan02(root:NativeSite M
       root∈l.2.2.2.1∧actualExplicitMasterPotentialShapeLegalJan02 l:=by
   classical
   simp [actualExplicitMasterPotentialShapeRootRosterJan02,actualExplicitMasterPotentialRootRosterExactJan02]
+
+/-- Fixed potential family selection is decoded from its literal
+immutable physical key subsets, not the actual global admitted image.
+This is the stage mult/K/optional choice to feed the actual assembled
+provisional source. The successful original local header supplies the
+prefix theorem through its actual regional scalar key inverse; no
+outside global completion is a parameter. -/
+def actualExplicitMasterPotentialPhysicalKeysJan02
+    (l:ActualExplicitMasterPotentialLeafJan02):Finset ActualCrossPrimaryMasterKeyJan02:=l.1.val
+
+theorem actualExplicitMasterPotentialPhysicalKeysSubsetJan02
+    (l:ActualExplicitMasterPotentialLeafJan02):
+    actualExplicitMasterPotentialPhysicalKeysJan02 l⊆globalPhysicalKeyRoster:=
+  l.1.property.1
+
+def actualExplicitMasterPotentialFamilyStageChoiceJan02
+    (family:Finset ActualExplicitMasterPotentialLeafJan02)
+    (hPrefix:∀l∈family,∀e:ActualStageExponentKey DMn.shape SLintrinsic E,∃m:ℕ,
+      ∀i,(.inr (.inr (.inr (e,i))):ActualCrossPrimaryMasterKeyJan02)∈
+        actualExplicitMasterPotentialPhysicalKeysJan02 l↔i<m):
+    Step17Source.Occupied.IntrinsicStageJan02.ActualStageChoice
+      globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep:=
+  Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyLiteralStageChoiceJan02
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep family
+    actualExplicitMasterPotentialPhysicalKeysJan02 hPrefix
+    (fun l _=>actualExplicitMasterPotentialPhysicalKeysSubsetJan02 l)
 
 local notation "GlobalRareDefault"=>actualExplicitMasterGlobalDefaultKeysJan02
   (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
@@ -6219,6 +6247,30 @@ theorem actualExplicitMasterPotentialReferenceRootWeightNonnegJan02
 -- there is no separate Boolean presence or value argument.
 variable (compileRef:LeafRef→SampleRef→Colours Len→(AuxRef→PhysicalSignedTagGroup)→
     (FrameRef→SU2)→(FrameRef→ℝ)→Option ExtRef)
+
+/-- Same-sample selected actual local family: every selected leaf
+successfully recomputes its original physical header/trace under ONE
+fixed sample. Compute the global stage mult/K/O directly from those
+immutable physical rows; the prefix receipt is the theorem of the
+actual CompleteReferenceOption (not an independently chosen
+multiplicity or a global completion witness). -/
+def actualExplicitMasterPotentialReferenceFamilyStageChoiceJan02
+    (family:Finset LeafRef)(s:SampleRef)(c:Colours Len)(a:AuxRef→PhysicalSignedTagGroup)
+    (g:FrameRef→SU2)(p:FrameRef→ℝ)
+    (hLive:∀l∈family,∃w,compileRef l s c a g p=some w)
+    (hPrefix:∀l s c a g p w,compileRef l s c a g p=some w→
+      ∀e:ActualStageExponentKey DMn.shape SLintrinsic E,∃m:ℕ,
+        ∀i,(.inr (.inr (.inr (e,i))):ActualCrossPrimaryMasterKeyJan02)∈
+          actualExplicitMasterPotentialPhysicalKeysJan02 l.val↔i<m):
+    Step17Source.Occupied.IntrinsicStageJan02.ActualStageChoice
+      globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep:=
+  Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyLiteralStageChoiceJan02
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep family
+    (fun l=>actualExplicitMasterPotentialPhysicalKeysJan02 l.val)
+    (fun l hl e=>by
+      obtain ⟨w,hw⟩:=hLive l hl
+      exact hPrefix l s c a g p w hw e)
+    (fun l _=>actualExplicitMasterPotentialPhysicalKeysSubsetJan02 l.val)
 
 /-- Literal complete original reference coefficient, retaining
 the actual same fixed held V; the physical moving-U likelihood

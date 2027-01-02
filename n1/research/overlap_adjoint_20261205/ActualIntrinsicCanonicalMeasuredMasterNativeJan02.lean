@@ -1,5 +1,6 @@
 import ActualRegularBadReadHaloJan02
 import ActualHistoricalCoverInflationJan02
+import ActualIntrinsicStaticFamilyCopyPrefixJan02
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualIntrinsicStaticNativeLeafInputJan02
@@ -470,6 +471,30 @@ def actualIntrinsicCanonicalHeaderFromStaticRowsJan02:
   let H←actualIntrinsicStaticLocalHeaderBuildJan02 DG SC rows actualOwners rawOwn
   pure ⟨rows,H⟩
 
+/-- Actual successful canonical native header supplies the COMMON
+intrinsic exponent prefix. The original physical scalar owner label
+is decoded by its actual local rank inverse; a missing region has
+multiplicity zero. No globally selected mult/K/O witness. -/
+theorem actualIntrinsicCanonicalHeaderCommonPrefixJan02
+    (rows:ActualRows)(H:Header rows)
+    (h:actualIntrinsicCanonicalHeaderFromStaticRowsJan02 S V v cut Qcopy bits
+      b priority d0 χ prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+      rankStatic staticRows=some ⟨rows,H⟩)(e:ExpStatic):
+    ∃m:ℕ,∀i,(.inr (.inr (.inr (e,i))):KS)∈(staticRows.map Prod.fst).toFinset↔i<m:=by
+  classical
+  unfold actualIntrinsicCanonicalHeaderFromStaticRowsJan02 at h
+  simp only [Option.bind_eq_some_iff] at h
+  obtain ⟨rs,hrs,HH,hHH,he⟩:=h
+  cases he
+  refine ⟨actualIntrinsicStaticPhysicalMultiplicityJan02 DP (nat Base) (nat Rref) SP
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+    (actualIntrinsicLocalMultiplicityJan02 DG SC (rows.map Prod.fst)) e,?_⟩
+  intro i
+  exact actualIntrinsicStaticHeaderCommonCopyPrefixJan02 DG SC (nat Base) (nat Rref)
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+    rankDecoded staticRows rows hrs actualOwners rawOwn H e i
+
+
 variable (labels:List (ActualExplicitAbsoluteSlotLabelJan02
   (actualOldResolvedOpen432 N M W0).bank (actualOldResolvedPair432 N M W0).bank))
 local notation "Assigned" rows H=>ActualIntrinsicHeaderAssignedDataJan02
@@ -487,6 +512,20 @@ def actualIntrinsicCanonicalHeaderAndAssignedJan02:
     rankStatic staticRows
   let A0←actualIntrinsicHeaderAssignedBuildJan02 DG SC rowsH.1 actualOwners rawOwn rowsH.2 W0 labels
   pure ⟨rowsH.1,rowsH.2,A0⟩
+
+theorem actualIntrinsicCanonicalAssignedCommonPrefixJan02
+    (rows:ActualRows)(H:Header rows)(A0:Assigned rows H)
+    (h:actualIntrinsicCanonicalHeaderAndAssignedJan02 S V v cut Qcopy bits b priority d0 χ prior priorScalar
+      lo hi ω commonKeep keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+      rankStatic staticRows labels=some ⟨rows,H,A0⟩)(e:ExpStatic):
+    ∃m:ℕ,∀i,(.inr (.inr (.inr (e,i))):KS)∈(staticRows.map Prod.fst).toFinset↔i<m:=by
+  classical
+  unfold actualIntrinsicCanonicalHeaderAndAssignedJan02 at h
+  simp only [Option.bind_eq_some_iff] at h
+  obtain ⟨⟨rs,HH⟩,hH,AA,hA,he⟩:=h
+  cases he
+  exact actualIntrinsicCanonicalHeaderCommonPrefixJan02 (rows:=rows) (H:=H) hH e
+
 
 section ReferenceTransport
 variable (Wref:ActualOldResolvedWick432 N M Read)
@@ -2608,6 +2647,19 @@ theorem actualIntrinsicCanonicalCompleteStaticEmittedHaloJan02
   apply actualIntrinsicCanonicalCompleteLocalEmittedHaloJan02 (w:=w) hb hTerm x hx
 
 
+/-- Any successful direct actual static coefficient carries its own
+original full local exponent-prefix receipt from the first Option
+header. This is not conditioned on a numerically nonzero value. -/
+theorem actualIntrinsicCanonicalCompleteStaticCommonPrefixJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w)(e:ExpStatic):
+    ∃m:ℕ,∀i,(.inr (.inr (.inr (e,i))):KS)∈(staticRows.map Prod.fst).toFinset↔i<m:=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  exact actualIntrinsicCanonicalAssignedCommonPrefixJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader e
+
+
 
 section OneNativeLeafResolution
 -- The static paths are the same immutable original keep
@@ -2830,6 +2882,60 @@ theorem actualIntrinsicCanonicalCompleteReferenceEmittedCoverJan02
     have hdx:dist z x≤1004*(b:ℝ):=by rwa [dist_comm]
     change (XuGap.ActualNativeFaceSelectorBall851.nativeSupDist z x:ℝ)≤1004*(b:ℝ) at hdx
     exact_mod_cast hdx
+
+
+/-- Actual fixed reference leaf exact key membership survives the
+literal endpoint-indexed syntax transport (rank order unchanged). -/
+theorem actualIntrinsicCanonicalReferenceKeyMembershipJan02
+    (k:Finset RawSeed⊕(K⊕(Option Ticket⊕(Er×ℕ)))):
+    keyIso k∈(refData.rows.map Prod.fst).toFinset↔k∈referenceLeaf.1.val:=by
+  classical
+  unfold actualIntrinsicNativeLeafReferenceInputJan02
+  dsimp only
+  simp only [List.mem_toFinset,List.map_map,Function.comp_def,List.mem_map]
+  constructor
+  · rintro ⟨r,hr,he⟩
+    have hkey:k=r.1:=(keyIso.injective he).symm
+    unfold actualIntrinsicNativeLeafInputJan02 at hr
+    simp only at hr
+    unfold Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicFirstRecords at hr
+    obtain ⟨q,hq,he'⟩:=List.mem_map.mp hr
+    have hp:r.1=q.val:=congrArg Prod.fst he'.symm
+    rw [hkey,hp]
+    exact q.property
+  · intro hk
+    let q:referenceLeaf.1.val:=⟨k,hk⟩
+    have hq:q∈Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicKeyOrder
+      cutRef Kall Tall _ referenceLeaf:=by
+      unfold Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicKeyOrder
+      exact (List.mergeSort_perm _ _).mem_iff.mpr (Finset.mem_toList.mpr (Finset.mem_univ _))
+    let r:=(k,match (referenceLeaf.2.1 q).1 with
+      | none=>[]
+      | some (b,I)=>[some (k,b,I)])
+    have hr:r∈refInput.rows:=by
+      unfold actualIntrinsicNativeLeafInputJan02
+      exact List.mem_map.mpr ⟨q,hq,rfl⟩
+    exact ⟨r,hr,rfl⟩
+
+/-- Successful actual pre-sector reference source provides the exact
+literal numbered exponent prefix of its original static key subset.
+The helper can feed the master family choice without another global
+admission witness or independent multiplicity parameter. -/
+theorem actualIntrinsicCanonicalCompleteReferenceCommonPrefixJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w)(e:Er):
+    ∃m:ℕ,∀i,(.inr (.inr (.inr (e,i))):
+      Finset RawSeed⊕(K⊕(Option Ticket⊕(Er×ℕ))))∈referenceLeaf.1.val↔i<m:=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    obtain ⟨m,hm⟩:=actualIntrinsicCanonicalCompleteStaticCommonPrefixJan02 (w:=w) hw (expIso e)
+    refine ⟨m,?_⟩
+    intro i
+    rw [←actualIntrinsicCanonicalReferenceKeyMembershipJan02
+      (.inr (.inr (.inr (e,i))))]
+    exact hm i
+  · rw [if_neg he] at hw
+    contradiction
 
 
 end FixedReferenceLeafResolution
