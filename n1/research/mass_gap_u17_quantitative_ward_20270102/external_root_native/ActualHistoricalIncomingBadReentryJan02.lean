@@ -12,6 +12,8 @@ open Step17Source.Occupied.HardTwo
 open XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualPhysicalRowPriceBinding851
   XuGap.ActualGeneratedSeedGeometry851 XuGap.ActualOutputBadMagnitudeCoverage851
   XuGap.ActualOwnerAllFlaggedMagnitude851 XuGap.ActualReplicaPlaquette851
+  XuGap.ActualNativeCurvatureChord851 XuGap.ActualNativeCanonicalLiftPath851
+  XuGap.ActualNativeSignedRootedPredictor851
 noncomputable section
 variable {n m:ℕ}[NeZero n][NeZero m]
 variable {F B K:Type}[Fintype F][Fintype B][Fintype K][DecidableEq F][DecidableEq B]
