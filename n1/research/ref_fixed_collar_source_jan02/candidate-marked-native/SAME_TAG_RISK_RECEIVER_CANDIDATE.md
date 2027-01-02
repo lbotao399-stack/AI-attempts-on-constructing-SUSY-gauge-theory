@@ -322,3 +322,38 @@ the original one. Remaining upstream work: use this full gate in
 the actual Corona/ReconB flat-return/noncash ledger, extend the
 forced producer and complete charge-inclusive canonical fit.
 All these files are still uncompiled source candidates.
+
+Downstream `Muse.Pure.Shrine.calm` cannot survive the same-tag
+degree-two source: it is genuine non-neutral, even though gauge
+covariant. `ActualEvenShrine.lean` makes the correct local receipt
+type retaining all actual warm/local, tax/Flour, glow/continuity and
+rotor/gauge properties; neutral original embeds. The charged
+line same gauge identity uses actual Gates.yu_G on both same Bool
+legs with unchanged half; actual taxiSame continuous and local
+on the same genuine travel path and fixed transformed flat K.
+No quarter neutrality is inferred. The downstream Plate.fuel_W
+must return EvenPressB, rather than its old neutral receipt
+using both Salt.neutral_step and Shrine.calm.
+
+`ActualSameTagHero.lean` binds the remaining charged flat-return
+support at the actual native short region. If the transported
+coefficient is nonzero then both actual same-tag wings are nonzero,
+so apply existing Braise.zones at both genuine supports and original
+visit_p on the path between their actual coarse endpoint rocks.
+This gives the exact old 45(1+radiusB) halo and actual Shrine warm
+support. Original full owner join and inactive-owner zero are kept.
+The flat commuting coefficient supplied by actual same-tag photon
+binds true gauge rotor; no neutral calm. The complete heroSame
+sum retains locality/Flour/continuity/gauge and original owner
+domination. Candidate source pending replay.
+
+`ActualEvenVoice.lean` now registers the complete flat-return gate
+vanEven on the genuine physical short branch; it is zero on the
+same original nonshort branch. Mixed locality uses the original
+heroQ with coefficient-only projection (identical mixed born),
+charged locality uses actual heroSame, and both have exact inactive
+owner zero. The new VoiceZEven transports the actual full-even
+heat price and complete residual, with original U2 PlanS receiver,
+same support and W0,W1. The memo bound is still the original
+difference of full vessel minus residual, not a new probabilistic
+source. Voice gauge proof frames are internal only.
