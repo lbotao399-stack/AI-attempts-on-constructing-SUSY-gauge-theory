@@ -1,4 +1,5 @@
 import ActualIntrinsicPhysicalRegionDecodeJan02
+import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicOwnerChartJan02
 import ActualCorrectedRegionPrioritySourceJan02
 import ActualCorrectedRegionGuardPacketJan02
@@ -66,6 +67,32 @@ def actualIntrinsicCanonicalRegionOfJan02:
 def actualIntrinsicCanonicalRegionOwnerRawJan02(j:Fin Regions.card):Finset RawSeed:=
   actualIntrinsicCanonicalOwnerRawJan02 S V v cut Qcopy q r (order.symm j).val
 local notation "rawOwner"=>actualIntrinsicCanonicalRegionOwnerRawJan02 S V v cut Qcopy q regionCutF bRegion comparisonPriority
+/-- Every actual selected canonical H500 owner is in the
+genuine nonempty MID declared-region roster; no independent
+region naming or positive coefficient is used. -/
+theorem actualIntrinsicCanonicalEveryOwnerRegionJan02
+    (hL:3≤C.gaugeStep.L)(o:Owner)
+    (ho:o∈Finset.univ.image (originalFullSeedOwner851 sites r)):
+    ∃j:Fin Regions.card,rawOwner j=actualIntrinsicCanonicalOwnerRawJan02 S V v cut Qcopy q r o:=by
+  classical
+  obtain ⟨s,_,hs⟩:=Finset.mem_image.mp ho
+  obtain ⟨e,he⟩:=actualCorrectedSelectedPadNonemptyJan02 C.gaugeStep.L hL C.hNM regionCutF
+    X bRegion id q.fineYes q.noiseYes Bad s
+  let Declared:=actualOriginalMIDDeclaredStencilUnion432 (Finset.univ:Finset Seed) stencil
+  let d:Declared:=⟨e,Finset.mem_biUnion.mpr ⟨s,Finset.mem_univ _,he⟩⟩
+  let reg:Regions:=⟨actualCorrectedDeclaredOwnerJan02 sites bRegion (Finset.univ:Finset Seed) stencil d,
+    Finset.mem_image.mpr ⟨d,Finset.mem_univ _,rfl⟩⟩
+  have hOwn:reg.val=o:=by
+    have hChosen:=actualCorrectedDeclaredOwnerSameJan02 C.gaugeStep.L regionCutF sites bRegion
+      (Finset.univ:Finset Seed) stencil
+      (fun s _ e he=>actualCorrectedSelectedPadOwnerMarginJan02 X C.gaugeStep.L regionCutF bRegion id
+        q.fineYes q.noiseYes Bad s e he)
+      d s (Finset.mem_univ _) he (actualMIDOwnerAdjacencyProjectionNonemptyJan02 C.gaugeStep.L regionCutF e)
+    exact hChosen.trans hs
+  refine ⟨order reg,?_⟩
+  unfold actualIntrinsicCanonicalRegionOwnerRawJan02
+  rw [Equiv.symm_apply_apply,hOwn]
+
 variable (ownerKeys:Finset (Finset RawSeed))
 
 /-- The exact local subset of actual nonempty regions, not

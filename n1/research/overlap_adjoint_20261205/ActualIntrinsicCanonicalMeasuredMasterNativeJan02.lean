@@ -1,4 +1,5 @@
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
+import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualIntrinsicStaticNativeLeafInputJan02
 import ActualIntrinsicNativeLeafReferenceTransportJan02
 import ActualCorrectedProtectedPostAnalyticJan02
@@ -22,6 +23,7 @@ import ActualIntrinsicCurrentPregraphSourceJan02
 import ActualIntrinsicMeasuredSeedQueriesJan02
 import ActualIntrinsicLocalFinalPresenceJan02
 import ActualIntrinsicMandatoryIdentityFootprintJan02
+import ActualIntrinsicCompatibleFamilySeedReplayJan02
 import ActualCorrectedOriginalGaugeScheduleJan02
 import ActualExplicitFreshQcopyJan02
 import ActualExplicitMasterNumericReentryJan02
@@ -1583,6 +1585,28 @@ local notation "Rfinal" j=>actualIntrinsicCanonicalLocalFinalBranchJan02
     (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=hCStencil) (hCLift:=hCLift)
     (current:=current) (regions:=regions) j
 
+/-- Every actual selected mandatory key of this independent
+local compiler has a picked original region word. The only
+input is its successful actual full-word parser, and the
+physical L≥3 from the same chronological scheduled carrier. -/
+theorem actualIntrinsicCanonicalPickedForEveryKeyJan02
+    (hPick:actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+      regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked)
+    (k:Key)(o:originalFullSeedComponent851 sites (b:ℝ))(hk:k.val=.inl o):
+    ∃p∈picked,rawOwnerAt p.1=rawOwn o:=by
+  classical
+  have hK:=k.property
+  rw [hk] at hK
+  have ho:o∈BK:=by
+    simpa [actualGasSelectedBank,actualOccupiedSelectedBank] using hK
+  have hh:=Finset.mem_filter.mp ho
+  have hPhysicalL:3≤C.gaugeStep.L:=by
+    rw [gaugePlanReceipt.hStepL]
+    exact gaugePlan.hL
+  exact actualIntrinsicCanonicalPickedEveryOwnerJan02 S V v cut Qcopy bits b priority ownKeys
+    prior d0 χ regionLength regionPower regionAd regionBareDegree regionTailDegree
+    hPhysicalL o hh.1 hh.2 regionLabels picked hPick
+
 /-- True full owner identity footprint survives the actual final
 local pregraph. It includes H500 AND the original picked
 region's boundary query support/held endpoints. All are in
@@ -1639,8 +1663,8 @@ theorem actualIntrinsicCanonicalFinalJoiningSeedSiteJan02
     (j:Fin Lw.count)
     (hf:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
       (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal)
-    (hPicked:∀k:Key,∀o:originalFullSeedComponent851 sites (b:ℝ),k.val=.inl o→
-      ∃p∈picked,rawOwnerAt p.1=rawOwn o)
+    (hPick:actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+      regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked)
     (s:RawSeed)(hs:s∈H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
       actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) ((S0 j).keyRaw k) ((S0 j).keyZ k)))
     (x:NativeSite M.val)(hx:x∈actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id s):x∈Xout:=by
@@ -1672,7 +1696,7 @@ theorem actualIntrinsicCanonicalFinalJoiningSeedSiteJan02
   simp only [Finset.mem_union] at hs
   rcases hs with (((((ho|hc)|hp)|hq)|hr)|hw)
   · rcases hk0:k.val with o|⟨_|⟨_|_⟩⟩ <;> simp [hk0] at ho
-    obtain ⟨p,hp,he⟩:=hPicked k o hk0
+    obtain ⟨p,hp,he⟩:=actualIntrinsicCanonicalPickedForEveryKeyJan02 (hPick:=hPick) k o hk0
     have hQ:actualOwnerBoundaryQueryJan02 (actualPotentialFullOwnerAdjJan02
         (actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id) (b:ℝ)) (rawOwn o)⊆ARquery k:=by
       apply actualIntrinsicCanonicalOwnerBoundaryInARJan02 (p:=p) (k:=k) (o:=o) <;> assumption
@@ -1681,7 +1705,9 @@ theorem actualIntrinsicCanonicalFinalJoiningSeedSiteJan02
       rcases hk0:k.val with o|⟨q|⟨q|a⟩⟩ <;> simp [hk0] at hc ⊢
       split at hc ⊢
       · unfold actualIntrinsicCurrentSelectedCJoinQueriesJan02 at hc
-        unfold actualIntrinsicCurrentSelectedQuerySupportJan02 actualIntrinsicCurrentCQuerySupportJan02
+        unfold actualIntrinsicCurrentSelectedQuerySupportJan02
+        apply Finset.mem_union_left
+        unfold actualIntrinsicCurrentCQuerySupportJan02
         split at hc ⊢
         all_goals try contradiction
         exact Finset.mem_union_left _ (Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨s,hc,hx⟩))
@@ -1717,6 +1743,75 @@ theorem actualIntrinsicCanonicalFinalJoiningSeedSiteJan02
       exact Finset.mem_union_left _ (Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨s,hw,hx⟩))
     exact hCoarse x (hRead _ (List.mem_append_right _ (List.mem_map.mpr
       ⟨x,Finset.mem_toList.mpr hm,rfl⟩)))
+
+/-- Every actually owned raw seed's FULL mandatory identity
+footprint is in this exact independently generated local X.
+The actual header owner image equality supplies its unique
+mandatory key, and successful original picked words supply
+the owner's boundary, including the identity word. -/
+theorem actualIntrinsicCanonicalOwnSeedFootprintJan02
+    (j:Fin Lw.count)
+    (hf:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal)
+    (hPick:actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+      regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked)
+    (s:RawSeed)(hs:s∈ownKeys.biUnion id):
+    actualIntrinsicMandatorySeedIdentityFootprintJan02 X C.gaugeStep.L (b:ℝ) s⊆Xout:=by
+  classical
+  obtain ⟨O,hO,hs⟩:=Finset.mem_biUnion.mp hs
+  rw [←H.ownerKeysExact] at hO
+  obtain ⟨o,ho,rfl⟩:=Finset.mem_image.mp hO
+  let k:Key:=actualIntrinsicLocalRegionKeyJan02 mult BK KK OO ⟨o,ho⟩
+  obtain ⟨p,hp,hpO⟩:=actualIntrinsicCanonicalPickedForEveryKeyJan02 (hPick:=hPick) k o rfl
+  have h:=actualIntrinsicCanonicalFinalOwnerFootprintJan02 j k o rfl p hp hpO hf
+  rw [actualIntrinsicMandatoryIdentityFootprintUnionJan02] at h
+  intro x hx
+  exact h (Finset.mem_biUnion.mpr ⟨s,hs,hx⟩)
+
+/-- Every original optional near query is an exact hit of
+this local support: register only actual original anchor
+site tokens, then use its original radius≤304r versus
+H500. Therefore reverse-family negative tests follow from
+true physically disjoint local components. -/
+theorem actualIntrinsicCanonicalNearSubsetHitJan02
+    (j:Fin Lw.count)
+    (hf:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal):
+    (H.keys.toFinset.biUnion (fun k=>optionalNear k))⊆
+      actualIntrinsicMandatoryIdentityHitQueryJan02 X C.gaugeStep.L (b:ℝ) Xout:=by
+  classical
+  intro s hs
+  obtain ⟨k,hk,hs⟩:=Finset.mem_biUnion.mp hs
+  have ha:(Rfinal j).table.admissible:=by
+    obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=hf
+    exact hA.1
+  have hRead:∀e∈(expRead k++Creads k++postExtra k++optionalRoot k++geomReads k++orbitReads k)++
+      (actualEmittedWindowMaskSupportJan02 T0 cut wMaster X (b:ℝ)
+        ((S0 j).keyRaw k) ((S0 j).keyZ k)).toList.map
+          (fun u=>ActualOldPhysicalRead432.coarseSite (fromNativeSite u)),e∈(Rfinal j).keyRead k:=by
+    unfold actualIntrinsicCanonicalLocalFinalBranchJan02
+    apply actualIntrinsicFinalLocalGlobalAndMaskReadsJan02
+    exact ha
+  rcases hkey:k.val with o|⟨q|⟨q|e⟩⟩ <;> simp [hkey] at hs
+  split at hs
+  next hq=>
+    have hAnch:actualIntrinsicCurrentOptionalNearAnchorsJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK ratioKeep
+      (current ⟨q,hq⟩).native⊆Xout:=by
+      intro x hx
+      apply actualIntrinsicFinalLocalCoarseQueryJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+        (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal hf k x
+      apply hRead
+      have hS:x∈optionalSupport k:=by
+        simp only [hkey,dif_pos hq,actualIntrinsicCurrentSelectedQuerySupportJan02]
+        exact Finset.mem_union_right _ hx
+      have hm:(.coarseSite (fromNativeSite x):Read)∈Creads k:=
+        List.mem_map.mpr ⟨x,Finset.mem_toList.mpr hS,rfl⟩
+      simp only [List.mem_append]
+      aesop
+    exact actualIntrinsicCurrentSelectedNearHitJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+      axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift
+      (physical q) (current ⟨q,hq⟩) (by positivity) Xout hAnch hs
+  next _=>contradiction
 
 /- Actual all-Config local selection on one fixed static
 trace and measured auxiliary sample. The exact native

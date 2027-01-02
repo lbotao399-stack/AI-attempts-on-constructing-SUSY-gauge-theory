@@ -27,6 +27,7 @@ import ActualPresectorFiniteRealR0ProductCapJan02
 import ActualIntrinsicNativeSaturatedCoordinateReplayJan02
 import ActualIntrinsicCompatibleFamilySeedReplayJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
+import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicEmittedBankReplayJan02
 import ActualIntrinsicStaticLeafDecodeJan02
 import ActualIntrinsicTraceEncodeJan02
@@ -1891,6 +1892,24 @@ theorem actualExplicitMasterEveryOwnerRegionJan02
   rw [hrb] at hs ⊢
   exact hRep.trans (hChosen.trans hs)
 
+/-- Actual physical original pad removes both elementary
+geometric callbacks from every-owner rank coverage. -/
+theorem actualExplicitMasterEveryOwnerRegionFromLiteralPadJan02
+    (hPhysicalL:3≤C.gaugeStep.L)
+    (hrb:r=(bRegion:ℝ))(hNames:regionNames=generatedRegionNames)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (o:Owner)(ho:o∈Bset):
+    ∃j:Fin q,(globalRegionKey (regionNames j)).val=.inl o:=by
+  apply actualExplicitMasterEveryOwnerRegionJan02 seedIso regionNameIso hrb hNames
+  · intro s
+    exact actualCorrectedSelectedPadNonemptyJan02 C.gaugeStep.L hPhysicalL C.hNM regionCutF
+      Xseed bRegion id Sf Sn BadSelected (seedIso s)
+  · intro e
+    exact actualMIDOwnerAdjacencyProjectionNonemptyJan02 C.gaugeStep.L regionCutF e
+  · intro s _ e he
+    exact actualExplicitMasterDeclaredPadCoverJan02 seedIso hSites s e he
+  · exact ho
+
 /-- Cross-primary physical raw owner key in the FIXED full
 seed universe, not a selected quotient type. The same component
 under a different outer seed completion has exactly this raw set
@@ -2715,6 +2734,30 @@ local notation "RawSeedLabel"=>RegisteredFace N.val⊕(RegisteredBond M.val⊕Na
 -- Existing actual OG, globalTicket, O, S, sites, r, C.
 -- Typed membership query metadata does NOT change actual optional
 -- numerical product, masked Used and original stage branch.
+/-- The actual physical original near test anchor, explicitly
+registered as a coarse-site token on the fresh global pregraph.
+This is the same canonical local anchor source, not the full
+negative query radius and no new raw/Z numerical operand. -/
+def actualExplicitMasterOptionalNearAnchorsJan02(q:Optional):Finset (NativeSite M.val):=by
+  classical
+  exact if h:q∈O then
+    match globalTicket.val ⟨q,h⟩ with
+    | .default p=>OG.anchorsPr p.val
+    | .rawShort p=>{rawAnchor (OG.fine p.val.1) (OG.noise p.val.1)
+        (OG.coarse p.val.1) (OG.compl p.val.1) p.val.2}
+    | .meanShort p=>{physicalAffineAnchor (OG.fine p.val.1) (OG.noise p.val.1) p.val.2}
+    | .determinant p=>match p.val with
+      | .localPair e=>actualOldDetPhysicalAnchors432 (m:=M.val) C.gaugeStep.L e
+      | _=>∅
+    | .haar p=>actualOldDetPhysicalAnchors432 (m:=M.val) C.gaugeStep.L p.val
+    | _=>∅
+  else ∅
+
+def actualExplicitMasterKeyNearAnchorsJan02(k:Key):Finset (NativeSite M.val):=
+  match k.val with
+  | .inr (.inr (.inl q))=>actualExplicitMasterOptionalNearAnchorsJan02 q
+  | _=>∅
+
 def actualExplicitMasterOptionalNearSitesJan02(q:Optional):Finset (NativeSite M.val):=by
   classical
   exact if h:q∈O then
@@ -2808,7 +2851,7 @@ def actualExplicitMasterCQuerySupportJan02(k:Key):Finset (NativeSite M.val):=
         (nativeCenteredParent (m:=M.val) C.gaugeStep.L))
   | _=>∅
 def actualExplicitMasterCQueryReadsJan02(k:Key):List Read:=
-  (actualExplicitMasterCQuerySupportJan02 k).toList.map (fun y=>.coarseSite (fromNativeSite y))
+  (actualExplicitMasterCQuerySupportJan02 k∪actualExplicitMasterKeyNearAnchorsJan02 k).toList.map (fun y=>.coarseSite (fromNativeSite y))
 
 -- Explicit physical base root for each actual C scalar
 -- presentation (including a zero coefficient/empty path
@@ -12092,7 +12135,7 @@ theorem actualExplicitMasterCurrentPostSeedJoinJan02(p:GB)(anchor:Key)
           exact Finset.mem_union_left _ (Finset.mem_union_right _
             (Finset.mem_biUnion.mpr ⟨_,hsC,hx1⟩))
       have hC:(.coarseSite (fromNativeSite x):Read)∈actualExplicitMasterCQueryReadsJan02 k:=by
-        exact List.mem_map.mpr ⟨x,Finset.mem_toList.mpr hc,rfl⟩
+        exact List.mem_map.mpr ⟨x,Finset.mem_toList.mpr (Finset.mem_union_left _ hc),rfl⟩
       simp only [List.mem_append]
       aesop
     · have hp:x∈actualExplicitMasterPostQuerySupportJan02 k:=by

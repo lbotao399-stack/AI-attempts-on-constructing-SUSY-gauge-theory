@@ -141,5 +141,33 @@ theorem actualIntrinsicCanonicalRegionPickedCoverageJan02
       rows ps h
     rw [hm]
     exact actualIntrinsicCanonicalRegionLabelsCoverageJan02 S V v cut Qcopy bits b priority owners prior ls rows hr
+
+
+/-- A successful actual picked-word decoder now supplies
+one selected original region word for EVERY local true
+mandatory owner, including identity. Actual nonempty pad
+proved from the physical center link, not a free roster. -/
+theorem actualIntrinsicCanonicalPickedEveryOwnerJan02
+    (hL:3≤C.gaugeStep.L)
+    (o:originalFullSeedComponent851 sites (b:ℝ))
+    (ho:o∈Finset.univ.image (originalFullSeedOwner851 sites (b:ℝ)))
+    (hOwner:actualIntrinsicCanonicalOwnerRawJan02 S V v cut Qcopy bits (b:ℝ) o∈owners)
+    (ls:List Label)
+    (ps:List (ActualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority prior d0 χ
+      R d adDegree bareDegree tailDegree))
+    (h:actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority owners prior d0 χ
+      R d adDegree bareDegree tailDegree ls=some ps):
+    ∃p∈ps,rawOwner p.1=actualIntrinsicCanonicalOwnerRawJan02 S V v cut Qcopy bits (b:ℝ) o:=by
+  classical
+  obtain ⟨j,hj⟩:=actualIntrinsicCanonicalEveryOwnerRegionJan02 S V v cut Qcopy bits
+    fcut b priority hL o ho
+  have hc:= (actualIntrinsicCanonicalRegionPickedCoverageJan02 S V v cut Qcopy bits b priority
+     owners prior d0 χ R d adDegree bareDegree tailDegree ls ps h).2
+  have hm:j∈actualIntrinsicCanonicalLocalRegionRanksJan02 S V v cut Qcopy bits fcut b priority owners:=
+    Finset.mem_filter.mpr ⟨Finset.mem_univ _,hj.symm ▸ hOwner⟩
+  rw [←hc] at hm
+  obtain ⟨p,hp,hpj⟩:=List.mem_map.mp (List.mem_toFinset.mp hm)
+  exact ⟨p,hp,hpj.symm ▸ hj⟩
+
 end
 end Step17Source.Occupied.Marked

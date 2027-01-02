@@ -1,6 +1,7 @@
 import ActualIntrinsicOptionalNonratioNumericsJan02
 import ActualExplicitFreshPredictorPotentialJan02
 import ActualIntrinsicOptionalNearQueryJan02
+import ActualIntrinsicCompatibleFamilySeedReplayJan02
 import ActualCorrectedCurrentDirectRowsJan02
 
 /-! Actual literal canonical local mandatory/current option
@@ -357,6 +358,24 @@ def actualIntrinsicCurrentOptionalSourceLegalJan02(p:NativeTicket):Prop:=
   | .classicalC4 a s=>s=Cshort (.inr (.inr a))
   | _=>True
 
+/-- Exact physical anchors of the original eligible optional
+near tests. They are structural incidence (NOT the full H304
+near ball, additional raw/Z or a numerical factor). Register
+these original center/endpoint tokens before the fresh graph
+so reverse-family compatibility does not depend on an implicit
+anchor-in-support premise. -/
+def actualIntrinsicCurrentOptionalNearAnchorsJan02(p:NativeTicket):Finset (NativeSite M.val):=
+  match p with
+  | .default a=>OG.anchorsPr a.val
+  | .rawShort a=>{rawAnchor (OG.fine a.val.1) (OG.noise a.val.1)
+      (OG.coarse a.val.1) (OG.compl a.val.1) a.val.2}
+  | .meanShort a=>{physicalAffineAnchor (OG.fine a.val.1) (OG.noise a.val.1) a.val.2}
+  | .determinant a=>match a.val with
+    | .localPair e=>actualOldDetPhysicalAnchors432 (m:=M.val) C.gaugeStep.L e
+    | _=>∅
+  | .haar a=>actualOldDetPhysicalAnchors432 (m:=M.val) C.gaugeStep.L a.val
+  | _=>∅
+
 def actualIntrinsicCurrentOptionalNearSitesJan02(p:NativeTicket):Finset (NativeSite M.val):=
   match p with
   | .default a=>actualIntrinsicDefaultNearSitesJan02 (M:=M) r OG a.val
@@ -419,7 +438,8 @@ def actualIntrinsicCurrentSelectedPacketJan02:Packet:=
 
 def actualIntrinsicCurrentSelectedQuerySupportJan02:Finset (NativeSite M.val):=
   actualIntrinsicCurrentCQuerySupportJan02 S V T v cut Qcopy q r KPacking Klocal
-    axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift data.native
+    axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift data.native∪
+  actualIntrinsicCurrentOptionalNearAnchorsJan02 S V T v cut Qcopy q r KPacking Klocal ratioKeep data.native
 
 def actualIntrinsicCurrentSelectedTypedQueriesJan02:Finset RawSeed:=
   actualIntrinsicCurrentTypedSeedQueriesJan02 S V T v cut Qcopy q r KPacking Klocal
@@ -431,6 +451,47 @@ separate true joining query. -/
 def actualIntrinsicCurrentSelectedNearQueriesJan02:Finset RawSeed:=
   actualCReverseSeedLabels X C.gaugeStep.L id
     (actualIntrinsicCurrentOptionalNearSitesJan02 S V T v cut Qcopy q r KPacking Klocal ratioKeep data.native)
+
+/-- Direct original native near anchor-to-hit implication.
+All actual original kind radii are ≤304, so their genuine
+physical anchors in X force exactly this seed identity hit. -/
+theorem actualIntrinsicCurrentNativeNearHitJan02(native:NativeTicket)(hr:0≤r)(Y:Finset (NativeSite M.val))
+    (hA:actualIntrinsicCurrentOptionalNearAnchorsJan02 S V T v cut Qcopy q r KPacking Klocal ratioKeep native⊆Y):
+    actualCReverseSeedLabels X C.gaugeStep.L id
+      (actualIntrinsicCurrentOptionalNearSitesJan02 S V T v cut Qcopy q r KPacking Klocal ratioKeep native)⊆
+      actualIntrinsicMandatoryIdentityHitQueryJan02 X C.gaugeStep.L r Y:=by
+  classical
+  unfold actualIntrinsicCurrentOptionalNearSitesJan02 actualIntrinsicCurrentOptionalNearAnchorsJan02 at hA ⊢
+  cases native <;> simp only [] at hA ⊢
+  case default a=>
+    unfold actualIntrinsicDefaultNearSitesJan02
+    apply actualIntrinsicOptionalNearSubsetHitJan02 X C.gaugeStep.L r hr _ _ _ Y hA
+    linarith [(originalShortMandatoryRadius851 (actualOldOwnerProfileKind432 a.val)).2]
+  case rawShort a=>
+    unfold actualIntrinsicRawShortNearSitesJan02
+    exact actualIntrinsicOptionalNearSubsetHitJan02 X C.gaugeStep.L r hr _
+      (by norm_num [OriginalShortMandatoryKind851.radius]) _ Y hA
+  case meanShort a=>
+    unfold actualIntrinsicMeanShortNearSitesJan02
+    exact actualIntrinsicOptionalNearSubsetHitJan02 X C.gaugeStep.L r hr _
+      (by norm_num [OriginalShortMandatoryKind851.radius]) _ Y hA
+  case determinant a=>
+    cases he:a.val <;> simp only [he,actualIntrinsicDetNearSitesJan02] at hA ⊢
+    all_goals try simp [actualCReverseSeedLabels]
+    exact actualIntrinsicOptionalNearSubsetHitJan02 X C.gaugeStep.L r hr _
+      (by norm_num [OriginalShortMandatoryKind851.radius]) _ Y hA
+  case haar a=>
+    unfold actualIntrinsicHaarNearSitesJan02
+    exact actualIntrinsicOptionalNearSubsetHitJan02 X C.gaugeStep.L r hr _
+      (by norm_num [OriginalShortMandatoryKind851.radius]) _ Y hA
+  all_goals simp [actualCReverseSeedLabels]
+
+theorem actualIntrinsicCurrentSelectedNearHitJan02(hr:0≤r)(Y:Finset (NativeSite M.val))
+    (hA:actualIntrinsicCurrentOptionalNearAnchorsJan02 S V T v cut Qcopy q r KPacking Klocal ratioKeep data.native⊆Y):
+    actualIntrinsicCurrentSelectedNearQueriesJan02 S V T v cut Qcopy q r KPacking Klocal
+      axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift p data⊆
+      actualIntrinsicMandatoryIdentityHitQueryJan02 X C.gaugeStep.L r Y:=
+  actualIntrinsicCurrentNativeNearHitJan02 S V T v cut Qcopy q r KPacking Klocal ratioKeep data.native hr Y hA
 
 def actualIntrinsicCurrentSelectedCJoinQueriesJan02:Finset RawSeed:=
   match actualIntrinsicCurrentCKeyOfTicketJan02 data.native with
