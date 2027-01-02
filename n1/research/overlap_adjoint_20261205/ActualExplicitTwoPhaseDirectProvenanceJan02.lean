@@ -1,4 +1,5 @@
 import ActualExplicitBranchUsedPopulationJan02
+import ActualExplicitPriorEmissionShapeJan02
 import ActualExplicitGaugeChartWithCopyQJan02
 import ActualExplicitClassicalGaugeCarrierJan02
 import ActualExplicitOutputRawUnitSclJan02
@@ -374,8 +375,15 @@ local instance : Fintype (ActualClosedScalarKey SLn.shape):=by
 local instance : DecidableEq (ActualPostGraphKey Dn.shape):=Classical.decEq _
 local instance : DecidableEq (ActualClosedScalarKey SLn.shape):=Classical.decEq _
 variable (mult:ActualStageExponentKey Dn.shape SLn.shape E→ℕ)
-variable (P:Config N.val→ActualOldEmittedPhysicalRoleSource432 (N:=N)
-  (Q:=Q)(E:=E)(K:=K)(Mark:=Mark)(Read:=PriorRead))
+/-- The genuine previous complete connected-log/flagged
+emission roster has one immutable grouping and read list per
+ordered occurrence. Current field values enter its numeric
+emitter and price only, not the structural prior read bank. -/
+variable (priorShape:ActualExplicitPriorEmissionShapeJan02 Q E K Mark PriorRead)
+variable (priorRaw:Config N.val→Q→Finset Mark→Finset (SignedSlot (Slot N.val))→ℂ)
+variable (priorPrice:Config N.val→Q→Finset Mark→Finset (SignedSlot (Slot N.val))→ℝ)
+variable (priorPriceBound:∀U q,q∈priorShape.keys→∀I A,‖priorRaw U q I A‖≤priorPrice U q I A)
+local notation "P"=>actualExplicitPriorEmissionJan02 priorShape priorRaw priorPrice priorPriceBound
 local notation "Owner" => originalFullSeedComponent851 sites r
 local instance : DecidableEq Owner:=Classical.decEq _
 local notation "Bset" => actualOldGlobalFullOwnerRoster432 sites r
@@ -685,14 +693,14 @@ If a previous emitted label contains distinct tensor eligibility
 sources, retain those unaggregated sources before grouping
 (or prove the original same-source invariance). -/
 variable (priorDecode:PriorRead→List Read)
-variable (hPriorRead:∀z (q:E⊕K) (I:Finset Mark),
-  actualOldEmittedRoleReads432 (P (A.rawNative z)) q I=
-  actualOldEmittedRoleReads432 (P (A.rawNative 0)) q I)
+local notation "hPriorRead"=>fun z q I=>
+  actualExplicitPriorEmissionReadsJan02 priorShape priorRaw priorPrice priorPriceBound
+    (A.rawNative z) (A.rawNative 0) q I
 local notation "priorRead"=>fun (role:ActualOldComponentInheritedRole432 Dn.shape SLn.shape mult)
     (I:Finset Mark)(_ :Bs)=>
   match role with
-  | .inl e=>(actualOldEmittedRoleReads432 (P (A.rawNative 0)) (.inl e.1) I).flatMap priorDecode
-  | .inr (.inr q)=>(actualOldEmittedRoleReads432 (P (A.rawNative 0)) (.inr q) I).flatMap priorDecode
+  | .inl e=>((priorShape.keys.filter (fun q=>decide (priorShape.emission q=.inl e.1))).flatMap (fun q=>priorShape.reads q I)).flatMap priorDecode
+  | .inr (.inr q)=>((priorShape.keys.filter (fun u=>decide (priorShape.emission u=.inr q))).flatMap (fun u=>priorShape.reads u I)).flatMap priorDecode
   | .inr (.inl _)=>[]
 /-- True selected one leaf per original chronological region,
 including zero-letter terms. The same complete read shape must
@@ -1023,7 +1031,7 @@ theorem actualOptPacketFromPopulationJan02 (q:Optional)(hq:q∈OptΓ):
   · rw [hPopulation.2]
     exact actualOptionalZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w q hq
 
-include hDefaultArgs hRareSelected hRareArgs hPriorMetric hForest hRegion hRegionComplete hDefaultZero hCompanion hCompanionZero hPriorRead hComparisonRead
+include hDefaultArgs hRareSelected hRareArgs hPriorMetric hForest hRegion hRegionComplete hDefaultZero hCompanion hCompanionZero hComparisonRead
   hPopulation in
 def actualExplicitTwoPhaseChronologicalOneUsedRawGroupJan02
     (out:Finset (SignedSlot NS)):ℂ:=
