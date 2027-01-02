@@ -38,7 +38,7 @@ theorem actualHistoricalLiftDistLeJan02(b:ℕ)(x y:NS)(v:Index)
 theorem actualHistoricalGridShiftBoundJan02(H b:ℕ)(a:Fin 4→Fin (2*H+3))(i:Fin 4):
     |actualHistoricalGridShiftJan02 H b a i|≤(((H+1)*(2*b+1):ℕ):ℤ):=by
   unfold actualHistoricalGridShiftJan02
-  have h0:|(a i).val-(H+1):ℤ|≤(H+1:ℕ):=by
+  have h0:|((a i).val:ℤ)-(H+1)|≤(H+1:ℕ):=by
     apply abs_le.mpr
     have hi:((a i).val:ℤ)<(2*H+3:ℕ):=by exact_mod_cast (a i).isLt
     push_cast at hi ⊢
@@ -76,8 +76,8 @@ theorem actualHistoricalGridDivisionJan02(H b:ℕ)(v:Index)
     dsimp [R,S,actualHistoricalGridRadiusJan02] at hd hc
     simp only [actualHistoricalGridShiftJan02,Pi.add_apply]
     change v i=((z i/S:ℕ)-(H+1):ℤ)*(2*(b:ℤ)+1)+((z i%S:ℕ)-(b:ℤ))
+    dsimp [S]
     push_cast at hd hc ⊢
-    dsimp [S] at hd
     nlinarith
   · intro i
     have hm:((z i%S:ℕ):ℤ)<(S:ℤ):=by exact_mod_cast Nat.mod_lt (z i) hS
@@ -207,7 +207,7 @@ theorem actualHistoricalCoverInflationJan02(H b:ℕ)(X Y:Finset NS)
   have hB:b≤B:=by dsimp [B,actualHistoricalGridRadiusJan02];omega
   have hB2:(H+1)*b≤B:=by
     dsimp [B,actualHistoricalGridRadiusJan02]
-    nlinarith
+    exact (Nat.mul_le_mul_left (H+1) (show b≤2*b+1 by omega)).trans (Nat.le_add_right _ _)
   have hY:Y⊆CU B K:=by
     intro y hy
     obtain ⟨x,hx,hxy⟩:=hHalo y hy
