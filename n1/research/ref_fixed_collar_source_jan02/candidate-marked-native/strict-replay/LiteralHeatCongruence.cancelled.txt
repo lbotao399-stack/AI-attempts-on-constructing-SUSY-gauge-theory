@@ -1,0 +1,8 @@
+Jan 2, 2027 UTC, authorized strict replay, session 93687:
+LEAN_NUM_THREADS=1 taskset -c 4,5 lean -t 0 -DwarningAsError=true -o strict-replay/LiteralHeatCongruence.olean LiteralHeatCongruence.lean
+Lean4.32 CLI -t is trust, equivalent --trust=0.
+LEAN_PATH is original shared exact assembled #1639 object closure, read-only.
+Started approximately 17:22-17:24 UTC; ran ~28 minutes, log empty, no output .olean.
+Parent requested CPU handoff to genuine gate-critical formal lane.
+Stopped exactly this PTY with Ctrl-C at 17:50 UTC: EXIT130; no theorem receipt.
+No warning/axiom/pass claim is made.

@@ -94,6 +94,38 @@ lemma patternMasterEven(S_:Ω)(i:Orbit ι)(hb:β∈Year R x)(Lx:BE β F):
     pulseEven Z t P0 hF S_ i _ (Υ P' β),smul_smul,inv_pow,mul_inv_cancel₀,one_smul]
   exact pow_ne_zero _ (Complex.ofReal_ne_zero.mpr (H.shot_p hb P' (H.crew β hb).1).ne')
 
+abbrev tinyEven (hb:β∈Year R x) :=
+  regionEven t P0 f (H.fend hb (H.scaler hb)) (H.choiceEven Z.request hb hF)
+abbrev grandEven (hb:β∈Year R x) :=
+  regionEven t P0 f (H.crew β hb).1 (H.choiceEven Z.request hb hF)
+lemma patternRealEven (S_:Ω)(i:Orbit ι)(hb:β∈Year R x):
+    Z.patternEven t P0 hF (β:ℂ) (latticeFieldEstimatesB o β) i S_=
+      Z.tinyEven t P0 hF hb i (δs hb S_) := by
+  rw [H.latticeFieldEstimates_real hb]
+  exact matchEvenReal Z t P0 hF S_ i hb (H.fend hb (H.scaler hb))
+    (H.choiceEven Z.request hb hF) rfl rfl
+lemma ratioMasterEven (S_:Ω)(i:Orbit ι)(hb:β∈Year R x)(hv:fends p p' o β X)
+    (ga:X.cost=D.pilot.cost)(gs:X.s=D.pilot.s):
+    regionEven t P0 f hv (H.choiceEven Z.request hb hF) i S_=
+      ((Υ P' β)/(Υ X β))^(tokenFuel t S_) • Z.grandEven t P0 hF hb i S_ := by
+  let S0:=(δs hb).symm S_
+  let l:=Υ P' β; let l':=Υ X β
+  let k:=tokenFuel t S_
+  have hh:tokenFuel t S0=k:=rfl
+  have h0:=matchEvenReal Z t P0 hF S0 i hb hv (H.choiceEven Z.request hb hF) ga gs
+  rw [show (δs hb) S0=S_ from MeasurableEquiv.apply_symm_apply _ _] at h0
+  calc
+    _=Z.patternEven t P0 hF β l' i S0:=h0.symm
+    _=l'⁻¹^k • Z.patternEven t P0 hF β 1 i S0:=by
+      simpa only [hh] using pulseEven Z t P0 hF S0 i _ l'
+    _=l'⁻¹^k • (l^k • Z.grandEven t P0 hF hb i S_):=by
+      rw [patternMasterEven Z t P0 hF S0 i hb (H.choiceEven Z.request hb hF),hh,
+        show (δs hb) S0=S_ from MeasurableEquiv.apply_symm_apply _ _]
+      rfl
+    _=(l/l')^k • Z.grandEven t P0 hF hb i S_:=by
+      rw [div_pow,div_eq_mul_inv,inv_pow,smul_smul,mul_comm (l'⁻¹^k)]
+
+
 lemma atTextEven (he:Fairy S' ιw S_)(a:Orbit ι):
     Z.patternEven t P0 hF z l a (yearT S_ M')=Z.patternEven t P0 hF z l a S_:=by
   have T:=taleEven_entire Z t P0 hF a
@@ -164,6 +196,10 @@ lemma fumeEven_fairy(z:ℂ)(S_:Ω)(a:Orbit ι)(he:Fairy S' ιw S_):
       Z.patternEven t P0 hF z (latticeFieldEstimatesB o z) a S_:=
   root_prefix _ _ (H.park.le) (fun _ a h=>atTextEven Z t P0 hF h a) S_ he a
 
+lemma precipRealEven (hb:β∈ Year R x)(a:Orbit ι): Z.precipEven t P0 hF β a= ∫ i,Z.tinyEven t P0 hF hb a i∂ Z.epoch hb:= by
+ let u:=Z.peer hb; let v:=Cay.rune β y; let g(i):=Z.tinyEven t P0 hF hb a i; let f:= Z.fumeEven t P0 hF (β:ℂ)
+ unfold precipEven; rw [comp_apply,←Complex.ofReal_div,←Cay.rune_s (Z.toLid.pos hb) Z.toLid.night, pour_real _ (Z.toLid.scaling_p hb) Z.toLid.park (Z.fumeEven t P0 hF (β:ℂ) a) (((Z.fumeEven_m t P0 hF (β:ℂ)).comp ((show Measurable (fun _:Ω=>a) from measurable_const).prodMk measurable_id)).stronglyMeasurable) (fun i=>(pay_prefix ..).symm)]
+ change _=∫ i,g i∂ Z.epoch hb; rw [← (Z.epoch_move hb).symm.integral_comp' g]; exact integral_congr_ae ((posed_ae (S:=S') (Z.toLid.scaling_p hb) Z.toLid.park).mono fun i p=> (fumeEven_fairy Z t P0 hF _ i _ p).trans (Z.patternRealEven t P0 hF i a hb))
 end Cellar
 end Pitching
 end YM.CF.Py.Rate
