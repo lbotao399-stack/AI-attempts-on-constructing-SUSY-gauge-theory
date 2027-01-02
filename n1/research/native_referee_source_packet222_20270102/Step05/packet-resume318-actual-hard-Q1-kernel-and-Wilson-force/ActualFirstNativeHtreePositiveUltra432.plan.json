@@ -1,0 +1,32 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeUncutLtreeLinear432.lean",
+      "module": "ActualFirstNativeUncutLtreeLinear432",
+      "sourceSHA256": "c1a3c4ca154313edd82e765bcc2a2bf9ffdfeb5aba074e50e2964f6ef9588d85",
+      "originalImports": [
+        "import ActualFirstNativeFlatStationaryRowsCore432",
+        "import ActualFirstNativeRootedBondLinearMap432",
+        "import ActualOldPhysicalReadClosureCore432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeUncutHtreePosDef432.lean",
+      "module": "ActualFirstNativeUncutHtreePosDef432",
+      "sourceSHA256": "af7faf23db056559158ccf33b985598830912c7cd78034ceb1fe198d61f69072",
+      "originalImports": [
+        "import ActualFirstNativeUncutLtreeLinear432",
+        "import ActualFirstNativeTreeRootCaseFromCompound432",
+        "import Mathlib.LinearAlgebra.Matrix.PosDef"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstNativeHtreeKernelUltra432",
+    "import ActualFirstNativeHardPhysicalUltraBase432",
+    "import ActualFirstNativeRootedBondLinearMap432",
+    "import ActualOldPhysicalReadClosureCore432",
+    "import Mathlib.LinearAlgebra.Matrix.PosDef"
+  ],
+  "bundleSHA256": "0a3ddd1662aea8c3d58520881483137e951de1484301f8a6835700c3bc5b76cf"
+}

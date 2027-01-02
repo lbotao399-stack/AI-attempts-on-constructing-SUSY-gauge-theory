@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeMIDCore432",
+  "sourceSHA256": "c4c41df2283b9cb1aa31092ccb32c7bf33b87c538a8626b71426afd11cf43884",
+  "logSHA256": "a0eefe7028e0087b67efa1fa38ceec279176682e6fe7ddb429b96eb39f7f167a",
+  "objectSHA256": "a2f13930e724e4044d3ed93881e547e9876b4585a039897960e180d6c992e71e",
+  "exit": 0,
+  "wallSeconds": 14.094043324002996,
+  "directImports": {
+    "ActualFirstNativeFieldToPaper432": "3c7c19b07b0b0ccbab7febac0640b660d06d740322448cc34bc4e5e1c6c246ca",
+    "ActualFirstRawMIDFromNativeMeasurable432": "5222a2c7a82efa831e8ad92f69f261b5ee3cfb957150937f34ebf238a6f0ee6b"
+  }
+}

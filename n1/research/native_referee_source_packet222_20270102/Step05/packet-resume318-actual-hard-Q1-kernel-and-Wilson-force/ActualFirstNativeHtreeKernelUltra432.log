@@ -1,0 +1,44 @@
+ActualFirstNativeHtreeKernelUltra432.lean:47:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFirstNativeUncutE1CurlZero432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstNativeHtreeKernelUltra432.lean:67:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFirstNativeUncutE1QZero432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualFirstNativeReferenceHardPull432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeUncutE1CurlZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeUncutE1QZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualFirstNativeHtreeKernelUltra432.lean:153:25: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵a̵p̵e̵r̵.̵u̵n̵i̵t̵S̵t̵e̵p̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵,̵f̵r̵o̵m̵N̵a̵t̵i̵v̵e̵S̵i̵t̵e̵C̵o̵o̵r̵d̵]̵[̲P̲a̲p̲e̲r̲.̲u̲n̲i̲t̲S̲t̲e̲p̲,̲ ̲h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲,̲ ̲f̲r̲o̲m̲N̲a̲t̲i̲v̲e̲S̲i̲t̲e̲C̲o̲o̲r̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeHtreeKernelUltra432.lean:171:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFirstNativeTreeRootCaseFromParent432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualFirstNativeTreeRootCaseFromParent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeUncutTreeKernel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

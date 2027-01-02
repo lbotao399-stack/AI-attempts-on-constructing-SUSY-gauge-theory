@@ -1,0 +1,14 @@
+{
+  "Step05ActualNativePriorUnsignedCore432": {
+    "ActualRegisteredPositiveFaceCore432": "323cc84420a3f73bee308fdb3f21333003b4c7737ac3d2062f34ae95dd06fe4f",
+    "Step05ActualRawTopPhysicalCovFaceFirst432": "fb4b906c5cad9abb11b16d42bfdadd3e59be5e158d30c1806063798329fd7e43",
+    "ActualOldUncutPhysicalCellEquivCore432": "5a73ef6682c239308fe4fd9601e9e2c1b4264f0d2b4ca38f544b6dd3f59ad814",
+    "ActualOrdinaryPositiveRowsSymbol432": "a9c7b3a47b05057f24524ea4cd62eae78942cc2b3a3f57f9fdfeae8923e0b08f"
+  },
+  "ActualOldUncutPhysicalCellEquivCore432": {
+    "ActualOldNativeRegisteredResidueCore432": "136976a54d8aff696f4e41cc7343df85e4fcd2d2b8ad11366b91b6cae5262dfa",
+    "OriginalActualNativeCanonicalLiftPath851": "0443e2e6d22acfe85559562f11918e2930693fe56a8ecd44ca2a3340fd0f884c",
+    "OriginalActualCenteredCellLabelCount851": "b38097e128d2b947e178feb8eae68a69fca30c354a8467bed479b8eb06ee3d67",
+    "Mathlib.Data.Fintype.EquivFin": "39d157c63464325937f2a097e24a31df3d9cbe502e6c480ddd3ac26062bd51e9"
+  }
+}

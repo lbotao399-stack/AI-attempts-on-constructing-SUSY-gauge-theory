@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeDirectSmoothCorrectorFieldWeight432",
+  "sourceSHA256": "79385523325636f41c06c4a69418a8454c4dd83c595b778fb0b959453c8db758",
+  "logSHA256": "7f5df048e214b9fa7048de9b6d76070eb73fde2ef4e096161f856ba25319cc67",
+  "objectSHA256": "600b38f21327703d55838814236c64ec8e99d5751e94ae44f5224e3e31b58afa",
+  "directImportObjects": {
+    "ActualNativeFlatScalarWordJetEnvelope432": null,
+    "ActualOldNativeDirectSmoothCorrectorCommonJet432": "2d7e051202bc300312a6c17ab0c5f6c8203c0213c9a7da8e84a99f14f661ee2e",
+    "ActualNativeCommonFieldJetClosure432": null
+  },
+  "exit": 0,
+  "wallSeconds": 10.560600144999626
+}

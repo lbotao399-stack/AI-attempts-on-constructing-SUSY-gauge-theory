@@ -1,0 +1,5 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeCommonPathEvaluatedDerivativeBudget432.lean:46:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeCommonPathEvaluatedDerivativeBudget432.lean:51:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualNativeCommonPathEvaluatedDerivativeBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

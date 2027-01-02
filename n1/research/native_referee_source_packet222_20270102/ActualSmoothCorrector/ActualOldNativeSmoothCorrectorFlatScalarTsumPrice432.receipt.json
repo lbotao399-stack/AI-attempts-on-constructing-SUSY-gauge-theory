@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeSmoothCorrectorFlatScalarTsumPrice432",
+  "sourceSHA256": "d51e357d6f34c107678022fc81877460d1a3ed60ca04e5e5b024fbfe19787fda",
+  "logSHA256": "b594e4bc1959996b0e21205b552a988b5fb123fdf5209f27da87f8c76e050eca",
+  "objectSHA256": "5dffd353919b79471d9ac064665ba6470fb4d34f79fe8bb3627437b87ea89cba",
+  "directImportObjects": {
+    "ActualOldNativeDirectSmoothCorrectorCommonJet432": "2d7e051202bc300312a6c17ab0c5f6c8203c0213c9a7da8e84a99f14f661ee2e",
+    "ActualOldNativeFirstW1CorrectorFullPrice432": null,
+    "ActualNativeFlatScalarWordTsumFubini432": null
+  },
+  "exit": 0,
+  "wallSeconds": 9.094799356000294
+}

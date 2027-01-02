@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeLocalSeriesDerivativePrice432",
+  "sourceSHA256": "3ff7ae619e8b8cfda0e7add36ab2e6941597feb6593094fcd6734220863de7bd",
+  "logSHA256": "7fbccba6c3f71bad15e10873ce4eba7a17d5f7a879b41a81f1b54b4099cc60f5",
+  "objectSHA256": "def8c2e9999204ea0257aceab28049b3d4b5fb48af837a36f653316368990217",
+  "exit": 0,
+  "wallSeconds": 7.550751386002958,
+  "directImports": {
+    "ActualOldNativeLocalC2Series432": "8f16250fad8dea6ecbbac56b7f0df5adb8b4dc5e0251fb1643fbee2be7c51b1b",
+    "Mathlib.Analysis.Normed.Group.InfiniteSum": "90f70bfd5d9c124ca1ad138e4b04a19bcd2edc0b0f67e86da7f04f7ff95d6598"
+  }
+}

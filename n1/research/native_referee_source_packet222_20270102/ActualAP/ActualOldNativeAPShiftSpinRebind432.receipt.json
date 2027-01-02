@@ -1,0 +1,14 @@
+{
+  "module": "ActualOldNativeAPShiftSpinRebind432",
+  "sourceSHA256": "d8faf25bab7e6872a5968aa4c1f059fbe0036287791ea91201bb05c3e401ea6f",
+  "logSHA256": "3584a8e7bbc58017dcbe0f54ced2fb279d31f78d77564dd37d876f0113d0c7fe",
+  "objectSHA256": "4942ad61d974680f6f998c462f41ce5ffb9a42489aca837efbd9236507b45c88",
+  "directImportObjects": {
+    "ActualOldNativeBareCutProjectionPaths432": null,
+    "ActualOldNativeScheduledPairBorel432": null,
+    "XuGap.ActualU1AdjointAlgebraU01": null,
+    "YM.CF.Lattice.Frame": null
+  },
+  "exit": 0,
+  "wallSeconds": 7.790648131001944
+}

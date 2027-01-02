@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeAPHSlackPlaqRebind432",
+  "sourceSHA256": "c85c23b4f012c9034236a6523bd2839283fad72a16a6a1c017cafa550dc75299",
+  "logSHA256": "55e26afc30f6215f7fc85332f51653f57afe0aa01452b869138eaf3027167878",
+  "objectSHA256": "8fff3611e9bb0130e134267d62772b16a49e8c54893bf54b3d214d10ce4f2346",
+  "directImportObjects": {
+    "ActualOldNativeAPShiftSpinRebind432": "4942ad61d974680f6f998c462f41ce5ffb9a42489aca837efbd9236507b45c88",
+    "XuGap.ActualU1GaugeAdmissionU01": null
+  },
+  "exit": 0,
+  "wallSeconds": 26.378668379999
+}

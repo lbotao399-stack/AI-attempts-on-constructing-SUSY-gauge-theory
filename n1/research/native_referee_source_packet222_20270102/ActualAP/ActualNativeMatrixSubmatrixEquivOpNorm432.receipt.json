@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeMatrixSubmatrixEquivOpNorm432",
+  "sourceSHA256": "53bcd6ba23b072595438374ae301bc2ac9145e660a2c0b376c50460924ce83f5",
+  "logSHA256": "2d605da3487d415b6e5e033cfdc561675c1a25df9148c0b78b0d01ab301e0213",
+  "objectSHA256": "089bc6219999d074e2f6555065e9a2555bc422981f532c7ca0e883bef03e8ff6",
+  "exit": 0,
+  "wallSeconds": 12.768331343002501,
+  "directImports": {
+    "Mathlib.Analysis.CStarAlgebra.Matrix": "f1b10b2dff76086dbb9162e47e3c60a0dd6d1bfd2b8e94d8e2945c4d751537a9",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  }
+}
