@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeW1SlotOutRead432",
+  "sourceSHA256": "64d192543faaa9604f18cab501a3835d8636ddbb2143dbbdde10125367b2d872",
+  "logSHA256": "ddb9dadc250087645f19ab93b0814877b78cd6d25d45e35a9f3919c1200b97d1",
+  "objectSHA256": "ec27e7627f883d317efa3047404cb39504dc74763ffab452ecd81920eb9d3069",
+  "exit": 0,
+  "wallSeconds": 6.023622341999726,
+  "directImports": {
+    "ActualFirstNativeThreeGridTokenValue432": "15e5ee190266e4e82d52a55c046560974ecd3f840aee17e3b3c99a71e085a407",
+    "ActualOldNativeXiLiteralW1Values432": "13f02cf9dea5cd972cc40220e00c982da35d17a4dab84b978a91af301bfc2527"
+  }
+}

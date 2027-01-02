@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeCommonConstantFieldValue432",
+  "sourceSHA256": "7c8fb7eef7ec77cec77c9717936d5db1acfa4e9cd6996f7ef1825f9e75fa9e1b",
+  "logSHA256": "b65c20b0b676feede048233403a28dcb83a945ca177d0234264b9ed4d8f65ff0",
+  "objectSHA256": "5955ae3c766e176413c12a22033f6b77429bdbc878cbaa5670e782d8e68d63cc",
+  "directImportObjects": {
+    "ActualNativeBareProjectionFieldBudget432": "8b4c9b31cda070be4f0154b5fd4fd16e4ccc868cd8918a083b437e66be2ffda2"
+  },
+  "exit": 0,
+  "wallSeconds": 4.390909636997094
+}

@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeLiteralOccurrenceShape432",
+  "sourceSHA256": "eebf5ce72edea28e5e45722fd91d04b05eb4a9b7fdb529b79ffe00258b807e51",
+  "logSHA256": "fd49379e3860670208f0fe818954c2d6eea5d96ef701ddcb777a0f286986fad1",
+  "objectSHA256": "6489a425fec2e4e198b52f309944f765ea14d6d48c7aecbd91c6d3e9f96ffeb4",
+  "directImportObjects": {
+    "ActualOldNativeFixedCountableShape432": "e5a714a1dd97d122d819da8e6501e1cf1f3e48afb1f025efe14567bf143e5857"
+  },
+  "exit": 0,
+  "wallSeconds": 5.416156125997077
+}

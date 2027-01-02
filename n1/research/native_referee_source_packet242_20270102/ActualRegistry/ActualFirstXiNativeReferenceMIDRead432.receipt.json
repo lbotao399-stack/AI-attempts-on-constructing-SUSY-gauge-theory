@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstXiNativeReferenceMIDRead432",
+  "sourceSHA256": "0c6921593d40626f6efc754e734905282019b0fd9c3577db3dddc562ee55ddcc",
+  "logSHA256": "7669cbbc606f567fd36f142c6da5f409d8e32e652548c495f82fe9dba833bbf6",
+  "objectSHA256": "76bbc6e3619110d1575d658a69aa9ebb8d27a91cd442abe07e32c3b8fbd99146",
+  "exit": 0,
+  "wallSeconds": 14.876054331994965,
+  "directImports": {
+    "ActualFirstXiNativeScheduledReferenceRead432": "31eec20f1cfeb128da024d9a4c73092bfad03b24cbeacbf17f69bd80b353575d",
+    "ActualFirstNativeMIDReadEqOfClosure432": "50fbee0832de05b33d5908408afd60cdf84d4b6dc7422e2bfb5441fb8d410c24"
+  }
+}
