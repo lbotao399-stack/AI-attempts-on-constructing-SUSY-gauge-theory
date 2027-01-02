@@ -1,0 +1,21 @@
+Original #1639 author-distribution assembled source file SHA256 (local extracted source):
+```
+67c690381ac896a82c0307d9426fff9fcdc60b5b2a5c9479638c1333b5d9b0bb  YM/CF/Scree/Neutral.lean
+d7d7f289531ddb0d8556d0d05cfc3681f0e928e6263f8e50454dec9db3ebb576  YM/CF/Scree/Brief.lean
+770b220443b9abbe3893f083e8ba560818fe8888f1b1bc67fdb4e57cab897126  YM/CF/Vow/Peso.lean
+d2589de562e1e51a5b13da2a6ce3aaa3f9de57dba3391f0d2a57de6033aff4ec  YM/CF/Scion/Calm.lean
+4a95e48a429786947fec1d518a4300df09202b80304b013da25f52dd6547e800  YM/CF/Scion/Yoke.lean
+97379619a638f63f724f21ed8ce2b5571d15b3067eeb26cfe3f98faa05ba5854  YM/CF/Urn/Role.lean
+d17aa463796965d5774455e2c879cd23fce54d9a96ee187dd09525713e53c1e3  YM/CF/Eire/Calm.lean
+96caa98c2f0c5a32d67601588564de7cb96ad86eb14b84068c042b13a8cf74de  YM/CF/Eire/Rule.lean
+8bfb70bfaab7bc922fd42783bc796cf26f20d078771fe526bf499873b1466925  YM/CF/Eire/Wing.lean
+672ece618dc0b63dc5aeed173fca75f9b5447f3093da200be284c11767942604  YM/CF/Eire/Wilt.lean
+c034fd0ccb48c22cc20eb84d63d02fe8d935447f5a7b2e1405284f64763a57c2  YM/CF/Pith/Seed.lean
+c39129abc03c74c9f3419739c36c15535c19c162220e4a4e3431549719e1af2e  YM/CF/Yaw/Wane.lean
+52c749888094d1e5e3fc74c059e137f814377d9bf6280c35179e39c576d5e188  YM/CF/Rue/Poly.lean
+96af361bd3710833aa08716a1b6919bf3b630caee15d2c35d32527f00044fa0e  YM/CF/Wray/Raw.lean
+7fa02d4a64076fab03cd28442822f4de2a172cad6e58b7216dcbebc9186e8efe  YM/CF/Wray/Past.lean
+6ed17da827580317f4489ece673fe819438057b35d6df9f1d8597ce3e8e5459f  YM/CF/Wray/Tree.lean
+89dc529a5cb36e654cc9366d52e5cb8273253d3255adc16aec76efa15e404b3b  YM/Push/ABSOLUTE_SUMS/Footprint.lean
+```
+9599 finite exact diagnostics of phase exponents, force mask equality, and linear gift; source-level argument only.
