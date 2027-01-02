@@ -14,7 +14,7 @@ import ActualExplicitMasterRegionProductJan02
 import ActualExplicitGlobalComponentSignatureJan02
 import ActualExplicitGaugeMasterReadsJan02
 import ActualExplicitGlobalGuardPacketsJan02
-import ActualExplicitRareRoleVariantsJan02
+import ActualExplicitOwnerSelectionTraceJan02
 import ActualExplicitNativeProvenanceFiberBridgeJan02
 import ActualExplicitMasterNumericReentryJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
@@ -1078,7 +1078,12 @@ local notation "GlobalAssign" a b=>ActualOldLaterInheritedWickAssignment432 WMas
 -- Original independent physical source choices (including old
 -- factor/region/optional/rare ordinals), not a separate proof-only
 -- decoded geometric tensor index.
-variable {PhysicalSource:Type}[Fintype PhysicalSource]
+-- Every independent original source choice is a local physical
+-- key label, with its actual finite source roster. Full source
+-- is the dependent product; no unrelated global ordinal can
+-- reproduce the same local occurrence multiple times.
+variable (IndependentSource:Key→Type)[∀k,Fintype (IndependentSource k)]
+local notation "PhysicalSource"=>∀k:Key,IndependentSource k
 local notation "GlobalRecipe"=>ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) (fun e:E=>mult (.inl e))
 variable (globalTicket:O→Ticket)
 local notation "GlobalRareDefault"=>actualExplicitMasterGlobalDefaultKeysJan02
@@ -1260,8 +1265,68 @@ local notation "GlobalTable"=>fun p:GB=>
   actualExplicitTrueGlobalMasterRecordJan02 p.1.1 IGlobal (List.ofFn p.1.2.2)
     p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1
     (List.ofFn p.1.2.1.2.2.2.2) p.2
+local notation "Trace"=>ActualExplicitOwnerSelectionTraceJan02 Key Bs Mark
+  (ActualSlots (Slot N.val)) (SignedSlot (Slot M.val))
+  (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+  IndependentSource
+/-- Full local original key source identity, expressed without
+the global word ordinal j or global numeric Fin indices as
+local identities. Actual region and inherited role ordinals
+remain original source ordinals. -/
+def actualExplicitGlobalOwnerTraceJan02(p:GB)(k:Key):Trace:=by
+  classical
+  let l:=p.1.1
+  let cs:=List.ofFn p.1.2.2
+  let j:=p.1.2.1.1
+  let a:=p.1.2.1.2.1
+  let b:=p.1.2.1.2.2.1
+  let d:=p.1.2.1.2.2.2.1
+  let bs:=List.ofFn p.1.2.1.2.2.2.2
+  let choices:=p.2
+  let prior:List (ℕ×Bs×Finset Mark):=
+    ((List.finRange GlobalRoles.length).filterMap (fun i=>
+      if actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (GlobalRoles.get i)
+      then some (i.val,(p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1) else none))
+  let ords:=actualExplicitRegionalOrdinalDecodeJan02
+    ((regionsM.reverse.map (fun r=>r.2.length))) j.val
+  let regions:List(ℕ×ℕ):=(List.finRange regionsM.reverse.length).filterMap (fun i=>
+    if regionKey (regionsM.reverse.get i).1=k then
+      (ords[i.val]?).map (fun n=>(i.val,n)) else none)
+  let word:=actualOldComparisonOwnedRosterAt432 () regionsM j
+  let assignment:List (ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank):=
+    if hv:actualOldValidBasisProvenance432 a bs∧bs.length=GlobalRoles.length∧b⊆word.value.raw.toFinset then
+      let own:=actualOldPregraphPhysicalSlotGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder
+        regionKey a b bs hv.1 hv.2.1 word hv.2.2
+      let key:=actualOldLaterInheritedThreeListKey432 a b
+      ((List.finRange (a.card+b.card)).filter (fun i=>own (key i)=some k)).map
+        (actualExplicitAbsoluteSlotLabelJan02 key
+          (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank d)
+    else []
+  let Evariant:Option (Bool×Option ℕ):=match actualOldComponentInheritedRole432 DMn.shape SLMn.shape
+    mult Bset Kset O k with
+    | some (.inl e)=>if he:e∈GlobalE then
+      some (remoteComplete l IGlobal cs j a b d bs e,
+        (actualExplicitEAlternativeRepresentativeJan02 (remoteComplete l IGlobal cs j a b d bs e)
+          (globalCompanionArgs l j a b d bs e).length (choices.1 ⟨e,he⟩)).map Fin.val)
+      else none
+    | _=>none
+  let DefaultRep:Option ℕ:=match actualOldComponentInheritedRole432 DMn.shape SLMn.shape
+    mult Bset Kset O k with
+    | some (.inr (.inl q))=>if hq:q∈GlobalRareDefault then some (choices.2 ⟨q,hq⟩).val else none
+    | _=>none
+  exact ⟨⟨k,l k⟩,prior,regions,assignment,Evariant,DefaultRep⟩
+
 local notation "Signature"=>ActualExplicitComponentSignatureJan02 DMn SLMn mult sites r Kset O
 variable (baseGlobalZ:Signature→Finset Act)
+
+/-- Exact numerical local source identity image; not merely
+a set of support/read signatures. Each original dependent
+selected branch restricts to these local physical label records.
+Identical outside completions contribute once to this local roster. -/
+def actualExplicitGlobalMasterDistinctLocalRosterJan02(anchor:Key)(σ:Signature):=
+  actualExplicitDistinctLocalSourceRosterJan02 (Source:=Trace) DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable actualExplicitGlobalOwnerTraceJan02 anchor σ
 
 def actualExplicitGlobalMasterClassRawJan02(anchor:Key)(σ:Signature):Finset (Link N.val):=
   actualExplicitComponentRawUnionJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF globalOrder
@@ -1269,6 +1334,28 @@ def actualExplicitGlobalMasterClassRawJan02(anchor:Key)(σ:Signature):Finset (Li
 def actualExplicitGlobalMasterClassZJan02(anchor:Key)(σ:Signature):Finset Act:=
   actualExplicitComponentZUnionJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF globalOrder
     allGlobal GlobalTable wMaster baseGlobalZ anchor σ
+
+/-- Same raw/explicit-Z population after quotienting ONLY
+identical complete local original occurrences (not signature).
+The local positive sum uses the resulting finite roster once.
+This does not yet prove master→local numeric evaluator equality. -/
+theorem actualExplicitGlobalMasterLocalRawEqJan02(anchor:Key)(σ:Signature):
+    (actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ).biUnion
+      (actualExplicitLocalProjectionRawJan02 (Source:=Trace) DMn SLMn mult sites r Kset O)=
+      actualExplicitGlobalMasterClassRawJan02 anchor σ:=
+  actualExplicitLocalRawPopulationEqJan02 (Source:=Trace) DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable actualExplicitGlobalOwnerTraceJan02 anchor σ hAll
+
+theorem actualExplicitGlobalMasterLocalZEqJan02(anchor:Key)(σ:Signature):
+    actualOldUsedCoordinates432 wMaster
+      ((baseGlobalZ σ ∪ (actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ).biUnion
+        (actualExplicitLocalProjectionZJan02 (Source:=Trace) DMn SLMn mult sites r Kset O)).image
+          (fun i=>(wMaster.loc i).1))=
+      actualExplicitGlobalMasterClassZJan02 anchor σ:=by
+  unfold actualExplicitGlobalMasterClassZJan02 actualExplicitComponentZUnionJan02
+  rw [actualExplicitLocalZPopulationEqJan02 (Source:=Trace) DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable actualExplicitGlobalOwnerTraceJan02
+    baseGlobalZ anchor σ hAll]
 
 /-- Actual physical selected gauge chart on the exact immutable
 global master class population. Its W/graph/scalar numerical
