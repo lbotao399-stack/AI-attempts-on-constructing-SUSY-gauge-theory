@@ -1,0 +1,26 @@
+ActualFirstNativeCoverReach432.lean:86:58: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵S̵i̵g̵n̵e̵d̵S̵t̵e̵p̵L̵i̵f̵t̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵]̵[̲a̲c̲t̲u̲a̲l̲S̲i̲g̲n̲e̲d̲S̲t̲e̲p̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeCoverReach432.lean:102:18: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstNativePathSquareCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeLocalCoverReadFromPath432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativePathBallCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativePathBallMem432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

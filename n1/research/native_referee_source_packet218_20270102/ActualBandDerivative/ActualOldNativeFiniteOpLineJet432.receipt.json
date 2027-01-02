@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeFiniteOpLineJet432",
+  "sourceSHA256": "20d60452c348dae0232e55fb7b9dbf77cb570dc9d696ae7289eb65a43b9837ba",
+  "logSHA256": "dc800049b52b4220ff3a760e6f41ff680034b61d6326b34747374284a6191168",
+  "objectSHA256": "3a8f965c8845d191606900da9023c99fb9cdfec6126f690605fb408d4722b055",
+  "directImportObjects": {
+    "ActualOldNativeFiniteOpPrice432": null,
+    "Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas": null,
+    "Mathlib.Analysis.Calculus.ContDiff.Deriv": null
+  },
+  "exit": 0,
+  "wallSeconds": 117.68313695799952
+}

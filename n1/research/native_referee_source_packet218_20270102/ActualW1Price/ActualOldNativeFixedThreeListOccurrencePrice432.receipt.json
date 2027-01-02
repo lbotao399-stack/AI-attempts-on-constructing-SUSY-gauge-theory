@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldNativeFixedThreeListOccurrencePrice432",
+  "sourceSHA256": "1d64cc50b9be9f0dfbe99254eb7c03a12762a95ce0e1cd7aaea83eb782197755",
+  "logSHA256": "80ef3b43f94ea885a6c191a2ac391736364ad8eedcdd3be0501bd7ef4ced604f",
+  "objectSHA256": "bc102faee5c9862bec2a412ac3b19f88ffa8dd77339b969241ba2dc5b574865e",
+  "exit": 0,
+  "wallSeconds": 113.11234148999938,
+  "directImports": {}
+}

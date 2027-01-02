@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeFirstRawCompoundCardCoherent432",
+  "sourceSHA256": "bd0b2925dc3a9eeb3f2c4078a979e46e90c063a3d316ba495ee9053f1d858b3b",
+  "logSHA256": "80009b756b924f63e07676261c9aab0e6101669a9d7086ab0fe0794f31b7dcef",
+  "objectSHA256": "37bf68b70342e1a551ef696b2f8ab8101bedb86e59895483da628d605bfc2833",
+  "exit": 0,
+  "wallSeconds": 23.152731062000385,
+  "directImports": {
+    "ActualOldNativeFirstNativeRegisteredMStructural432": "0082b3dd27c8d41971600106c0baa4bea0d5f4d8d3429e613b29ee79f22bb9e6"
+  }
+}
