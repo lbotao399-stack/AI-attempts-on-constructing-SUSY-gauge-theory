@@ -1,0 +1,4 @@
+fine side 4 V 16 active 720 max face incidence 8
+fine side 6 V 81 active 3645 max face incidence 8
+fine side 8 V 256 active 11520 max face incidence 8
+PASS 15885 exact active-link local curl fillings; max swaps 6 tested max incidence 8 all odd-root face rows exactly one active edge
