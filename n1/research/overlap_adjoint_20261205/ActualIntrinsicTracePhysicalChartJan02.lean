@@ -56,10 +56,17 @@ constructor on the actual intrinsic trace Raw/Z registry.
 Outside actual Bad(V) is retained in selected site geometry;
 outside unqueried fine/noise is empty. Not a global
 admitted class chart or independently fitted branch. -/
+def actualIntrinsicLocalSaturatedZJan02:Finset Act:=
+  actualOldUsedColorSaturated432 w ∅
+    (actualIntrinsicLocalZJan02 P V v cut Qcopy q r colored)
+
+/-- The original explicit colored registry is unchanged. Only
+the sampled coordinate set closes each already registered link
+under all three active colors, as in the original master. -/
 def actualIntrinsicTraceChartJan02:
     ActualOrdinaryHeldPhysicalCoordinates N Act (ActualOldAllChannelInputRow432 N M):=
   actualExplicitGaugeChartWithCopyQJan02 P V T v cut sites r UF dchart cfrozen χfrozen
-    raw (actualIntrinsicLocalZJan02 P V v cut Qcopy q r colored) (fun _=>0) y hy Qcopy
+    raw (actualIntrinsicLocalSaturatedZJan02 P V v cut Qcopy q r colored) (fun _=>0) y hy Qcopy
 
 theorem actualIntrinsicTraceChartRowsJan02:
     (actualIntrinsicTraceChartJan02 P V T v cut Qcopy q r UF dchart cfrozen χfrozen raw colored y hy).rows=
@@ -67,7 +74,17 @@ theorem actualIntrinsicTraceChartRowsJan02:
 
 theorem actualIntrinsicTraceChartUsedJan02:
     (actualIntrinsicTraceChartJan02 P V T v cut Qcopy q r UF dchart cfrozen χfrozen raw colored y hy).used=
-      actualOldComponentCoordinates432 w raw (actualIntrinsicLocalZJan02 P V v cut Qcopy q r colored):=rfl
+      actualOldUsedColorSaturated432 w raw
+        (actualIntrinsicLocalZJan02 P V v cut Qcopy q r colored):=by
+  classical
+  change actualOldComponentCoordinates432 w raw
+    (actualIntrinsicLocalSaturatedZJan02 P V v cut Qcopy q r colored)=_
+  ext i
+  change (i∈actualOldUsedCoordinates432 w raw ∪
+    actualIntrinsicLocalSaturatedZJan02 P V v cut Qcopy q r colored)↔_
+  simp only [Finset.mem_union,actualOldUsedCoordinates_mem432,
+    actualIntrinsicLocalSaturatedZJan02,actualOldUsedColorSaturationMem432,
+    Finset.notMem_empty,false_or]
 
 /-- Literal actual output Bad is used independently of the
 trace event. Every failed coarse physical face supplies its

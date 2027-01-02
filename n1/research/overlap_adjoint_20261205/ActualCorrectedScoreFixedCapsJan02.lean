@@ -56,6 +56,31 @@ def actualCorrectedChosenPriorStaticCapsJan02
   ((actualExplicitChosenPriorFactorsJan02 (Z:=Unit)
     (C.map (fun c _=>c)) I cs A bs).map (fun f=>f ()))
 
+/-- The exact actual prior recursion has at most two factors
+per actual chosen role and one terminal invalid zero. -/
+theorem actualCorrectedChosenPriorStaticCapsLengthJan02
+    (C:List (Finset Mark→Basis→ℝ))(I:Finset Mark)
+    (cs:List (Finset Mark×Finset Mark))(A:Basis)(bs:List (Basis×Basis)):
+    (actualCorrectedChosenPriorStaticCapsJan02 C I cs A bs).length≤2*C.length+1:=by
+  classical
+  unfold actualCorrectedChosenPriorStaticCapsJan02
+  simp only [List.length_map]
+  induction C generalizing I cs A bs with
+  | nil=>
+    cases cs <;> cases bs <;>
+      simp only [List.map_nil,actualExplicitChosenPriorFactorsJan02,List.length_nil]
+    all_goals try split <;> simp
+  | cons f fs ih=>
+    cases cs <;> cases bs <;>
+      simp only [List.map_cons,actualExplicitChosenPriorFactorsJan02,List.length_cons,List.length_nil]
+    all_goals try omega
+    rename_i ij cs bc bs
+    split
+    · have h:=ih ij.2 cs bc.2 bs
+      simp only [List.length_cons]
+      omega
+    · simp
+
 /-- Same exact chosen chain and collision factors; no independently
 chosen outside completion or extra factorial. -/
 theorem actualCorrectedChosenPriorStaticCapsBoundJan02
@@ -100,6 +125,17 @@ def actualCorrectedSelectedWickStaticCapsJan02
     (wo:∀i,O i→ℝ)(wp:∀i j,P i j→ℝ)(d:∀i,SlotChoice (O:=O)(P:=P) i):List ℝ:=
   ((actualExplicitSelectedWickFactorsJan02 (Z:=Unit) (fun _=>wo) (fun _=>wp) d).map
     (fun f=>f ()))
+
+/-- Exactly one actual factor per numbered slot, or one
+invalid matching zero. No countable path multiplicity appears
+in this finite selected score length. -/
+theorem actualCorrectedSelectedWickStaticCapsLengthJan02
+    (wo:∀i,O i→ℝ)(wp:∀i j,P i j→ℝ)(d:∀i,SlotChoice (O:=O)(P:=P) i):
+    (actualCorrectedSelectedWickStaticCapsJan02 wo wp d).length≤n+1:=by
+  classical
+  unfold actualCorrectedSelectedWickStaticCapsJan02 actualExplicitSelectedWickFactorsJan02
+  simp only [List.length_map]
+  split <;> simp
 
 /-- Selected open/pair/accept on the original matching: h=1 exactly
 as in the current unweighted coefficient score. Balance auxiliaries
