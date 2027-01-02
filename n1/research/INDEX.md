@@ -21,7 +21,7 @@ The written proofs of the construction. The notes `overlap_*.md` in this directo
 
 | directory | files | title | PRs |
 |---|---:|---|---|
-| [`overlap_adjoint_20261205`](overlap_adjoint_20261205) | 12266 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
+| [`overlap_adjoint_20261205`](overlap_adjoint_20261205) | 12273 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
 
 ## Adjoint overlap construction: supplements and reviews by milestone
 

@@ -25849,3 +25849,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [WeylTail](n1/research/overlap_adjoint_20261205/SelectedSector/WeylTail/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9162f78b71ccdc4c30f03548eb4293c6d4680735) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/edd963c0577e758fc52b1957be062f0923f856a9). Compare the entire even-degree family of physical test bounds with a single normalized capped measure and isolate the residual probability input.
 
 Staged trust-zero replay covered 2,103 modules, 23,185 constants and 8,844 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · A necessary and sufficient capped-law criterion for physical mixed words
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/EvenEnvelope/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[EvenEnvelope](n1/research/overlap_adjoint_20261205/SelectedSector/EvenEnvelope/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9aff7975070f10b9a22a3c6ad529d2e72c058025) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/912aac58c3e51939b94158bb2049a2140a53814d). Connect small singular values to the original signed law at equal Weyl chirality, retaining the contact and all possible zero modes. Use the repository's actual index divisibility result.
+
+Staged trust-zero replay covered 2,105 modules, 23,310 constants and 8,878 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
