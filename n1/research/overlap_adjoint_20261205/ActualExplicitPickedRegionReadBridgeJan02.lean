@@ -93,6 +93,48 @@ theorem actualExplicitPickedAtOrdinalJan02 {rs:List (Region×List PW)}
         | zero=>simp [hi]
         | succ k=>simpa using ih ht k
 
+/-- The picked list has exactly the original region-name list
+and length, even for zero-letter words, not a surviving-slot
+subset. This follows directly from the strict paired relation. -/
+theorem actualExplicitPickedNamesJan02 {rs:List (Region×List PW)}
+    {is:List ℕ}{ps:List (Region×PW)}
+    (h:ActualStrictPickedRegionOrdinalJan02.validPicks rs is ps):
+    ps.map Prod.fst=rs.map Prod.fst:=by
+  induction rs generalizing is ps with
+  | nil=>cases is <;> cases ps <;> simp_all [ActualStrictPickedRegionOrdinalJan02.validPicks]
+  | cons row rs ih=>
+    cases is with
+    | nil=>simp [ActualStrictPickedRegionOrdinalJan02.validPicks] at h
+    | cons i is=>
+      cases ps with
+      | nil=>simp [ActualStrictPickedRegionOrdinalJan02.validPicks] at h
+      | cons p ps=>
+        rcases row with ⟨r,ws⟩
+        rcases p with ⟨s,w⟩
+        obtain ⟨hrs,_,ht⟩:=h
+        subst s
+        simp [ih ht]
+
+/-- The original region key selects precisely one literal picked
+word when the actual declared names are distinct. -/
+theorem actualExplicitPickedRegionSingletonJan02 [DecidableEq Region]
+    (ps:List (Region×PW))(hn:(ps.map Prod.fst).Nodup)(p:Region×PW)(hp:p∈ps):
+    ps.filter (fun q=>q.1=p.1)=[p]:=by
+  induction ps with
+  | nil=>simp at hp
+  | cons a ps ih=>
+    have hnot:= (List.nodup_cons.mp (show (a.1::ps.map Prod.fst).Nodup from hn)).1
+    have htail:= (List.nodup_cons.mp (show (a.1::ps.map Prod.fst).Nodup from hn)).2
+    rcases List.mem_cons.mp hp with rfl|hp
+    · have hzero:ps.filter (fun q=>q.1=a.1)=[]:=by
+        apply List.filter_eq_nil.mpr
+        intro q hq
+        have hnq:q.1≠a.1:=fun he=>hnot (he ▸ List.mem_map.mpr ⟨q,hq,rfl⟩)
+        simp [hnq]
+      simp [hzero]
+    · have hne:a.1≠p.1:=fun he=>hnot (he.symm ▸ List.mem_map.mpr ⟨p,hp,rfl⟩)
+      simp [hne,ih htail hp]
+
 variable {N M:ℕ+}
 local instance : NeZero N.val:=⟨N.ne_zero⟩
 local instance : NeZero M.val:=⟨M.ne_zero⟩

@@ -38,6 +38,19 @@ def actualExplicitTraceOrbitReadsJan02(k:Owner):Finset Read:=by
     ((trace q).filter (fun v=>(trace k).any (fun a=>decide (cls a.1=cls v.1)))).toFinset.biUnion
       (fun v=>(Aread v).toFinset)
 
+/-- Only the full original member-key traces at the chosen
+physical component enter the above saturated read block. -/
+theorem actualExplicitTraceOrbitLocalEqJan02
+    (trace':Owner→List Label)(k:Owner)
+    (h:∀q,component q=component k→trace q=trace' q):
+    actualExplicitTraceOrbitReadsJan02 OP CP trace rO rC component k=
+      actualExplicitTraceOrbitReadsJan02 OP CP trace' rO rC component k:=by
+  classical
+  unfold actualExplicitTraceOrbitReadsJan02
+  apply Finset.biUnion_congr rfl
+  intro q hq
+  rw [h q (Finset.mem_filter.mp hq).2,h k rfl]
+
 theorem actualExplicitTraceOrbitReplayJan02(k:Owner):
     actualColorOrbitOwnerReadSetJan02 key own legRead k=
       actualExplicitTraceOrbitReadsJan02 OP CP trace rO rC component k:=by

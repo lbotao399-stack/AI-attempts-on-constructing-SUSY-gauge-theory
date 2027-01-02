@@ -38,6 +38,7 @@ import ActualExplicitOriginalRegionOrdinalJan02
 import ActualExplicitPickedRegionReadBridgeJan02
 import ActualExplicitGlobalMatchingFromFibersJan02
 import ActualExplicitProjectedFiberGraphJan02
+import ActualExplicitTraceOrbitReplayJan02
 import ActualRatioPhysicalColorSaturationJan02
 import ActualOrdinaryMeanDetColorJan02
 import ActualFreshCShortPhysicalSelectorJan02
@@ -3785,6 +3786,205 @@ def actualExplicitMasterTraceComparisonRawReadsJan02(t:Trace):List Read:=
     (fun p=>p.2.raw.map (fun a=>ActualOldPhysicalRead432.fineSite
       (actualOldComparisonUnderlyingCoord432 a).1))
 
+/-- The actual original selected reverse ordinal decodes to
+the same physical picked-row occurrence. Repeated values and
+empty words are distinguished by the index. -/
+theorem actualExplicitMasterTracePickedAtJan02(p:GB)(i:Fin regionsM.reverse.length):
+    actualExplicitMasterTraceRegionWordJan02
+      (i.val,((actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1)[i.val]'(
+        by rw [actualExplicitOriginalOrdinalAtCountJan02]; exact i.isLt))=
+      (actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked[i.val]? :=by
+  have hv:=actualExplicitOriginalOrdinalPickedValidJan02 () regionsM (gj p)
+  have h:=actualExplicitPickedAtOrdinalJan02 hv i.val
+  unfold actualExplicitMasterTraceRegionWordJan02
+  simpa [List.getElem?_eq_getElem] using h
+
+/-- Complete originally picked list, filtered by real physical
+owner, is recovered by decoding its local numbered trace.
+Both ordered blocks are functions of this single list. -/
+theorem actualExplicitMasterTracePickedListJan02(p:GB)(k:Key):
+    ((actualExplicitGlobalOwnerTraceJan02 p k).regions.filterMap
+      actualExplicitMasterTraceRegionWordJan02)=
+    (actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked.filter
+      (fun a=>globalRegionKey a.1=k):=by
+  classical
+  let picked:=(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked
+  have hv:=actualExplicitOriginalOrdinalPickedValidJan02 () regionsM (gj p)
+  have hnames:=actualExplicitPickedNamesJan02 hv
+  have hlen:picked.length=regionsM.reverse.length:=by
+    simpa [picked] using congrArg List.length hnames
+  have hpicked:picked=List.ofFn (fun i:Fin regionsM.reverse.length=>
+      picked.get (Fin.cast hlen.symm i)):=by
+    apply List.ext_get
+    · simp [hlen]
+    · intro i h1 h2
+      simp [List.get_ofFn]
+  have hname:∀i:Fin regionsM.reverse.length,
+      (picked.get (Fin.cast hlen.symm i)).1=(regionsM.reverse.get i).1:=by
+    intro i
+    have he:=congrArg (fun l:List Region=>l[i.val]?) hnames
+    simpa [picked,List.getElem?_map,List.getElem?_eq_getElem i.isLt,hlen] using he
+  unfold actualExplicitGlobalOwnerTraceJan02
+  change ((List.finRange regionsM.reverse.length).filterMap _).filterMap _=_
+  rw [List.filterMap_filterMap,hpicked,List.ofFn_eq_map]
+  simp only [List.filter_map,Function.comp_def]
+  apply List.congr
+  intro i
+  have hi:=actualExplicitMasterTracePickedAtJan02 p i
+  have hlenO:=actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)
+  by_cases h:globalRegionKey (regionsM.reverse.get i).1=k
+  · simp [h,←hname i,List.getElem?_eq_getElem,hlenO,hi,picked,hlen]
+  · simp [h,←hname i]
+
+/-- Original raw comparison incidence is the original owned
+all-raw-letter expansion, transposed to the same selected
+picked words at this key. In contrast the numerical base read
+is in chronological region order. -/
+theorem actualExplicitMasterTraceRawComparisonEqJan02(p:GB)(k:Key):
+    actualExplicitGlobalComparisonRawReadsJan02 DMn SLMn mult sites r Kset O () regionsM
+      globalRegionKey (gj p) k=
+      actualExplicitMasterTraceComparisonRawReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
+  unfold actualExplicitGlobalComparisonRawReadsJan02 actualExplicitMasterTraceComparisonRawReadsJan02
+  rw [actualExplicitOriginalOwnedLettersFromPickedJan02,
+    actualExplicitMasterTracePickedListJan02]
+  simp [List.filter_flatMap,List.flatMap_filter,Function.comp_def,List.map_flatMap,List.map_map]
+
+/-- The actual fresh declared region names are distinct; the
+same picked list contains exactly one actual word for each
+name. Reverse its selected physical owner trace to recover
+the chronological original base read order, not a sorted
+value list. -/
+theorem actualExplicitMasterTraceComparisonEqJan02(p:GB)(k:Key)
+    (hNames:Function.Injective regionNames):
+    ((regionsM.map Prod.fst).filter fun a=>globalRegionKey a=k).flatMap
+      (MasterComparisonRead (gj p))=
+      actualExplicitMasterTraceComparisonReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
+  classical
+  let picked:=(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked
+  have hp:=actualExplicitPickedNamesJan02 (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM (gj p))
+  have hn:(picked.map Prod.fst).Nodup:=by
+    rw [hp,List.map_reverse]
+    simp [regionsM,List.nodup_ofFn,hNames]
+  unfold actualExplicitMasterTraceComparisonReadsJan02
+  rw [List.filterMap_reverse,actualExplicitMasterTracePickedListJan02,List.filter_reverse]
+  rw [←List.map_reverse] at hp
+  rw [←List.reverse_inj.mp hp]
+  simp only [List.filter_map,List.flatMap_map,Function.comp_def]
+  apply List.flatMap_congr
+  intro a ha
+  have hpa:a∈picked:=by simpa [picked] using (List.mem_filter.mp ha).1
+  unfold actualOldSelectedComparisonRegionReads432
+  rw [actualExplicitPickedRegionSingletonJan02 picked hn a hpa]
+  simp
+
+/-- True saturated geometry block, using the exact original
+absolute input-owner relation on a candidate complete family.
+The same-site physical type relation is certified before
+graph by the complete local support disjointness. -/
+def actualExplicitMasterTraceOrbitBlockJan02(t:Key→Trace)(component:Key→Key)(k:Key):List Read:=
+  ((actualExplicitMasterTracePriorReadsJan02 k (t k)).toFinset∪
+    actualExplicitTraceOrbitReadsJan02
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+      (fun q=>(t q).assignment)
+      (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads
+      component k).toList
+
+theorem actualExplicitMasterTraceOrbitBlockEqJan02(p:GB)(k:Key)(component:Key→Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hlocal:∀i j a b,actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=some a→
+      actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p j)=some b→
+      actualColorOrbitSlotClassJan02 (gkey p i)=actualColorOrbitSlotClassJan02 (gkey p j)→
+      component a=component b):
+    MasterOrbitGeometryReads p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      actualExplicitMasterTraceOrbitBlockJan02 (actualExplicitGlobalOwnerTraceJan02 p) component k:=by
+  classical
+  let own:=actualExplicitMasterSlotOwnOfValidJan02 p hv
+  have ho:∀i,∃q,own (gkey p i)=some q:=by
+    intro i
+    obtain ⟨q,_,hq⟩:=
+      actualOldPregraphPhysicalSlotGasKey_cover432 DMn.shape SLMn.shape mult Bset Kset O
+        globalOrder globalRegionKey (ga p) (gc p) (gbs p) hv.1 hv.2.1 (gword p) hv.2.2.2
+        (fun r=>hAll _) i
+        (by
+          have hh:=(actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) (gkey p i)).mp ⟨i,rfl⟩
+          rcases hh with ⟨x,hx,rfl⟩|⟨x,hx,rfl⟩
+          · exact Or.inl ⟨⟨x,hx⟩,rfl⟩
+          · exact Or.inr ⟨⟨x,hx⟩,rfl⟩)
+    exact ⟨q,hq⟩
+  unfold actualExplicitMasterDecodedGeometryJan02
+  rw [dif_pos hv,dif_pos hm]
+  unfold actualExplicitGeometryOrbitArgumentReadsJan02 actualExplicitMasterTraceOrbitBlockJan02
+  rw [actualExplicitMasterPriorReadsOfValidJan02 p hv k]
+  have he:=actualExplicitTraceOrbitReplayJan02 (gkey p)
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+    (gd p) own (fun q=>(actualExplicitGlobalOwnerTraceJan02 p q).assignment) ho
+    (actualExplicitMasterTraceAssignmentsOfValidJan02 p hv)
+    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads
+    component hlocal k
+  congr 2
+  -- The decoded geometric owner is the unique original owner,
+  -- and its own path arguments are the original assigned reads.
+  convert he using 1
+  funext x
+  by_cases hx:x∈Set.range (gkey p)
+  · obtain ⟨i,rfl⟩:=hx
+    simp [own,actualExplicitDecodedWholeSiteGeometryJan02,actualExplicitMasterSlotOwnOfValidJan02]
+  · simp [hx]
+
+theorem actualExplicitMasterTraceOrbitBlockLocalEqJan02
+    (t t':Key→Trace)(component:Key→Key)(k:Key)
+    (h:∀q,component q=component k→t q=t' q):
+    actualExplicitMasterTraceOrbitBlockJan02 t component k=
+      actualExplicitMasterTraceOrbitBlockJan02 t' component k:=by
+  unfold actualExplicitMasterTraceOrbitBlockJan02
+  rw [h k rfl]
+  congr 2
+  exact actualExplicitTraceOrbitLocalEqJan02 _ _ _ _ _ component
+    (fun q=>(t' q).assignment) k (fun q hq=>congrArg ActualExplicitOwnerSelectionTraceJan02.assignment (h q hq))
+
+/-- Exact ordered original complete key read. All blocks except
+the saturated orbit geometry are directly replayed by this
+key's trace; the orbit block is the finite union of actual
+same-site physical-type dependencies from its own component,
+never an independent numerical callback. -/
+def actualExplicitMasterTraceCompleteReadJan02(k:Key)(tr:Trace)(orbit:List Read)
+    (P:Packet):List Read:=
+  globalReads k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++
+  actualExplicitMasterTraceGeometryReadsJan02 k tr++orbit++
+  (P.raw.toList.map ActualOldPhysicalRead432.raw)++
+  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster
+    (actualOldSelectedPostRoleOfKey432 DMn SLMn mult Bset Kset O k)++
+  actualExplicitMasterTracePriorReadsJan02 k tr++
+  actualExplicitMasterTraceComparisonReadsJan02 tr++
+  actualExplicitMasterTraceComparisonRawReadsJan02 tr++
+  actualExplicitMasterTraceInputSitesJan02 tr++
+  actualExplicitMasterTraceOwnedReadsJan02 tr
+
+theorem actualExplicitMasterTraceCompleteReadEqJan02(p:GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hNames:Function.Injective regionNames):
+    (GlobalTable p).keyRead k=actualExplicitMasterTraceCompleteReadJan02 k
+      (actualExplicitGlobalOwnerTraceJan02 p k)
+      (MasterOrbitGeometryReads p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
+      (actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
+        MasterMandatory MasterOptional (MasterPriorOrbitOf p) k):=by
+  classical
+  unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
+  rw [dif_pos hv]
+  unfold actualOldProvenanceKeyCompleteRead432 actualExplicitGlobalBranchBaseReadsJan02
+    actualExplicitMasterTraceCompleteReadJan02
+  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
+    actualExplicitMasterPriorReadsOfValidJan02 p hv k,
+    actualExplicitMasterTraceComparisonEqJan02 p k hNames,
+    actualExplicitMasterTraceRawComparisonEqJan02 p k,
+    actualExplicitMasterTraceInputSitesOfValidJan02 p hv k,
+    actualExplicitMasterTraceOwnedReadsOfValidJan02 p hv k]
+  simp only [List.append_assoc]
+
 /-- Actual numerical guard/rare/explicit-coordinate packet is
 a literal function of its original local guard trace. The coarse
 remote support is separate (test-only metadata) and must not be
@@ -3842,6 +4042,38 @@ theorem actualExplicitMasterTracePriorPacketLocalEqJan02(p p':GB)(k:Key)
     MasterPriorOrbitOf p k=MasterPriorOrbitOf p' k:=by
   rw [actualExplicitMasterTracePriorPacketEqJan02 p k,
     actualExplicitMasterTracePriorPacketEqJan02 p' k,h]
+
+/-- Two literal original branches with the same complete
+local source trace give precisely the same ordered registered
+key read, once the actual physical component closure is
+certified for both original input words. -/
+theorem actualExplicitMasterCompleteReadLocalEqJan02(p p':GB)(k:Key)(component:Key→Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (hNames:Function.Injective regionNames)
+    (hlocal:∀i j a b,actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=some a→
+      actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p j)=some b→
+      actualColorOrbitSlotClassJan02 (gkey p i)=actualColorOrbitSlotClassJan02 (gkey p j)→
+      component a=component b)
+    (hlocal':∀i j a b,actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' i)=some a→
+      actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' j)=some b→
+      actualColorOrbitSlotClassJan02 (gkey p' i)=actualColorOrbitSlotClassJan02 (gkey p' j)→
+      component a=component b)
+    (ht:∀q,component q=component k→actualExplicitGlobalOwnerTraceJan02 p q=actualExplicitGlobalOwnerTraceJan02 p' q):
+    (GlobalTable p).keyRead k=(GlobalTable p').keyRead k:=by
+  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames,
+      actualExplicitMasterTraceCompleteReadEqJan02 p' k hv' hm' hNames,
+      actualExplicitMasterTraceOrbitBlockEqJan02 p k component hv hm hlocal,
+      actualExplicitMasterTraceOrbitBlockEqJan02 p' k component hv' hm' hlocal',
+      actualExplicitMasterTraceOrbitBlockLocalEqJan02 _ _ component k ht,ht k rfl]
+  have h:=actualExplicitMasterTracePriorPacketLocalEqJan02 p p' k (ht k rfl)
+  congr 1
+  unfold actualExplicitGlobalCurrentPacketJan02
+  rw [h]
 
 /-- Physical raw/coarse/explicit coordinate closures have no
 outside dependence once the exact ordered key read and original
