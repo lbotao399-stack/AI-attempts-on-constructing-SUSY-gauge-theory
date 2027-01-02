@@ -2568,6 +2568,58 @@ theorem actualIntrinsicCanonicalCompleteLocalAssignedInputSupportJan02
     (actualOldOrdinaryDecorateOwnerFineSite432 ((Rfinal j).keyBase k)
       ((Rfinal j).keyRead k) ((Rfinal j).keyRaw k) ((Rfinal j).keyCoarse k) _ hk)
 
+/-- Every actual flag assigned to this old connected component is
+owned by its literal mandatory raw owner key, and conversely.
+The first direction uses the actual exact identity-hit query on Xout
+and the canonical completion includes ALL actual Bad(V); the second
+uses the true own mandatory footprint. Thus full compatible assigned
+D coverage is exactly the coverage of physical Bad seed labels. -/
+theorem actualIntrinsicCanonicalCompleteLocalOwnerBadExactJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w):
+    actualSeedBadPartJan02 (ownKeys.biUnion id)=Dout:=by
+  classical
+  have he:CanonicalEvent:=actualIntrinsicCanonicalCompleteLocalOptionEventJan02 (w:=w) hw
+  dsimp only at he
+  obtain ⟨hSource,_,_,_,hEvent⟩:=he
+  unfold actualIntrinsicCanonicalLocalSourceInputsExactJan02 at hSource
+  have hX:actualOutputBadSites X∩Xout=Dout:=by tauto
+  have hPick:actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked:=by tauto
+  obtain ⟨hCount,hFinal⟩:=hEvent
+  let j:Fin Lw.count:=⟨0,by omega⟩
+  dsimp only at hFinal
+  unfold actualIntrinsicCanonicalFinalLocalEventJan02 at hFinal
+  have hReg:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal:=by tauto
+  have hHit:A∩hitQ=ownKeys.biUnion id∩hitQ:=by tauto
+  ext x
+  rw [actualSeedBadPartMemJan02,←hX]
+  constructor
+  · intro hs
+    have hFoot:=actualIntrinsicCanonicalOwnSeedFootprintJan02 (j:=j)
+      (hf:=hReg) (hPick:=hPick) (.inr (.inr x)) hs
+    have hXi:x∈Xout:=hFoot (actualIntrinsicSeedIncidentInFootprintJan02 X C.gaugeStep.L (b:ℝ)
+      (by positivity) (.inr (.inr x)) x (by simp [actualCorrectedPossibleSeedSitesJan02]))
+    have hHitX:(.inr (.inr x):RawSeed)∈hitQ:=
+      (actualIntrinsicMandatoryIdentityHitQueryMemJan02 X C.gaugeStep.L (b:ℝ) Xout (.inr (.inr x))).mpr
+        ⟨x,actualIntrinsicSeedIncidentInFootprintJan02 X C.gaugeStep.L (b:ℝ)
+          (by positivity) (.inr (.inr x)) x (by simp [actualCorrectedPossibleSeedSitesJan02]),hXi⟩
+    have hsA:(.inr (.inr x):RawSeed)∈A:=by
+      have hh:=Finset.mem_inter.mpr ⟨hs,hHitX⟩
+      rw [←hHit] at hh
+      exact (Finset.mem_inter.mp hh).1
+    exact Finset.mem_inter.mpr ⟨by simpa [actualChosenSeeds] using hsA,hXi⟩
+  · intro hx
+    obtain ⟨hb,hx⟩:=Finset.mem_inter.mp hx
+    have hHitX:(.inr (.inr x):RawSeed)∈hitQ:=
+      (actualIntrinsicMandatoryIdentityHitQueryMemJan02 X C.gaugeStep.L (b:ℝ) Xout (.inr (.inr x))).mpr
+        ⟨x,actualIntrinsicSeedIncidentInFootprintJan02 X C.gaugeStep.L (b:ℝ)
+          (by positivity) (.inr (.inr x)) x (by simp [actualCorrectedPossibleSeedSitesJan02]),hx⟩
+    have hs:(.inr (.inr x):RawSeed)∈A:=by simpa [actualChosenSeeds] using hb
+    have hBoth:=Finset.mem_inter.mpr ⟨hs,hHitX⟩
+    rw [hHit] at hBoth
+    exact (Finset.mem_inter.mp hBoth).1
+
 /-- Exact POST-GRAPH emitted mask support of an actual local
 activity. Keep Xout unchanged for the old gas graph, its
 connected tuple/Ursell coefficient and exceptional restoration.
@@ -2904,6 +2956,20 @@ theorem actualIntrinsicCanonicalCompleteStaticAssignedInputSupportJan02
   obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
     regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
   exact actualIntrinsicCanonicalCompleteLocalAssignedInputSupportJan02 (w:=w) hTerm p hp
+
+
+theorem actualIntrinsicCanonicalCompleteStaticOwnerBadExactJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w):
+    actualSeedBadPartJan02
+      (((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl O=>some O | _=>none)).toFinset.biUnion id)=Dout:=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  have h:=actualIntrinsicCanonicalCompleteLocalOwnerBadExactJan02 (w:=w) hTerm
+  rw [actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader] at h
+  exact h
 
 
 
@@ -3250,6 +3316,35 @@ theorem actualIntrinsicCanonicalCompleteReferenceAssignedInputSupportJan02
     let pt:=actualIntrinsicAbsoluteLabelTransportJan02 Or Oa Cr Ca openIso pairIso p
     have ht:pt∈refData.labels:=List.mem_map.mpr ⟨p,hp,rfl⟩
     exact actualIntrinsicCanonicalCompleteStaticAssignedInputSupportJan02 (w:=w) hw pt ht
+  · rw [if_neg he] at hw
+    contradiction
+
+
+theorem actualIntrinsicCanonicalCompleteReferenceOwnerBadExactJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w):
+    actualSeedBadPartJan02 (refInput.owners.biUnion id)=refData.Dout:=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    have h:=actualIntrinsicCanonicalCompleteStaticOwnerBadExactJan02 (w:=w) hw
+    have hOwners:((refData.rows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl O=>some O | _=>none)).toFinset=refInput.owners:=by
+      ext O
+      have hk:=actualIntrinsicCanonicalReferenceKeyMembershipJan02 (.inl O)
+      unfold actualIntrinsicNativeLeafInputJan02
+      simp only [Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicOwnerKeys]
+      simp only [List.mem_toFinset,List.mem_filterMap,Finset.mem_toList]
+      constructor
+      · rintro ⟨k,hk0,hO⟩
+        rcases k with o|q <;> simp at hO
+        subst o
+        exact ⟨.inl O,hk.mp (List.mem_toFinset.mpr hk0),rfl⟩
+      · rintro ⟨k,hk0,hO⟩
+        rcases k with o|q <;> simp at hO
+        subst o
+        exact ⟨.inl O,List.mem_toFinset.mp (hk.mpr hk0),rfl⟩
+    rw [hOwners] at h
+    exact h
   · rw [if_neg he] at hw
     contradiction
 

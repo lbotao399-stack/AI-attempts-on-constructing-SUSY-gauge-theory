@@ -36,6 +36,7 @@ import ActualIntrinsicStaticFamilyCopyPrefixJan02
 import ActualIntrinsicCompatibleFamilyRegionWordsJan02
 import ActualIntrinsicCompatibleFamilyFirstRowsJan02
 import ActualIntrinsicFamilyAbsoluteAssignmentJan02
+import ActualIntrinsicFamilyPrimarySectorJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicEmittedBankReplayJan02
@@ -6427,6 +6428,36 @@ def actualExplicitMasterPotentialReferenceFamilyAssignedJan02
     actualIntrinsicAbsoluteAssignmentJan02 WMaster all hAllRaw hAllSend,
     actualIntrinsicFamilyGlobalPhysicalMatchJan02 WMaster F labs hRaw hSend hUnique
       (fun k=>AbsSite k) X hPhysical hSeparate hMatch⟩
+
+/-- The canonical actual family's primary fine/noise sector is the
+literal raw-owner union. Compatible assigned D coverage equals all
+actual Bad(V) by the successful local exact original identity-hit
+test. No independent expansion-sector choice or probability factor. -/
+def actualExplicitMasterPotentialReferenceFamilyOwnerUnionJan02(family:Finset LeafRef):
+    Finset RawSeedKey:=
+  actualIntrinsicFamilyOwnUnionJan02 family
+    (fun l=>(actualExplicitMasterPotentialReferenceOwnerKeysJan02 l).biUnion id)
+
+theorem actualExplicitMasterPotentialReferenceFamilyPrimaryExactJan02
+    (family:Finset LeafRef)(s:SampleRef)(c:Colours Len)(a:AuxRef→PhysicalSignedTagGroup)
+    (g:FrameRef→SU2)(p:FrameRef→ℝ)
+    (hLive:∀l∈family,∃w,compileRef l s c a g p=some w)
+    (hBad:∀l s c a g p w,compileRef l s c a g p=some w→
+      actualSeedBadPartJan02 ((actualExplicitMasterPotentialReferenceOwnerKeysJan02 l).biUnion id)=
+        (actualExplicitMasterPotentialEmittedLeafJan02 l).D)
+    (hCover:family.biUnion (fun l=>(actualExplicitMasterPotentialEmittedLeafJan02 l).D)=
+      actualOutputBadSites Xseed):
+    let G:=actualExplicitMasterPotentialReferenceFamilyOwnerUnionJan02 family
+    actualChosenSeeds (actualSeedFinePartJan02 G) (actualSeedNoisePartJan02 G) (actualOutputBadSites Xseed)=G:=by
+  dsimp only
+  unfold actualExplicitMasterPotentialReferenceFamilyOwnerUnionJan02
+  apply actualIntrinsicFamilyPrimarySectorExactJan02
+    family (fun l=>(actualExplicitMasterPotentialReferenceOwnerKeysJan02 l).biUnion id)
+    (fun l=>(actualExplicitMasterPotentialEmittedLeafJan02 l).D) (actualOutputBadSites Xseed)
+  · intro l hl
+    obtain ⟨w,hw⟩:=hLive l hl
+    exact hBad l s c a g p w hw
+  · exact hCover
 
 /-- Literal complete original reference coefficient, retaining
 the actual same fixed held V; the physical moving-U likelihood
