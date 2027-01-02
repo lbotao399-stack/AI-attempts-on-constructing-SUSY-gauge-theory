@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact selected-Gaussian quadratic tilt identities on actual flat hard2 stencil.
+"""Exact selected-Gaussian quadratic tilt identities on ideal flat hard2 stencil (not the actual own-window selected covariance).
 No test here establishes the interacting occupied source cap or mean row M.
 """
 import sympy as sp
@@ -29,7 +29,7 @@ for n in (2,8,16):
     mean_rows=(m.T*W*(sp.eye(n)-theta*R*W).inv()*m)[0]
     assert mean_completed==mean_rows
     assert mean_rows>= (m.T*W*m)[0]
-    print(f'PASS exact actual stencil selected mask n={n}: determinant and Woodbury mean')
+    print(f'PASS exact ideal flat stencil mask diagnostic n={n}: determinant and Woodbury mean')
 # Exact weighted Cauchy push algebra on arbitrary rational rows (not a model of physical M).
 for _ in range(100):
     M=[[Q(rng.randrange(-5,6),7) for _ in range(5)] for _ in range(8)]
