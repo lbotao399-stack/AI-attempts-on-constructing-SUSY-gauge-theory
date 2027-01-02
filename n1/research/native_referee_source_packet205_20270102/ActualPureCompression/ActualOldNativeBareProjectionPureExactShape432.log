@@ -1,0 +1,15 @@
+native-recovery-curved-coherent/src/ActualOldNativeBareProjectionPureExactShape432.lean:58:8: warning: 'exact pureShapeCastRight (if_pos hr) (pureShapeCastLeft (if_pos hr) ((pD.pow j).mul (pT.pow r)))' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+native-recovery-curved-coherent/src/ActualOldNativeBareProjectionPureExactShape432.lean:66:8: warning: 'exact pureShapeCastRight (if_neg hr) (pureShapeCastLeft (if_neg hr) hz)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+native-recovery-curved-coherent/src/ActualOldNativeBareProjectionPureExactShape432.lean:58:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+native-recovery-curved-coherent/src/ActualOldNativeBareProjectionPureExactShape432.lean:66:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeBareProjectionPureExactShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

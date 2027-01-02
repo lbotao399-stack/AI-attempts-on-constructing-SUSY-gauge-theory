@@ -1,0 +1,11 @@
+Step05ActualNativeFirstSpinPrincipalMap432.lean:105:47: warning: This simp argument is unused:
+  actualFirstSpinSlot432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵p̵i̵n̵M̵i̵n̵u̵s̵C̵o̵m̵p̵r̵e̵s̵s̵i̵o̵n̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵p̵i̵n̵S̵l̵o̵t̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵V̵a̵r̵i̵a̵b̵l̵e̵A̵F̵A̵l̵i̵a̵s̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵p̵i̵n̵A̵l̵i̵a̵s̵A̵t̵Z̵e̵r̵o̵4̵3̵2̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲p̲i̲n̲M̲i̲n̲u̲s̲C̲o̲m̲p̲r̲e̲s̲s̲i̲o̲n̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲V̲a̲r̲i̲a̲b̲l̲e̲A̲F̲A̲l̲i̲a̲s̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲p̲i̲n̲A̲l̲i̲a̲s̲A̲t̲Z̲e̲r̲o̲4̲3̲2̲ s hm, a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵p̵i̵n̵A̵m̵p̵4̵3̵2̵,̵S̵u̵b̵t̵y̵p̵e̵.̵e̵x̵t̵_̵i̵f̵f̵,̵h̵]̵a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲p̲i̲n̲A̲m̲p̲4̲3̲2̲,̲ ̲S̲u̲b̲t̲y̲p̲e̲.̲e̲x̲t̲_̲i̲f̲f̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstAGPlusColumn432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstAFMinusColumn432' depends on axioms: [propext, Classical.choice, Quot.sound]

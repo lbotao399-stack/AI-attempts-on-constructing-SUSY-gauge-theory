@@ -1,0 +1,12 @@
+'XuGap.ActualRepairRectCuts432.actualRepairIntegerVerticesCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRepairIntegerBoundaryMem432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRepairMeshPhysicalInj432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRepairMeshLiftPhysical432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

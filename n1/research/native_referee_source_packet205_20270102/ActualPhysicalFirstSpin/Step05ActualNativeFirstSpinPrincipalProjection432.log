@@ -1,0 +1,22 @@
+Step05ActualNativeFirstSpinPrincipalProjection432.lean:21:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵h̵i̵s̵t̵A̵l̵i̵a̵s̵P̵r̵i̵n̵c̵i̵p̵a̵l̵M̵o̵m̵e̵n̵t̵u̵m̵,̵h̵0̵,̵[̲h̲i̲s̲t̲A̲l̲i̲a̲s̲P̲r̲i̲n̲c̲i̲p̲a̲l̲M̲o̲m̲e̲n̲t̲u̲m̲,̲ ̲h̲0̲,̲ rawTopNativeOriginalProjectionChiralOrigin432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeFirstSpinPrincipalProjection432.lean:38:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵h̵i̵s̵t̵A̵l̵i̵a̵s̵P̵r̵i̵n̵c̵i̵p̵a̵l̵M̵o̵m̵e̵n̵t̵u̵m̵,̵h̵0̵,̵[̲h̲i̲s̲t̲A̲l̲i̲a̲s̲P̲r̲i̲n̲c̲i̲p̲a̲l̲M̲o̲m̲e̲n̲t̲u̲m̲,̲ ̲h̲0̲,̲ rawTopNativeOriginalProjectionChiralOrigin432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstSpinFinePrincipalRow432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstSpinFinePrincipalCol432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstSpinCoarseMinus432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstSpinCoarsePlus432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+[
+  {
+    "module": "ActualOldNativeStationaryOrientedPlaneMoment432",
+    "sourceSHA256": "a02efb12722c16915b1ccad1b1debc07fb3fcb0040923066fca77e50280896ea",
+    "logSHA256": "cdb8da558ba70dd3fcf081de03abd8c67ec85cc0ea188f48e93938a26a64d6dc",
+    "objectSHA256": "cafe000cf77b758e0a1c79ca991995a7eada0cecc2b424a1a99c79ba355f5464",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]

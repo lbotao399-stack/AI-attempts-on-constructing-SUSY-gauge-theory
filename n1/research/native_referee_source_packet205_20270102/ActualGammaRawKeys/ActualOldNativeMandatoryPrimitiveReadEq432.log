@@ -1,0 +1,28 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeMandatoryPrimitiveReadEq432.lean:31:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeMandatoryPrimitiveReadEq432`:
+  [PseudoMetricSpace Y]
+  [Fintype Y]
+  [Fintype Seed]
+  [Fintype A]
+  [Fintype H]
+  [Fintype De]
+  [Fintype Tag]
+  [Fintype Pr]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PseudoMetricSpace
+  Y] [Fintype Y] [Fintype Seed] [Fintype A] [Fintype H] [Fintype De] [Fintype Tag] [Fintype Pr] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeMandatoryPrimitiveReadEq432.lean:38:44: warning: This simp argument is unused:
+  Sum.elim_inr
+
+Hint: Omit it from the simp argument list.
+  simp only [actualOldNativeMandatoryPrimitiveInputsAgree432, ̲actualMandatoryValue,
+          physicalMandatoryValue, ̲Sum.elim_inl̵l̲,S̵u̵m̵.̵ ̲el̵i̵m̵_̵i̵nr̵,̵en̵e̵rgyValue] at h ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeMandatoryPrimitiveReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeMandatoryOwnerPrimitiveReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

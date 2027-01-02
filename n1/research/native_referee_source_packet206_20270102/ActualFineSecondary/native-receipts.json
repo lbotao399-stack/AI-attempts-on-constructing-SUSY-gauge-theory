@@ -1,0 +1,9 @@
+[
+  {
+    "module": "ActualOldNativeRegisteredFineSecondaryRead432",
+    "sourceSHA256": "7e83f2aa9479f0cc38e4d2fd1121e11dd476c9d34902c1e6ccf7b05af2e82c6a",
+    "logSHA256": "98ca1bda9a10a844080e2d6d51f367c82cb0912388104302078a3b1f7301c2a0",
+    "objectSHA256": "50393718dd840299d3fad828eb18fdee03d22029eb6e6e850bf67aee78b39a59",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]

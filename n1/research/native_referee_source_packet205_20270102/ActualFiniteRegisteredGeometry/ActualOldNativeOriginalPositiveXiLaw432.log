@@ -1,0 +1,6 @@
+'XuGap.ActualRepairInstructionOrbit851.actualOriginalPositiveXiMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualOriginalPositiveXiPairMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

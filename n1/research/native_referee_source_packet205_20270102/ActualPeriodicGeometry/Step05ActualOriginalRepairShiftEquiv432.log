@@ -1,0 +1,19 @@
+native-recovery-periodic/src/Step05ActualOriginalRepairShiftEquiv432.lean:78:41: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  simp only [cutEndpoints, ̲Finset.mem_union, ̲Finset.mem_insert, ̲Finset.mem_singleton,
+      Finset.mem_biUnion, ̲Finset.mem_filter,t̵r̵u̵ ̲e_̵a̵n̵d̵,̵e̵xists_prop, ̲and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+native-recovery-periodic/src/Step05ActualOriginalRepairShiftEquiv432.lean:78:50: warning: This simp argument is unused:
+  exists_prop
+
+Hint: Omit it from the simp argument list.
+  simp only [cutEndpoints, ̲Finset.mem_union, ̲Finset.mem_insert, ̲Finset.mem_singleton,
+      Finset.mem_biUnion, ̲Finset.mem_filter, ̲true_and,e̵x̵i̵s̵t̵s̵_̵p̵r̵o̵p̵,̵ ̲and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualRepairRectCuts432.actualCutPieceShift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRetainedPieceShift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualFreezeFacetShift432' depends on axioms: [propext, Classical.choice, Quot.sound]

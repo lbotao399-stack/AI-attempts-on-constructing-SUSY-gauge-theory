@@ -1,0 +1,30 @@
+[
+  {
+    "module": "ActualOldNativeBareProjectionPureExactShape432",
+    "sourceSHA256": "32b9677d72f601b38c22df89f92a8854a5602b3b53142273074b84763fe42360",
+    "logSHA256": "c2818c9a7e07ee7ded6fd2f35f91c2e5e5ea0935375037cbe18e7c5dae681345",
+    "objectSHA256": "059e0ba3c08c4efd40358ac6246a794e8f63add062191803246d767b622fe6a2",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "ActualOldNativeBandProjectionPureScalar432",
+    "sourceSHA256": "fb613092943a438fc89c43d7c28d63c7d3e3312982347652495c81ff983cb9fe",
+    "logSHA256": "fa0095f47cb6fe1ce7700fec9d2425a55188a394d3f361cb8163ff236d9895d9",
+    "objectSHA256": "ad0b3c957a92611f82fb3edc82906481ad3af403bd0fd35ab1f76e9225174f75",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "ActualOldNativeGramPureScalar432",
+    "sourceSHA256": "ced178f5aee78963ed2b8f542485a30dcb51a2f959ff27ebb52eb1f80d3d69c1",
+    "logSHA256": "705a3d23f0a09425c13e5d86f38b2e77c35b84732595a08c545b39dc8a38a224",
+    "objectSHA256": "450a115707eb53bef84f235d6a0f76fca956846d677e470400ade7f3bfb3d758",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "ActualOldNativePurePhysicalSmoothCorrector432",
+    "sourceSHA256": "d0969d5431374e1265faa246f6fd90e3f3d010fb18e04cba764c0c9a1eeb627a",
+    "logSHA256": "c33d85abffba4bfefc73207387df65355e29dc6a3f3cc0b231a487ca0106a324",
+    "objectSHA256": "f334ea5fe247d2ff5f55ceb627eb09d4fc6bde5bcbd4ffd5bb9ce64cebba8dc2",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]
