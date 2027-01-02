@@ -124,6 +124,14 @@ lemma blazon_curve_even (ha:DifferentiableOn ℂ a Uq)(hb:DifferentiableOn ℂ b
       ((hb.inv hv).pow _) ((H.jewel_p Mk A₀ T₁ B0 i).entire.comp_differentiableOn ha))).mul
       (DifferentiableOn.fun_finsetProd (fun i _=>(H.crown_p Mk A₀ T₁ B0 i).entire.comp_differentiableOn ha))
   exact (Mew.sheen (T:=Dwell ι)).differentiable.comp_differentiableOn he
+
+lemma blazon_entire_even {F0:Corr (mid n B)}
+    (hF:Location.grossEven (h:=h) p' f F0)(S0:Ride S'):
+    Differentiable ℂ (fun z:ℂ=>(lanternEven H Req Mk A₀ T₁ z 1 hF).blazon x Tx t S0):=
+  differentiableOn_univ.mp (blazon_curve_even (G:=fun _=>F0)
+    (a:=_root_.id) (b:=fun _=>1) H Req Mk A₀ T₁ (fun _=>hF)
+    (fun _ _=>differentiableOn_const _) (fun _ _=>differentiableOn_const _)
+    t differentiableOn_id (differentiableOn_const _) (fun _ _=>one_ne_zero) S0)
 end Lid
 end Pitching
 end YM.CF.Py.Rate

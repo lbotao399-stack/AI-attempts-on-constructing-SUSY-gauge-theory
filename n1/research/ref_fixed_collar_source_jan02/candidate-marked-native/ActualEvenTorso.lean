@@ -146,6 +146,47 @@ lemma blazon_on_even (P0:Ride S')(hb:β∈Year R x)(hv:fends p p' o β X)
       Scion.vigor (Hk (β:ℂ) (χ (X.hat R x) β:ℂ)) P0 else 0)=_
   rw [Eire.EvenSource.EvenDress.blazon,tenorEven H Req Mk A₀ T₁ hF t hb hv Lx g v]
   rfl
+
+lemma brew_quanta_even (z l:ℂ):
+    (Λ z l).brew t=l⁻¹^(quanta (x:=x) Mk t) • (Λ z 1).brew t:=by
+  unfold Eire.EvenSource.EvenDress.brew
+  dsimp only
+  let Jx(j:Hos S' z'):=Fintype.card (Frozen j.val x Mk.park)
+  let Yx:=penn S' t
+  let B'(i:Hos S' z'):=H.jewel Mk A₀ T₁ Yx i z
+  let Fq:=∏ j∈t.toRight.toRight,H.crown Mk A₀ T₁ Yx j z
+  change (∏ i∈liftK S' t.toLeft,(l⁻¹^(Jx i)) • B' i)*Fq=
+    l⁻¹^(quanta (x:=x) Mk t) •
+       ((∏ i∈liftK S' t.toLeft,((1:ℂ)⁻¹^(Jx i)) • B' i)*Fq)
+  simp only [inv_one,one_pow,one_smul]
+  rw [Finset.prod_smul,Finset.prod_pow_eq_pow_sum,Algebra.smul_mul_assoc]
+  rfl
+
+lemma blazon_quanta_even(z l:ℂ)(S0:Ride S'):
+    (Λ z l).blazon x Tx t S0=
+      l⁻¹^(quanta (x:=x) Mk t) • (Λ z 1).blazon x Tx t S0:=by
+  let D:=l⁻¹^(quanta (x:=x) Mk t)
+  let U(a):=(Λ z a).stageT x Tx t
+  have hg:vig (U l)=D • vig (U 1):=by
+    ext1 i;apply Subtype.ext
+    unfold vig
+    change tempo (U l) i=_ • tempo (U 1) i
+    unfold Scion.tempo
+    split
+    · change issue ((U 1).knots i) (U 1).voice ((U 1).rhythm i) *
+        ((Λ z l).brew t).val=_
+      rw [brew_quanta_even H Req Mk A₀ T₁ hF t z l]
+      exact Algebra.mul_smul_comm ..
+    rw [smul_zero]
+  change (if capG S' (flags (temp x) Mk.V) (chillB Mk) p'.threshold t S0
+    then Scion.vigor (U l) S0 else 0)=
+      D • (if capG S' (flags (temp x) Mk.V) (chillB Mk) p'.threshold t S0
+      then Scion.vigor (U 1) S0 else 0)
+  split
+  · change reconL.symm (vig (U l)) S0=_
+    rw [hg,Mew.recon_smul]
+    rfl
+  rw [smul_zero]
 end Lid
 end Pitching
 end YM.CF.Py.Rate
