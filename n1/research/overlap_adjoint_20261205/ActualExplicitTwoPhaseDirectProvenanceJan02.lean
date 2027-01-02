@@ -39,6 +39,10 @@ import ActualOrdinaryMeanDetColorJan02
 import ActualFreshCShortPhysicalSelectorJan02
 import ActualCReversePhysicalSeedQueriesJan02
 import ActualOldC234RawGuardCallbacksJan02
+import ActualCProtectedOuterHeldJan02
+import ActualCPhysicalForestTagQueriesJan02
+import ActualCorrectedCurrentProfileReadsJan02
+import ActualCorrectedShortAffineTouchingRowsJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
@@ -877,6 +881,8 @@ or an arbitrary support callback. --/
 variable (pot:H→Cc→Finset Bf)
 variable (extra:Ticket→Packet)
 open XuGap.ActualGeneratedMandatorySplit851 XuGap.ActualSelectedEnergyRoster851
+  XuGap.ActualOwnerNativeAnchorAffineBind851 XuGap.ActualReplicaParent851
+  XuGap.ActualReplicaPlaquette851 XuGap.ActualEnergyOccurrence851
   XuGap.ActualEnergyOccurrence851 XuGap.ActualGeneratedOwnerModulus851
 local notation "Mand"=>PhysicalMandatory (F:=F)(B:=Bf)(C:=Cc)(K0:=Kc)
   (De:=Link N.val)(Tag:=ActualOldReverseLikelihoodKey432 M.val)(Pr:=Pr) OG.selected
@@ -1272,6 +1278,50 @@ def actualExplicitGlobalExtraPacketJan02(p:GlobalTicket):Packet:=
   | .classicalC4 q short=>extra (.classicalC4 q short)
   | .ratio q=>globalRatioExtra (globalLab q)
 local notation "globalExtra"=>actualExplicitGlobalExtraPacketJan02 extra globalRatioExtra
+local notation "activeMaster"=>actualActiveLink sites C.gaugeStep.L r Tree
+/-- Exact original numerical packet (without arbitrary guard
+extra). This is the raw numerical/explicit-coordinate source,
+not the union of all matrix-only columns promoted to a inputs. -/
+def actualExplicitMasterNumericPacketJan02(p:GlobalTicket):Packet:=
+  actualExplicitMasterOptionalReadPacketJan02
+    (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+    (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+    (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)
+    (extra:=fun _=>{}) p
+/-- RawShort original negative affine row group, retaining all
+selected color/i occurrences. Pure coarse and complement raw
+rows have no negative affine occurrence. -/
+def actualExplicitMasterRawShortDirectRowsJan02(p:Rraw):
+    Finset (ActualOldAllChannelInputRow432 N M):=by
+  classical
+  exact match p.val.2 with
+  | .inl f=>((Finset.univ:Finset (Fin 2×Fin 3)).filter fun ic=>
+      OG.selected p.val.1 (.inl (f,ic.1,ic.2))=true).image
+        (fun ic=>(p.val.1,.inl (f,ic.1,ic.2)))
+  | .inr (.inl b)=>((Finset.univ:Finset (Fin 3)).filter fun c=>
+      OG.selected p.val.1 (.inr (b,c))=true).image
+        (fun c=>(p.val.1,.inr (b,c)))
+  | .inr (.inr _)=>∅
+def actualExplicitMasterRawShortRootJan02(p:Rraw):Site M.val:=
+  fromNativeSite (rawAnchor (OG.fine p.val.1) (OG.noise p.val.1)
+    (OG.coarse p.val.1) (OG.compl p.val.1) p.val.2)
+
+/-- One-shot extension for the true physical fine profile
+arguments, plus their original complete column source. Retain
+matrix-only columns as columns, not independent Z reads. -/
+def actualExplicitMasterShortProfileBaseJan02(P:Packet):Packet:=
+  (actualCorrectedProfileFineColumnsJan02 wMaster activeMaster P).toList.foldl
+    (fun acc c=>actualOldCurrentReadPacketUnion432 acc
+      (actualOldAffinePaddedColumnFullCurrent432 T cut sites r Tree C.cutC wMaster v.tc v.rsel c)) P
+
+def actualExplicitMasterRawShortProfileBaseJan02(p:Rraw):Packet:=
+  actualExplicitMasterShortProfileBaseJan02 (actualExplicitMasterNumericPacketJan02 (.rawShort p))
+def actualExplicitMasterRawShortProfilePacketJan02(p:Rraw):Packet:=
+  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
+  actualOldCurrentReadPacketUnion432 P
+    (actualCorrectedProfileExtraJan02 wMaster activeMaster C.gaugeStep
+      (actualExplicitMasterRawShortRootJan02 p) P)
+
 open Step17Source.Occupied.ExplicitRawC234Jan02
 local notation "CKey"=>(K2⊕(K3⊕K4))
 local instance : DecidableEq CKey := Classical.decEq _
@@ -1290,7 +1340,7 @@ local notation "Cticket"=>actualExplicitMasterCTicketJan02
 -- The same literal complete original packet before choosing the
 -- C presentation: union both possible source read closures.
 -- This is read ownership, not a second numerical Mayer factor.
-def actualExplicitMasterCPrePacketJan02(p:CKey):Packet:=
+def actualExplicitMasterCPreOriginalPacketJan02(p:CKey):Packet:=
   actualOldCurrentReadPacketUnion432
     (actualExplicitMasterOptionalReadPacketJan02
       (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
@@ -1302,6 +1352,27 @@ def actualExplicitMasterCPrePacketJan02(p:CKey):Packet:=
       (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
       (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)
       (extra:=globalExtra) (Cticket p true))
+/-- Fresh actual protected C hull: physical fine based link
+roster and crossing coarse image, rooted centered axial paths.
+The original short rectangle/lift receipt must include their
+full reads in CpreProj below. No old selected hull is overwritten. -/
+def actualExplicitMasterCOuterHullJan02(p:CKey):
+    ActualOldOccupiedShortAxialHull432 N M:=
+  actualCFreshOuterHull C.gaugeStep.L C.cutF (Crecord p)
+    (centeredAxisRoute (physicalParent (m:=M.val) C.gaugeStep.L
+      (actualCScalarRoot C.cutF (Crecord p))))
+local notation "Chull"=>actualExplicitMasterCOuterHullJan02
+/-- The new short numerical source is not the same as the raw
+worker. Its required axial coarse reads are registered before
+the true selector and Used. Raw U input list stays original;
+the fine based numerical links occur in Cdeclared.rawReads. -/
+def actualExplicitMasterCPrePacketJan02(p:CKey):Packet:=
+  let P:=actualExplicitMasterCPreOriginalPacketJan02 p
+  if actualCDeclaredShortLengthOK r C.cutF (Crecord p)
+      (actualCDeclaredFresh C.cutF (Crecord p) P.raw) then
+    actualOldCurrentReadPacketUnion432 P
+      {held:=actualCOuterCoarseReads (Chull p) C.gaugeStep.L}
+  else P
 local notation "Cpre"=>actualExplicitMasterCPrePacketJan02
 local notation "Cdeclared"=>fun p:CKey=>actualCDeclaredFresh C.cutF (Crecord p) (Cpre p).raw
 
@@ -1388,15 +1459,25 @@ The H600 tests below are structural/tag incidence, not added
 numerical raw U arguments or extra rare factors. -/
 def actualExplicitMasterOptionalWithCJan02(q:Optional):Packet:=
   match CkeyOfOptional q with
-  | none=>MasterOptionalBase q
+  | none=>if h:q∈O then
+      match globalTicket.val ⟨q,h⟩ with
+      | .rawShort p=>actualOldCurrentReadPacketUnion432 (MasterOptionalBase q)
+          (actualExplicitMasterRawShortProfilePacketJan02 p)
+      | _=>MasterOptionalBase q
+    else MasterOptionalBase q
   | some p=>actualOldCurrentReadPacketUnion432 (MasterOptionalBase q)
-      (actualOldCurrentReadPacketUnion432 (Cpre p) {raw:=(Cdeclared p).rawReads})
+      (actualOldCurrentReadPacketUnion432 (Cpre p)
+        {raw:=(Cdeclared p).rawReads,
+         siteTags:=actualCPhysicalTreeTagReads C.gaugeStep (Cfreeze p)})
 local notation "MasterOptional"=>actualExplicitMasterOptionalWithCJan02
 theorem actualExplicitMasterOptionalBaseZSubJan02(q:Optional):
     (MasterOptionalBase q).z⊆(MasterOptional q).z:=by
   unfold actualExplicitMasterOptionalWithCJan02
   cases CkeyOfOptional q with
-  | none=>exact Finset.Subset.rfl
+  | none=>
+    split
+    · split <;> first | exact Finset.Subset.rfl | exact Finset.subset_union_left
+    · exact Finset.Subset.rfl
   | some p=>exact Finset.subset_union_left
 
 local notation "RawSeedLabel"=>RegisteredFace N.val⊕(RegisteredBond M.val⊕NativeSite M.val)
@@ -2241,28 +2322,65 @@ def actualExplicitMasterCClassGuardJan02(anchor:Key)(σ:Signature)
     exact actualExplicitMasterCClassRawJan02 anchor σ p hp q c0 hc hk hi
 
 /-- Literal C2 no β, C3/C4 β, true actual short decision and
-same actual raw Good/hard regular source. Protected outside
-profile must still be furnished by its genuine complete
-physical source on this same class, not the old local chart. -/
+same actual raw Good/hard regular source. The protected
+worker uses its own literal fresh unmasked field and complete
+profile on the same Aσ. Its strict original short geometry,
+reference copy and analytic profile receipts remain physical
+source obligations; no arbitrary outside scalar is injected. -/
 def actualExplicitMasterCClassMayerJan02(anchor:Key)(σ:Signature)
     (p:GB)(hp:p∈Group anchor σ)(q:O)(c0:CKey)
     (hc:CkeyOfOptional q.val=some c0)
     (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
     (χhard:Link N.val→ℝ→ℝ)
     (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
-    (outsideValue:ℝ):ℂ:=
+    (χout:ℝ→ℝ)(C_L:ℝ)(dout:ℕ):ℂ:=
   let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
   let G:=actualExplicitMasterCClassGuardJan02 anchor σ p hp q c0 hc hk
   let good:=actualCRawGood Aσ G v.t () z
   let hard:=actualCRawHard Aσ G χhard () z
   let U:=actualNativeFieldToPaper N C.cutF (Aσ.rawNative z)
-  match c0 with
-  | .inl c=>Complex.exp (selectedScalarExponent (Cshort c0) good hard outsideValue 1
-      (actualOldLoopC2Value432 (explicitLoopRecord S stages c) U))-1
-  | .inr (.inl c)=>Complex.exp (selectedScalarExponent (Cshort c0) good hard outsideValue β
-      (actualOldPriorC3UnitValue432 (explicitC3Record S c) U))-1
-  | .inr (.inr c)=>Complex.exp (selectedScalarExponent (Cshort c0) good hard outsideValue β
-      (actualOldPriorC4UnitValue432 (explicitC4Record S c) U))-1
+  if Cshort c0 then
+    Complex.exp (actualCProtectedShortExponent Aσ (Chull c0) C.gaugeStep.L V
+      (Crecord c0) β (actualCFreshProtectedProfileArgs Aσ (Chull c0))
+      χout (actualCOuterRadius C_L dout r v) z)-1
+  else
+    Complex.exp (selectedScalarExponent false good hard 0
+      (match c0 with | .inl _=>1 | .inr _=>β)
+      (actualCOuterUnitValue (Crecord c0) U))-1
+
+/-- Direct smooth RawShort numerical evaluator on the same
+physical Aσ, with corrected local f only in the proof-only
+short germ. Its original raw six worker is already unmasked.
+Use one coherent analytic a, U, Q_min, current and profile.
+The physical conditional law/Gram and raw/mandatory branches
+remain Aσ. Equality on the real selected intact chart requires
+the genuine carry/minQ/short-margin receipts. -/
+def actualExplicitMasterRawShortClassMayerJan02(anchor:Key)(σ:Signature)
+    (p:Rraw)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):ℂ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
+  let direct:=actualExplicitMasterRawShortDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let Uan:=actualCorrectedShortAffineNativeFieldJan02 Aσ Dcopy OG.selected localRows UF
+    Aσ.frozen z
+  let Qan:=actualOldAnalyticMinQ432 G Uan
+  let Dan:=fun h=>(registeredOrdinaryInput (actualOldDiagonalHistory432 C.gaugeHs)
+    C.gaugeStep C.row v
+    (actualOldOrdinarySignedNativeField432 N Aσ.cut Uan h)
+    (actualOldOrdinarySignedNativeField432 N Aσ.cut Aσ.Ubar h)
+    (actualOldOrdinarySignedNativeField432 M C.cutC V h)
+    (actualOldOrdinarySignedNativeField432 M C.cutC Qan h) cut).eval
+  let g:=actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p)
+  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected localRows
+    V g χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
+  if out=0 then 0 else
+    Complex.exp (actualOldShortAnalyticGroupedExponent432 Dan OG.w OG.selected
+      (actualCorrectedShortAffineCurrentJan02 Aσ Dcopy OG.selected localRows z)
+      β out p.val.1 p.val.2)-1
 
 /-- The actual chart uses the same raw class support and explicit
 coordinate population. The literal original Z membership lemma
