@@ -123,6 +123,20 @@ variable (χhard:Link N.val→ℝ→ℝ)
 local notation "OptVal"=>actualIntrinsicPhysicalOptionalMayerJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
   raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b j0 β χowner rho δ W cchart
   χout CL dout Cj stages pot declared extra hull complete χhard
+/-- The actual optional source existence test is one finite
+structural check before integration. It need not quantify
+over all numerical Used variables as an independent
+analytic source hypothesis. Same chart physical zero is
+used only as a dummy evaluation of the Option constructor;
+a genuinely zero value is still present. -/
+theorem actualIntrinsicOptionalRosterPresenceFromZeroJan02
+    (h0:∀p:opt,(OptVal p.val 0).isSome):∀p:opt,∀z,(OptVal p.val z).isSome:=by
+  intro p z
+  have h:=actualIntrinsicPhysicalOptionalPresenceJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
+    raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b j0 β χowner rho δ W cchart
+    χout CL dout Cj stages pot declared extra hull complete χhard p.val z 0
+  rw [h]
+  exact h0 p
 variable (hOpt:∀p:opt,∀z,(OptVal p.val z).isSome)
 /-- Literal physical optional factors from original direct
 decoder, never select numeric zero on missing source.

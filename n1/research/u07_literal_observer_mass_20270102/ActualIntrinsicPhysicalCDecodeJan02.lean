@@ -55,5 +55,20 @@ def actualIntrinsicCMayerJan02
       (match record q with | .inl _=>1 | .inr _=>β)
       (actualCOuterUnitValue (record q) U))-1)
   else none
+/-- Presence depends only on the true original short/raw
+decision, not a numerical probe or a zero Mayer value. -/
+theorem actualIntrinsicCMayerPresenceJan02
+    (V:Config M.val)(v:ActualPhysicalRowScalars)(β:ℂ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:Q)(shortStored:Bool)(z z':A.used→ℝ):
+    (actualIntrinsicCMayerJan02 A L r Cj record declared extra tree sites hull complete
+      V v β χhard χout CL dout q shortStored z).isSome=
+    (actualIntrinsicCMayerJan02 A L r Cj record declared extra tree sites hull complete
+      V v β χhard χout CL dout q shortStored z').isSome:=by
+  unfold actualIntrinsicCMayerJan02
+  split
+  · cases shortStored <;> rfl
+  · rfl
+
 end
 end Step17Source.Occupied.ExplicitRawC234Jan02

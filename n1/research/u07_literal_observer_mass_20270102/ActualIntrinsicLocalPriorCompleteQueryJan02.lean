@@ -87,6 +87,28 @@ theorem actualIntrinsicPriorQueryHeldContainsJan02(y:Y)(hy:y∈Q)(e:Link M.val)
     e∈(actualIntrinsicPriorQueryPacketJan02 (I:=I) step Q test).held:=
   Finset.mem_biUnion.mpr ⟨y,hy,he⟩
 
+
+/-- Every actual possible queried typed seed has its true
+physical incident sites in the registered support. Combined
+with the original mandatory owner's full hull inclusion,
+this is the actual graph-join witness for recovering positive
+query answers from the local mandatory raw owner union. -/
+theorem actualIntrinsicPriorQuerySeedSitesIncludedJan02
+    (s:RawSeed)(hs:s∈actualIntrinsicPriorQuerySeedLabelsJan02 step Xseed Q):
+    actualCorrectedPossibleSeedSitesJan02 Xseed step.L (id:Y→Y) s⊆
+      actualIntrinsicPriorQuerySupportJan02 step Xseed Q test:=by
+  intro y hy
+  unfold actualIntrinsicPriorQuerySupportJan02
+  exact Finset.mem_union_left _ (Finset.mem_union_right _
+      (Finset.mem_biUnion.mpr ⟨s,hs,hy⟩))
+
+theorem actualIntrinsicPriorQuerySeedWitnessJan02
+    (s:RawSeed)(hs:s∈actualIntrinsicPriorQuerySeedLabelsJan02 step Xseed Q):
+    ∃y∈actualCorrectedPossibleSeedSitesJan02 Xseed step.L (id:Y→Y) s,
+      y∈actualIntrinsicPriorQuerySupportJan02 step Xseed Q test:=by
+  obtain ⟨y,hy,_⟩:=(actualCReverseSeedLabels_mem Xseed step.L (id:Y→Y) Q s).mp hs
+  exact ⟨y,hy,actualIntrinsicPriorQuerySeedSitesIncludedJan02 step Xseed Q test s hs hy⟩
+
 variable (Sf Sf':Finset (RegisteredFace N.val))(Sn Sn':Finset (RegisteredBond M.val))
 variable (Bad Bad':Finset Y)
 local notation "S0"=>actualChosenSeeds Sf Sn Bad

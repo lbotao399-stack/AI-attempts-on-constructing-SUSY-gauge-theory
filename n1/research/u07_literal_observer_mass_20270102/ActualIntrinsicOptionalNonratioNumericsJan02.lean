@@ -237,6 +237,25 @@ def actualIntrinsicPhysicalNonratioJan02(p:Ticket)(Q:Packet)(z:A.used→ℝ):Opt
   | .ratio _=>some 1
 
 
+/-- Every original physical option's source-presence test is
+independent of the actual numerical Used coordinate value.
+A physical zero Mayer is some 0, never none. -/
+theorem actualIntrinsicPhysicalNonratioPresenceJan02
+    (p:Ticket)(Q:Packet)(z z':A.used→ℝ):
+    (actualIntrinsicPhysicalNonratioJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
+      raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b
+      j0 β χowner rho δ W cchart χout CL dout Cj record declared extra hull complete χhard p Q z).isSome=
+    (actualIntrinsicPhysicalNonratioJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
+      raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b
+      j0 β χowner rho δ W cchart χout CL dout Cj record declared extra hull complete χhard p Q z').isSome:=by
+  classical
+  cases p <;>
+    simp only [actualIntrinsicPhysicalNonratioJan02,actualIntrinsicDefaultMayerJan02,
+      actualIntrinsicDetMayerJan02,actualIntrinsicHaarMayerJan02,
+      actualIntrinsicFineTailMayerJan02,actualIntrinsicCoarseTailMayerJan02] <;>
+    first | rfl | apply actualIntrinsicCMayerPresenceJan02 | (split <;> rfl)
+
+
 /-- Structural validity of every selected physical optional
 worker is part of the actual local presence, independent
 of numeric chart values. Do not treat a failed worker as
@@ -350,6 +369,32 @@ def actualIntrinsicPhysicalOptionalMayerJan02(p:PhysicalTicket)(z:A.used→ℝ):
     actualIntrinsicPhysicalNonratioJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
       raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b
       j0 β χowner rho δ W cchart χout CL dout Cj record0 declared0 extra0 hull0 complete0 χhard p Q z
+
+
+private theorem actualOptionalBindPresence {X Y:Type}(o:Option X)(f g:X→Option Y)
+    (h:∀x,(f x).isSome=(g x).isSome):(o.bind f).isSome=(o.bind g).isSome:=by
+  cases o with
+  | none=>rfl
+  | some x=>exact h x
+
+/-- Literal actual local physical ticket presence can be
+checked before choosing a numerical Gaussian variable.
+Profile packet lookup is the same structural Option, and
+all original numerical workers preserve its presence. -/
+theorem actualIntrinsicPhysicalOptionalPresenceJan02(p:PhysicalTicket)(z z':A.used→ℝ):
+    (actualIntrinsicPhysicalOptionalMayerJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
+      raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b
+      j0 β χowner rho δ W cchart χout CL dout Cj stages pot declared0 extra0 hull0 complete0 χhard p z).isSome=
+    (actualIntrinsicPhysicalOptionalMayerJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
+      raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b
+      j0 β χowner rho δ W cchart χout CL dout Cj stages pot declared0 extra0 hull0 complete0 χhard p z').isSome:=by
+  classical
+  cases p <;> simp only [actualIntrinsicPhysicalOptionalMayerJan02]
+  all_goals try rfl
+  all_goals
+    apply actualOptionalBindPresence
+    intro Q
+    apply actualIntrinsicPhysicalNonratioPresenceJan02
 
 end LiteralPacket
 
