@@ -4,6 +4,7 @@ import ActualExplicitGaugeChartWithCopyQJan02
 import ActualExplicitClassicalGaugeCarrierJan02
 import ActualExplicitOutputRawUnitSclJan02
 import ActualExplicitGaugeOwnerOptionalJan02
+import ActualOldReverseLocalOwnerLiveScalarPrice432
 import ActualExplicitGaugeSixNestedReadsJan02
 import ActualOldNativeOutputBadClearance432
 import ActualExplicitMeasuredSymmetricReadJan02
@@ -84,6 +85,7 @@ import ActualOldReverseLocalOwnerScalarPrice432
 import ActualOldOccupiedPhysicalGuardedPrior432
 import ActualExplicitGuardedPriceSupportJan02
 import ActualExplicitPostPriceAtJan02
+import ActualExplicitSelectedWickScoreMassJan02
 import ActualExplicitFiniteColorPricePullJan02
 import ActualExplicitSharpNineMajorantsJan02
 import ActualOldOneUsedRatioHitFromActualGlobal432
@@ -4476,6 +4478,30 @@ def actualExplicitMasterPostBasisPriceJan02(anchor:Key)(σ:Signature)
         (actualExplicitMasterClassPostGraphJan02 anchor σ)
         (actualExplicitMasterClassPostScalarJan02 anchor σ) mult Bset Kset O))
 
+/-- The whole actual selected post-key mass, before taking
+one output basis. Ordered exponent copies retained, actual D
+and SL scalar prices once, identity on all other roles. -/
+def actualExplicitMasterPostTotalPriceJan02(anchor:Key)(σ:Signature)
+    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ):ℝ:=
+  ((globalOrder.filter (fun k=>k∈σ.members)).map fun k=>
+    actualOldSelectedPostRoleTotalPrice432
+      (actualExplicitMasterClassPostGraphJan02 anchor σ)
+      (actualExplicitMasterClassPostScalarJan02 anchor σ) 1 dp sp
+      (actualOldSelectedPostRoleOfKey432
+        (actualExplicitMasterClassPostGraphJan02 anchor σ)
+        (actualExplicitMasterClassPostScalarJan02 anchor σ) mult Bset Kset O k)).prod
+
+theorem actualExplicitMasterPostBasisMassBoundJan02(anchor:Key)(σ:Signature)
+    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
+    (z:(Aσ anchor σ).used→ℝ)
+    (hd:∀r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp r)
+    (hs:∀r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp r):
+    (∑B:Finset (SignedSlot NS),actualExplicitMasterPostBasisPriceJan02 anchor σ dp sp B)≤
+      actualExplicitMasterPostTotalPriceJan02 anchor σ dp sp:=by
+  unfold actualExplicitMasterPostBasisPriceJan02 actualExplicitMasterPostTotalPriceJan02
+  rw [List.map_map]
+  exact actualExplicitPostBasisPriceAtMassJan02 _ _ 1 dp sp z hd hs _
+
 theorem actualExplicitMasterPostBasisPriceBoundJan02(anchor:Key)(σ:Signature)
     (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
     (z:(Aσ anchor σ).used→ℝ)
@@ -6577,6 +6603,112 @@ theorem actualExplicitMasterAssignedPriceBoundJan02(anchor:Key)(σ:Signature)
   rw [hraw] at hcap
   exact hcap
 
+/-- Full output basis sum for one distinct actual local
+source trace is bounded by its fixed selected path product.
+No factor of the number of coarse exterior output bases. -/
+def actualExplicitMasterLocalSelectedScalarPriceJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(z:(Aσ anchor σ).used→ℝ):ℝ:=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor σ p
+  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor σ p
+  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
+    ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2))
+  let cS:=actualExplicitMasterLocalMarkChainJan02 anchor σ p
+  let bS:=actualExplicitMasterLocalBasisChainJan02 anchor σ p
+  let prices:=(LocalRoles σ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z)
+  actualOldInheritedChosenProvenancePrice432 prices I cS A bS*
+    (actualExplicitMasterLocalRegionPriceJan02 σ p*
+       ‖actualOutputCoefficient B (actualComparisonCanonicalSymbol (actualExplicitMasterLocalFixedComparisonRawJan02 σ p))‖)*
+    ‖LocalDiv anchor σ‖
+
+theorem actualExplicitMasterLocalSelectedScalarPriceNonnegJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard χint:Link N.val→ℝ→ℝ)
+    (hχhard:∀e x,0≤χhard e x∧χhard e x≤1)
+    (hχint:∀e x,0≤χint e x∧χint e x≤1)
+    (margin:∀e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
+      actualOldOccupiedIntProduct432 (Aσ anchor σ) χint
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e) z≠0→
+      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e)=true∧
+      actualOldOccupiedHardProduct432 (Aσ anchor σ) χhard
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e) z=1)
+    (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (z:(Aσ anchor σ).used→ℝ):
+    0≤actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χhard z:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let prices:=(LocalRoles σ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z)
+  have hp:∀F∈prices,∀I B,0≤F I B:=by
+    intro F h I B
+    obtain ⟨role,_,he⟩:=List.mem_map.mp h
+    rw [←he]
+    exact (norm_nonneg _).trans (actualExplicitMasterGuardedPriorRolePriceBoundJan02 anchor σ ls
+      χhard χint hχhard hχint margin z role I B)
+  have hr:0≤actualExplicitMasterLocalRegionPriceJan02 σ p:=by
+    unfold actualExplicitMasterLocalRegionPriceJan02
+    apply List.prod_nonneg
+    intro x hx
+    obtain ⟨i,_,rfl⟩:=List.mem_map.mp hx
+    exact (norm_nonneg _).trans (hregion _ _ z)
+  unfold actualExplicitMasterLocalSelectedScalarPriceJan02
+  exact mul_nonneg (mul_nonneg
+    (actualOldInheritedChosenProvenancePrice_nonneg432 prices hp _ _ _ _)
+    (mul_nonneg hr (norm_nonneg _))) (norm_nonneg _)
+
+def actualExplicitMasterLocalSelectedWickBarePriceJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (wp0:ActualOldWickPrimitivePrice432 WMaster):ℝ:=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor σ p
+  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor σ p
+  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let key:=actualOldLaterInheritedThreeListKey432 A B
+  actualExplicitSelectedBarePriceJan02 (fun i p=>wp0.wo (key i) p.1 p.2)
+    (fun i j p=>wp0.wp (key i) (key j) p) 1 d
+
+theorem actualExplicitMasterLocalAssignedOutputMassJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
+    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
+    (χhard:Link N.val→ℝ→ℝ)(z:(Aσ anchor σ).used→ℝ)
+    (hd:∀r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp z r)
+    (hs:∀r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp z r)
+    (hQ:0≤actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χhard z):
+    (∑out:Finset (SignedSlot NS),
+      actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp χhard z out)≤
+    actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χhard z*
+      actualExplicitMasterPostTotalPriceJan02 anchor σ (dp z) (sp z)*
+      actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z):=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor σ p
+  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor σ p
+  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let key:=actualOldLaterInheritedThreeListKey432 A B
+  let Q:=actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χhard z
+  let G:=actualExplicitMasterPostBasisPriceJan02 anchor σ (dp z) (sp z)
+  have hG:∀B,0≤G B:=fun B=>(norm_nonneg _).trans
+    (actualExplicitMasterPostBasisPriceBoundJan02 anchor σ (dp z) (sp z) z hd hs B)
+  have hW:=actualExplicitSelectedPostWickMassJan02 (fun i p=>p.1)
+    (fun i p=> (wp0 z).wo (key i) p.1 p.2) (fun i j p=>(wp0 z).wp (key i) (key j) p) 1
+    (fun i p=>(wp0 z).wo_nonneg _ _ _) (fun i j p=>(wp0 z).wp_nonneg _ _ _)
+    Q G hQ hG d
+  have hpost:=actualExplicitMasterPostBasisMassBoundJan02 anchor σ (dp z) (sp z) z hd hs
+  have hbare:0≤actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z):=
+    actualExplicitSelectedBarePriceNonnegJan02 _ _ 1
+      (fun i p=>(wp0 z).wo_nonneg _ _ _) (fun i j p=>(wp0 z).wp_nonneg _ _ _) d
+  calc
+    _≤ Q*(∑B:Finset (SignedSlot NS),G B)*
+        actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z):=by
+      simpa [Q,G,key,A,B,p,hp,d,actualExplicitMasterLocalSelectedScalarPriceJan02,
+        actualExplicitMasterLocalAssignedPositiveEnvelopeJan02,actualOldLaterNextBasisEnvelope432,
+        actualExplicitMasterLocalSelectedWickBarePriceJan02,one_pow,one_mul] using hW
+    _≤_:=mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hpost hQ) hbare
+
 /-- The actual selected original class coefficient before its
 one Gaussian marginal. The margin is exactly original Lemma
 10.8's complete remote guard implication on the same Aσ;
@@ -6754,8 +6886,9 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
     (hOwnerLift:ownerLift≤(C.gaugeStep.J+3)*C.gaugeStep.L)
     (hOwnerCut:(cut:ℝ)≤C.gaugeStep.L*r)
     (hOwnerStage:200+12*((C.gaugeStep.J:ℝ)+3)≤r)
-    (hNum:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀z,
+    (hNumLive:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀z,
       let OV:=actualExplicitMasterLocalOwnerValuesJan02 anchor σ
+      actualOldReverseSelectedOwnerFactor432 OG OV β owner z≠0→
       GeneratedOwnerNumerics OG.sites OG.r owner OG.fine OG.noise OG.coarse OG.compl OG.affine
         (OV.rows z) OG.w OG.selected (OV.cur z) (OV.mean z) β OG.frozen OG.fsite
         (OV.sg z) OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
@@ -6846,9 +6979,9 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
     intro owner _ h p
     exact actualExplicitMasterNoInnerJan02 ownerLift hLift
       (actualExplicitMasterOwnerDelayJan02 ownerLift hOwnerLift hOwnerCut hOwnerStage) owner h p
-  have h:=XuGap.ActualGeneratedComponentIntegrated851.actualOldReverseLocalOwnerScalarPrice432
+  have h:=XuGap.ActualGeneratedComponentIntegrated851.actualOldReverseLocalOwnerLiveScalarPrice432
     OG (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
-    (actualExplicitMasterLocalOwnersJan02 anchor σ ls) hr β hβ c v.t hw hsum hNoInner hNum
+    (actualExplicitMasterLocalOwnersJan02 anchor σ ls) hr β hβ c v.t hw hsum hNoInner hNumLive
     (actualExplicitMasterLocalRatioMayerJan02 anchor σ ls) base score F0 P0 B0 hF0 hB0 hRatio hb hsc
     erare (δRare*standardScale/2) hrare
     (actualHeldLocalPrecision A.w A.rows A.used y) C0 hQ hK hC hcap ha has d x hd hx hD hsmall hmF hFbound
