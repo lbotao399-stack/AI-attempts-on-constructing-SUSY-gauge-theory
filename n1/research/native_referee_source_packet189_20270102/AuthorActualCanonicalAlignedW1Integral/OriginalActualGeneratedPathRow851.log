@@ -1,0 +1,6 @@
+'XuGap.ActualGeneratedPathRow851.actualPathWeightNonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGeneratedPathRow851.actualPathCoeffDominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualGeneratedPathRow851.actualGeneratedPathPriceExact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedPathRow851.actualGeneratedPathRow' depends on axioms: [propext, Classical.choice, Quot.sound]

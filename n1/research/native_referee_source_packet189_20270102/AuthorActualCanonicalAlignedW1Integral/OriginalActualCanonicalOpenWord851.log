@@ -1,0 +1,6 @@
+'XuGap.ActualCanonicalOpenWord851.actualExteriorSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCanonicalOpenWord851.actualInsertOpenExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCanonicalOpenWord851.actualCanonicalOpenExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCanonicalOpenWord851.actualInsertOpenData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCanonicalOpenWord851.actualInsertOpenSorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCanonicalOpenWord851.actualCanonicalOpenData' depends on axioms: [propext, Classical.choice, Quot.sound]

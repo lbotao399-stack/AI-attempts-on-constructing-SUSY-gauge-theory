@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeGroupedBandPaths432": "01e50a806beba504eed7e2d5fd078c397a1a50b40fcd386988f72472c9693857"
+  },
+  "exit": 0,
+  "logSHA256": "66243562c0dcb0fc11adb3118416904afd1561c0a8ad32ede3524a0c6dd77d56",
+  "module": "ActualOldNativeFreeCellCompression432",
+  "objectSHA256": "def9c8c04c1bf314dc43d9b3f0d31e13dfbf289a4dcf10d900210f8fff9e28f9",
+  "planSHA256": "0b8d2b46debcfbd3d67e75112b7742677f4830258a9464b4be0b499fa3038f90",
+  "sourceSHA256": "9e3a3ff9160103889f88bc7789b7b20df86ed69228ee9dde63b470c45127ec60",
+  "wallSeconds": 19.8957952720084
+}

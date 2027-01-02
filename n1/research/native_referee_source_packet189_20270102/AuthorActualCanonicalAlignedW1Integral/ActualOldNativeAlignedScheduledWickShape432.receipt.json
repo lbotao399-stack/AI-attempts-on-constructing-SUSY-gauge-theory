@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAlignedScheduledWickPaths432": "48d165c3146b6e430480cd00aab78d44f39bac4eae7d54ead4137b54628c9ba7"
+  },
+  "exit": 0,
+  "logSHA256": "f073d2a825bd3044bfcf86db37ec3261faf3b1edec02532d24c93c999d61329c",
+  "module": "ActualOldNativeAlignedScheduledWickShape432",
+  "objectSHA256": "20b39bc5caf26d8248cbf28364f10dbe849d91ac485550703fbbbf29cd7e8e87",
+  "planSHA256": "0b8d2b46debcfbd3d67e75112b7742677f4830258a9464b4be0b499fa3038f90",
+  "sourceSHA256": "789eb3c4aba1730268a084a3cc8dc5055a4192d394f9425f77933f9ff3764772",
+  "wallSeconds": 5.7606563119916245
+}

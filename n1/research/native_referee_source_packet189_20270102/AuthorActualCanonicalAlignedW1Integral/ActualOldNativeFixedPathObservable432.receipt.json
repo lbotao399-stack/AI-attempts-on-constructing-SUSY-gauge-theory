@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeFixedPathWick432": "88057967512b238c540444e6ef9a57fa864ea901e9a28b3bf59a9f2ac9011295"
+  },
+  "exit": 0,
+  "logSHA256": "56add4e2f18d0184b32c6b57b84d3687c879ab6c14aa61379a4af11fdd3b81c9",
+  "module": "ActualOldNativeFixedPathObservable432",
+  "objectSHA256": "8bc8e3c26788de0ab1d1277f79d881bc033b83fb07505738103d0c152ef30540",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "d993fd31d366fc65110efc7f90310a12341905dabc2aabb2e608c7c56b2084d1",
+  "wallSeconds": 4.429310153995175
+}

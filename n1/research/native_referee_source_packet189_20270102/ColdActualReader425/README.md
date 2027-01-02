@@ -1,0 +1,1 @@
+Literal original Gully.Tax Fo/CoInk/coBooks declarations with actual original welter prefix; original actual full-log local support, jet, hitE cost and exact local sum are definitions only. No generated ArtX/Depth.nozz or fitted normalized comparison.

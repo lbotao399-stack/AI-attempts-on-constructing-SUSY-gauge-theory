@@ -1,0 +1,3 @@
+'YM.CF.Gully.Fo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Gully.CoInk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Gully.coBooks' depends on axioms: [propext, Classical.choice, Quot.sound]

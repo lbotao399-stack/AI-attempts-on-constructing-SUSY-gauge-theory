@@ -1,0 +1,1 @@
+Literal common before-period cutoff S for same original stationary s. S=max of exact numerical chosen cutoff and exact joint-at chosen cutoff and original ancillary cutoff using same fixed m,C,c/4/2. Genuine original L/W, stage constants and fixed matrix prices retained, no physical period/field or independent scalar fit. Strict trust0.

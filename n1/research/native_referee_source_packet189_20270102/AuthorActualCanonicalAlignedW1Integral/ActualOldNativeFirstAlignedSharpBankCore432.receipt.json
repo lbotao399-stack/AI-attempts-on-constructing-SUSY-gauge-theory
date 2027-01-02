@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeFirstAlignedPrimitiveShapes432": "8956ba3a4e92551ddc02fdb704659dfdeee26e94da8dd941181fa2db3948a5d2",
+    "ActualOldNativeFirstAlignedSharpFreeCore432": "386c9b1935d036b87ba0e46f7f3c10818c3b6ee5631e07d29814a313004b96c8"
+  },
+  "exit": 0,
+  "logSHA256": "4cdc9ba01106caf7ccc9bc226779a69f53b3c78c08a7e15084e7c88a0e5b8c76",
+  "module": "ActualOldNativeFirstAlignedSharpBankCore432",
+  "objectSHA256": "2c08ea218a5922269aa6b1a6e300ce8a3b5ad874204fbaaba2048863656caca6",
+  "planSHA256": "0b8d2b46debcfbd3d67e75112b7742677f4830258a9464b4be0b499fa3038f90",
+  "sourceSHA256": "70ab87786c79acad7e3c682764fb9d3160a553cbadf12415971c5effc10be73e",
+  "wallSeconds": 6.949007236005855
+}
