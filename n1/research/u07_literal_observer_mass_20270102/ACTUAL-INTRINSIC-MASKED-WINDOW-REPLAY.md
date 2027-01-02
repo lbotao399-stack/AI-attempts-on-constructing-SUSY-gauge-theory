@@ -87,3 +87,29 @@ The still-required actual strict weak local selected-germ admission
 for all original selected row strikes and the fixed chronological
 held/source replay remain explicitly separate. These are conditional
 native source candidates, not strict replay, no score.
+
+## All-branch numeric MID simplification
+
+The actual fixed-tag raw predictor value does not read the eligibility
+weight of those tags. In the raw fallback frame, each axial route
+from the supplied axialDecode member to the rooted member and requested
+member is literally an existing all-order pair route in GoodSite.
+Both minimizer and axial fallback frames therefore agree under this
+same physical MID read agreement, including on arbitrarily perturbed
+fields with the same fixed tags. The numeric connector and average
+then agree, and the original success/failure bond choice and normalized
+value agree. This does **not** imply equality of the full tag
+eligibility law or likelihood, for which actual edge/face and complete
+tag reads remain registered separately.
+
+Consequently the actual raw predictor functions of the original signed
+physical strike are equal for all real t (same perturbed link whenever
+its original copied value agrees). The pre-existing exact sameBorel DQ
+derivative identity needs only the genuine selected weak base tests,
+and their target follows from actual GoodBond read equality. No separate
+eventual-success-germ hypothesis is needed in the refined numeric
+replay. The actual identity-channel fresh Qcopy numerical value
+agreement holds on all branches, even the documented fallback; local
+physical tag legality remains a separate source condition. This
+strengthens both derived active/frozen DQ and qbar value receivers.
+Still source-only and no U credit.
