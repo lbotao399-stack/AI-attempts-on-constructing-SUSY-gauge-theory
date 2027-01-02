@@ -1,3 +1,4 @@
+import ActualExplicitSelectedScoreFactorsJan02
 import ActualMasterSameUsedGaussianReceiptsJan02
 import ActualMasterRatioEndpointHalfMassJan02
 import ActualOldReverseLikelihoodOwnerRoster432
@@ -7807,6 +7808,59 @@ def actualExplicitMasterLocalSelectedWickBarePriceJan02(anchor:Key)(σ:Signature
   actualExplicitSelectedBarePriceJan02 (fun i p=>wp0.wo (key i) p.1 p.2)
     (fun i j p=>wp0.wp (key i) (key j) p) 1 d
 
+/-- Exact fixed selected score list, before taking any sum over
+component occurrences. Every positive chosen-provenance factor,
+actual paired region/CAR norm, one first divisor, original
+numbered D/SL and actual selected Wick slot appear once. -/
+def actualExplicitMasterLocalScoreFactorsJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
+    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
+    (χhard:Link N.val→ℝ→ℝ):List (((Aσ anchor σ).used→ℝ)→ℝ):=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor σ p
+  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor σ p
+  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
+    ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2))
+  let cS:=actualExplicitMasterLocalMarkChainJan02 anchor σ p
+  let bS:=actualExplicitMasterLocalBasisChainJan02 anchor σ p
+  let pri:=(LocalRoles σ).map (fun role z=>
+    actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z role)
+  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let key:=actualOldLaterInheritedThreeListKey432 A B
+  actualExplicitChosenPriorFactorsJan02 pri I cS A bS++
+    [fun _=>actualExplicitMasterLocalRegionPriceJan02 σ p,
+      fun _=>‖actualOutputCoefficient B (actualComparisonCanonicalSymbol
+        (actualExplicitMasterLocalFixedComparisonRawJan02 σ p))‖,
+      fun _=>‖LocalDiv anchor σ‖]++
+    (globalOrder.filter (fun k=>k∈σ.members)).map (fun k z=>
+      actualOldSelectedPostRoleTotalPrice432 (actualExplicitMasterClassPostGraphJan02 anchor σ)
+        (actualExplicitMasterClassPostScalarJan02 anchor σ) 1 (dp z) (sp z)
+        (actualOldSelectedPostRoleOfKey432 (actualExplicitMasterClassPostGraphJan02 anchor σ)
+          (actualExplicitMasterClassPostScalarJan02 anchor σ) mult Bset Kset O k))++
+    actualExplicitSelectedWickFactorsJan02 (fun z i q=>(wp0 z).wo (key i) q.1 q.2)
+      (fun z i j q=>(wp0 z).wp (key i) (key j) q) d
+
+theorem actualExplicitMasterLocalScoreFactors_prodJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
+    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
+    (χhard:Link N.val→ℝ→ℝ)(z:(Aσ anchor σ).used→ℝ):
+    ((actualExplicitMasterLocalScoreFactorsJan02 anchor σ ls wp0 dp sp χhard).map
+        (fun f=>f z)).prod=
+    actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χhard z*
+      actualExplicitMasterPostTotalPriceJan02 anchor σ (dp z) (sp z)*
+      actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z):=by
+  unfold actualExplicitMasterLocalScoreFactorsJan02 actualExplicitMasterLocalSelectedScalarPriceJan02
+    actualExplicitMasterPostTotalPriceJan02 actualExplicitMasterLocalSelectedWickBarePriceJan02
+  simp only [List.map_append,List.prod_append,List.map_map,Function.comp_def,List.map_cons,
+    List.prod_cons,List.map_nil,List.prod_nil,actualExplicitChosenPriorFactors_prodJan02,
+    actualExplicitSelectedWickFactors_prodJan02]
+  ring
+
 theorem actualExplicitMasterLocalAssignedOutputMassJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
@@ -8211,14 +8265,16 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
     (hRootExact:ratioRoot=linRatio+2*Real.sqrt ‖β*((Real.sqrt y)⁻¹:ℂ)^2/2‖*qRatio*pRatio/(1-pRatio))
     (hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
     (k:ℕ)(hSc:0≤Sc)
-    (hScoreLive:∀z,
-      actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
+    (scoreCaps:List (ℝ×ℕ))
+    (hScExact:Sc=(scoreCaps.map Prod.fst).prod)
+    (hkExact:k=(scoreCaps.map Prod.snd).sum)
+    (hScoreCaps:actualExplicitScoreFactorPricesJan02
+      (fun z=>actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
         (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare)
-        (fun _=>1) z≠0→
-      actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χHard z*
-      actualExplicitMasterPostTotalPriceJan02 anchor σ ((postDP anchor σ rawDP) z) ((postSP anchor σ rawSP) z)*
-      actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z)≤
-      Sc*(1+∑i,(z i)^2)^k)
+        (fun _=>1) z≠0)
+      (fun z=>1+∑i,(z i)^2)
+      (actualExplicitMasterLocalScoreFactorsJan02 anchor σ ls wp0
+        (postDP anchor σ rawDP) (postSP anchor σ rawSP) χHard) scoreCaps)
     (hFactorMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
       (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare) (fun _=>1)))
     (hAssignedMeas:∀out,Measurable (let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
@@ -8290,6 +8346,14 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
     actualExplicitMasterLocalBasePriceBoundJan02 anchor σ ls χHard χRare χOut CLout dOut
       vprice hCurrent hprofile z
   have hB0:0≤B0:=(norm_nonneg (base 0)).trans (hb 0)
+  have hScoreLive:∀z,factor z≠0→
+      actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χHard z*
+        actualExplicitMasterPostTotalPriceJan02 anchor σ (dp z) (sp z)*
+        actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z)≤P0 z:=by
+    intro z hz
+    have hh:=actualExplicitScoreFactors_polyJan02 _ _ _ _ hScoreCaps z hz (by positivity)
+    rw [actualExplicitMasterLocalScoreFactors_prodJan02] at hh
+    simpa [P0,hScExact,hkExact,dp,sp] using hh.2
   have hsc:∀z,‖score z‖≤P0 z:=by
     intro z
     by_cases hzero:factor z=0
