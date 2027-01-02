@@ -1,0 +1,104 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-native-ultra/ActualFirstHardCompoundCrossingRebound432.lean",
+      "module": "ActualFirstHardCompoundCrossingRebound432",
+      "sourceSHA256": "d4509d4a30a64b464499ccaf00f982d8693322c4f1a6deb864371bfa54369407",
+      "originalImports": [
+        "import ActualFirstRawMIDPhysicalUltraCore432",
+        "import OriginalActualGeneratedSeedGeometry851",
+        "import OriginalActualReplicaParent851"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-ultra/ActualFirstNativeOddHardSiteTwice432.lean",
+      "module": "ActualFirstNativeOddHardSiteTwice432",
+      "sourceSHA256": "2378c00490d2ebe04802e53c4bc184431ef18dc88bccbc2341953711da039036",
+      "originalImports": [
+        "import ActualFirstRawMIDPhysicalUltraCore432",
+        "import Mathlib.Data.Nat.ModEq"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-ultra/ActualFirstSignedPhysicalStoreCore432.lean",
+      "module": "ActualFirstSignedPhysicalStoreCore432",
+      "sourceSHA256": "09250de58b5d61563e5a6670c1aef0b621c499cb18c9dde1182c203ebd056691",
+      "originalImports": [
+        "import ActualFirstRawMIDPhysicalUltraCore432",
+        "import ActualOldNativeSignedPhysicalFieldRead432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-ultra/ActualFirstNativeFinEquivCast432.lean",
+      "module": "ActualFirstNativeFinEquivCast432",
+      "sourceSHA256": "034962e13fcdc7b40d316c88859dadd300f333f173a004ae794e33d5ee1fde38",
+      "originalImports": [
+        "import ActualFirstRawMIDPhysicalUltraCore432"
+      ]
+    },
+    {
+      "path": "restore-native/native-recovery-direct-root-gradient/src/ActualOldOrderedFrameRouteCertificate432.lean",
+      "module": "ActualOldOrderedFrameRouteCertificate432",
+      "sourceSHA256": "9549cb1b85998ac826b0a6f89da9cd2a0c9c206125b9a3d92f3e198c46098e05",
+      "originalImports": [
+        "import ActualProtectedRecordGeometryCore432",
+        "import ActualOldOriginalReverseRouteCore432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstClosedSameLiftRootedBond432.lean",
+      "module": "ActualFirstClosedSameLiftRootedBond432",
+      "sourceSHA256": "453ba7753861651419a7d4866986be809c69b82da13be2daafb3c3ab5b4a0d82",
+      "originalImports": [
+        "import ActualFirstLocalSameLiftLinearGap432",
+        "import ActualProtectedRecordRootedLinearCore432",
+        "import ActualOldOrderedFrameRouteCertificate432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeHardLiftedFlat432.lean",
+      "module": "ActualFirstNativeHardLiftedFlat432",
+      "sourceSHA256": "b6836e92e97eddb75700117d7ba7f2024a2752b7b735612d76503a7c4c6184ea",
+      "originalImports": [
+        "import ActualFirstNativeOddHardSiteTwice432",
+        "import ActualFirstClosedSameLiftRootedBond432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeHardLiftReadRoster432.lean",
+      "module": "ActualFirstNativeHardLiftReadRoster432",
+      "sourceSHA256": "c83f733801a0c3dfc56073777cdb86159527fd32acd2208600a1fca7119556be",
+      "originalImports": [
+        "import ActualFirstNativeHardLiftedFlat432",
+        "import OriginalActualNativeGroupedPathPrice851"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualFirstNativeFlatStationaryRowsCore432.lean",
+      "module": "ActualFirstNativeFlatStationaryRowsCore432",
+      "sourceSHA256": "5313fdadada2da0c62a4b5e309f8c141546b740097019b46ffde17dc427eb3c1",
+      "originalImports": [
+        "import ActualFirstSharedSiteBondRecordCore432",
+        "import ActualProtectedRecordRootedLinearCore432",
+        "import ActualFirstSignedPhysicalStoreCore432",
+        "import ActualRegisteredPositiveFaceCore432"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstRawMIDPhysicalUltraCore432",
+    "import OriginalActualGeneratedSeedGeometry851",
+    "import OriginalActualReplicaParent851",
+    "import Mathlib.Data.Nat.ModEq",
+    "import ActualOldNativeSignedPhysicalFieldRead432",
+    "import ActualProtectedRecordGeometryCore432",
+    "import ActualOldOriginalReverseRouteCore432",
+    "import ActualFirstLocalSameLiftLinearGap432",
+    "import ActualProtectedRecordRootedLinearCore432",
+    "import OriginalActualNativeGroupedPathPrice851",
+    "import ActualFirstSharedSiteBondRecordCore432",
+    "import ActualRegisteredPositiveFaceCore432"
+  ],
+  "bundleSHA256": "3bf0b890d89ed1b016f2305b9abeca2f6ed7daf16fa629d4755d1115a3b1bc09",
+  "rebind": "B1 strict ActualOldOrderedFrameRouteCertificate432 body; closed bond original proof exact"
+}

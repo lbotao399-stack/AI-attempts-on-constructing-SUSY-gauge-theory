@@ -1,0 +1,13 @@
+{
+  "module": "B7ActualOldOrdinaryNativeWindowCore432",
+  "sourceSHA256": "f7a75a17bfbb8935c2c52208bdca1e2bda70f7f7371ab4c92bb51deb9dc83c94",
+  "logSHA256": "38244d590f0d21edbd79c80b14f2434d051b4d7996d5db3fbbc4102899956562",
+  "objectSHA256": "954ffb882438ac2acfd341bfa739f886efaf25004f1a4a88623c9894da5fd4a8",
+  "exit": 0,
+  "wallSeconds": 7.5184881320019485,
+  "directImports": {
+    "OriginalActualGeneratedAffineMask851": "fb3f7bebc103353546d62f25908d12f0f1643cffbf454720384e087da841848d",
+    "OriginalActualNativeFaceSelectorBall851": "487449b5424947fcacc8d7b75dfecb7d70b659393eaf1dc1e9e536fcef5d278f",
+    "ActualOldComponentHeldRawAgreement432": "4475714eb997ab227f561c4ed695165880b8ff36a8b7b3f342f7caa0789ad0ec"
+  }
+}

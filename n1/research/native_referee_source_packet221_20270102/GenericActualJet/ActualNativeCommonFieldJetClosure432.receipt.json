@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeCommonFieldJetClosure432",
+  "sourceSHA256": "6818f901b42d232935f625a4a437d8154c269733a21c0354e721dfb2d7acb37c",
+  "logSHA256": "051fe77f3edb6dbe15c9a69a8942838e7214bed596909dfe84fbb844acd21ff3",
+  "objectSHA256": "fa5aa97e8350a32531877d5f4a7f70b1a46b34f017a51a465ff0751e50166bc4",
+  "exit": 0,
+  "wallSeconds": 267.86189873699914,
+  "directImports": {
+    "ActualNativePathCommonFieldOps432": "6357101fc0c5d38d30b9869699f98f5cebbb89f5c4ecdaee8c51ad9407143c49",
+    "ActualNativeCommonPathSeriesC2Receiver432": "322fde6b82ffd2e48df47fea4e9b79cdc0b34e7d6e15b4387958e5e365b11cf3"
+  }
+}

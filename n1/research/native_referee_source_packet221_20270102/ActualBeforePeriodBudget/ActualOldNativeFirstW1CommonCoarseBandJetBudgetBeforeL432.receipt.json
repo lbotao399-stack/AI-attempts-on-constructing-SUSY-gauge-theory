@@ -1,0 +1,19 @@
+{
+  "module": "ActualOldNativeFirstW1CommonCoarseBandJetBudgetBeforeL432",
+  "sourceSHA256": "678cbb8723321d2dde8c0fe28e9e04a0d022fd11b8bc31abd823e2e686f15da3",
+  "logSHA256": "e7c81dc503699063ee2ebcf0c8fd8573aa416c24d1b98adc67d13f89bb0fe887",
+  "objectSHA256": "e0eeeb1477fcff9ca7694c735e8fe6d0a90d3123d21dbb0394d017ba3c9a65fa",
+  "directImportObjects": {
+    "ActualOldNativeBandCommonJetAdapter432": "85d04a1b776fb3f916c4085aee23cb091ea16e10d6405b4824e326fc2c46ec40",
+    "ActualOldNativeBandCommonBudgetBridge432": "cf51d49ce68cbd0a9a5ab8d53796f30bd7cd9a2b1438ec3752cb845904fcbede",
+    "ActualOldNativeCommonQuarterFromUniformMoment432": "68c250e4ded2c9ee1525f19aa4d4ce948f2b181ac94e757418a30d65190011e8",
+    "ActualNativePathCommonJetSeries432": null,
+    "ActualOldNativeBandErrorCommonEnvelopeCompleteRows432": "12fada920cd00840d82add03224e6b295e731e8da6c90d9f983ef44240b07d69",
+    "ActualOldNativeBandTransportCommonEnvelopeCompleteRows432": "be86184015c4b765ca78fa6336b4ceec2426f3a05f93d3fdddd40d341c117ab7",
+    "ActualOldNativeBandFourierMomentUniform432": null,
+    "ActualOldNativeFirstW1BandFourierUniform432": null,
+    "ActualOldNativeDirectFrameJetCap432": "e33af275c8cca12b58b36039834ca8f3255530502fae8dec9219542072ff04e1"
+  },
+  "exit": 0,
+  "wallSeconds": 8.74696582999968
+}

@@ -1,0 +1,21 @@
+{
+  "sourceSHA256": "d7ec47955254eb6cbaaac8f9d4b9c4b10566f0d28f1948caff32dcba7c1dafd4",
+  "literalAuthor": [
+    [
+      "restore-native/author-project/Paper/Step01.lean",
+      "89e41dbc755bf8aced07a146008ee4c9dadbb48b1e51eccc48197ded7dc06492"
+    ],
+    [
+      "restore-native/author-project/Paper/Step02.lean",
+      "e8d9f79e1cc56907f532994e799a9fbfd895d6a6e7991ef353282ebbf9d8ae66"
+    ],
+    [
+      "restore-native/author-project/Paper/Functional.lean",
+      "56fb93f8f86fcdc1af08088fcce05e3eab4229b86750431ad59c0adbb76cf7b9"
+    ]
+  ],
+  "rawPrefix": "6c4d6c4a7ae59e5ecd40d3efef4bb348aba1b56f019886ae181a31e39b8d89f8",
+  "scope": "Root strict anchor owns exact Paper.Lattice, native siteEquiv, hardMidParent/FineLink/compoundNativeParent. Literal author SU2/unitStep/GaugeField from Step01/02, exact raw B7 fineSite/fermionLinks and site_apply/advance_equal. No whole Paper.Step02. Remove only duplicate definitions supplied by exact anchor, isolated ABI.",
+  "anchorSourceSHA256": "74c0e1b4677ae4790fae4d845d48b7228e605f9cee5934ad21fbfc45cc697da8",
+  "anchorObjectSHA256": "d793a799ec4074604edcaf97c00d4d90131572f1d1534a770408769ab29c468f"
+}

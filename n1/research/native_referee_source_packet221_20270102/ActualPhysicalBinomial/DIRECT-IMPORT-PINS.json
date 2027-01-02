@@ -1,0 +1,20 @@
+{
+  "ActualOldNativeBandProjectionPhysicalC2_432": {
+    "ActualOldNativeBandCommonJetAdapter432": "85d04a1b776fb3f916c4085aee23cb091ea16e10d6405b4824e326fc2c46ec40",
+    "ActualOldNativePhysicalBandFieldCommonJetBound432": "76cd95e4b9f97b158cbe0fd33e434ed07d62276870bae76117dba7915c9b3c1f",
+    "ActualNativeHalfProjectionBudget432": "9af43aaa2c695f92be908a4912254f22e499f14a0a7761a7e79d648cb77e4637"
+  },
+  "ActualOldNativeFirstW1BandProjectionPhysicalC2BeforeL432": {
+    "ActualOldNativeFirstW1CommonCoarseBandJetBudgetBeforeL432": "e0eeeb1477fcff9ca7694c735e8fe6d0a90d3123d21dbb0394d017ba3c9a65fa",
+    "ActualOldNativeBandProjectionPhysicalC2_432": "c5f7aeae8843d84456abbab7d4c058d4425cfd304348098118d17038129c966c"
+  },
+  "ActualOldNativeBandErrorBinomialPhysicalC2_432": {
+    "ActualOldNativeBandCommonJetAdapter432": "85d04a1b776fb3f916c4085aee23cb091ea16e10d6405b4824e326fc2c46ec40",
+    "ActualNativeQuarterBinomialFieldC2_432": "0f0d35a7bccf0f5a4e3be9ebf7eb4dbd4aa3c6b3f182ec5a8150a92b33641848"
+  },
+  "ActualOldNativePhysicalBandFieldCommonJetBound432": {
+    "ActualOldNativeBandCommonJetAdapter432": "85d04a1b776fb3f916c4085aee23cb091ea16e10d6405b4824e326fc2c46ec40",
+    "ActualOldNativeBandErrorBinomialPhysicalC2_432": "c35579bf27aecf4aed8c85962fe32c724c53464d069db69988e8689302f2be12",
+    "ActualNativeCommonFieldJetClosure432": "fa5aa97e8350a32531877d5f4a7f70b1a46b34f017a51a465ff0751e50166bc4"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativePhysicalBandFieldCommonJetBound432",
+  "sourceSHA256": "f02b6d288bb0fbf1c5175a22b844ae016ad0fe7bb70807c34472b57e8c938fb5",
+  "logSHA256": "4fa84b413b7f33fea6df27fea3cefa1cd560ba4596fcbdea52f6ffcfebc52e3f",
+  "objectSHA256": "76cd95e4b9f97b158cbe0fd33e434ed07d62276870bae76117dba7915c9b3c1f",
+  "directImportObjects": {
+    "ActualOldNativeBandCommonJetAdapter432": "85d04a1b776fb3f916c4085aee23cb091ea16e10d6405b4824e326fc2c46ec40",
+    "ActualOldNativeBandErrorBinomialPhysicalC2_432": "c35579bf27aecf4aed8c85962fe32c724c53464d069db69988e8689302f2be12",
+    "ActualNativeCommonFieldJetClosure432": null
+  },
+  "exit": 0,
+  "wallSeconds": 105.65692992600088
+}
