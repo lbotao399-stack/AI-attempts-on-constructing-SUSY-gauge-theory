@@ -1,3 +1,4 @@
+import ActualMeasuredSelectedBubbleCapJan02
 import ActualRegionalScalarStructuralHitJan02
 import ActualMeasuredMarkedIncomingSharpJan02
 import ActualCorrectedShortAffineProfileSupportJan02
@@ -9647,6 +9648,40 @@ def actualExplicitMasterGinMarkedSharpMajorantJan02(anchor:Key)(σ:Signature)
     (actualExplicitIncomingSharpEnvelopeDomJan02 prior C.spinStep
       (wF anchor σ z) wRF wCF C.a δ hδ hBubble)
 
+/-- Actual all-z curvature-marked loop bound on the same
+compatible fine field. Original AuxFineCaps controls the native
+positive plaquette on the literal maskFrozenFine field; the true
+centered shift, signed H pull, first-inversion bubble and prefix
+conjugation donor then yields exactly this physical Gin premise.
+No small toron/winding assertion and no independently fitted field. -/
+theorem actualExplicitMasterGinMarkedBubbleFromStageJan02
+    (anchor:Key)(σ:Signature)(z:(Aσ anchor σ).used→ℝ)
+    (hRepair:RepairStageReceipt)(hηlt:C.η<1):
+    let sh:Paper.Lattice N:=fun _=>(((C.spinStep.L-1)/2:ℕ):ZMod N.val)
+    ∀t g,actualSharpBubbleBoundJan02
+      (actualStationaryHPullField g t (fun e=>wF anchor σ z (e.1+sh,e.2))) 1 C.η ∧
+      actualSharpBubbleBoundJan02
+      (actualStationaryHPullField g t (fun e=>wF anchor σ z (e.1+sh,e.2))) 2 C.η:=by
+  dsimp only
+  intro t g
+  let sh:Paper.Lattice N:=fun _=>(((C.spinStep.L-1)/2:ℕ):ZMod N.val)
+  let U:=maskFrozenFine C.gaugeStep.L Us ((Aσ anchor σ).rawNative z)
+    (Vsσ anchor σ z) assigned F0 d0 χ
+  have hU:∀x i j,i≠j→chord (plaquetteGroup U x i j)≤C.η:=by
+    intro x i j hn
+    exact (actualExplicitMasterAuxFineCapsJan02 hRepair ((Aσ anchor σ).rawNative z) x i j hn).2.1
+  exact ⟨actualSelectedFinePulledBubbleCapJan02 C.gaugeStep.L C.cutF sh t U g 1 C.η hηlt hU,
+    actualSelectedFinePulledBubbleCapJan02 C.gaugeStep.L C.cutF sh t U g 2 C.η hηlt hU⟩
+
+/-- Sharp marked price generated directly by the genuine original
+repair stage margin, uniformly for every actual Used-chart fill. -/
+def actualExplicitMasterGinMarkedSharpFromStageJan02
+    (anchor:Key)(σ:Signature)(z:(Aσ anchor σ).used→ℝ)
+    (hRepair:RepairStageReceipt)(hη:0≤C.η)(hηlt:C.η<1):
+    ActualColorLabelMajorantJan02 (wGin anchor σ z):=
+  actualExplicitMasterGinMarkedSharpMajorantJan02 anchor σ z C.η hη
+    (actualExplicitMasterGinMarkedBubbleFromStageJan02 anchor σ z hRepair hηlt)
+
 local notation "wGE0" anchor σ z=>
   explicitIncomingLiftIso prior C.spinStep (wF anchor σ 0) (wF anchor σ z)
     wCF wRF wRF C.a
@@ -9934,6 +9969,16 @@ def actualExplicitMasterWickNineMarkedGinJan02(anchor:Key)(σ:Signature)
     (actualCorrectedSymSharpNineMajorantsJan02 C.spinHs C.spinStep (wX anchor σ z) (wF anchor σ z)
       (wV anchor σ z) wW wCF wCC C.η C.K C.a wRX wRF wRV wRC (wGin anchor σ z)
       ω P.S b p0 h Z p1 P.freeEp P.freeEh P.ep P.eh)
+
+/-- Same original actual nine price with marked source generated
+directly on the true class field, leaving all stronger-rate
+summability and compatible residual/end envelopes explicit. -/
+def actualExplicitMasterWickNineMarkedGinFromStageJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(P:ActualExplicitMasterWickLeafPricesJan02 anchor σ z)
+    (hRepair:RepairStageReceipt)(hη:0≤C.η)(hηlt:C.η<1):
+    ActualExplicitMasterColorNineMajorantJan02 anchor σ z:=
+  actualExplicitMasterWickNineMarkedGinJan02 anchor σ z P C.η hη
+    (actualExplicitMasterGinMarkedBubbleFromStageJan02 anchor σ z hRepair hηlt)
 
 def actualExplicitMasterNinePriceFromColorJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ)(P:ActualExplicitMasterColorNineMajorantJan02 anchor σ z):
