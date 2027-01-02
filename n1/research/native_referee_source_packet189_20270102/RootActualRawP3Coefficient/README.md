@@ -1,0 +1,1 @@
+Exact original raw P3 contraction occurrences zero under actual same-chirality row coefficients; actual corrected scheduled held spin blocks satisfy the literal row-zero condition. Fixed W1 pair read and integrated physical retained derivative remain separate.

@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeHeldFiniteColorPath432": "5e7d569dd0657423b84903ff5db5c95a4ceb6aab4540ed08964248400a3f423f",
+    "ActualOldNativePhysicalWickPrimitiveAlgebra432": "2613b86f50e5172dd6c379b867f6d0283c19b038aa7f53d54af74f21627ac76e"
+  },
+  "exit": 0,
+  "logSHA256": "ff37f96f55ef53e3aec1b886a5cda4ea57a81967fd5412ab12b89f46ac3fd483",
+  "module": "ActualOldNativePhysicalWickChart432",
+  "objectSHA256": "3a9946cd345df498ec89e1d3d9a74d33b867bf875bcb320bc3e7d042ddff6c4d",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "70fcc1b1c8ec34a4ef8ca0666c32511a74f301e51929e10917bfea99b612ec7a",
+  "wallSeconds": 7.4265406469930895
+}

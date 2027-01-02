@@ -1,0 +1,1 @@
+Original Moto.Peke literal degree-two crumb multiplication and exponential after scalar removal, then actual full exp pair crumb exp(pane X) times local crumb X. True even Dough property; no fitted or different reference normalization.

@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCompressionCorrectorPaths432": "fd993c8bf74ba116a4e4e5c6370a8f2109d983c433737c76503f3910723326f6",
+    "ActualOldNativeFixedCountableShape432": "e5a714a1dd97d122d819da8e6501e1cf1f3e48afb1f025efe14567bf143e5857"
+  },
+  "exit": 0,
+  "logSHA256": "7da3d832b620cf8f33d24a42159612af8f0fca1b37848a2b505c22f2fe93834e",
+  "module": "ActualOldNativeFirstPathShapes432",
+  "objectSHA256": "9133b4b5c0789d16a454be2c29aa3185f1c338afce4a506b0f0e97687e9b0087",
+  "planSHA256": "0b8d2b46debcfbd3d67e75112b7742677f4830258a9464b4be0b499fa3038f90",
+  "sourceSHA256": "f8f18aff436bad6ed76e1da3a017f8b31393908b1cdc36cf3e0e30cde3c7aeb9",
+  "wallSeconds": 8.178662032994907
+}

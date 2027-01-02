@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativePhysicalWickPrimitiveAlgebra432": "2613b86f50e5172dd6c379b867f6d0283c19b038aa7f53d54af74f21627ac76e",
+    "Mathlib.Analysis.SpecialFunctions.SmoothTransition": "e12c111b524c8fe0e9988b568c16d2eee4db6a13cb3e29cc3a94f49c07f133ea",
+    "OriginalActualNativeCenteredSiteCore851": "8d4bda75f8708dd470e263ca3bbf50ca4e5e3ac364f92bdd74132698492e3dca"
+  },
+  "exit": 0,
+  "logSHA256": "f555a6a25de3017d91c1ab96829988ab910b4b322c4c6ab7cfdf9f65f621c4ba",
+  "module": "ActualOldNativeBareCutProjectionPaths432",
+  "objectSHA256": "7b2cf76a2445b2c0016c701e5ebbfe8979391738373bbb8c1e724d4a967e6c9e",
+  "planSHA256": "0b8d2b46debcfbd3d67e75112b7742677f4830258a9464b4be0b499fa3038f90",
+  "sourceSHA256": "7d879b2006d8fce6f6b9495b0c2f98b23dd92eb4a7da2b8da73f932a487f188a",
+  "wallSeconds": 18.31435133400373
+}

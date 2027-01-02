@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "Mathlib.Data.List.Pairwise": "7049c21b9ef21aa69f9221512b9a2aac1a08730e68b69fe02e5dbe1c8fcb178d",
+    "Mathlib.LinearAlgebra.ExteriorAlgebra.Basis": "9f9efa0fa90d475785ba6a820006f44a94fdd7b9574f6a271ab28dbfce65b8ba",
+    "Mathlib.LinearAlgebra.Finsupp.VectorSpace": "0b57df5d025ce78f103268cc823dec3263ac84846fb34fda3bcb4b8b48a0028b",
+    "OriginalActualCanonicalOpenWord851": "84936126dfb7515746502b21351f7e02d8ea1e53dc087be18a12b37da90c924b"
+  },
+  "exit": 0,
+  "logSHA256": "f22f8a1f26afecd43a136a89544fbce82821638163513a578dd22e114bdeff06",
+  "module": "OriginalActualExteriorCoefficientRead851",
+  "objectSHA256": "b2debb829f5905d9865966d664d2023dfea5bb3e49b2fdd937a63ad1380f96d5",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "7ee250693dae1ee7c15aa9ab4f12171555c53d9db6c0e81326d8f28658c5a428",
+  "wallSeconds": 7.9949157149967505
+}

@@ -1,0 +1,21 @@
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/b1-aligned-w1-native-runs/20270102-095437/ActualOldNativeFixedThreeListWick432.lean:58:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedOpenPathAt432`:
+  [Fintype c]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype c] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedOpenPathAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedPairPathShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedPairPathPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedThreeListWick432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedThreeListWickBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

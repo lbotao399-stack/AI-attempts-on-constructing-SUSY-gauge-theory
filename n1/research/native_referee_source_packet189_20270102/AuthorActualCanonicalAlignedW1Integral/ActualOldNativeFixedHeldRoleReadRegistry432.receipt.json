@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeResolvedHeldFixedWick432": "1d6b5d8da6b5538f488774b5b112e0708dda6f6eacf432224d42a3e01fabf857",
+    "ActualThreeListAssignmentReadRegistry432": "f0418cf8e50cb0f6a2cd78b69f7d2928a824ea94de12be6f78cc16b2cc9cd5ae"
+  },
+  "exit": 0,
+  "logSHA256": "841661c70cafdc7495c444187b4c0408994ebff303356bafdb96473362e20f35",
+  "module": "ActualOldNativeFixedHeldRoleReadRegistry432",
+  "objectSHA256": "acae123c69b21fde0103cbf8c0ae7e68b5a2a6fab675c87bb2bcfa26f74af808",
+  "planSHA256": "0b8d2b46debcfbd3d67e75112b7742677f4830258a9464b4be0b499fa3038f90",
+  "sourceSHA256": "2a509f01d6b058006d183c04dbdc3cc1ec2d75a3a3594588a3b44620ff37392b",
+  "wallSeconds": 7.231257481005741
+}

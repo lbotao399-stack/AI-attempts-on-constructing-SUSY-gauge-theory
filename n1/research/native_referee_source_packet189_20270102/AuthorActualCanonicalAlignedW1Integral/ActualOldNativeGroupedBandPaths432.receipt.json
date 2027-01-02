@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeBareCutProjectionPaths432": "7b2cf76a2445b2c0016c701e5ebbfe8979391738373bbb8c1e724d4a967e6c9e",
+    "ActualOldNativeRegularBandSymbol432": "3ae229925973e286f1ffe4cabc0e361bfd8e259c7399c99730a7fc45195b688e",
+    "ActualOldNativeSmoothColumnPaths432": "7d962fd8e4ace775983c7648da865028f967e12f14aac44055e610c99906cd56"
+  },
+  "exit": 0,
+  "logSHA256": "5d32f401098481e243eef4ceb33c85f43195492e5d0019f235872c6a8cf8d942",
+  "module": "ActualOldNativeGroupedBandPaths432",
+  "objectSHA256": "01e50a806beba504eed7e2d5fd078c397a1a50b40fcd386988f72472c9693857",
+  "planSHA256": "0b8d2b46debcfbd3d67e75112b7742677f4830258a9464b4be0b499fa3038f90",
+  "sourceSHA256": "39354e85ab6921530831236170148e94691a008bed00e664fea8400e4edb4e4a",
+  "wallSeconds": 68.64138474999345
+}

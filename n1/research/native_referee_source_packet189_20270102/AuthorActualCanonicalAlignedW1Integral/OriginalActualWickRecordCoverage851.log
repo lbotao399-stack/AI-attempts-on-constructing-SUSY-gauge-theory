@@ -1,0 +1,10 @@
+'XuGap.ActualWickRecordCoverage851.pairEndpoints_append' depends on axioms: [propext]
+'XuGap.ActualWickRecordCoverage851.actualFirstContractSlotPerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickRecordCoverage851.actualExtendSlotPerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickRecordCoverage851.actualWickRecordSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickRecordCoverage851.actualRecordNodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickRecordCoverage851.actualOpenInInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickRecordCoverage851.actualFirstContractPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickRecordCoverage851.actualWickForwardPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
