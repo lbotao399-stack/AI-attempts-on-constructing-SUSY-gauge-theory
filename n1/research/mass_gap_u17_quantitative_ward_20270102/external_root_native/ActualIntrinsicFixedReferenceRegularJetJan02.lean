@@ -15,11 +15,11 @@ open XuGap XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualExteriorCoefficientRead85
   XuGap.ActualStationaryCompleteRawRead944 XuGap.ActualStationaryCompleteRepairSigned944
   XuGap.ActualStationaryCompleteRepairRead944
 open scoped BigOperators
-variable {N:ℕ+}{m:ℕ}{A B T I J C Aux G X Label Out Site Mark:Type*}
+variable {N:ℕ+}{m:ℕ}{A B T I J C Aux G X Label Out Site0 Mark:Type*}
  [Fintype A][Nonempty A][Fintype B][Nonempty B][Fintype T]
  [Fintype I][Fintype J][Fintype C][DecidableEq C][Fintype Aux][DecidableEq Aux]
  [Fintype G][Nonempty G][Fintype X][Fintype Out][LinearOrder Out]
- [DecidableEq Site][Fintype Label][DecidableEq Label][Fintype Mark][LinearOrder Mark]
+ [DecidableEq Site0][Fintype Label][DecidableEq Label][Fintype Mark][LinearOrder Mark]
 local instance : NeZero N.val:=⟨N.ne_zero⟩
 local notation "Field"=>Config N.val
 local notation "Ext"=>CoeffExt (Out:=Out)
@@ -28,8 +28,8 @@ variable (len:C→ℕ)
 local notation "Sample"=>ActualOldReverseWholeRawSample432 m A B T I J
 local notation "Compiler"=>Label→Sample→Colours len→(Aux→G)→(X→SU2)→(X→ℝ)→Option Ext
 variable (compile:Field→Compiler)(compileFixed:Field→Field→Compiler)
-variable (S:Label→ActualIntrinsicEmittedLeafJan02 (N:=N)(Site:=Site)(Mark:=Mark))
-variable (test:Label→Finset Site)(flags:Field→Finset Site)
+variable (S:Label→ActualIntrinsicEmittedLeafJan02 (N:=N)(Site:=Site0)(Mark:=Mark))
+variable (test:Label→Finset Site0)(flags:Field→Finset Site0)
 
 /-- The actual physical direct selected reference vector as used by
 the canonical master. -/
