@@ -1,0 +1,20 @@
+# Canonical gauge reset does not remove the real relevant mass
+
+Source scope: exact finite exterior algebra and original native #1639 port sources. Candidate Lean proof not compiled.
+
+Original `YM/CF/Beau/Sign.lean` defines `spark` solely by `pot ∅` (the empty-mask coefficient) at the identity and its affine second derivative. Original `Beau/Pour.lean` defines `Ionic` by spark on short nonwrapping hubs. Thus every purely charge-two bank is Ionic: its empty-mask coefficient is identically zero as a function on all Pane, not merely flat, and the derivative of this constant zero function is zero. This is stronger than truncating to local field support, and establishes that Ionic does not impose any gluino mass normalization.
+
+For actual even regular bank E from GaussEven, decompose each coefficient according to the actual signed quarter-phase:
+```
+E0=X,V ↦ phasePlus(E X V)
+E2=X,V ↦ phaseMinus(E X V).
+```
+Both prices use disjoint subsets of the very same majorant b_K in EvenPressB.worth. Coefficientwise selector is EXACT for every mask, even including degree zero; odd masks absent. Both projections preserve actual local fields, derivative Signs, fitted support, gauge law, and signed sweep covariance by the existing quarter_commutes_paint. Same original root budget can be assigned to each projected bank, or split with the exact per-mask cost partition. E0 is an old IncX; E2 is EvenIncX. Since original exponentL is finite sum of pointwise gauge-visible indicator functions times E, there is no contribution from cutoff derivative or change of physical law in the exact identity exponentL(E)=exponentL(E0)+exponentL(E2).
+
+Run original thorn_A (Beau/Clack) on E0, keeping its actual caw/can_V, fitted realH/lureC, scalar canto, inChannels and dQ receiver. This is legitimate even when neutral E0 contains nonlinear charged cross terms: E0 is the neutral projection AFTER complete connected log, not a computation omitting all charged inputs. Its numerical bound uses the E0 price. Write the original exact output as S0,L0,Δβ,a:
+  exponentL(E0)=scalar(a)+dropG(Δβ)+exponentL(S0)+fuelV(L0).
+Now the full actual regular-bank identity is the same, but with exponentL(E2) appended. The final gauge correction, including the original TE source, is not recomputed from some independent physical family.
+
+At the actual chosen real q and stage M,j, apply massRead to the true full same-tag flat kernels of E2 after proper symmetrization and measurement, using exact physical J pair template. In the short nonwrapping bank isolate h_m massBank and define residual E2'=E2−h_m massBank (with original flat host projection, the local template must be registered on the corresponding visible support). SameTagMassRead certifies massRead(template)=1, so actual residual measured mass read is zero by linearity. The transformed exponent has one additional **explicit** mass exponent and complete regular residual S0+E2'. No part of E2 is inferred to vanish from Ionic. The charged mass template itself is Ionic, and the original scalar Ionic law survives on this sum because its charge-two empty coefficient is identically zero. The relevant extraction must be carried along the original stage clock rather than hidden inside the residual. In particular a bound on the residual price at old neutral output scales cannot be inferred merely because Ionic holds.
+
+Original `Beau/Merc.film_F` uses the regular reduction plus a distinct full nonlinear force extraction dark_F. Extending its force algebra must keep all even product terms. The exact phase split applies only to the input regular log after full nonlinear primitive and connected source; not to the exponent as split independent physical partition functions. Since the algebra is even/commutative, exp(A+B)=exp(A)exp(B) before forced residue, but the two factors remain on one actual physical law with the same complete scalar. This source isolates the true relevant coordinate without new assumptions on the gauge gap. It does not finish the all-stage charged residual bound, forced owner, actual film assembly, or real mass/gauge/wave fit.
