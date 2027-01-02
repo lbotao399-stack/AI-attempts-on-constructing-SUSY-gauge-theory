@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeHeldRegisteredWithQRead432",
+  "sourceSHA256": "d50001093af3d733ef2ec8d939200a0a4b0aeb80886d9689b4c066bdcc1f526e",
+  "logSHA256": "6f2a01c855819a9378e5c4c4ca8069f0ddf58a66c31d68c12e37355edf26bffa",
+  "objectSHA256": "6591f7d3d35694e5e88354f02d614c24ba601118123092546560a94e37f5f4ca",
+  "exit": 0,
+  "wallSeconds": 9.606244925002102,
+  "directImports": {
+    "ActualOldNativeHeldRegisteredInputWithQCore432": "beecd0d975403ab50810694d555b860d7583a8e0fa49e0d46a0dc562308b98cc"
+  }
+}

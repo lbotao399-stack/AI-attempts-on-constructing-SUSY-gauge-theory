@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeCompressionResidualGaugeOfFlat432",
+  "sourceSHA256": "e5b851b95dbce05421e354e2c241add0c054a2d37fb2c6fbbaf2364c5fc8b374",
+  "logSHA256": "742aadd6733e67bf4e0aefe9418c83e7d0891511b1d68a4b7f3e8854a81c04b1",
+  "objectSHA256": "5cb03a1fd590ba53fc107ad08349bcf2c50d8179856f6594d4bc5ab7af9bff37",
+  "directImportObjects": {
+    "ActualOldNativeGaugeShape432": "c2861f92e8d27c7a708927576e17730791c3d698ec3748519ab76c8583f093db",
+    "ActualOldNativeGaugeBandCappedDifference432": "39f576c5fea25e0a5239235a69949ae94746d7b9f610a87257f5a55ccb3a5dd9",
+    "ActualOldNativeFirstAlignedPrimitiveShapeCore432": null
+  },
+  "exit": 0,
+  "wallSeconds": 6.57777187100146
+}

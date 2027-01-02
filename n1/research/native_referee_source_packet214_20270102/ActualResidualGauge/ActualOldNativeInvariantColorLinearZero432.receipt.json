@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeInvariantColorLinearZero432",
+  "sourceSHA256": "25b581075a66ddc6601541703ac416768d600decc14796ac9f171c9ca1d04c12",
+  "logSHA256": "6eef62498c3ef1071c4ed0275850655dd851800be9eafc2f39aa969d3283d6f5",
+  "objectSHA256": "15716681e457128c3c52b2bc421f5daf9862587951616ec2d6d52cb1a8f2a515",
+  "directImportObjects": {
+    "OriginalActualRepairCompactAngle851": null,
+    "ActualOldFrameExpGauge432": null,
+    "Mathlib.Analysis.Normed.Module.Basic": null
+  },
+  "exit": 0,
+  "wallSeconds": 24.449959297999158
+}

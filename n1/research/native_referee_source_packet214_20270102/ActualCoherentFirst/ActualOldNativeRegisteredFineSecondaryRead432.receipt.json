@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeRegisteredFineSecondaryRead432",
+  "sourceSHA256": "7e83f2aa9479f0cc38e4d2fd1121e11dd476c9d34902c1e6ccf7b05af2e82c6a",
+  "logSHA256": "98ca1bda9a10a844080e2d6d51f367c82cb0912388104302078a3b1f7301c2a0",
+  "objectSHA256": "50393718dd840299d3fad828eb18fdee03d22029eb6e6e850bf67aee78b39a59",
+  "exit": 0,
+  "wallSeconds": 6.604870367998956,
+  "directImports": {
+    "ActualOldNativeSameLevelStructuralEntryRead432": "52d73eb6e7fe5e8e42bd7c1ed9468430affed12f26ae9e0d70ec77d55eb9d934",
+    "ActualOldRegisteredSelectorStructuralReads432": "cde6ffaa197deea5f92b2744f17b335ca693824e9c00f67a74feac0045dbc634"
+  }
+}

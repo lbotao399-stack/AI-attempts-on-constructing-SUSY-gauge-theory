@@ -1,0 +1,33 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/ActualOldNativeXiSameDrawW1WeightedIntegral432.lean:26:5: warning: Variable name `hV` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/ActualOldNativeXiSameDrawW1WeightedIntegral432.lean:26:22: warning: Variable name `hU` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/ActualOldNativeXiSameDrawW1WeightedIntegral432.lean:26:39: warning: Variable name `hgf` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/ActualOldNativeXiSameDrawW1WeightedIntegral432.lean:26:58: warning: Variable name `hgc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/ActualOldNativeXiSameDrawW1WeightedIntegral432.lean:28:18: warning: Variable name `hχ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/ActualOldNativeXiSameDrawW1WeightedIntegral432.lean:35:5: warning: Variable name `hRare` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeXiSameDrawLiteralW1WeightedIntegral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

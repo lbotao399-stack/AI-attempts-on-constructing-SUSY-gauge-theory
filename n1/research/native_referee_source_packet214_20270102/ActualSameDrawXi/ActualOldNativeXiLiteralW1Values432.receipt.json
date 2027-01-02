@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeXiLiteralW1Values432",
+  "sourceSHA256": "bde0346eb9a6def04312b40f4f224a6227560ae9030b5b4c90cbf31fc1c325d7",
+  "logSHA256": "e11d92716d196c96052712033a7f33e22d757d0e097696588d92a21cb6e89b78",
+  "objectSHA256": "13f02cf9dea5cd972cc40220e00c982da35d17a4dab84b978a91af301bfc2527",
+  "directImportObjects": {
+    "ActualOldNativeXiLiteralW1Observer432": "e760fc472e5a25e3d0b1af8f4879b650740759876431fc45454d269e4c79ac9d"
+  },
+  "exit": 0,
+  "wallSeconds": 6.905840342998999
+}

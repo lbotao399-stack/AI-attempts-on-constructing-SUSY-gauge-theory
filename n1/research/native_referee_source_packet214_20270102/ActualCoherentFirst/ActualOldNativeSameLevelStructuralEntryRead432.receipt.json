@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldNativeSameLevelStructuralEntryRead432",
+  "sourceSHA256": "6ccf385fd7110f80511a1d5d4c76e76f21f00dad8e097ac444b166789500dd0c",
+  "logSHA256": "799199dadb2fed7a6be648d467818464eab0ceb05bdba09fccc7f494fba16cde",
+  "objectSHA256": "52d73eb6e7fe5e8e42bd7c1ed9468430affed12f26ae9e0d70ec77d55eb9d934",
+  "exit": 0,
+  "wallSeconds": 4.930022893000569,
+  "directImports": {}
+}
