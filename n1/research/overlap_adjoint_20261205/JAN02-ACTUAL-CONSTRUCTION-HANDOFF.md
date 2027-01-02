@@ -118,3 +118,50 @@ No direct compiler native pass is implied.
 No positive limiting mass gap was used as an assumption to obtain
 the geometric split, signed finite identities, or single Gaussian
 normalization. No rubric credit is requested by this hand-off.
+
+## Continuation through 15:39 UTC
+
+Remote branch research/u1-construction-jan02 head 847d04081ae31409dce7562f317c4d3b5d64bb25.
+Last byte-exact master blob b8ab42a5ab226b2c9eb13b192ad310f0d4c44f35
+(1106812 bytes), introduced in b58aaeed998210a2c4a616626b301226f08efe6a.
+Every intervening publication used chunked local bytes, checked remote git
+blob hash against local git hash-object before moving branch by lease.
+See publication audit for historical invalid oversized blobs.
+
+Native CPU6: strict original tracked 12 modules/87 standard axiom
+reports complete through OriginalActualThreeListArgumentMatrices948,
+with exact archived source/log/receipt. Sole live session23942
+OriginalActualWholeMatchingAggregate851Port (started 15:22 UTC),
+zero log thus far; no exit reported. Do not run a second native job
+until collection/explicit own cancellation. Next order in native-wick/order.txt.
+
+New exact source milestones (not native direct master replay):
+* ACTUAL-COMPATIBLE-LOCAL-FAMILY-WITNESS-REASSEMBLY.md: actual canonical
+  fixed-stage trace/family completeness and deterministic X/Y/Z/H/HC
+  assembly from compatible true local records and original legality
+  (no full global witness).
+* ACTUAL-WEIGHTED-SELECTED-OUTPUT-PRICE.md: actual selected output norm
+  at radius rho, physical h=1 coefficient unchanged; one sharp R0 with
+  weighted score, true per-ticket small-current receipt distinct from
+  compact fallback. Master result
+  actualExplicitMasterResolvedJointWeightedOutputMassSharpCurrentPriceJan02.
+* ACTUAL-SELECTED-BRANCH-LOCAL-PRODUCT-INTEGRAL.md: actual branch local
+  roster direct and chosen representative same complete trace; exact
+  native-coordinate Gaussian block reindex and original complex
+  partition, product Fubini on actual LocalWeightedAt and original
+  resolved integrals. No arbitrary local function in actual receiver.
+* ACTUAL-SELECTED-RECORD-EXTERIOR-SIGN.md: literal original record
+  permutation exterior sign, actual even numbered D/SL word regroup,
+  original selected assignment parity; diagnostic 1116 original
+  records, 40713 valid two-component sign restrictions.
+* Formal lane latest intrinsic local role and actual absolute O/C
+  assignment parser, complete picked region word and marked basis
+  source, no GB, working same intrinsic own chart direct coefficient
+  integral and original owner/guard. Physical lane has literal refined
+  sharp current prices, actual predecessor K flag-domain zero, rooted
+  weighted source in progress.
+
+Remaining: actual full global numerical scalar/exterior coefficient
+identity and complete all-Config potential local population, local
+prior E/K source and chronology, true all-role uniform rooted small
+weighted cap and one fitted law. No U03/U1 gate increase.
