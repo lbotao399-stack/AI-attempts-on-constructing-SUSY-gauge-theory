@@ -1,0 +1,1 @@
+PASS 540 fixed-stage exact telescope checks; 245 variable signed-prefix/cyclic checks; 69088 adjacent-sort/cancellation lift checks
