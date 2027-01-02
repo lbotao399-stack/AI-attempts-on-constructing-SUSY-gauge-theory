@@ -1,0 +1,19 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalAPTranslateCoord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalAPTranslateStep432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalAPNegOneVal432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalAPPositive432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalAPStepEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalPathAPEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalPathAPSameLift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

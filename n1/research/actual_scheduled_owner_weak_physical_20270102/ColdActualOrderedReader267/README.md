@@ -1,0 +1,1 @@
+Actual physical negative-J heat/mass marked identity p264 integrated under exact same native raw doubled Haar and same literal Wilson gauge weight, arbitrary U-dependent mark. Inferred integral_congr_ae proves exact actual equality without giant dependent header. No division or interacting positivity, no fitted comparison. Strict EXIT0 std3.

@@ -1,0 +1,4 @@
+ActualPortTargetPackedNamedReadScalarAll432.lean:10:0: warning: Definition `actualPortTargetPackedNamedReadScalarAll432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Paper.actualPortTargetPackedNamedReadScalarAll432' depends on axioms: [propext, Classical.choice, Quot.sound]

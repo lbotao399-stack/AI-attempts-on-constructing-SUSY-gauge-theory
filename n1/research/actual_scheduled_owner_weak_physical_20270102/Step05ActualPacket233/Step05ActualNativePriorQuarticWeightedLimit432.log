@@ -1,0 +1,12 @@
+Step05ActualNativePriorQuarticWeightedLimit432.lean:82:18: warning: 'first
+| rfl
+| (apply Finset.prod_congr rfl; intro i _; rfl)
+| (congr 1; apply Finset.sum_congr rfl; intro i _; rfl)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativePriorQuarticWeightedLimit432.lean:82:18: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.rawTopNativeActualPriorQuarticC3WeightedLimit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

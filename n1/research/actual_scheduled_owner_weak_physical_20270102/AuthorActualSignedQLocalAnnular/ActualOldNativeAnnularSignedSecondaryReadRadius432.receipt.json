@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularSecondaryParentRadius432": "c99196d6e60d3c8f3f26e1e29667678a3a55eb600f96f45bb29b3b4848591b76",
+    "ActualOldNativeAnnularSignedReadRestriction432": "b0d9c3816d05688eea0726f15504c841129e505b56b22206269f7c86b6de4673",
+    "ActualOldNativeSignedCopiedDescriptorRadius432": "c8731a29632a435b994fa072c1eb19070cae80b4f36ab22c313f8deaea4475f7",
+    "ActualOldNativeWeakPhysicalGeometry432": "a6a2bbd980846b6d49182fc6d42a67776037a6e21b48f1ec4aa2765683235ab8"
+  },
+  "exit": 0,
+  "logSHA256": "395910b69906b2813edfe89c581b3439f241bc0819b5501eca09b272ed2858cf",
+  "module": "ActualOldNativeAnnularSignedSecondaryReadRadius432",
+  "objectSHA256": "58c460f11a489c34528ce4b755a3ece8657577c3c6d1fab58aef03e0e7e20aa8",
+  "sourceSHA256": "5b9e0e5f6abc31bbc03fd1e32708a651bdd181d11d58ec06830e5526c4292096",
+  "wallSeconds": 6.4886394499917515
+}

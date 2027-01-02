@@ -1,0 +1,4 @@
+ActualPortTargetPackedNamedIntegralInference432.lean:11:0: warning: Definition `actualPortTargetPackedNamedIntegralInference432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Paper.actualPortTargetPackedNamedIntegralInference432' depends on axioms: [propext, Classical.choice, Quot.sound]

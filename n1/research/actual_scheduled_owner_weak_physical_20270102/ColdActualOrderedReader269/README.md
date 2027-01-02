@@ -1,0 +1,1 @@
+Literal actual physical C D0/heat-time/weight rebind with explicit named local ordered DecidableEq instance for all matrix/CFC operations, not merely complement. Exact proof-irrelevant equality to default then p244, and inferred scalar congruence. No changed cut or physical kernel. Strict EXIT0 three std3.

@@ -1,0 +1,12 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeSignedPhysicalBoxCore432": "f6f1262106f7997395cc3f53b9b618addffcf83e48b4203e591aceb52e5bfef1"
+  },
+  "exit": 0,
+  "logSHA256": "6b3141f1de87e6bc2b10361caf393b34489875aaad2690caafb1c3eac7d1b2f0",
+  "module": "ActualOldNativeSignedBoxSmallCard432",
+  "objectSHA256": "52dadd8f6d35d101b4832d63a970b25c3ab07ced41f7da32223138ccd635c3ea",
+  "sourceSHA256": "4f8987330368cf40b81e84914593eae7af7c25249df72e4afdfc1af15947311c",
+  "wallSeconds": 10.551491826001438
+}

@@ -1,0 +1,12 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "logSHA256": "46fec6ec5b2b64c025d42b1c2bd85922cfd3047af005a494ed3ad04df732861a",
+  "module": "ActualOldNativeOwnerStageCountBudget432",
+  "objectSHA256": "01e2cebe6090f14a1f212e2fef2c48bc92f968c835747c7e62d2f44385538645",
+  "sourceSHA256": "16e75740c56f13d1dbc9d4f2683ecb7a1bd711e2466a956bbb5fe5fa500a038e",
+  "wallSeconds": 10.099311340003624
+}

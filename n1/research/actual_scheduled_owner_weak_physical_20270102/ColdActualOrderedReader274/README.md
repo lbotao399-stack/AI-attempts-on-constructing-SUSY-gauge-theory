@@ -1,0 +1,1 @@
+Exact ACTUAL physical normalized packed centered mass law with same literal mass Gaussian and source b scale in BOTH marked and EMPTY carrier. p273 named raw integral plus actual mapped PRE scalar mass congr, same U-dependent mark and same physical Haar/Wilson/time; fixed 2^half-dim cancels. No per-fiber division or fitted discrepancy. Strict EXIT0 two std3.

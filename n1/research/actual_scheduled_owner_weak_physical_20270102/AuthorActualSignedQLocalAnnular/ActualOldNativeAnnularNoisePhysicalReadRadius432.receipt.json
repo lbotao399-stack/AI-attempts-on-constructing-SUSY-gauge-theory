@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularNoiseAffineRestriction432": "f9b990615a49563a4682a72b1897346fe066ca4a4e3d519ab3beea5b49ab4aa2",
+    "ActualOldNativeSignedDQCoarseReadBall432": "ea2c7bd002823c55d4aea035f41c4510c714273dd804ec0233ab05954448f335"
+  },
+  "exit": 0,
+  "logSHA256": "0ac15f8ec3687ec3c48c436c79f9877ab6097ea3390a642a79bc6e506ede29ae",
+  "module": "ActualOldNativeAnnularNoisePhysicalReadRadius432",
+  "objectSHA256": "e6ef1d1c3c77ec0a4f7e0d7029ea8336b382d0f7b0537997b17812778952f462",
+  "sourceSHA256": "84e7b40d8b33c691acc7015a34588678f23e0b719b8605a5975c76d5f8fbd421",
+  "wallSeconds": 12.828865729999961
+}

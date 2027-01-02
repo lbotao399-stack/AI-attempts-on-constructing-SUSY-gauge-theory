@@ -1,0 +1,6 @@
+ActualPortTargetNegativePackedMassIntegralInference432.lean:12:0: warning: Definition `actualPortTargetNegativePackedMassIntegralInference432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Paper.actualPortTargetNegativePackedMassIntegralInference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

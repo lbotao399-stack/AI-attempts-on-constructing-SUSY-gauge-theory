@@ -1,0 +1,1 @@
+ACTUAL physical doubled U,d,u,mu centered PRE inverse contact roster → literal additive ordinary marked target, same C D_mu and actual positive-real root a=sqrt(1+mu), r=mu/(1+mu), b=a^-1. One fixed rho and a^-dimension; no interacting per-field division, fitted law or continuum. Strict EXIT0 std3.
