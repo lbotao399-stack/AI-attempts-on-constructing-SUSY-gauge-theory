@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeXiRawW1Observable432",
+  "sourceSHA256": "c9e9b3024970509f1deb336a86e6da14b9cfb0e53680ce5c061798e64a47fa6d",
+  "logSHA256": "f089eca492da98acd3add18d2214345dee5343e55a332dcc44980e278f79da03",
+  "objectSHA256": "35e7eaa0d09ee96500952fc9fecf46e5d047eb6a1a92cb78e2f07fdeebb6e62d",
+  "exit": 0,
+  "wallSeconds": 5.6656865469994955,
+  "directImports": {
+    "ActualOldNativeXiSameDrawW1Average432": "1f18892ca401bb07bf9f81f393e88dd690bbcd8cbe57342905e1e6e83b02bdd2"
+  }
+}

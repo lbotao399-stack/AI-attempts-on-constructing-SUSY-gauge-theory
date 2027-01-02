@@ -1,0 +1,8 @@
+--- restore-native/packet214/ActualCoherentFirst/ActualOldNativeSameLevelStructuralEntryRead432.lean.orig	2027-01-02 10:16:43.227200960 -0500
++++ restore-native/packet214/ActualCoherentFirst/ActualOldNativeSameLevelStructuralEntryRead432.lean	2027-01-02 10:12:09.262933910 -0500
+@@ -1,4 +1,4 @@
+-import OriginalActualPhysicalGaugeCoefficientCore851
++import OriginalActualPhysicalFlatSymbolEntry851
+ import OriginalActualNativeGroupedPathPrice851
+ namespace Step17Source.Occupied.Marked
+ open XuGap XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualPhysicalFlatSymbolEntry851

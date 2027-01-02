@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeRootLogDifferenceCongrTrace432",
+  "sourceSHA256": "20fc31f316aa648230340747dbb958985e64a4dbab2b9c60d4679645a7b4ce72",
+  "logSHA256": "5e23ef058f918aca3f155f697f8383b834a3fab7732930cd4019eca0db1b51b0",
+  "objectSHA256": "e985ad07407b883e7047775943abc4c64990f24cfe697af0d8238285acc76f72",
+  "directImportObjects": {
+    "ActualOldNativeRootLogPathRead432": "461d5fd83aeb81a66f7335e06876f7f17b0f6589d6bf15d153d80d88093ac154"
+  },
+  "exit": 0,
+  "wallSeconds": 6.43981350499962
+}

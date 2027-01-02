@@ -1,0 +1,22 @@
+--- restore-native/packet214/ActualCoherentFirst/ActualFirstCompoundPositiveRowsSymbol432.lean.orig	2027-01-02 10:16:43.248889838 -0500
++++ restore-native/packet214/ActualCoherentFirst/ActualFirstCompoundPositiveRowsCoherent432.lean	2027-01-02 10:07:41.993043154 -0500
+@@ -1,4 +1,5 @@
+ import ActualHardTwoPositiveRowsSymbol432
++import ActualOldNativeRegisteredResidueCore432
+ 
+ /-! Literal first hard2 followed by ordinary soft positive row
+ composition. The hard MID output metric/embedding and the soft
+@@ -30,13 +31,10 @@
+   outRoot:=s.outRoot
+   complementRoot:=s.complementRoot
+ 
+-abbrev MidResidue (L:ℕ):=Fin 4→Fin L
+ abbrev FirstFineRow (L:ℕ):=(MidResidue L×HardResidue)×HistDoubledTwo
+ abbrev FirstMidComplementRow (L:ℕ):=MidResidue L×HistComplement
+ abbrev FirstComplementRow (L:ℕ):=FirstMidComplementRow L⊕HistComplement
+ 
+-def actualCenteredMidResidue (L:ℕ)(r:MidResidue L):LiftVector:=
+-  fun μ=>((r μ).val:ℤ)-(((L-1)/2:ℕ):ℤ)
+ 
+ /-- Actual final fine x=2(Ly+r)+1+ε; this is the hard parity row
+ for the given fine type and stored ε residue. -/

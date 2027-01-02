@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeDirectStationaryCoarseLogGauge432",
+  "sourceSHA256": "8803116b0ad511c1496334adb85b6f0afc67a236b2b2cab9abda710bbcafa0d9",
+  "logSHA256": "c0ffa791587345fb6c94c545714d258aed20c6decafb9eaf25a8b2d713f9a3f1",
+  "objectSHA256": "aadb61cfa73313e792ac666a211ef6d4c6a5d87aef523e6fcd881f2c4518e1e2",
+  "directImportObjects": {
+    "ActualOldNativeFirstRootLogGauge432": "1a945a08eefaf719e67169d548afd5c203498d84e559ae7d8dbd3997f85e5b91"
+  },
+  "exit": 0,
+  "wallSeconds": 5.964800099001877
+}

@@ -1,0 +1,13 @@
+{
+  "module": "ActualFirstPhysicalRowMatrixRegistrationReentry432",
+  "sourceSHA256": "f7bff728e9698fd13fc645d25e7ae71b3c2ce754b5edd251e1696ef4bb86afba",
+  "logSHA256": "87573ba58453578db0d4cc81b8b371b7555b27b6e4e7e4c5d9c576e54ec7b927",
+  "objectSHA256": "3475ec6ba09277f908d88c422ab738b4357aa8cd6c285555a4c3aced0a8e34f9",
+  "exit": 0,
+  "wallSeconds": 12.981344161999004,
+  "directImports": {
+    "ActualFirstCompoundPositiveRowsCoherent432": "ebb1328df2d4e7405fa18822223f3ae889a972ac813657affe6d9e53a128cb1d",
+    "ActualOldNativeFirstNativeRegisteredMStructural432": "0082b3dd27c8d41971600106c0baa4bea0d5f4d8d3429e613b29ee79f22bb9e6",
+    "ActualOldNativeHeldRegisteredWithQRead432": "6591f7d3d35694e5e88354f02d614c24ba601118123092546560a94e37f5f4ca"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldNativeFirstResidualResolventGaugeShape432",
+  "sourceSHA256": "526027e363d4b55549b1828d072f070dc1b60f5ab6dd106da57109e4eb948e1f",
+  "logSHA256": "01f02a4e355a04d0b0809a2490161a2b20b750bdfa108f8b54a58354e84c94b0",
+  "objectSHA256": "40e85c8a04c25f23242522ffca13271d30eb8334555bcb1d0100fd1070e7ce71",
+  "directImportObjects": {
+    "ActualOldNativeFirstRawProductGaugeShape432": "a52e32992aa1cf3f13b8a8cf2a3715243b06072dc0aee33f70468a404fd2fcf1",
+    "ActualOldNativeFirstRawProductShapeChain432": "12d075903fbb57cb0f1e8bceefceac014b9173f7e3eb5ad5d55b84068a999c31",
+    "ActualOldNativeCompressionResidualGaugeOfFlat432": "5cb03a1fd590ba53fc107ad08349bcf2c50d8179856f6594d4bc5ab7af9bff37",
+    "ActualOldNativePairedFlatScalarAndEndpoint432": "3446c5ed481489fcd3f3c9c399d26679edcafb55d0dba16f71a1be3e770034d7",
+    "ActualOldNativeCorrectorGaugeShape432": "29deef508196a551c5600c99bf71c54e25fa5314dacfa5f0df047004cb763250"
+  },
+  "exit": 0,
+  "wallSeconds": 6.22766763799882
+}
