@@ -1,0 +1,17 @@
+# Exact actual charged read and finite-q mass splitting
+
+The existing postprojection kernel is projectedSame, a product of two actual Paw arms around the same-tag Laurent input. For a real momentum p, Laurent.read(revTrans F)(p)=read(F)(−p)^T and Laurent.read(revConj F)(p)=overline{read(F)(−p)}. These identities follow by changing x→−x in the absolutely convergent sum and by the unit-modulus Fourier mode. In the true tag, Q=revConj(Paw_false), hence Q(p)=overline{(1−P(−p))}=(1−P(−p))^T since P is Hermitian; its opposite reversed-transpose arm is 1−P(p). In the false tag Q=Paw_true and the left arm is P(−p)^T, right P(p). Thus the exact Fourier read of projectedSame is cookedSame from the finite-q mass source. This checks that the two projector orientations and tag-conjugation are the same in the measured and rooted Laurent receivers.
+
+Define K_b(x)=projectedSame(I_b)(x) for the actual selected signed lift of sameStackC. Put J_b(x)=δ_{x=0} (2b−1)J_c on the original spin/color fiber and T_b=projectedSame(J_b). Its actual Fourier read is the signed pairTemplate; its Rail budget is bounded by a fixed constant C_T because J_c is unitary (each entry ≤1) and projectedSame_rail holds. The finite-q read of the signed pair template is exactly one in the common two-tag mass scalar (rank 6 each, /12).
+
+Suppose the actual measured zero-frequency classification gives K_b(0 momentum)=h_0 T_b(0 momentum) with one real h_0, and the actual signed inversion condition implies the zero first jet after subtraction. Then A_b=K_b−h_0 T_b has both zero moments by Tap.valueK and Rail price at most K+|h_0|C_T (K is the actual postprojection price). In particular, ||h_0|| ≤ constant K: the projected zero-momentum template has Hilbert–Schmidt norm sqrt(6); pairing its matrix with K_b(0) gives h_0, and the latter has entries ≤K, so |h_0| ≤12 K/sqrt(6). This estimate needs no lower bound on the microscopic overlap.
+
+For p on the real grid |p_i|=q, |p·x|≤q |x|_1. If m≥2, the identity
+
+    e^{iθ}−1−iθ = −θ² ∫₀¹(1−s)e^{isθ} ds
+
+and the two vanished moments give each entry |read(A_b)(p)|≤q² K_A/2 where K_A=K+|h_0|C_T. Each pairTemplate entry is ≤1. The mass read takes the real trace pairing divided by 12, with opposite signs between the two tags, then averages 16 grid momenta. Thus |h_m−h_0|≤12 q² K_A (144 entries per tag × two tags × 1/2 /12). This is an estimate for the ACTUAL projected mass read, not a continuum replacement.
+
+In particular the exact decomposition K_b=A_b+h_0T_b has k≤C K and r≤C(|h_m|+q²K) in groveSameSplit. If one insists on extracting h_m rather than h_0 from the physical canonical bank, the leftover (h_0−h_m)T_b has Rail price ≤C q²K and must remain as a separate relevant leakage term. It cannot be silently considered zero-moment. Original Frequency.small (q≤e^-L) controls this leakage after the L gain. The physical h_m is still relevant and requires actual backward fitting. The zero-frequency classification and first-jet conditions are genuine actual signed source requirements, not supplied by Rail or arbitrary evenness. This argument uses the fixed selected q and original mass template; no auxiliary mass gap and no new selected trajectory.
+
+This note is a mathematical source argument. The associated Laurent identities have been independently checked on finite Gaussian-integer matrix convolutions; strict native replay and full selected even bank remain outside this claim.
