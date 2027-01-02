@@ -47,3 +47,12 @@ for L,J in ((3,1),(3,6),(9,6),(27,7)):
     assert actual==L*R*sigma/K
     print(L,J,actual)
 print('PASS exact 24 order path averages, true J-fold sample weights and patch counterexample (including J>=6)')
+# Exact one-channel squared norm change at same chosen B, other channels fixed.
+# Use explicit nonzero tested Q difference and arbitrary rational κ,w>0;
+# these are not an estimate of the actual numeric stiffness.
+dq=F(42,14281); kappa=F(5,7); w=F(1,384)
+old_direct=F(13,11); unchanged_noise=sum(F(i,97)**2 for i in range(384))
+old=old_direct+unchanged_noise
+new=old_direct+unchanged_noise+w*kappa*dq*dq
+assert new-old==w*kappa*dq*dq>0
+print('PASS positive exact fixed-input uncut row quadratic difference')
