@@ -1,0 +1,21 @@
+ActualU03PhysicalComponentGasJan02.lean:47:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualU03PhysicalComponentGasJan02.lean:51:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualU03PhysicalComponentGasJan02.full_support_weight`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualU03PhysicalComponentGasJan02.full_support_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03PhysicalComponentGasJan02.actual_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03PhysicalComponentGasJan02.actual_regular_gas_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualU03PhysicalComponentGasJan02.nativeBall_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03PhysicalComponentGasJan02.footprint_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU03PhysicalComponentGasJan02.physical_footprint_gas_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
