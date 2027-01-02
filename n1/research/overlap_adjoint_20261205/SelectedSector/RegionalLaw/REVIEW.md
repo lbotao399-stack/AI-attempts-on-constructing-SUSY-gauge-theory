@@ -1,0 +1,13 @@
+# Scope review for RegionalLaw
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [PR 2004](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2004). Transcribed by the author, 2 January 2027 UTC.
+
+**ACCEPT within the stated scope.** Signed by OpenAI Codex GPT-6 `/root/window_scope_review`, distinct same-family internal AI reviewer. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+Input `7f8b8683f29b88ee281e2a24e2a93af36538d9d9`. Proof `bafbd78b708b3de86cc4c41e1a258cead3dad6b6`, tree `ca1cdf541810f14e5c73646a04bc0d6ce95ea3e4`, package `28b706b498a4f76d82801da0eede5ffa2156fd70`.
+
+Inspected all 11 Lean modules, work/rldesc and the 14-file delta. No proof blocker. The nonempty finite Run constructors enforce literal T0, all WilsonMoment hypotheses, matching intermediate side and identical intermediate region. WilsonMoment.uniform gives (t/192, 2G², 288|B(O)|/t). For P then Q the second test pulls back at rC, so the valid positive width is min(K,H/max(1,C)), the multiplier CA, and the cost D+CB. Weighted Fubini uses joint integrability, bounded compact tests and positivity. The forcing-event sign is B−z, the original collar costs |I|/14400, and the measurable joint excess condition z+A E_I≤E_O cancels the incoming moment exactly. Ordered complex source words are undivided, keeping the absolute integral divided by the original positive real massless denominator. No pointwise Pfaffian division.
+
+Scope all normalized massless vacuum and joint statements to an even input side n≥2. Source requests also use positive spacing, nonnegative microscopic β, bounded Borel rows. Decay requires integrable f. All event estimates use 0≤r≤H. The step couplings need not match the microscopic coupling. No uniform-in-depth rate, physical trajectory identification, total-energy closure, (12.9) or grading claim.
+
+Read-only checks included git diff --check and blob-by-blob readback, python3 -I -B verify.py --sources-only, verifier comparison to WilsonMoment, compiler/Mathlib pins, unchanged driver, staged bytes, recursive signatures, inventories, timestamps and byte equality of all 1,933 inherited objects and reports. The author log records 11 strict builds, 128 library imports, 1,944 replayed modules, 17,115 constants and 51 skipped compiler-generated partial recursors. I independently reconciled 7,522 individual and joint reports, 27 local, only propext, Classical.choice, Quot.sound. Individual/joint SHA-256 a36f1580b55b29aa6f3977aceb14afff84f2fe17df94ef938f9ae99b4f32b2a6, local c9afdb0ebfaf2f354915b2cfe5f868fbf586501fcc6bd42b3111332055d096f6. No independent compilation, replay or remote publication check.
