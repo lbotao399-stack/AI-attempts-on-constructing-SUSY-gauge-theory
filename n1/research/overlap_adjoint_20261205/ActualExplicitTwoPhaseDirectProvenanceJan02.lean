@@ -3785,6 +3785,90 @@ def actualExplicitMasterTraceComparisonRawReadsJan02(t:Trace):List Read:=
     (fun p=>p.2.raw.map (fun a=>ActualOldPhysicalRead432.fineSite
       (actualOldComparisonUnderlyingCoord432 a).1))
 
+/-- Actual numerical guard/rare/explicit-coordinate packet is
+a literal function of its original local guard trace. The coarse
+remote support is separate (test-only metadata) and must not be
+fed back as extra numerical U or extra hard factors. -/
+def actualExplicitMasterTracePriorPacketJan02(k:Key)(tr:Trace):Packet:=
+  let P:=match tr.guard with
+    | .E support hard int remote variant raw orbitRaw orbitInt rareArgs=>
+      actualOldCurrentReadPacketUnion432
+        (actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r
+          (hard∪int∪(if variant=.companion then rareArgs.toFinset else ∅))
+          (actualOldOccupiedIncomingGoodReads432 support∪hard∪raw))
+        (actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r orbitInt orbitRaw)
+    | .K support flags hard=>
+      actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r hard
+        (actualOldOccupiedIncomingGoodReads432 (support\flags)∪
+          actualOldOccupiedIncomingGoodReads432 flags∪hard)
+    | .none=>{}
+  actualOldCurrentReadPacketUnion432 P {z:=globalBaseZSource k}
+
+/-- Reordered packet union is literal fieldwise Finset union.
+The own prior numerical guard is unchanged; orbit dependency
+support and per-key explicit Z are attached once before graph. -/
+theorem actualExplicitMasterTracePriorPacketEqJan02(p:GB)(k:Key):
+    MasterPriorOrbitOf p k=
+      actualExplicitMasterTracePriorPacketJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
+  classical
+  unfold actualExplicitMasterTracePriorPacketJan02 actualExplicitGlobalOwnerTraceJan02
+    actualExplicitGlobalGuardTraceJan02 actualExplicitGlobalPriorGuardPacketJan02
+  split
+  next e he=>
+    have hcomp:globalCompanion p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 e=true→
+        remoteComplete p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=true:=by
+      intro h
+      by_cases hE:e∈GlobalE
+      · simp only [dif_pos hE] at h
+        by_cases hr:remoteComplete p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=true
+        · exact hr
+        · have hf:remoteComplete p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=false:=
+            Bool.eq_false_of_not_eq_true hr
+          simp [hf,actualExplicitEAlternativeCompanionJan02] at h
+      · simp [hE] at h
+    by_cases hc:globalCompanion p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 e=true
+    · have hr:=hcomp hc
+      simp [he,hc,hr,actualExplicitPriorGuardRecipeJan02.EGateRaw,
+        explicitWholeSiteRecipeJan02,actualOldCurrentReadPacketUnion432,
+        Finset.union_assoc,Finset.union_comm,Finset.union_left_comm]
+    · simp [he,hc,actualExplicitPriorGuardRecipeJan02.EGateRaw,
+        explicitWholeSiteRecipeJan02,actualOldCurrentReadPacketUnion432,
+        Finset.union_assoc,Finset.union_comm,Finset.union_left_comm]
+  all_goals simp [actualExplicitPriorGuardRecipeJan02.KGateRaw,
+    actualOldCurrentReadPacketUnion432,Finset.union_assoc,Finset.union_comm,Finset.union_left_comm]
+
+theorem actualExplicitMasterTracePriorPacketLocalEqJan02(p p':GB)(k:Key)
+    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
+    MasterPriorOrbitOf p k=MasterPriorOrbitOf p' k:=by
+  rw [actualExplicitMasterTracePriorPacketEqJan02 p k,
+    actualExplicitMasterTracePriorPacketEqJan02 p' k,h]
+
+/-- Physical raw/coarse/explicit coordinate closures have no
+outside dependence once the exact ordered key read and original
+per-key guard trace agree. This is the actual stamped physical
+RHS/current packet, not equality of a generic map. -/
+theorem actualExplicitMasterPhysicalClosuresLocalEqJan02(p p':GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (ht:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k)
+    (hr:(GlobalTable p).keyRead k=(GlobalTable p').keyRead k):
+    (GlobalTable p).keyRaw k=(GlobalTable p').keyRaw k∧
+    (GlobalTable p).keyCoarse k=(GlobalTable p').keyCoarse k∧
+    (GlobalTable p).keyZ k=(GlobalTable p').keyZ k:=by
+  have hP:=actualExplicitMasterTracePriorPacketLocalEqJan02 p p' k ht
+  have hQ:actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
+      MasterMandatory MasterOptional (MasterPriorOrbitOf p) k=
+    actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
+      MasterMandatory MasterOptional (MasterPriorOrbitOf p') k:=by
+    unfold actualExplicitGlobalCurrentPacketJan02
+    rw [hP]
+  unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hr ⊢
+  rw [dif_pos hv,dif_pos hv'] at hr ⊢
+  rw [hQ,hr]
+  exact ⟨rfl,rfl,rfl⟩
+
 /-- Therefore per-key original source and guard legality in
 the fresh direct compiler is a true function of its retained
 local source/guard trace on the fixed original stage. This
@@ -3834,6 +3918,51 @@ theorem actualExplicitMasterTraceIntrinsicRawEqJan02(p p':GB)(k:Key)
   have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent h
   change (⟨k,p.1.1 k⟩:Σk:Key,IndependentSource k)=⟨k,p'.1.1 k⟩ at hh
   exact congrArg (globalIntrinsicURaw k) (eq_of_heq (Sigma.mk.inj_iff.mp hh).2)
+
+/-- Original remote stencil geometry depends on exactly the
+complete local independent source, numbered first records,
+ordered genuine geometry arguments and absolute path labels.
+No outside global word index or coefficient enters ELocal. -/
+theorem actualExplicitMasterTraceELocalEqJan02(p p':GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
+    ELocal p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      ELocal p'.1.1 IGlobal (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
+  have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent h
+  change (⟨k,p.1.1 k⟩:Σk:Key,IndependentSource k)=⟨k,p'.1.1 k⟩ at hh
+  have hl:p.1.1 k=p'.1.1 k:=eq_of_heq (Sigma.mk.inj_iff.mp hh).2
+  have hfirst:=congrArg ActualExplicitOwnerSelectionTraceJan02.prior h
+  have hlabels:=congrArg ActualExplicitOwnerSelectionTraceJan02.assignment h
+  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
+    actualExplicitMasterGeometryReadsOfValidJan02 p' hv' hm',h,hl]
+  exact congrArg₂ (fun first labels=>globalELocalGeometry k (p'.1.1 k) first
+    (actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p' k)) labels)
+    hfirst hlabels
+
+/-- Same original complete projected stencil before 600r, not
+an arbitrary copied remote test. This includes exact physical
+RHS and window closures on both actual prior witnesses. -/
+theorem actualExplicitMasterTraceEProjectedStencilEqJan02(p p':GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
+    actualExplicitMasterEProjectedStencilJan02 p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      actualExplicitMasterEProjectedStencilJan02 p'.1.1 IGlobal (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
+  have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent h
+  change (⟨k,p.1.1 k⟩:Σk:Key,IndependentSource k)=⟨k,p'.1.1 k⟩ at hh
+  have hl:p.1.1 k=p'.1.1 k:=eq_of_heq (Sigma.mk.inj_iff.mp hh).2
+  unfold actualExplicitMasterEProjectedStencilJan02
+  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
+    actualExplicitMasterGeometryReadsOfValidJan02 p' hv' hm',h,hl]
 
 theorem actualExplicitMasterTraceGuardLocalEqJan02(p p':GB)(k:Key)
     (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧

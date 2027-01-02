@@ -63,6 +63,36 @@ theorem actualExplicitNativeOwnedPickedProjectionJan02(z0:Chart)
     simpa [f,List.map_map,Function.comp_def,actualOldOwnedPricedWordJoin432,
       actualOldOwnedPricedWord432,actualOldPickedRegionReadWordJoin432] using h
 
+/-- Position receipt: the ordinal/picked recursion determines the
+literal actual region word at every positional index. No inverse
+from numerical values, no equality test on the chosen word. -/
+theorem actualExplicitPickedAtOrdinalJan02 {rs:List (Region×List PW)}
+    {is:List ℕ}{ps:List (Region×PW)}
+    (h:ActualStrictPickedRegionOrdinalJan02.validPicks rs is ps):
+    ∀ k:ℕ, (do
+      let i←is[k]?
+      let row←rs[k]?
+      let w←row.2[i]?
+      pure (row.1,w))=ps[k]? :=by
+  induction rs generalizing is ps with
+  | nil=>
+    cases is <;> cases ps <;> simp_all [ActualStrictPickedRegionOrdinalJan02.validPicks]
+  | cons row rs ih=>
+    cases is with
+    | nil=>simp [ActualStrictPickedRegionOrdinalJan02.validPicks] at h
+    | cons i is=>
+      cases ps with
+      | nil=>simp [ActualStrictPickedRegionOrdinalJan02.validPicks] at h
+      | cons p ps=>
+        rcases row with ⟨r,ws⟩
+        rcases p with ⟨s,w⟩
+        obtain ⟨hrs,hi,ht⟩:=h
+        subst s
+        intro k
+        cases k with
+        | zero=>simp [hi]
+        | succ k=>simpa using ih ht k
+
 variable {N M:ℕ+}
 local instance : NeZero N.val:=⟨N.ne_zero⟩
 local instance : NeZero M.val:=⟨M.ne_zero⟩
