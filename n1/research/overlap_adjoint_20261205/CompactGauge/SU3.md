@@ -1,6 +1,6 @@
 # Author score for SU(3)
 
-**51.7/100** · 51/103 obligations · 缺乏交叉检验
+**52.66/100** · 54/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](su3.tsv) and [prerequisites](gates.tsv).
@@ -10,7 +10,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
-| B | 4.5 | 12 | 5/21 |
+| B | 5.46 | 12 | 8/21 |
 | C | 23.4 | 32 | 15/19 |
 | D | 2 | 16 | 8/20 |
 | E | 9.8 | 20 | 14/24 |
@@ -34,9 +34,9 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | B05 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B06 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B07 | 1 | Accepted in [octet.md](proofs/octet.md), [spatial.md](proofs/spatial.md) | 缺乏交叉检验 |
-| B08.1 | 0.6 | Open | 缺乏交叉检验 |
-| B08.2.1 | 0.3 | Open | 缺乏交叉检验 |
-| B08.2.2.1 | 0.06 | Open | 缺乏交叉检验 |
+| B08.1 | 0.6 | Accepted in [octet.md](proofs/octet.md), [separated.md](proofs/separated.md), [mass.md](proofs/mass.md), [ward.md](proofs/ward.md) | 缺乏交叉检验 |
+| B08.2.1 | 0.3 | Accepted in [octet.md](proofs/octet.md), [separated.md](proofs/separated.md), [mass.md](proofs/mass.md) | 缺乏交叉检验 |
+| B08.2.2.1 | 0.06 | Accepted in [octet.md](proofs/octet.md), [separated.md](proofs/separated.md), [mass.md](proofs/mass.md) | 缺乏交叉检验 |
 | B08.2.2.2 | 0.24 | Open | 缺乏交叉检验 |
 | B08.3.1 | 0.03 | Open | 缺乏交叉检验 |
 | B08.3.2 | 0.03 | Open | 缺乏交叉检验 |

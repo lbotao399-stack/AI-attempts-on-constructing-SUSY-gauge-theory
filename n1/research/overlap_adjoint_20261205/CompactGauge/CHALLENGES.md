@@ -88,3 +88,17 @@ rechecks the extra migration clauses separately.
   The first output and its second integral have the
   [same conditional data](proofs/reentry.md). This is
   separate from an induction to arbitrary depth.
+* The [separated mass condition](proofs/separated.md) now uses
+  the clover at both ends, the dynamical force, all defect
+  terms and both physical distances. Its denominator includes
+  the full saturated wedge on index-two sheets. A positive
+  signed time transform, two displaced links and a smooth
+  gauge multiplier give an explicit lower bound **after**
+  full gauge averaging. The [second determination](proofs/mass.md)
+  has denominator row $D-P$, not $D_m-P$. Its $1/144$ margin
+  is used only with all axes of length at least four. At length
+  two the $O(2)$ example really has a zero sector denominator.
+  The full sum has a separate link-ball bound. The stated
+  $SU(3)$ involution fixes four adjoint directions and gives
+  normalized squared hopping norm two. See the
+  [exact tests](checks/separated.py).

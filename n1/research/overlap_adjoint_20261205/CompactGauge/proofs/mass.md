@@ -10,7 +10,8 @@ occurs as $2mG\cdot\lambda$ in the [bare current identity](ward.md).
 A separated current determinant that assumes the absence of index
 two is unsuitable for all global forms. For example the two unit
 complementary periods of $PSU(3)$ have residue two. The following
-alternative uses two measured, gauge-invariant bilinears with
+check on the separated Ward determination uses two measured,
+gauge-invariant bilinears with
 equation and contact rows. Its conditioning does not require the
 absence of any topological sector.
 
@@ -123,6 +124,55 @@ continuity. The mass derivative of the quotient is one, all
 coupling derivatives vanish, and for separate masses the Jacobian
 is the identity. No unverified generic nonvanishing is involved.
 
+## Every smaller even box
+
+The tuning trajectory below uses $N\ge32$. At extent two
+the trace of the skew part of the hop must be computed
+differently. For one such axis the contribution divided
+by $n_o$ is
+$\tfrac12[1-\operatorname{Re}\operatorname{Tr}T_\mu^2/n_o]$
+when the spin identity is included in the shift. This
+follows by squaring $(T_\mu-T_\mu^*)/2$ and using
+unitarity. Different axes have zero spin cross trace.
+If all four lengths are two and all holonomies are the
+same involution on color, the whole ratio is four times
+the fraction of color fixed by that involution, since
+the spin cut supplies a minus sign. In particular
+
+| Holonomy on each axis | Fixed fraction | $\|K\|_{\rm HS}^2/n_o$ |
+|---|---:|---:|
+| $O(2)$ reflection on its Lie algebra | 0 | 0 |
+| $SU(2)$ conjugation by $\operatorname{diag}(i,-i)$ | $1/3$ | $4/3$ |
+| $SU(3)$ conjugation by $\operatorname{diag}(-1,-1,1)$ | $4/8$ | 2 |
+
+The last centralizer has Lie dimension $4+1-1=4$.
+In the first example $D$ has only zero and unit modes
+and the separate trace denominator is zero. This is
+a valid counterexample to imposing a pointwise lower
+bound on **all** even boxes. No sectorwise ratio is used.
+
+For the full sum let $z_{\rm ball}$ denote the explicit
+right hand side in [the product bound](regulator.md).
+At identity the smallest singular value of
+$\operatorname{Im}D$ is at least $2/(7N_*)$, since
+its square is $|\sin p|^2/(4R^2)$, $R\le7$ in the
+free symbol. On the very same balls a perturbation
+costs at most $16/(512\sqrt2 N_*)$, leaving
+$1/(4N_*)$ or more. Hence, for every positive-dimensional
+orbit, on the whole nonnegative mass cube of side one,
+
+$$
+ 1\ge\mathcal R(D-P)\ge z_{\rm ball}/(16N_*^2)>0 .
+$$
+
+Indeed keep just these link balls in the nonnegative
+denominator polynomial, bound its Pfaffian below by
+the massless one there, and bound the full vacuum above
+by $Z_1$. Pass to zero by continuity. This proves the
+trace identity also in the exceptional geometries.
+Only the $N_\mu\ge4$ bound is used for the uniform
+absolute scale on the actual family.
+
 ## Full response and physical units
 
 For an arbitrary tagged word write $I[O]$ for its full unnormalized
@@ -171,7 +221,7 @@ from this calculation.
 
 ## A common finite neighborhood
 
-Use any positive logarithmic running family on the even cubes above,
+Use any positive logarithmic running family on even cubes of side at least four,
 or any other simultaneous real finite couplings. There are no exceptional
 values. Put $z=Z_0/Z_1$ with all masses zero or all one respectively
 and let $q$ be the count of fine plaquettes with block multiplicities.
@@ -211,3 +261,7 @@ sum of absolute coefficients in their exterior expansion. Independent
 copies use the product of these bounds. The radius may shrink with
 the box. The real absolute margin and the exact response identity
 hold on the full real interval regardless of that shrinkage.
+For a smaller box use the same proof with $z$ in the
+radius replaced by $z z_{\rm ball}/(16N_*^2)$ and
+the lower bound on the undivided denominator replaced by
+$Z_0 z_{\rm ball}/(16N_*^2)$.
