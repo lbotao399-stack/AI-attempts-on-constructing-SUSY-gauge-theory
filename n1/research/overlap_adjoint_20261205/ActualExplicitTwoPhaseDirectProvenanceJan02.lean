@@ -7641,6 +7641,27 @@ theorem actualExplicitMasterPostBasisMassBoundJan02(anchor:Key)(σ:Signature)
   rw [List.map_map]
   exact actualExplicitPostBasisPriceAtMassJan02 _ _ 1 dp sp z hd hs _
 
+def actualExplicitMasterPostTotalPriceAtRadiusJan02(anchor:Key)(σ:Signature)
+    (ρ:ℝ)(dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ):ℝ:=
+  ((globalOrder.filter (fun k=>k∈σ.members)).map fun k=>
+    actualOldSelectedPostRoleTotalPrice432
+      (actualExplicitMasterClassPostGraphJan02 anchor σ)
+      (actualExplicitMasterClassPostScalarJan02 anchor σ) ρ dp sp
+      (actualOldSelectedPostRoleOfKey432
+        (actualExplicitMasterClassPostGraphJan02 anchor σ)
+        (actualExplicitMasterClassPostScalarJan02 anchor σ) mult Bset Kset O k)).prod
+
+theorem actualExplicitMasterPostBasisWeightedMassBoundJan02(anchor:Key)(σ:Signature)
+    (ρ:ℝ)(hρ:0≤ρ)(dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
+    (z:(Aσ anchor σ).used→ℝ)
+    (hd:∀r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp r)
+    (hs:∀r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp r):
+    (∑B:Finset (SignedSlot NS),ρ^B.card*actualExplicitMasterPostBasisPriceJan02 anchor σ dp sp B)≤
+      actualExplicitMasterPostTotalPriceAtRadiusJan02 anchor σ ρ dp sp:=by
+  unfold actualExplicitMasterPostBasisPriceJan02 actualExplicitMasterPostTotalPriceAtRadiusJan02
+  rw [List.map_map]
+  exact actualExplicitPostBasisWeightedMassJan02 _ _ ρ hρ dp sp z hd hs _
+
 theorem actualExplicitMasterPostBasisPriceBoundJan02(anchor:Key)(σ:Signature)
     (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
     (z:(Aσ anchor σ).used→ℝ)
@@ -13345,6 +13366,52 @@ theorem actualExplicitMasterLocalAssignedOutputMassJan02(anchor:Key)(σ:Signatur
         actualExplicitMasterLocalAssignedPositiveEnvelopeJan02,actualOldLaterNextBasisEnvelope432,
         actualExplicitMasterLocalSelectedWickBarePriceJan02,one_pow,one_mul] using hW
     _≤_:=mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hpost hQ) hbare
+
+theorem actualExplicitMasterLocalAssignedWeightedOutputMassJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ρ:ℝ)(hρ:0≤ρ)
+    (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
+    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
+    (χhard:Link N.val→ℝ→ℝ)(z:(Aσ anchor σ).used→ℝ)
+    (hd:∀r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp z r)
+    (hs:∀r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp z r)
+    (hQ:0≤actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χhard z):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+    let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+    (∑out:Finset (SignedSlot NS),
+      ρ^out.card*actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp χhard z out)≤
+    actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χhard z*
+      actualExplicitMasterPostTotalPriceAtRadiusJan02 anchor σ ρ (dp z) (sp z)*
+      (ρ^(actualAssignedOpenWord432 (fun i p=>p.1) d).length*
+      actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z)):=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor σ p
+  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor σ p
+  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let key:=actualOldLaterInheritedThreeListKey432 A B
+  let Q:=actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χhard z
+  let G:=actualExplicitMasterPostBasisPriceJan02 anchor σ (dp z) (sp z)
+  have hG:∀B,0≤G B:=fun B=>(norm_nonneg _).trans
+    (actualExplicitMasterPostBasisPriceBoundJan02 anchor σ (dp z) (sp z) z hd hs B)
+  have hW:=actualExplicitSelectedPostWickWeightedMassJan02 (fun i p=>p.1)
+    (fun i p=> (wp0 z).wo (key i) p.1 p.2) (fun i j p=>(wp0 z).wp (key i) (key j) p) ρ hρ
+    (fun i p=>(wp0 z).wo_nonneg _ _ _) (fun i j p=>(wp0 z).wp_nonneg _ _ _)
+    Q G hQ hG d
+  have hpost:=actualExplicitMasterPostBasisWeightedMassBoundJan02 anchor σ ρ hρ (dp z) (sp z) z hd hs
+  have hbare:0≤actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z):=
+    actualExplicitSelectedBarePriceNonnegJan02 _ _ 1
+      (fun i p=>(wp0 z).wo_nonneg _ _ _) (fun i j p=>(wp0 z).wp_nonneg _ _ _) d
+  calc
+    _≤ Q*(∑B:Finset (SignedSlot NS),ρ^B.card*G B)*
+        (ρ^(actualAssignedOpenWord432 (fun i p=>p.1) d).length*actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z)):=by
+      simpa [Q,G,key,A,B,p,hp,d,actualExplicitMasterLocalSelectedScalarPriceJan02,
+        actualExplicitMasterLocalAssignedPositiveEnvelopeJan02,actualOldLaterNextBasisEnvelope432,
+        actualExplicitMasterLocalSelectedWickBarePriceJan02,one_pow,one_mul] using hW
+    _≤_:=mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hpost hQ) (mul_nonneg (pow_nonneg hρ _) hbare)
 
 /-- The actual selected original class coefficient before its
 one Gaussian marginal. The margin is exactly original Lemma
