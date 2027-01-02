@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeScheduledFiveContourRates432": "05b13b74a9efefdb817becf3147944f380a88e3820be7b2f0429ef03149bcc2b"
+  },
+  "exit": 0,
+  "logSHA256": "500dab7c781211bb98d9e5d0760e4612351ad49af8ce4aca4a090ed09515e102",
+  "module": "ActualOldNativeCanonicalScheduledContourCoverRates432",
+  "objectSHA256": "0742a0e4fd47e7e44c72f02453990ca622194c918c3c62e6f26e6cc4abe77cab",
+  "sourceSHA256": "5dc5b081d9f73159147131c1a789d4be439ad1c6f89e144207ecbcbdd4289255",
+  "wallSeconds": 75.37590970999736
+}
