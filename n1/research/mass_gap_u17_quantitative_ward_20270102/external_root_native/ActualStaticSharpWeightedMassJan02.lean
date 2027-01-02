@@ -1,5 +1,6 @@
 import ActualCorrectedUniformLabelMajorantJan02
 import Mathlib.Topology.Instances.ENNReal.Lemmas
+import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 /-! The actual static sSup leaf already used by the master,
 not a new sharp-price sibling. Compare each original label's
@@ -78,13 +79,13 @@ variable (bound:Label→ℝ)(hBound:∀l z,v l z≤bound l)
 /-- Exact same positive post D/SL grade price static sSup
 at the requested original radial marker, not a sum of already
 signed physical blocks. -/
-theorem actualStaticSharpScalarWeightedMassLeJan02:
+theorem actualStaticSharpScalarWeightedMassLeJan02(zBase:Z):
     (∑'l:Label,ENNReal.ofReal (w l*actualStaticRealLabelSupJan02 (v l)))≤
       ∑'l:Label,ENNReal.ofReal (w l*bound l):=by
   apply ENNReal.tsum_le_tsum
   intro l
   exact ENNReal.ofReal_le_ofReal (mul_le_mul_of_nonneg_left
-    (actualStaticRealLabelSupUpperJan02 (v l) z0 (bound l) (hBound l)) (hW l))
+    (actualStaticRealLabelSupUpperJan02 (v l) zBase (bound l) (hBound l)) (hW l))
 
 end Scalar
 end
