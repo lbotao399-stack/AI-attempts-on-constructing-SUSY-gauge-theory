@@ -1,0 +1,24 @@
+Original #1639 author-distribution assembled source file SHA256 (local source):
+```
+3dd4c37e4195d373600fe1564160d3ca7cfef232114f57f6e21a9d9c6a9ec407  YM/CF/Corne/Falls.lean
+7f965908df575a871c2288d072be8d71cefd87dc13699e4dc78b27e3dc2dbff6  YM/CF/Skye/Pine.lean
+e97314a50d1dcacd22520d616d0045bcb4e28621804a4ace5e5de6b932942a7a  YM/CF/Skye/Hark.lean
+05d6a35f9a66660667eaa9d5a711fd00df71d7bbd34494cf560ac54dd0abec33  YM/CF/Skye/Knit.lean
+e374deb1dd9edd5edf260352e58d4e431048d17d9e48a7a41155de836473b1f8  YM/CF/Stake/Exhibit.lean
+b354fe5cef517d41c9044889e2822f5d81053ea6c84189ad64e1e953fc440ad8  YM/CF/Haro/Chord.lean
+dd6de52aac002b083d37f66eacd842c54ded852f862e5ebb8bb77d4ffd6e5b61  YM/CF/Peaks/Lintel.lean
+b15f87e4bf5af8bd72ba1df92d7c65f4b6ba12cf94135fcac68c5deb2a789dc5  YM/CF/Peaks/Coeur.lean
+939856fbaf011437ebf914d2808000cea0d997dbf24841a2edb6aa69cc541cef  YM/CF/Tap/Camper.lean
+53db39d401b9f59b909702bc2da7208d66eec82344562fa4b4e2023d7cb20bcf  YM/CF/Rush/Livery.lean
+e579040f546d7c4c8053a858e9040646d8c20f43fc1653140eb878ca1bbdf222  YM/CF/Rush/Arch.lean
+8a177507f51aa2a99552cbc0baec72e18eaf6753d6ac5366fb91fe4c17add7a6  YM/CF/Rush/Cart.lean
+130fff4e7c77b8feff1e18fcf43793083aa823f2bd2cc8eaedb2616597da26c1  YM/CF/Scroll/Chalk.lean
+4649c22d27da1e394e9652876f0aae3e74df2e353410d1787ca14159b7c843ce  YM/CF/Fir/Flash.lean
+85142dd766ddee98484810f21fb864abf7723c68c0d564135796ea8ab1098c1b  YM/CF/Hove/Script.lean
+3a4e58ddb4ba462d341f3dcc059bf434ca1baaedfba1a9a8ea0c9b1037b0c010  YM/CF/Hove/Hood.lean
+2627aa040190ea2920f6ee27592aed7d2778d81bf2ce9a15874c6b13cee8014b  YM/CF/Oath/Kick.lean
+b82a30959720009f3a371e57baebd62bc82597a237f378c6fb0786a2ecd999fc  YM/CF/Vale/Inca.lean
+23f7c0e9288a9091eea95137f3a87d191d0ed00ec0d2ecf803bf2d7085fc877f  YM/CF/Vale/Palm.lean
+2f0b44d7cf330e480995329f3e3ec3b2bd2a9d991ea9a0913fd7fe0170faf869  YM/CF/Vp929/Stage/Branch.lean
+```
+6156687 exact integer checks on AP cocycle, centered residues and both positive/negative winding. Source-level result only.
