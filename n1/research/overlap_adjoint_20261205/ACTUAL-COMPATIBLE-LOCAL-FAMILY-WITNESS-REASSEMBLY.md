@@ -145,3 +145,59 @@ matching/guard replay need the deterministically assembled branch and
 the real structural trace restrictions. These source candidates await
 native replay. No all-Config local-presence or all-depth root price
 closure is inferred from X/Y alone.
+
+## Actual assembled comparison owner and original generated matching
+
+The deterministic assembled base has the actual original selected
+reverse-region ordinal at every numbered region of a chosen component.
+Its filtered picked word and all raw signed region letters agree with
+the original witness on that component. In particular the complete
+pre-CAR raw incidence, not just a surviving signed word, is retained.
+Every comparison input in the selected local record has its original
+first same-sign region owner and corresponding literal raw occurrence.
+That raw occurrence is in the assembled word, proving actual comparison
+coverage C subset raw with no separate H.valid assumption.
+
+For a surviving comparison input, every assembled same-sign raw
+occurrence lies in the same chosen component: its actual physical fine
+site is in the raw region's selected local support and in the input
+owner's support, so disjoint different component supports exclude it.
+In the original source witness the corresponding complete raw incidence
+and selected input incidence are joined by the original physical graph,
+again including CAR-deleted occurrences. Thus the ordered list of all
+same-sign raw occurrences is identical in the assembled and witness
+words. The original first same-sign occurrence (minimum original raw
+ordinal) is the head of this filtered sequence. The literal original
+comparison region-owner decoder is therefore preserved, even when
+many deleted raw regions contain the same sign. Old incoming owner
+was separately the original unique numbered first basis slot. This
+proves the assembled base owner of each actual local absolute label.
+
+The actual local assignment list equals the reconstructed ordered
+global assignment restricted to that owner. Membership follows in
+both directions from exact absolute label reconstruction and owner
+equality. Its order is the original strict tagged two-list word
+filtered by the owning key; identical retained signed input sets give
+identical sorted-filter word. The exact dependent original path value
+at each input is unique within the selected source witness.
+
+The new actualGeneratedMatchFromSendFactsJan02 specializes the
+original finite matching realization theorem to literal send/accept
+decorations. Its pair set consists exactly of the actual sends.
+Forward original canonical order, acceptance, unique acceptor sender
+and existence of a sender for every acceptance prove valid matching.
+The converse extracts those four facts from an actual original
+generated ordered record. No numerical zero test is used.
+
+The actual assembled base has these facts because each literal send
+and its target occur in the same chosen witness component, with the
+same absolute physical slot decoration and the same original relative
+tagged signed order. Endpoint uniqueness is in that one original
+witness, not two unrelated global completions. Each actual acceptance
+imports its sender from the same original witness component, whose
+membership follows from the actual sender-site graph join, and then
+reconstructs its target index uniquely in the assembled physical
+embedding. Thus actualExplicitMasterAssembledBasePhysicalMatchJan02
+produces the original generated matching on the newly assembled base.
+This is before rare variant selection, and still a source-only proof
+candidate (combined native replay is not claimed).

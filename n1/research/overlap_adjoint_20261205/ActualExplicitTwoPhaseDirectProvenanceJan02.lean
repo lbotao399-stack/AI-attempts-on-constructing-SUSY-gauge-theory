@@ -80,6 +80,7 @@ import ActualExplicitUnmarkedMasterChoiceJan02
 import ActualExplicitSameTableFlatScalarJan02
 import ActualExplicitProjectedNumericLocalTermJan02
 import ActualExplicitCanonicalLocalFiberJan02
+import ActualExplicitCanonicalKeyFilterReplayJan02
 import ActualExplicitAbsoluteAssignmentAssembleJan02
 import ActualExplicitMeasuredWickExternalJan02
 import ActualOldWickTwoListCommonPrice432
@@ -93,6 +94,7 @@ import ActualCorrectedFiniteRegionWordsJan02
 import ActualCorrectedRegionWordPriceJan02
 import ActualExplicitOriginalRegionOrdinalJan02
 import ActualExplicitPickedRegionReadBridgeJan02
+import ActualExplicitComparisonFirstFilteredJan02
 import ActualExplicitGlobalMatchingFromFibersJan02
 import ActualExplicitProjectedFiberGraphJan02
 import ActualExplicitTraceOrbitReplayJan02
@@ -9416,6 +9418,57 @@ theorem actualExplicitMasterFullTraceInjectiveJan02(p p':GB)
   subst b'
   exact congrArg (Sigma.mk b) (actualExplicitMasterFullTraceChoiceEqJan02 b x y h)
 
+/-- The input-key order of an actual original canonical
+absolute assignment restricted by owner is precisely the
+strict sorted two-list key word filtered by that owner. -/
+theorem actualExplicitMasterCanonicalAssignmentInputWordJan02(A C:Bs)
+    (d:GlobalAssign A C)(own:ActualSlots (Slot N.val)→Option Key)(k:Key):
+    (((List.finRange (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      (A.sort (·≤·)) (C.sort (·≤·))).length).filter
+      (fun i=>own (actualOldLaterInheritedThreeListKey432 A C i)=some k)).map
+      (actualExplicitAbsoluteSlotLabelJan02 (actualOldLaterInheritedThreeListKey432 A C)
+        (actualOldResolvedOpen432 N M WMaster).bank
+        (actualOldResolvedPair432 N M WMaster).bank d)).map Sigma.fst=
+    ((ActualStrictCanonicalFiberOrderJan02.word A C).filter
+      (fun q=>own (.inr q)=some k)).map Sum.inr:=by
+  classical
+  let key:=actualOldLaterInheritedThreeListKey432 A C
+  let L:=actualOldThreeListWord ([]:List (OldRawIndex N.val)) (A.sort (·≤·)) (C.sort (·≤·))
+  have hkey:(List.finRange L.length).map key=L:=by
+    simp [List.finRange,List.map_ofFn,key,L,actualOldLaterInheritedThreeListKey432,actualOldThreeListKey]
+  simp only [List.map_map,Function.comp_def,actualExplicitAbsoluteSlotLabelJan02]
+  rw [←List.filter_map,hkey,actualExplicitCanonicalOldWordOrderJan02,List.filter_map]
+  rfl
+
+/-- The original within-list signed order and OLD-before-C
+tag order are independent of any outside selected bases. -/
+theorem actualExplicitMasterOldKeyOrderTransportJan02(A C A' C':Bs)
+    (i j:Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      (A.sort (·≤·)) (C.sort (·≤·))).length)
+    (i' j':Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      (A'.sort (·≤·)) (C'.sort (·≤·))).length)
+    (hi:actualOldLaterInheritedThreeListKey432 A C i=actualOldLaterInheritedThreeListKey432 A' C' i')
+    (hj:actualOldLaterInheritedThreeListKey432 A C j=actualOldLaterInheritedThreeListKey432 A' C' j')
+    (hlt:i<j):i'<j':=by
+  let L:=ActualStrictCanonicalFiberOrderJan02.word A C
+  let L':=ActualStrictCanonicalFiberOrderJan02.word A' C'
+  have hl:(actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      (A.sort (·≤·)) (C.sort (·≤·))).length=L.length:=by
+    rw [actualExplicitCanonicalOldWordOrderJan02]; simp [L]
+  have hl':(actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      (A'.sort (·≤·)) (C'.sort (·≤·))).length=L'.length:=by
+    rw [actualExplicitCanonicalOldWordOrderJan02]; simp [L']
+  have he:(L.get (Fin.cast hl i))=(L'.get (Fin.cast hl' i')):=by
+    apply Sum.inr_injective
+    simpa [L,L',actualExplicitCanonicalOldWordOrderJan02,actualOldLaterInheritedThreeListKey432,
+      actualOldThreeListKey,List.get_map] using hi
+  have hf:(L.get (Fin.cast hl j))=(L'.get (Fin.cast hl' j')):=by
+    apply Sum.inr_injective
+    simpa [L,L',actualExplicitCanonicalOldWordOrderJan02,actualOldLaterInheritedThreeListKey432,
+      actualOldThreeListKey,List.get_map] using hj
+  exact ActualExplicitCanonicalKeyFilterReplayJan02.wordOrderTransport A C A' C'
+    (Fin.cast hl i) (Fin.cast hl j) (Fin.cast hl' i') (Fin.cast hl' j') he hf hlt
+
 /-- Membership of the retained ordered key assignment is an
 actual original canonical input and owner, not an arbitrary
 finite path ticket. -/
@@ -10120,11 +10173,682 @@ theorem actualExplicitMasterAssembleJ_specJan02:
     (actualExplicitOriginalOrdinalAtJan02 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).1=ords:=
   Classical.choose_spec (actualExplicitOriginalOrdinalAtExistsJan02 () regionsM ords Y.ordValid)
 
+/-- Each selected reverse-region ordinal of the deterministic
+assembled base agrees with its original local witness. This
+precedes and is independent of any E/default rare alternative. -/
+theorem actualExplicitMasterAssembleRegionWitnessExactJan02(p:GB)(i:Fin Rcount)
+    (h:t (rOwner i)=actualExplicitGlobalOwnerTraceJan02 p (rOwner i)):
+    (actualExplicitOriginalOrdinalAtJan02 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).1.get
+      (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).symm i)=
+    (actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1.get
+      (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)).symm i):=by
+  have ht:=Classical.choose_spec (X.regionExists i)
+  have hmem:(i.val,actualExplicitMasterAssembleRegionOrdinalJan02 t X i)∈(t (rOwner i)).regions:=ht.1
+  rw [h] at hmem
+  have he:=(actualExplicitMasterRegionAtWitnessJan02 p i _).mp hmem
+  rw [actualExplicitMasterAssembleJ_specJan02 t X Y]
+  simpa [ords,List.get_ofFn] using he
+
+/-- The linearly ordered original picked word at a reverse
+ordinal decodes to exactly that numbered source occurrence.
+The same ordinal therefore fixes the complete raw word. -/
+theorem actualExplicitMasterPickedIndexEqFromOrdinalJan02(j j':Fin LwM.count)(i:Fin Rcount)
+    (h:(actualExplicitOriginalOrdinalAtJan02 () regionsM j).1.get
+      (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM j).symm i)=
+      (actualExplicitOriginalOrdinalAtJan02 () regionsM j').1.get
+        (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM j').symm i)):
+    (actualOldPickedRegionReadWordAt432 () regionsM j).picked[i.val]?=
+      (actualOldPickedRegionReadWordAt432 () regionsM j').picked[i.val]?:=by
+  have hp:=actualExplicitPickedAtOrdinalJan02 (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM j) i.val
+  have hp':=actualExplicitPickedAtOrdinalJan02 (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM j') i.val
+  have h0:i.val<(actualExplicitOriginalOrdinalAtJan02 () regionsM j).1.length:=by
+    rw [actualExplicitOriginalOrdinalAtCountJan02]; exact i.isLt
+  have h1:i.val<(actualExplicitOriginalOrdinalAtJan02 () regionsM j').1.length:=by
+    rw [actualExplicitOriginalOrdinalAtCountJan02]; exact i.isLt
+  have he:(actualExplicitOriginalOrdinalAtJan02 () regionsM j).1[i.val]?=
+    (actualExplicitOriginalOrdinalAtJan02 () regionsM j').1[i.val]?:=by
+    rw [List.getElem?_eq_getElem h0,List.getElem?_eq_getElem h1]
+    exact congrArg some h
+  rw [←hp,←hp',he]
+
+/-- Complete picked-region names are original reverse names,
+including regions with an empty numerical word. -/
+theorem actualExplicitMasterPickedNameAtJan02(j:Fin LwM.count)(i:Fin Rcount):
+    ((actualOldPickedRegionReadWordAt432 () regionsM j).picked.get
+      (Fin.cast (by
+        have h:=congrArg List.length (actualExplicitPickedNamesJan02
+          (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM j))
+        simpa using h.symm) i)).1=(regionsM.reverse.get i).1:=by
+  have h:=congrArg (fun l:List Region=>l[i.val]?) (actualExplicitPickedNamesJan02
+    (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM j))
+  simpa [List.getElem?_map,List.getElem?_eq_getElem i.isLt] using h
+
+/-- The assembled picked regional word restricted to a genuine
+chosen component is exactly the actual source witness's picked
+word restriction, in original order. This proves the local
+region-choice invariant before rare/guard evaluation. -/
+theorem actualExplicitMasterAssemblePickedComponentEqJan02(c:Key)(hc:c∈F.anchors):
+    (actualOldPickedRegionReadWordAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).picked.filter
+      (fun q=>F.component (globalRegionKey q.1)=c)=
+    (actualOldPickedRegionReadWordAt432 () regionsM (gj (F.witness c))).picked.filter
+      (fun q=>F.component (globalRegionKey q.1)=c):=by
+  classical
+  let j:=actualExplicitMasterAssembleJJan02 t X Y
+  let j':=gj (F.witness c)
+  let rows:=fun q:Fin LwM.count=>(actualOldPickedRegionReadWordAt432 () regionsM q).picked
+  let hn:=fun q:Fin LwM.count=>actualExplicitPickedNamesJan02
+    (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM q)
+  have hl:∀q,(rows q).length=Rcount:=fun q=>by simpa [rows] using congrArg List.length (hn q)
+  have he:∀q,rows q=(List.finRange Rcount).map (fun i=>(rows q).get (Fin.cast (hl q).symm i)):=by
+    intro q
+    apply List.ext_getElem
+    · simp [hl]
+    · intro i h0 h1; simp [List.getElem_map,List.getElem_finRange]
+  have hname:∀q (i:Fin Rcount),((rows q).get (Fin.cast (hl q).symm i)).1=(regionsM.reverse.get i).1:=
+    fun q i=>actualExplicitMasterPickedNameAtJan02 q i
+  rw [he j,he j',List.filter_map,List.filter_map]
+  simp only [Function.comp_def,hname]
+  apply List.map_congr_left
+  intro i hi
+  have hcomp:F.component (rOwner i)=c:=by simpa using (List.mem_filter.mp hi).2
+  have hord:=actualExplicitMasterAssembleRegionWitnessExactJan02 t X Y (F.witness c) i
+    (by rw [F.traceExact (rOwner i),hcomp])
+  have hrow:=actualExplicitMasterPickedIndexEqFromOrdinalJan02 j j' i hord
+  simpa [rows,List.getElem?_eq_getElem,hl] using hrow
+
+/-- All literal original raw region letters, including those
+later deleted by CAR, are recovered from the picked words in
+this selected local component before any owner is chosen. -/
+theorem actualExplicitMasterAssembleOwnedComponentEqJan02(c:Key)(hc:c∈F.anchors):
+    (actualOldComparisonOwnedRosterAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).letters.filter
+      (fun q=>F.component (globalRegionKey q.1)=c)=
+    (actualOldComparisonOwnedRosterAt432 () regionsM (gj (F.witness c))).letters.filter
+      (fun q=>F.component (globalRegionKey q.1)=c):=by
+  rw [actualExplicitOriginalOwnedLettersFromPickedJan02,actualExplicitOriginalOwnedLettersFromPickedJan02]
+  have hfilter:∀xs:List (Region×ActualOldPricedNumberedWord432 (Slot N.val) Read Unit),
+      (xs.flatMap (fun r=>r.2.raw.map (fun a=>(r.1,a)))).filter
+        (fun q=>F.component (globalRegionKey q.1)=c)=
+      (xs.filter (fun q=>F.component (globalRegionKey q.1)=c)).flatMap
+        (fun r=>r.2.raw.map (fun a=>(r.1,a))) :=by
+    intro xs
+    induction xs with
+    | nil=>rfl
+    | cons r rs ih=>
+      simp only [List.flatMap_cons,List.filter_append,ih,List.filter_map,Function.comp_def]
+      by_cases h:F.component (globalRegionKey r.1)=c <;> simp [h]
+  rw [hfilter,hfilter,actualExplicitMasterAssemblePickedComponentEqJan02 t X F Y c hc]
+
+/-- A literal raw comparison letter is retained in the actual
+witness's complete raw comparison incidence, even when the
+letter is absent from its surviving canonical C set. -/
+theorem actualExplicitMasterRawComparisonLetterIncidenceJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(r0:Region)(a:SignedSlot (Slot N.val))
+    (ha:(r0,a)∈(gword p).letters):
+    (.fineSite (actualOldComparisonUnderlyingCoord432 a).1:Read)∈
+      (GlobalTable p).rawComparisonIncidence (globalRegionKey r0):=by
+  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
+  rw [dif_pos hv]
+  unfold actualExplicitGlobalComparisonRawReadsJan02
+  exact List.mem_map.mpr ⟨(r0,a),List.mem_filter.mpr ⟨ha,by simp⟩,rfl⟩
+
+/-- The actual physical site of any raw signed comparison
+letter in a selected family component is in that component's
+complete projected support. This keeps the deleted raw letters
+in the geometric ownership test. -/
+theorem actualExplicitMasterFamilyRawLetterSupportJan02(c:Key)(hc:c∈F.anchors)
+    (r0:Region)(a:SignedSlot (Slot N.val))
+    (hcomp:F.component (globalRegionKey r0)=c)
+    (ha:(r0,a)∈(gword (F.witness c)).letters):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1∈
+      actualExplicitMasterSelectedFamilySupportJan02 t X F c:=by
+  let p:=F.witness c
+  let k:=globalRegionKey r0
+  have hp:=(Finset.mem_filter.mp (F.witnessClass c hc)).2.1
+  have hi:=actualExplicitMasterRawComparisonLetterIncidenceJan02 p hp r0 a ha
+  have hr:=(GlobalTable p).rawComparisonIncidenceRead hp k _ hi
+  have hproj:nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1∈
+      projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+        (actualOldOrdinaryProjectedGraphAdapter432 C.cutF (GlobalTable p).table.decorated k):=by
+    rw [actualOldOrdinaryProjectedGraphAdapter_support432,(GlobalTable p).decoratedExact hp k]
+    exact ordinaryProjectedFineReadMem _ _ _
+      (actualOldOrdinaryDecorateOwnerFineSite432 _ _ _ _ _ hr)
+  have hsig:=actualExplicitMasterSelectedFamilyWitnessSignatureJan02 t X F c hc
+  have hkm:k∈(F.sigs c).members:=by
+    rw [F.memberFiber c hc]
+    simp [k,hcomp]
+  rw [←hsig] at hkm
+  unfold actualExplicitMasterSelectedFamilySupportJan02
+  rw [if_pos hc,←hsig]
+  unfold actualExplicitGlobalComponentSignatureJan02 actualSelectedGasComponentSupport
+  exact Finset.mem_biUnion.mpr ⟨k,hkm,hproj⟩
+
+/-- Every raw occurrence of the assembled regional word is
+already in the corresponding actual local source witness.
+This does not assume the assembled comparison basis legal. -/
+theorem actualExplicitMasterAssembledRawLetterSupportJan02(r0:Region)(a:SignedSlot (Slot N.val))
+    (ha:(r0,a)∈(actualOldComparisonOwnedRosterAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).letters):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1∈
+      actualExplicitMasterSelectedFamilySupportJan02 t X F (F.component (globalRegionKey r0)):=by
+  let c:=F.component (globalRegionKey r0)
+  have hc:=F.componentAnchor (globalRegionKey r0)
+  have hmem:(r0,a)∈(actualOldComparisonOwnedRosterAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).letters.filter
+      (fun q=>F.component (globalRegionKey q.1)=c):=List.mem_filter.mpr ⟨ha,by simp [c]⟩
+  rw [actualExplicitMasterAssembleOwnedComponentEqJan02 t X F Y c hc] at hmem
+  exact actualExplicitMasterFamilyRawLetterSupportJan02 t X F c hc r0 a rfl (List.mem_filter.mp hmem).1
+
+/-- A comparison input label in its actual witness is owned by
+the original first same-sign raw region, and that literal raw
+letter belongs to the selected region word. No owner is inferred
+from the numerical survivor coefficient. -/
+theorem actualExplicitMasterSelectedFamilyComparisonOwnerLetterJan02(k:Key)
+    (v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈(t k).assignment)
+    (a:SignedSlot (Slot N.val))(h:v.1=.inr (.inr a)):
+    ∃r0:Region,globalRegionKey r0=k∧(r0,a)∈(gword (F.witness (F.component k))).letters:=by
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hv0:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  rw [F.traceExact k] at hv
+  obtain ⟨i,hi,he⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k v).mp hv
+  have hkey:gkey p i=.inr (.inr a):=(congrArg Sigma.fst he).trans h
+  have ha:a∈gc p:=by
+    have hh:=(actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) _).mp ⟨i,hkey⟩
+    rcases hh with ⟨b,hb,hb'⟩|⟨b,hb,hb'⟩
+    · cases hb'
+    · have hab:a=b:=Sum.inr.inj (Sum.inr.inj hb')
+      exact hab.symm ▸ hb
+  let r0:=actualOldComparisonCanonicalRegionOwner432 (gword p) (gc p) hv0.2.2.2 ⟨a,ha⟩
+  have ho:gown p hp (.inr (.inr a))=some (globalRegionKey r0):=by
+    unfold actualExplicitMasterGlobalSlotOwnJan02 actualExplicitMasterSlotOwnOfValidJan02
+      actualOldPregraphPhysicalSlotGasKey432
+    rw [actualOldLaterPhysicalKeyOwner_comparison432 _ _ _ _ _ _ ⟨a,ha⟩]
+    rfl
+  rw [hkey,ho] at hi
+  refine ⟨r0,Option.some.inj hi,?_⟩
+  let q:=actualOldComparisonSurvivorFirst432 (gword p) a
+    (List.mem_toFinset.mp (hv0.2.2.2 ha))
+  have hq:((gword p).letters.get q).2=a:=actualOldComparisonSurvivorFirst_mem432 _ _ _
+  have hq':((gword p).letters.get q).1=r0:=rfl
+  exact (Prod.ext hq' hq) ▸ List.get_mem _ q
+
+/-- Comparison labels assembled from the actual selected family
+are in the assembled original raw word. This is the missing
+old comparison coverage in H.valid; it follows already from
+the actual selected regional ordinal reconstruction. -/
+theorem actualExplicitMasterAssembledComparisonRawCoverJan02:
+    CC⊆(actualOldComparisonOwnedRosterAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).value.raw.toFinset:=by
+  intro a ha
+  obtain ⟨v,hv,h⟩:=List.mem_filterMap.mp (List.mem_toFinset.mp ha)
+  obtain ⟨k,_,hk⟩:=List.mem_flatMap.mp hv
+  have he:v.1=.inr (.inr a):=by
+    rcases hv0:v.1 with u|⟨u|u⟩ <;> simp_all
+  obtain ⟨r0,hr,hrmem⟩:=actualExplicitMasterSelectedFamilyComparisonOwnerLetterJan02 t X F k v hk a he
+  let c:=F.component k
+  have hc:=F.componentAnchor k
+  have hmem:(r0,a)∈(gword (F.witness c)).letters.filter
+      (fun q=>F.component (globalRegionKey q.1)=c):=List.mem_filter.mpr ⟨hrmem,by simp [hr,c]⟩
+  rw [←actualExplicitMasterAssembleOwnedComponentEqJan02 t X F Y c hc] at hmem
+  let w:=actualOldComparisonOwnedRosterAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)
+  apply List.mem_toFinset.mpr
+  rw [←w.erase]
+  exact List.mem_map.mpr ⟨(r0,a),(List.mem_filter.mp hmem).1,rfl⟩
+
+/-- Any occurrence of the same physical comparison sign in
+the original source witness shares its actual selected input
+site. This is the full raw incidence join, preserving even
+CAR-deleted letters and ruling out a witness-exterior winner. -/
+theorem actualExplicitMasterSelectedComparisonWitnessOccurrenceLocalJan02(k:Key)
+    (v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈(t k).assignment)
+    (a:SignedSlot (Slot N.val))(h:v.1=.inr (.inr a))
+    (r0:Region)(hr:(r0,a)∈(gword (F.witness (F.component k))).letters):
+    F.component (globalRegionKey r0)=F.component k:=by
+  let c:=F.component k
+  let p:=F.witness c
+  let q:=globalRegionKey r0
+  have hc:=F.componentAnchor k
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hv0:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  rw [F.traceExact k] at hv
+  obtain ⟨i,hi,he⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k v).mp hv
+  have hkey:gkey p i=.inr (.inr a):=(congrArg Sigma.fst he).trans h
+  have hsite:=actualExplicitMasterTraceInputSiteMemOfOwnerJan02 p hv0 i k hi
+  rw [hkey,←actualExplicitMasterTraceSelectedIncidenceEqJan02 p k hv0] at hsite
+  have hsite':(.fineSite (actualOldComparisonUnderlyingCoord432 a).1:Read)∈
+      (GlobalTable p).selectedIncidence k:=by simpa [actualExplicitInputPhysicalSiteJan02] using hsite
+  have hraw:=actualExplicitMasterRawComparisonLetterIncidenceJan02 p hp r0 a hr
+  have hjoin:=actualExplicitGlobalSharedFineSiteJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) hp k q _
+    ((GlobalTable p).selectedIncidenceRead hp k _ hsite')
+    ((GlobalTable p).rawComparisonIncidenceRead hp q _ hraw)
+  have hsig:=actualExplicitMasterSelectedFamilyWitnessSignatureJan02 t X F c hc
+  have hk:=actualExplicitMasterSelectedFamilyMemberJan02 t X F k
+  have hkm:k∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) c:=by
+    rw [←hsig] at hk
+    exact hk
+  have hqm:q∈(F.sigs c).members:=by
+    rw [←hsig]
+    exact (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
+      (((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hkm).trans hjoin)
+  rw [F.memberFiber c hc] at hqm
+  exact (Finset.mem_filter.mp hqm).2
+
+/-- Every assembled raw occurrence of this selected comparison
+sign must be in the same genuine chosen component. Its
+physical site is present in the chosen surviving input support,
+so a different local component contradicts exact disjointness. -/
+theorem actualExplicitMasterSelectedComparisonAssembledOccurrenceLocalJan02(k:Key)
+    (v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈(t k).assignment)
+    (a:SignedSlot (Slot N.val))(h:v.1=.inr (.inr a))
+    (r0:Region)(hr:(r0,a)∈(actualOldComparisonOwnedRosterAt432 () regionsM
+      (actualExplicitMasterAssembleJJan02 t X Y)).letters):
+    F.component (globalRegionKey r0)=F.component k:=by
+  by_contra hn
+  have hsite:=actualExplicitMasterSelectedFamilyInputSiteJan02 t X F k v hv
+  have hsite':nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1∈
+      actualExplicitMasterSelectedFamilySupportJan02 t X F (F.component k):=by
+    simpa [h,actualExplicitInputPhysicalSiteJan02] using hsite
+  have hrsite:=actualExplicitMasterAssembledRawLetterSupportJan02 t X F Y r0 a hr
+  have hs:=F.supportSeparate _ (F.componentAnchor (globalRegionKey r0)) _ (F.componentAnchor k) hn
+  unfold actualExplicitMasterSelectedFamilySupportJan02 at hsite' hrsite
+  rw [if_pos (F.componentAnchor k)] at hsite'
+  rw [if_pos (F.componentAnchor (globalRegionKey r0))] at hrsite
+  exact Finset.disjoint_left.mp hs hrsite hsite'
+
+/-- The actual ordered same-sign occurrence list of a chosen
+comparison input is IDENTICAL before and after component
+assembly. Thus the original first raw region owner, including
+its dependence on the complete pre-CAR word, is preserved. -/
+theorem actualExplicitMasterAssembledComparisonSignFilterEqJan02(k:Key)
+    (v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈(t k).assignment)
+    (a:SignedSlot (Slot N.val))(h:v.1=.inr (.inr a)):
+    (actualOldComparisonOwnedRosterAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).letters.filter
+      (fun q=>q.2=a)=
+    (gword (F.witness (F.component k))).letters.filter (fun q=>q.2=a):=by
+  classical
+  let c:=F.component k
+  let p:=F.witness c
+  let w:=actualOldComparisonOwnedRosterAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)
+  have hbase:w.letters.filter (fun q=>q.2=a)=
+      (w.letters.filter (fun q=>F.component (globalRegionKey q.1)=c)).filter (fun q=>q.2=a):=by
+    rw [List.filter_filter]
+    apply List.filter_congr
+    intro q hq
+    rcases q with ⟨r,b⟩
+    by_cases he:b=a
+    · subst b
+      have hc:=actualExplicitMasterSelectedComparisonAssembledOccurrenceLocalJan02 t X F Y k v hv a h r hq
+      simp [hc,c]
+    · simp [he]
+  have hwit:(gword p).letters.filter (fun q=>q.2=a)=
+      ((gword p).letters.filter (fun q=>F.component (globalRegionKey q.1)=c)).filter (fun q=>q.2=a):=by
+    rw [List.filter_filter]
+    apply List.filter_congr
+    intro q hq
+    rcases q with ⟨r,b⟩
+    by_cases he:b=a
+    · subst b
+      have hc:=actualExplicitMasterSelectedComparisonWitnessOccurrenceLocalJan02 t X F k v hv a h r hq
+      simp [hc,c]
+    · simp [he]
+  rw [hbase,hwit,actualExplicitMasterAssembleOwnedComponentEqJan02 t X F Y c (F.componentAnchor k)]
+
+/-- The deterministic original base owner map is defined as
+soon as Y and the proved actual regional comparison coverage
+are available; no rare ordinal is needed to compute ownership. -/
+def actualExplicitMasterAssembledBaseOwnerJan02:ActualSlots (Slot N.val)→Option Key:=
+  actualOldPregraphPhysicalSlotGasKey432 DMn.shape SLMn.shape mult Bset Kset O
+    globalOrder globalRegionKey AA CC ABs Y.basisValid Y.basisLength
+    (actualOldComparisonOwnedRosterAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y))
+    (actualExplicitMasterAssembledComparisonRawCoverJan02 t X F Y)
+local notation "ownBase"=>actualExplicitMasterAssembledBaseOwnerJan02 t X F Y
+
+/-- Every literal local absolute input label has exactly its
+original physical owner in the newly assembled base. Incoming
+ownership is the unique numbered first role. Comparison
+ownership is the original first SAME-SIGN raw region, preserved
+by the exact ordered filtered occurrence theorem. -/
+theorem actualExplicitMasterAssembledBaseLabelOwnerJan02(k:Key)
+    (v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈(t k).assignment):
+    ownBase v.1=some k:=by
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hmem:v∈alabels:=List.mem_flatMap.mpr ⟨k,hAll k,hv⟩
+  rcases actualExplicitMasterSelectedFamilyNoRawJan02 t X F v hmem with ⟨a,he|he⟩
+  · obtain ⟨i,hi,ha⟩:=actualExplicitMasterSelectedFamilyInputFirstJan02 t X F k v hv a he
+    have hA:a∈AA:=by
+      unfold actualExplicitMasterAssembleIncomingJan02
+      exact (ActualExplicitProvenanceChainFiberJan02.mem_basisUnion a _).mpr
+        ⟨(firsts i).1,List.mem_ofFn.mpr ⟨i,rfl⟩,ha⟩
+    let j:Fin ABs.length:=Fin.cast Y.basisLength.symm i
+    have hj:a∈(ABs.get j).1:=by
+      have hpj:=congrArg (fun xs:List Bs=>xs[i.val]?)
+        (ActualExplicitProvenanceChainFiberJan02.fromFirst_projection
+          (List.ofFn (fun i=>(firsts i).1)))
+      have hlen:i.val<ABs.length:=by rw [Y.basisLength]; exact i.isLt
+      have hEq:(ABs.get j).1=(firsts i).1:=by
+        simpa [ABs,j,actualExplicitMasterAssembleBasisChainJan02,List.getElem?_map,
+          List.getElem?_eq_getElem,hlen] using hpj
+      rw [hEq]
+      exact ha
+    obtain ⟨q,hq,hu⟩:=actualOldValidBasisProvenance_uniqueOwner432 AA ABs Y.basisValid a hA
+    have hown:actualOldProvenanceOwner432 AA ABs Y.basisValid ⟨a,hA⟩=j:=
+      (hu _ (actualOldProvenanceOwner_mem432 AA ABs Y.basisValid ⟨a,hA⟩)).trans (hu j hj).symm
+    rw [he]
+    unfold actualExplicitMasterAssembledBaseOwnerJan02 actualOldPregraphPhysicalSlotGasKey432
+    rw [actualOldLaterPhysicalKeyOwner_old432 _ _ _ _ _ _ ⟨a,hA⟩]
+    simp [hown,j,actualOldPregraphProvenanceOwnerGasKey432,hi]
+  · have hC:a∈CC:=by
+      unfold actualExplicitMasterAssembleComparisonJan02 actualExplicitAbsoluteComparisonSetJan02
+      exact List.mem_toFinset.mpr (List.mem_filterMap.mpr ⟨v,hmem,by simp [he]⟩)
+    have hv':=hv
+    rw [F.traceExact k] at hv'
+    obtain ⟨i,hi,hv'⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k v).mp hv'
+    have hkey:gkey p i=.inr (.inr a):=(congrArg Sigma.fst hv').trans he
+    have hCp:a∈gc p:=by
+      rcases (actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) _).mp ⟨i,hkey⟩ with
+        ⟨b,hb,hba⟩|⟨b,hb,hba⟩
+      · cases hba
+      · have hab:a=b:=Sum.inr.inj (Sum.inr.inj hba)
+        exact hab.symm ▸ hb
+    let hpv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+    let w:=actualOldComparisonOwnedRosterAt432 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)
+    let hCover:=actualExplicitMasterAssembledComparisonRawCoverJan02 t X F Y
+    have hregion:actualOldComparisonCanonicalRegionOwner432 w CC hCover ⟨a,hC⟩=
+        actualOldComparisonCanonicalRegionOwner432 (gword p) (gc p) hpv.2.2.2 ⟨a,hCp⟩:=by
+      unfold actualOldComparisonCanonicalRegionOwner432
+      exact actualExplicitComparisonSurvivorRegionEqOfFilteredJan02 w (gword p) a _ _
+        (actualExplicitMasterAssembledComparisonSignFilterEqJan02 t X F Y k v hv a he)
+    have ho:gown p hp (.inr (.inr a))=
+        some (globalRegionKey (actualOldComparisonCanonicalRegionOwner432 (gword p) (gc p) hpv.2.2.2 ⟨a,hCp⟩)):=by
+      unfold actualExplicitMasterGlobalSlotOwnJan02 actualExplicitMasterSlotOwnOfValidJan02
+        actualOldPregraphPhysicalSlotGasKey432
+      rw [actualOldLaterPhysicalKeyOwner_comparison432 _ _ _ _ _ _ ⟨a,hCp⟩]
+      rfl
+    rw [hkey,ho] at hi
+    rw [he]
+    unfold actualExplicitMasterAssembledBaseOwnerJan02 actualOldPregraphPhysicalSlotGasKey432
+    rw [actualOldLaterPhysicalKeyOwner_comparison432 _ _ _ _ _ _ ⟨a,hC⟩]
+    simpa [actualOldPregraphProvenanceOwnerGasKey432,w,hCover,hregion] using hi
+
 theorem actualExplicitMasterAssembleD_specJan02(v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP):
     v∈alabels↔∃i,actualExplicitAbsoluteSlotLabelJan02 Akey AOP ACP
       (actualExplicitMasterAssembleDJan02 t X Y) i=v:=
   actualExplicitAssemblyAbsoluteMemIffJan02 Akey AOP ACP alabels Y.inputCover Y.sendTarget v
     Y.inputNoExtra Y.inputUnique
+
+/-- The exact ordered original assignment at each assembled
+base owner is the chosen local assignment list. Both directions
+of membership use the actual dependent physical labels; the
+within-owner order is recovered from the strict original
+sorted two-list word, not an arbitrary order of local records. -/
+theorem actualExplicitMasterAssembledBaseOrderedAssignmentJan02(k:Key):
+    (t k).assignment=
+      ((List.finRange idxLen).filter (fun i=>ownBase (Akey i)=some k)).map
+        (actualExplicitAbsoluteSlotLabelJan02 Akey AOP ACP (actualExplicitMasterAssembleDJan02 t X Y)):=by
+  classical
+  let d:=actualExplicitMasterAssembleDJan02 t X Y
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  let L:=((List.finRange idxLen).filter (fun i=>ownBase (Akey i)=some k)).map
+    (actualExplicitAbsoluteSlotLabelJan02 Akey AOP ACP d)
+  have hmem:∀v,v∈(t k).assignment↔v∈L:=by
+    intro v
+    constructor
+    · intro hv
+      have ha:v∈alabels:=List.mem_flatMap.mpr ⟨k,hAll k,hv⟩
+      obtain ⟨i,hi⟩:=(actualExplicitMasterAssembleD_specJan02 t X Y v).mp ha
+      have ho:=actualExplicitMasterAssembledBaseLabelOwnerJan02 t X F Y k v hv
+      rw [←hi] at ho
+      exact List.mem_map.mpr ⟨i,List.mem_filter.mpr ⟨List.mem_finRange i,by simpa [actualExplicitAbsoluteSlotLabelJan02] using ho⟩,hi⟩
+    · intro hv
+      obtain ⟨i,hi,rfl⟩:=List.mem_map.mp hv
+      have ho:ownBase (Akey i)=some k:=by simpa using (List.mem_filter.mp hi).2
+      have ha:actualExplicitAbsoluteSlotLabelJan02 Akey AOP ACP d i∈alabels:=
+        (actualExplicitMasterAssembleD_specJan02 t X Y _).mpr ⟨i,rfl⟩
+      obtain ⟨q,_,hq⟩:=List.mem_flatMap.mp ha
+      have hqo:=actualExplicitMasterAssembledBaseLabelOwnerJan02 t X F Y q _ hq
+      change ownBase (Akey i)=some q at hqo
+      rw [ho] at hqo
+      exact Option.some.inj hqo ▸ hq
+  have hLmap:L.map Sigma.fst=
+      ((ActualStrictCanonicalFiberOrderJan02.word AA CC).filter
+        (fun q=>ownBase (.inr q)=some k)).map Sum.inr:=
+    actualExplicitMasterCanonicalAssignmentInputWordJan02 AA CC d ownBase k
+  have htmap:((t k).assignment).map Sigma.fst=
+      ((ActualStrictCanonicalFiberOrderJan02.word (ga p) (gc p)).filter
+        (fun q=>gown p hp (.inr q)=some k)).map Sum.inr:=by
+    rw [F.traceExact k,actualExplicitMasterTraceAssignmentsExactJan02 p hp k]
+    exact actualExplicitMasterCanonicalAssignmentInputWordJan02 (ga p) (gc p) (gd p) (gown p hp) k
+  have hword:∀q,q∈((ActualStrictCanonicalFiberOrderJan02.word (ga p) (gc p)).filter
+      (fun q=>gown p hp (.inr q)=some k))↔
+      q∈((ActualStrictCanonicalFiberOrderJan02.word AA CC).filter
+        (fun q=>ownBase (.inr q)=some k)):=by
+    intro q
+    rw [←List.mem_map_of_injective Sum.inr_injective,←List.mem_map_of_injective Sum.inr_injective,
+      ←htmap,←hLmap]
+    simp only [List.mem_map]
+    exact ⟨fun ⟨v,hv,he⟩=>⟨v,(hmem v).mp hv,he⟩,
+      fun ⟨v,hv,he⟩=>⟨v,(hmem v).mpr hv,he⟩⟩
+  have hmap:((t k).assignment).map Sigma.fst=L.map Sigma.fst:=by
+    rw [htmap,hLmap]
+    exact congrArg (List.map Sum.inr)
+      (ActualExplicitCanonicalKeyFilterReplayJan02.filteredWordEqFromMem _ _ _ _ _ _ hword)
+  apply ActualExplicitCanonicalKeyFilterReplayJan02.labelledListEq Sigma.fst _ _ hmap
+  intro v hv w hw he
+  exact actualExplicitMasterSelectedFamilyLabelUniqueJan02 t X F k k rfl v hv w ((hmem w).mpr hw) he
+
+local notation "baseD"=>actualExplicitMasterAssembleDJan02 t X Y
+local notation "baseLabel" i=>actualExplicitAbsoluteSlotLabelJan02 Akey AOP ACP baseD i
+
+theorem actualExplicitMasterAssembledInputWitnessJan02(i:Fin idxLen):
+    ∃k,baseLabel i∈(t k).assignment∧ownBase (Akey i)=some k:=by
+  have ha:baseLabel i∈alabels:=(actualExplicitMasterAssembleD_specJan02 t X Y _).mpr ⟨i,rfl⟩
+  obtain ⟨k,_,hk⟩:=List.mem_flatMap.mp ha
+  exact ⟨k,hk,actualExplicitMasterAssembledBaseLabelOwnerJan02 t X F Y k _ hk⟩
+
+/-- A literal sender in an original chosen witness has its
+literal input target in the same witness component and the
+corresponding local trace. This fact uses the actual completed
+input-site graph, independent of whether its path value is zero. -/
+theorem actualExplicitMasterChosenWitnessSendTargetJan02(k:Key)
+    (i j:Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      ((ga (F.witness (F.component k))).sort (·≤·))
+      ((gc (F.witness (F.component k))).sort (·≤·))).length)
+    (hi:glabel (F.witness (F.component k)) i∈(t k).assignment)
+    (hs:generatedSlotDecoration i (gd (F.witness (F.component k)) i)=.send j):
+    ∃q,F.component q=F.component k∧glabel (F.witness (F.component k)) j∈(t q).assignment:=by
+  let c:=F.component k
+  let p:=F.witness c
+  have hc:=F.componentAnchor k
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hi':glabel p i∈(actualExplicitGlobalOwnerTraceJan02 p k).assignment:=by simpa [F.traceExact k] using hi
+  obtain ⟨l,ho,he⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k _).mp hi'
+  have hli:l=i:=actualExplicitAbsoluteSlotLabelInputInjJan02 (gkey p) AOP ACP (gd p) l i he
+  subst l
+  have hsend:∃path,gd p i=.inr (.inl ⟨j,path⟩):=by
+    rcases hd:gd p i with o|⟨⟨l,P⟩|u⟩
+    · simp [generatedSlotDecoration,actualPathChoiceKey,actualChoiceDecoration851,hd] at hs
+    · have hl:l=j:=by simpa [generatedSlotDecoration,actualPathChoiceKey,actualChoiceDecoration851,hd] using hs
+      subst l
+      exact ⟨P,hd⟩
+    · simp [generatedSlotDecoration,actualPathChoiceKey,actualChoiceDecoration851,hd] at hs
+  obtain ⟨path,hd⟩:=hsend
+  obtain ⟨q,_,hq⟩:=actualExplicitMasterGlobalSlotCoverJan02 p hp j
+  have hinc:(GlobalTable p).selectedIncidence=
+    actualExplicitInputOwnerSiteReadsJan02 (gkey p) AOP ACP (gown p hp) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalIncidenceExactJan02
+    exact actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hr:=actualExplicitGlobalSelectedSendJoinJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) hp k q (actualExplicitInputPhysicalSiteJan02 (gkey p j))
+    (by rw [hinc]; exact actualExplicitSendOwnerTargetMemJan02 _ _ _ _ _ i j k ho path hd)
+    (by rw [hinc]; exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ j q hq)
+  have hsig:=actualExplicitMasterSelectedFamilyWitnessSignatureJan02 t X F c hc
+  have hk:=actualExplicitMasterSelectedFamilyMemberJan02 t X F k
+  have hkm:k∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) c:=by rw [←hsig] at hk; exact hk
+  have hqm:q∈(F.sigs c).members:=by
+    rw [←hsig]
+    exact (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
+      (((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hkm).trans hr)
+  rw [F.memberFiber c hc] at hqm
+  have hqc:F.component q=c:=(Finset.mem_filter.mp hqm).2
+  refine ⟨q,hqc,?_⟩
+  rw [F.traceExact q,hqc]
+  exact (actualExplicitMasterTraceLabelWitnessJan02 p hp q _).mpr ⟨j,hq,rfl⟩
+
+/-- A literal assembled send selects the same directed pair of
+physical inputs in a single actual original source witness.
+The target label and acceptor occurrence are not inferred from
+an occupation or a numerical zero. -/
+theorem actualExplicitMasterAssembledSendWitnessJan02(i j:Fin idxLen)
+    (hs:generatedSlotDecoration i (baseD i)=.send j):
+    ∃k q, F.component q=F.component k∧
+      baseLabel i∈(t k).assignment∧baseLabel j∈(t q).assignment∧
+      ∃u v,glabel (F.witness (F.component k)) u=baseLabel i∧
+        glabel (F.witness (F.component k)) v=baseLabel j∧
+        generatedSlotDecoration u (gd (F.witness (F.component k)) u)=.send v:=by
+  obtain ⟨k,hki,hko⟩:=actualExplicitMasterAssembledInputWitnessJan02 t X F Y i
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hki':baseLabel i∈(actualExplicitGlobalOwnerTraceJan02 p k).assignment:=by simpa [F.traceExact k] using hki
+  obtain ⟨u,_,hu⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k _).mp hki'
+  have hdec:=congrArg (actualExplicitAbsoluteDecorationJan02 AOP ACP) hu
+  rw [actualExplicitAbsoluteDecorationExactJan02,actualExplicitAbsoluteDecorationExactJan02,hs] at hdec
+  obtain ⟨v,hv,hkey⟩:=actualExplicitPhysicalDecorationMapSendJan02 (gkey p) _ (Akey j)
+    (by simpa [actualExplicitPhysicalDecorationMapJan02] using hdec)
+  have hu':glabel p u∈(t k).assignment:=hu.symm ▸ hki
+  obtain ⟨q,hqc,hq⟩:=actualExplicitMasterChosenWitnessSendTargetJan02 t X F k u v hu' hv
+  have hqA:glabel p v∈alabels:=List.mem_flatMap.mpr ⟨q,hAll q,hq⟩
+  have hjA:baseLabel j∈alabels:=(actualExplicitMasterAssembleD_specJan02 t X Y _).mpr ⟨j,rfl⟩
+  have hvj:glabel p v=baseLabel j:=Y.inputUnique _ hqA _ hjA hkey
+  exact ⟨k,q,hqc,hki,hvj ▸ hq,u,v,hu,hvj,hv⟩
+
+/-- A witness's actual original generated record, not an
+arbitrary assignment, supplies its directed legality facts. -/
+theorem actualExplicitMasterWitnessSendFactsJan02(k:Key):
+    let p:=F.witness (F.component k)
+    (∀i j,generatedSlotDecoration i (gd p i)=.send j→i<j)∧
+    (∀i j,generatedSlotDecoration i (gd p i)=.send j→generatedSlotDecoration j (gd p j)=.accept)∧
+    (∀i l j,generatedSlotDecoration i (gd p i)=.send j→generatedSlotDecoration l (gd p l)=.send j→i=l)∧
+    (∀j,generatedSlotDecoration j (gd p j)=.accept→∃i,generatedSlotDecoration i (gd p i)=.send j):=by
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  obtain ⟨r,hr,hmatch⟩:=hm
+  exact XuGap.ActualOriginalWickReassemblyJan02.actualGeneratedMatchSendFactsJan02 (gd p) r hr hmatch
+
+/-- Original matching acceptor has a real sender in the same
+selected source component. Transport this sender physical label
+into the deterministically assembled input embedding. -/
+theorem actualExplicitMasterAssembledAcceptWitnessJan02(j:Fin idxLen)
+    (hj:generatedSlotDecoration j (baseD j)=.accept):
+    ∃i,generatedSlotDecoration i (baseD i)=.send j:=by
+  obtain ⟨k,hkj,hko⟩:=actualExplicitMasterAssembledInputWitnessJan02 t X F Y j
+  let c:=F.component k
+  let p:=F.witness c
+  have hc:=F.componentAnchor k
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hk':baseLabel j∈(actualExplicitGlobalOwnerTraceJan02 p k).assignment:=by simpa [F.traceExact k] using hkj
+  obtain ⟨v,hvown,hv⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k _).mp hk'
+  have hdec:=congrArg (actualExplicitAbsoluteDecorationJan02 AOP ACP) hv
+  rw [actualExplicitAbsoluteDecorationExactJan02,actualExplicitAbsoluteDecorationExactJan02,hj] at hdec
+  have hva:generatedSlotDecoration v (gd p v)=.accept:=
+    actualExplicitPhysicalDecorationMapInjectiveJan02 (gkey p)
+      (by simpa [actualExplicitPhysicalDecorationMapJan02] using hdec)
+  have hFacts:=actualExplicitMasterWitnessSendFactsJan02 t X F k
+  obtain ⟨u,hu⟩:=hFacts.2.2.2 v hva
+  have hsend:∃path,gd p u=.inr (.inl ⟨v,path⟩):=by
+    rcases hd:gd p u with o|⟨⟨l,P⟩|a⟩
+    · simp [generatedSlotDecoration,actualPathChoiceKey,actualChoiceDecoration851,hd] at hu
+    · have hl:l=v:=by simpa [generatedSlotDecoration,actualPathChoiceKey,actualChoiceDecoration851,hd] using hu
+      subst l
+      exact ⟨P,hd⟩
+    · simp [generatedSlotDecoration,actualPathChoiceKey,actualChoiceDecoration851,hd] at hu
+  obtain ⟨path,hd⟩:=hsend
+  obtain ⟨q,_,hq⟩:=actualExplicitMasterGlobalSlotCoverJan02 p hp u
+  have hinc:(GlobalTable p).selectedIncidence=
+    actualExplicitInputOwnerSiteReadsJan02 (gkey p) AOP ACP (gown p hp) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalIncidenceExactJan02
+    exact actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hjoin:=actualExplicitGlobalSelectedSendJoinJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) hp q k (actualExplicitInputPhysicalSiteJan02 (gkey p v))
+    (by rw [hinc]; exact actualExplicitSendOwnerTargetMemJan02 _ _ _ _ _ u v q hq path hd)
+    (by rw [hinc]; exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ v k hvown)
+  have hsig:=actualExplicitMasterSelectedFamilyWitnessSignatureJan02 t X F c hc
+  have hk:=actualExplicitMasterSelectedFamilyMemberJan02 t X F k
+  have hkm:k∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) c:=by rw [←hsig] at hk; exact hk
+  have hqm:q∈(F.sigs c).members:=by
+    rw [←hsig]
+    exact (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
+      (((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hkm).trans hjoin.symm)
+  rw [F.memberFiber c hc] at hqm
+  have hqc:F.component q=c:=(Finset.mem_filter.mp hqm).2
+  have hlu:glabel p u∈(t q).assignment:=by
+    rw [F.traceExact q,hqc]
+    exact (actualExplicitMasterTraceLabelWitnessJan02 p hp q _).mpr ⟨u,hq,rfl⟩
+  have hluA:glabel p u∈alabels:=List.mem_flatMap.mpr ⟨q,hAll q,hlu⟩
+  obtain ⟨i,hi⟩:=(actualExplicitMasterAssembleD_specJan02 t X Y _).mp hluA
+  have he:=congrArg (actualExplicitAbsoluteDecorationJan02 AOP ACP) hi
+  rw [actualExplicitAbsoluteDecorationExactJan02,actualExplicitAbsoluteDecorationExactJan02,hu] at he
+  have hkey:gkey p v=Akey j:=congrArg Sigma.fst hv
+  rw [actualExplicitPhysicalDecorationMapJan02,hkey] at he
+  exact ⟨i,actualExplicitPhysicalDecorationMapInjectiveJan02 Akey
+    (by simpa [actualExplicitPhysicalDecorationMapJan02] using he)⟩
+
+/-- Deterministic original base matching derived from the
+actual local source witnesses, not from a guessed global
+generatedMatch or a separate predeclared list of local record
+decorations. Every directed send is forward in the original
+canonical physical input order, has one actual acceptor, and
+each actual acceptor has a sender transported from its own
+selected source component. -/
+theorem actualExplicitMasterAssembledBasePhysicalMatchJan02:
+    actualOldProvenancePhysicalMatch432 WMaster AA CC baseD:=by
+  classical
+  apply ExistsUnique.exists
+  apply XuGap.ActualOriginalWickReassemblyJan02.actualGeneratedMatchFromSendFactsJan02 baseD
+  · intro i j hs
+    obtain ⟨k,q,_,_,_,u,v,hu,hv,hSend⟩:=
+      actualExplicitMasterAssembledSendWitnessJan02 t X F Y i j hs
+    have hFacts:=actualExplicitMasterWitnessSendFactsJan02 t X F k
+    exact actualExplicitMasterOldKeyOrderTransportJan02 _ _ AA CC u v i j
+      (congrArg Sigma.fst hu) (congrArg Sigma.fst hv) (hFacts.1 u v hSend)
+  · intro i j hs
+    obtain ⟨k,q,_,_,_,u,v,hu,hv,hSend⟩:=
+      actualExplicitMasterAssembledSendWitnessJan02 t X F Y i j hs
+    have hFacts:=actualExplicitMasterWitnessSendFactsJan02 t X F k
+    have hacc:=hFacts.2.1 u v hSend
+    have hdec:=congrArg (actualExplicitAbsoluteDecorationJan02 AOP ACP) hv
+    rw [actualExplicitAbsoluteDecorationExactJan02,actualExplicitAbsoluteDecorationExactJan02,hacc] at hdec
+    exact actualExplicitPhysicalDecorationMapInjectiveJan02 Akey
+      (by simpa [actualExplicitPhysicalDecorationMapJan02] using hdec.symm)
+  · intro i l j hi hl
+    obtain ⟨k,q,hq,hki,hqj,u,v,hu,hv,hs⟩:=
+      actualExplicitMasterAssembledSendWitnessJan02 t X F Y i j hi
+    obtain ⟨k',q',hq',hk'l,hq'j,u',v',hu',hv',hs'⟩:=
+      actualExplicitMasterAssembledSendWitnessJan02 t X F Y l j hl
+    have h1:=actualExplicitMasterAssembledBaseLabelOwnerJan02 t X F Y q (baseLabel j) hqj
+    have h2:=actualExplicitMasterAssembledBaseLabelOwnerJan02 t X F Y q' (baseLabel j) hq'j
+    have hqq':q=q':=Option.some.inj (h1.symm.trans h2)
+    subst q'
+    have hkk':F.component k=F.component k':=hq.symm.trans hq'
+    rw [←hkk'] at hu' hv' hs'
+    have hEqV:v=v':=(gkey (F.witness (F.component k))).injective
+      (congrArg Sigma.fst (hv.trans hv'.symm))
+    subst v'
+    have hFacts:=actualExplicitMasterWitnessSendFactsJan02 t X F k
+    have hEqU:u=u':=hFacts.2.2.1 u u' v hs hs'
+    subst u'
+    exact Akey.injective (congrArg Sigma.fst (hu.symm.trans hu'))
+  · exact actualExplicitMasterAssembledAcceptWitnessJan02 t X F Y
 
 /-- The genuine selected E owner key is recovered by the actual
 original indexed role decode, not a separate local name. -/
@@ -10139,6 +10863,17 @@ def actualExplicitMasterAssembleEKeyJan02(e:GlobalE):Key:=by
     have hf:f=e.val:=Option.some.inj he'
     subst f
     exact iRole (Classical.choose (List.mem_iff_get.mp hr))
+theorem actualExplicitMasterAssembleEKeyDecodeJan02(e:GlobalE):
+    actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O
+      (actualExplicitMasterAssembleEKeyJan02 e)=some (.inl e.val):=by
+  unfold actualExplicitMasterAssembleEKeyJan02
+  split
+  next =>contradiction
+  next =>
+    rw [actualOldPregraphIndexedRoleGasKey_decode432]
+    congr 1
+    exact Classical.choose_spec _
+
 local notation "eKey"=>actualExplicitMasterAssembleEKeyJan02
 local notation "baseA"=>actualExplicitMasterAssembleBaseJan02 t X Y
 local notation "bC" p=>List.ofFn p.2.2
@@ -10160,6 +10895,60 @@ structure ActualExplicitMasterAssemblyRareJan02 where
   Evalid:∀e i,Eordinal e=some i→aremote e=true ∧ i<aRareLength e
   defaultExists:∀q:GlobalRareDefault,∃i:Fin (globalDefaultArgs q).length,
     (t (dKey q)).defaultRepresentative=some i.val
+/-- A default's literal rare ordinal is already in its actual
+original optional ticket witness. Its argument list is the same
+globalDefaultArgs on this fixed physical stage. It does not
+depend on any reconstructed outside branch. -/
+theorem actualExplicitMasterWitnessDefaultOrdinalJan02(q:GlobalRareDefault)
+    (p:GB)(ht:t (dKey q)=actualExplicitGlobalOwnerTraceJan02 p (dKey q)):
+    (t (dKey q)).defaultRepresentative=some (p.2.2 q).val:=by
+  rw [ht]
+  unfold actualExplicitGlobalOwnerTraceJan02
+  simp [actualOldCurrentOptionalGasKey432,actualOldComponentInheritedRole432,q.property]
+
+/-- Literal original rare ordinal reentry. Only the actual
+assembled geometric remote decision and ordered argument
+roster must be replayed on its source witness. No independently
+chosen Evariant, default count, or new rare factor. -/
+def actualExplicitMasterAssemblyRareFromWitnessJan02(witness:Key→GB)
+    (ht:∀k,t k=actualExplicitGlobalOwnerTraceJan02 (witness k) k)
+    (hRemote:∀e:GlobalE,aremote e=
+      remoteComplete (witness (eKey e)).1.1 (Marks (witness (eKey e)))
+        (gcs (witness (eKey e))) (gj (witness (eKey e))) (ga (witness (eKey e)))
+        (gc (witness (eKey e))) (gd (witness (eKey e))) (gbs (witness (eKey e))) e.val)
+    (hArgs:∀e:GlobalE,
+      globalCompanionArgs baseA.1 (baseMarks baseA) (bC baseA) (bJ baseA)
+        (bA baseA) (bB baseA) (bD baseA) (bS baseA) e.val=
+      globalCompanionArgs (witness (eKey e)).1.1 (Marks (witness (eKey e)))
+        (gcs (witness (eKey e))) (gj (witness (eKey e))) (ga (witness (eKey e)))
+        (gc (witness (eKey e))) (gd (witness (eKey e))) (gbs (witness (eKey e))) e.val):
+    ActualExplicitMasterAssemblyRareJan02 t X Y:=by
+  classical
+  let ord:=fun e:GlobalE=>
+    let p:=witness (eKey e)
+    (actualExplicitEAlternativeRepresentativeJan02
+      (remoteComplete p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e.val)
+      (globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e.val).length
+      (p.2.1 e)).map Fin.val
+  refine {Eordinal:=ord,Etrace:=?_,Evalid:=?_,defaultExists:=?_}
+  · intro e
+    rw [ht (eKey e),hRemote e]
+    unfold actualExplicitGlobalOwnerTraceJan02
+    simp [actualExplicitMasterAssembleEKeyDecodeJan02,e.property,ord]
+  · intro e i hi
+    let p:=witness (eKey e)
+    have h:=actualExplicitEAlternativeOrdinalSomeValidJan02
+      (remoteComplete p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e.val)
+      (globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e.val).length
+      (p.2.1 e) i hi
+    rw [hRemote e]
+    unfold aRareLength
+    rw [hArgs e]
+    exact h
+  · intro q
+    let p:=witness (dKey q)
+    exact ⟨p.2.2 q,actualExplicitMasterWitnessDefaultOrdinalJan02 t q p (ht (dKey q))⟩
+
 variable (Z:ActualExplicitMasterAssemblyRareJan02 t X Y)
 
 def actualExplicitMasterAssembleRareJan02:Choice baseA:=

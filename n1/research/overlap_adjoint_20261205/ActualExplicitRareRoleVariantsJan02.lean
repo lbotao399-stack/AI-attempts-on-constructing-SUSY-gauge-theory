@@ -51,6 +51,20 @@ theorem actualExplicitEAlternativeRepSomeJan02(remote:Bool)(m:ℕ)
     change Unit⊕Fin m at e
     cases e <;> simp [actualExplicitEAlternativeCompanionJan02,actualExplicitEAlternativeRepresentativeJan02]
 
+theorem actualExplicitEAlternativeOrdinalSomeValidJan02(remote:Bool)(m:ℕ)
+    (e:ActualExplicitEAlternativeJan02 remote m)(i:ℕ)
+    (h:(actualExplicitEAlternativeRepresentativeJan02 remote m e).map Fin.val=some i):
+    remote=true∧i<m:=by
+  cases remote with
+  | false=>simp [actualExplicitEAlternativeRepresentativeJan02] at h
+  | true=>
+    change Unit⊕Fin m at e
+    cases e with
+    | inl u=>simp [actualExplicitEAlternativeRepresentativeJan02] at h
+    | inr a=>
+      have hi:a.val=i:=by simpa [actualExplicitEAlternativeRepresentativeJan02] using h
+      exact ⟨rfl,hi ▸ a.isLt⟩
+
 /-- The actual fixed remote decision plus the optional original
 representative ordinal recovers the sole raw/principal or companion
 choice. No outside completion or numeric zero detection. -/

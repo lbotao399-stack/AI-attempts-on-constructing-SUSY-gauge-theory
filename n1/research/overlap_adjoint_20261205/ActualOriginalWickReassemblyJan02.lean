@@ -191,5 +191,92 @@ theorem actualGeneratedMatchRealizes
     (by simpa [actualOrderedRecordRoster] using hu.1) ht
     (funext (fun i=>(hu.2 i).trans (hm i).symm))
 
+/-- Exact combinatorial criterion for the original generated
+matching, stated in terms of its literal directed send and
+accept decorations. The original chronological order and
+endpoint uniqueness are structural, not numerical nonzero
+tests. -/
+theorem actualGeneratedMatchFromSendFactsJan02
+    (d:∀i,SlotChoice (O:=O) (P:=P) i)
+    (hforward:∀i j,generatedSlotDecoration i (d i)=.send j→i<j)
+    (haccept:∀i j,generatedSlotDecoration i (d i)=.send j→
+      generatedSlotDecoration j (d j)=.accept)
+    (hunique:∀i k j,generatedSlotDecoration i (d i)=.send j→
+      generatedSlotDecoration k (d k)=.send j→i=k)
+    (hsurj:∀j,generatedSlotDecoration j (d j)=.accept→
+      ∃i,generatedSlotDecoration i (d i)=.send j):
+    ∃!t,t∈actualOrderedRecordRoster n∧generatedMatch t d:=by
+  classical
+  let pairs:Finset (Fin n×Fin n):=Finset.univ.filter
+    (fun ij=>generatedSlotDecoration ij.1 (d ij.1)=.send ij.2)
+  have hm:∀i j,(i,j)∈pairs↔generatedSlotDecoration i (d i)=.send j:=by
+    intro i j; simp [pairs]
+  have hv:ValidMatching (List.finRange n) pairs:=by
+    constructor
+    · intro q hq
+      exact ⟨List.mem_finRange q.1,List.mem_finRange q.2,hforward q.1 q.2 ((hm _ _).mp hq)⟩
+    · intro q hq r hr hneq
+      have hq':= (hm q.1 q.2).mp hq
+      have hr':= (hm r.1 r.2).mp hr
+      refine ⟨?_,?_,?_,?_⟩
+      · intro he
+        have hh:q.2=r.2:=by
+          rw [he,hr'] at hq'
+          injection hq' with hh
+          exact hh.symm
+        exact hneq (Prod.ext he hh)
+      · intro he
+        have hh:=haccept r.1 r.2 hr'
+        rw [he,hh] at hq'
+        cases hq'
+      · intro he
+        have hh:=haccept q.1 q.2 hq'
+        rw [he,hr'] at hh
+        cases hh
+      · intro he
+        have hh:r.1=q.1:=hunique r.1 q.1 q.2 (by simpa [he] using hr') hq'
+        exact hneq (Prod.ext hh.symm he)
+  apply actualGeneratedMatchRealizes d pairs hv hm
+  intro j
+  constructor
+  · rintro ⟨i,hi⟩; exact haccept i j ((hm i j).mp hi)
+  · intro hj; obtain ⟨i,hi⟩:=hsurj j hj; exact ⟨i,(hm i j).mpr hi⟩
+
+/-- Any genuine original generated record supplies precisely
+the structural directed facts used by the converse. -/
+theorem actualGeneratedMatchSendFactsJan02
+    (d:∀i,SlotChoice (O:=O) (P:=P) i)(t:WickRecord (Fin n))
+    (ht:t∈actualOrderedRecordRoster n)(hm:generatedMatch t d):
+    (∀i j,generatedSlotDecoration i (d i)=.send j→i<j)∧
+    (∀i j,generatedSlotDecoration i (d i)=.send j→generatedSlotDecoration j (d j)=.accept)∧
+    (∀i k j,generatedSlotDecoration i (d i)=.send j→generatedSlotDecoration k (d k)=.send j→i=k)∧
+    (∀j,generatedSlotDecoration j (d j)=.accept→∃i,generatedSlotDecoration i (d i)=.send j):=by
+  classical
+  have ht0:t∈actualWickRecords (List.finRange n):=by simpa [actualOrderedRecordRoster] using ht
+  have hn:(pairEndpoints t.pairs).Nodup:=
+    (List.nodup_append.mp (actualRecordNodup _ (List.nodup_finRange n) t ht0)).2.1
+  have hpair:∀i j,generatedSlotDecoration i (d i)=.send j→(i,j)∈t.pairs:=by
+    intro i j h
+    have hd:=hm i
+    rw [h] at hd
+    obtain ⟨k,hk,hkj⟩:=actualRecordSendIff _ _ i j hd
+    subst k
+    exact hk
+  refine ⟨?_,?_,?_,?_⟩
+  · intro i j h
+    exact actualWickForwardPairs id _ (actualFinRangeSorted n) _ ht0 (i,j) (hpair i j h)
+  · intro i j h
+    rw [←hm j]
+    exact actualRecordAccept (Function.Embedding.refl _) t.pairs hn i j (hpair i j h)
+  · intro i k j hi hk
+    have he:=actualPairEndpointUnique _ hn (i,j) (k,j) (hpair i j hi) (hpair k j hk)
+      (Or.inr (Or.inr (Or.inr rfl)))
+    exact congrArg Prod.fst he
+  · intro j h
+    have hd:=hm j
+    rw [h] at hd
+    obtain ⟨i,hi⟩:=actualRecordAcceptIff _ _ j hd
+    exact ⟨i,by rw [←hm i]; exact actualRecordSend (Function.Embedding.refl _) t.pairs hn i j hi⟩
+
 end XuGap.ActualOriginalWickReassemblyJan02
 #print axioms XuGap.ActualOriginalWickReassemblyJan02.actualWickRealizes

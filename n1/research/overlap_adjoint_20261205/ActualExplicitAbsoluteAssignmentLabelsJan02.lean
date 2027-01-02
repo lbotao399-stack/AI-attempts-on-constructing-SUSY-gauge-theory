@@ -8,7 +8,7 @@ to a true component preserves every actual path label and gives
 the exact local physical source when numeric indices are reassembled.
 Source-only native. -/
 namespace Step17Source.Occupied.Marked
-open XuGap.ActualRecordPathAssignments851 XuGap.ActualPathMatrixWickRead851
+open XuGap.ActualRecordPathAssignments851 XuGap.ActualPathMatrixWickRead851 XuGap.MagneticGrid
 open OriginalActualCompletePathMatrix948 OriginalActualThreeListArgumentMatrices948
 noncomputable section
 variable {K Out:Type}{n:ℕ}
@@ -30,6 +30,45 @@ abbrev ActualExplicitAbsoluteSlotLabelJan02:Type:=
 def actualExplicitAbsoluteSlotLabelJan02(i:Fin n):
     ActualExplicitAbsoluteSlotLabelJan02 OP CP:=
   ⟨key i,actualExplicitAbsoluteChoiceJan02 key OP CP d i⟩
+
+/-- The actual generated open/send/accept decoration has a
+physical absolute form. This forgets only the numbered target
+index, keeping its true signed/list-tagged physical input. -/
+def actualExplicitPhysicalDecorationMapJan02
+    (u:ActualJoinedDecoration432 (Fin n)):ActualJoinedDecoration432 K:=
+  match u with
+  | .openSlot=>.openSlot
+  | .send j=>.send (key j)
+  | .accept=>.accept
+
+def actualExplicitAbsoluteDecorationJan02(v:ActualExplicitAbsoluteSlotLabelJan02 OP CP):
+    ActualJoinedDecoration432 K:=
+  match v.2 with
+  | .inl _=>.openSlot
+  | .inr (.inl p)=>.send p.1
+  | .inr (.inr _)=>.accept
+
+theorem actualExplicitAbsoluteDecorationExactJan02(i:Fin n):
+    actualExplicitAbsoluteDecorationJan02 OP CP (actualExplicitAbsoluteSlotLabelJan02 key OP CP d i)=
+      actualExplicitPhysicalDecorationMapJan02 key (generatedSlotDecoration i (d i)):=by
+  rcases h:d i with p|⟨p|q⟩ <;>
+    simp [actualExplicitAbsoluteDecorationJan02,actualExplicitAbsoluteSlotLabelJan02,
+      actualExplicitAbsoluteChoiceJan02,actualExplicitPhysicalDecorationMapJan02,
+      generatedSlotDecoration,actualPathChoiceKey,actualChoiceDecoration851,h]
+
+theorem actualExplicitPhysicalDecorationMapInjectiveJan02:
+    Function.Injective (actualExplicitPhysicalDecorationMapJan02 key):=by
+  intro a b h
+  cases a <;> cases b <;> simp_all [actualExplicitPhysicalDecorationMapJan02,key.injective.eq_iff]
+
+theorem actualExplicitPhysicalDecorationMapSendJan02
+    (u:ActualJoinedDecoration432 (Fin n))(j:K)
+    (h:actualExplicitPhysicalDecorationMapJan02 key u=.send j):
+    ∃l:Fin n,u=.send l∧key l=j:=by
+  cases u with
+  | openSlot=>simp [actualExplicitPhysicalDecorationMapJan02] at h
+  | accept=>simp [actualExplicitPhysicalDecorationMapJan02] at h
+  | send l=>exact ⟨l,rfl,by simpa [actualExplicitPhysicalDecorationMapJan02] using h⟩
 
 /-- Preserve the original order, but membership is actual
 owner of the INPUT slot. Literal send path's target remains
