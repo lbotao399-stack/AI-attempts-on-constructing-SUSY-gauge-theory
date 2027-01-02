@@ -64,7 +64,7 @@ theorem actualFreshInteriorOneJan02(δL S:ℝ)(h:0<δL*S)
     (e:Link)(a:ℝ)(ha:|a|≤δL*S/8):
     actualFreshInteriorRadiusJan02 δL S e a=1:=by
   unfold actualFreshInteriorRadiusJan02
-  exact actualFreshSmoothRadiusOneJan02 _ _ (by positivity) ha
+  exact actualFreshSmoothRadiusOneJan02 _ _ (by linarith) ha
 
 theorem actualFreshInteriorZeroJan02(δL S:ℝ)(h:0<δL*S)
     (e:Link)(a:ℝ)(ha:δL*S/4≤|a|):
