@@ -24,7 +24,7 @@ assert 'C.spinHs C.spinStep' in m and 'priorActualMeasuredStationary T' in m and
 assert 'z z 0 0).shape' in m and 'rX rF rC Gin z' in m
 assert 'actualOldHistorySymLiteralCumulativeHybridSignBank432' in r and 'actualOldHistorySymLiteralCumulativeHybridGraphBank432' in r
 assert 'measuredToHistory C.Gin' in r and 'actualOldPricedDressedRegionWord432' in r
-assert 'actualCorrectedSymmetricSelectedRegionWords m Fc Vsc' in d
+assert 'actualFixedSymmetricSelectedRegionWords m Fc Vsc' in d
 assert 'hRegionComplete' in d and 'regionOf e=none→Fc z e=Vsc z e' in d
 assert 'variable (regions:List' not in d and 'variable (pairCL:' not in d+b
 assert 'ordinaryMaskedSymmetricTrialFlatShape' in d+b

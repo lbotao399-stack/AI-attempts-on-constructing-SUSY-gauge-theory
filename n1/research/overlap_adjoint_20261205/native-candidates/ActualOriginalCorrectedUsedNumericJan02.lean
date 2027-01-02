@@ -1,3 +1,4 @@
+import ActualOriginalFixedRHSReadJan02
 import ActualCorrectedSymScalarLabelJan02
 import ActualOriginalMeasuredSymmetricReadJan02
 import ActualOriginalMeasuredSymmetricGraphJan02
@@ -14,6 +15,7 @@ open Step17Source.Occupied.OriginalMeasuredVariableGraphJan02
 open Step17Source.Occupied.OriginalMeasuredSymmetricGraphJan02
 open Step17Source.Occupied.OriginalMeasuredSymmetricReadJan02
 open Step17Source.Occupied.OriginalCorrectedSymScalarLabelJan02
+open Step17Source.Occupied.OriginalFixedRHSReadJan02
 open Step17Source.Occupied.OriginalCorrectedFieldAgreementJan02
 open Step17Source.Occupied.OriginalMaskedVariableScalarJan02
 open Step17Source.Occupied.OriginalOneSiteGeneratedBanksJan02
@@ -140,12 +142,16 @@ local notation "B0" => actualCorrectedOriginalUsedBank sample S V T v cut sites 
 /-- True actual finite Wick selection from the corrected chart
 at the original base z=0; no independently chosen selected bank. -/
 variable (keep:ActualOldPrimitiveFiniteSelection432 N M (B0 0).wick)
-variable (agree:(Used→ℝ)→Read→Prop)
+local notation "agree" => fun z:Used→ℝ=>fixedRoleAgree (m:=M.val) RF C.forest
+  (A.rawNative 0) (A.rawNative z)
 /-- Literal physical registered raw/repair decoder equality inputs.
 All symmetric path read transports are generated from these; the
 coarse repaired field Us is fixed here on this actual one-Used chart. -/
-variable (hRaw:∀z l,(∀b∈raw l,agree z b)→A.rawNative 0 l=A.rawNative z l)
-variable (hRepair:∀z l,(∀b∈repaired l,agree z b)→Vs 0 l=Vs z l)
+local notation "hRaw" z => fun l h=>fixedRoleRawEq (m:=M.val) RF C.forest
+  (A.rawNative 0) (A.rawNative z) l (h (.raw l) (by simp))
+local notation "hRepair" z => fun l h=>fixedRoleIncomingEq (m:=M.val) RF C.forest
+  (A.rawNative 0) (A.rawNative z) (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF l
+  (h (.incoming l) (by simp))
 local notation "hW" z => actualMeasuredSymmetricWickRead S.source.measured (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
   raw repaired assignment colRead incoming coarse
   (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
