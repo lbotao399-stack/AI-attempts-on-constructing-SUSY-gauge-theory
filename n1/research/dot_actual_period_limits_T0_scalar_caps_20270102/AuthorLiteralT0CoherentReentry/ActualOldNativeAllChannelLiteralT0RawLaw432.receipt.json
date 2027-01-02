@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelLiteralT0432": "6333ac39deb8402f77e5a91551ddafb7ad0e752f99cae8a8b86beccb36c3694e",
+    "ActualOldNativeLiteralT0RawLawFixed432": "8d79027c9ef2b1bc342a0048088c180b13b033fc34e3fc7ca8c943cbf9b758a7"
+  },
+  "exit": 0,
+  "logSHA256": "2216422f1c19b0292454d5c854a575a5ba34c29e578735a38d734014436e0575",
+  "module": "ActualOldNativeAllChannelLiteralT0RawLaw432",
+  "objectSHA256": "79c00d589f11c2a00bf16fe47d4867c63f607059575d5f242ab6172c495af2b6",
+  "sourceSHA256": "5d5b56b96a598efe42818488972651ee09d18f3357df596d2d6eb86b442f8686",
+  "wallSeconds": 18.519800227004453
+}

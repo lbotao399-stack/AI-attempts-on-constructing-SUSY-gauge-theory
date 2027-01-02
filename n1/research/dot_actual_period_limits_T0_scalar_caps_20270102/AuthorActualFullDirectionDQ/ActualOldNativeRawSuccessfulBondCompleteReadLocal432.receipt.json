@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeRawGoodBondReadRoster432": "a4ba6b29f949fb5969864e34343f2994f7fa2182630f63e9d89d958386650cb8",
+    "ActualOldNativeRawSuccessfulBondReadLocal432": "7191b88d3001db8a574e98eba22e32f39197c737e738f63c3794f78ecbac1784"
+  },
+  "exit": 0,
+  "logSHA256": "f461c77709bbe77e50379f1d5a9dc1d99761fceff3b8530f93f348e320818513",
+  "module": "ActualOldNativeRawSuccessfulBondCompleteReadLocal432",
+  "objectSHA256": "82a8eaaf8084def7129555d38c7a0880ccbab5c5e32bb8f0435d2b96d85ebee1",
+  "sourceSHA256": "8efbc783e63f9b43a051a436eb2f53b0b99ddfb168b856d3ece85191ae3895c0",
+  "wallSeconds": 8.273309816999245
+}

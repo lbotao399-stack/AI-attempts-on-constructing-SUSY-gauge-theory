@@ -1,0 +1,7 @@
+Step05ActualNativeWeightedPinnedCoverLimit432.lean:86:12: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+'Step17Source.Occupied.Marked.rawTopNativeLiftedRelativeWeightLe432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeWeightedPinnedCoverLimit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
