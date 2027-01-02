@@ -87,6 +87,10 @@ import ActualExplicitPostPriceAtJan02
 import ActualExplicitFiniteColorPricePullJan02
 import ActualExplicitSharpNineMajorantsJan02
 import ActualOldOneUsedRatioHitFromActualGlobal432
+import ActualOldNativeAllChannelSupportRadius432
+import ActualOldNativeSharedLiftStageRadius432
+import ActualOldNativeSignedFineCenter432
+import ActualOldReverseSignedChartOwnerGeometry432
 import B7ActualOldChronologicalOneUsedSymGraphContourRead432
 import B7ActualOldSymScalarSelectedFixedLabelIdentity432
 import ActualOldLaterSelectedProvenanceDirectRead432
@@ -759,6 +763,179 @@ local notation "covered"=>actualExplicitOriginalCoveredJan02 KPacking Kset
 
 
 local notation "OG" => explicitOwnerGeometry S V T v Qcopy cut sites r anchorsTag covered
+/- Source candidate: literal original paper-to-native signed chart
+geometry. Import ActualOldNativeAllChannelSupportRadius432,
+ActualOldNativeSharedLiftStageRadius432, ActualOldNativeSignedFineCenter432,
+ActualOldReverseSignedChartOwnerGeometry432. Work on direct master
+context (actual T and OG). Need native combined coimport replay.
+
+First bridge the actual old chart signed start/stored read to the
+native signed support donor. Exact siteEquiv coordinate formula
+makes pivot cut+1 cancel on every axis. -/
+theorem actualOldPaperSignedStartEqJan02 {P:ℕ+}
+    (cut0:Paper.Lattice P)(h:ActualFirstSignedChannel432)(x:Site P.val):
+    actualOldSignedNativeOrientedStart432 cut0 h x=
+      actualOldNativeAffineSignedSite432 h x:=by
+  apply (siteEquiv P cut0).injective
+  funext j
+  unfold actualOldSignedNativeOrientedStart432 actualOldNativeAffineSignedSite432
+  rw [Equiv.apply_symm_apply]
+  simp only [actualFirstSignedMidSiteAt432,actualFirstSignedSite432,Pi.add_apply,Pi.sub_apply]
+  rw [ActualKernelReindex.site_apply]
+  simp [ActualKernelReindex.site_apply,fromNativeSiteCoord,toNativeSite]
+  split <;> ring
+
+theorem actualOldPaperSignedStoredEqJan02 {P:ℕ+}
+    (cut0:Paper.Lattice P)(h:ActualFirstSignedChannel432)(e:Link P.val):
+    actualOldOrdinarySignedNativeStored432 cut0 h e=
+      actualOldNativeAffineSignedStored432 h e:=by
+  apply Prod.ext
+  · rw [actualOldSignedNativeStoredStart432,actualOldPaperSignedStartEqJan02]
+    unfold actualOldNativeAffineSignedStored432
+    by_cases he:h.2 e.2=true
+    · simp [he]
+    · have hn:h.2 e.2=false:=Bool.eq_false_iff.mpr he
+      simp only [hn,Bool.false_eq_true,if_false]
+      apply (siteEquiv P cut0).injective
+      rw [Equiv.apply_symm_apply]
+      funext j
+      simp [ActualKernelReindex.site_apply,retreat,coord,Paper.unitStep]
+  · rfl
+
+-- EXACT old fine potential, signed image of reached faces.
+theorem actualExplicitMasterFinePotentialRadiusJan02(h:ActualFirstSignedChannel432)
+    (f:RegisteredFace N.val)(e:Link N.val)
+    (he:e∈actualOldOrdinaryPhysicalFinePotential432 C.cutF h cut f):
+    dist (actualOldSignedFineAnchor432 (M:=M) C.gaugeStep.L C.cutF h f.1)
+      (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤
+        ((cut+4:ℕ):ℝ)/C.gaugeStep.L+2:=by
+  classical
+  obtain ⟨old,ho,heq⟩:=Finset.mem_image.mp he
+  obtain ⟨g,hg,hp⟩:=Finset.mem_biUnion.mp ho
+  have hr:actualOldNativeReach432 f.1 g.1 cut:=by
+    unfold actualOldOrdinaryReachedFineFaces432 at hg
+    rcases Finset.mem_insert.mp hg with hgf|hgf
+    · subst g
+      exact ⟨[],by simp,rfl⟩
+    · obtain ⟨q,hq,hend⟩:=(Finset.mem_filter.mp hgf).2
+      exact ⟨canonicalRoute (boundedLiftVector cut q),hq,hend⟩
+  have hp':actualOldNativeReach432 f.1 old.1 (cut+4):=
+    actualOldNativeReachTrans432 f.1 g.1 old.1 cut 4 hr
+      (actualOldDirectFaceReadReach432 g old hp).1
+  have hh:=actualOldNativeSignedStoredParentDist432 C.gaugeStep.L C.gaugeStep.hL C.hNM
+    h f.1 old (cut+4) hp'
+  rw [←actualOldPaperSignedStoredEqJan02 C.cutF h old,heq,
+    ←actualOldPaperSignedStartEqJan02 C.cutF h f.1] at hh
+  exact hh
+
+-- EXACT old T shared table, not actualOldNativeAffineChosenTable
+-- (which reselects numerical Borel frames). Only its original
+-- geometric record and complete potential are read here.
+theorem actualExplicitMasterNoisePotentialRadiusJan02
+    (P:ℕ)(hLift:∀h i k,|(T.sites h).lift i k|≤(P:ℤ))
+    (h:ActualFirstSignedChannel432)(b:RegisteredBond M.val)(e:Link N.val)
+    (he:e∈T.physicalDQReads h b):
+    dist (actualOldSignedCoarseAnchor432 C.cutC h b.1)
+      (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤
+        ((5*C.gaugeStep.L+12*P:ℕ):ℝ)/C.gaugeStep.L+2:=by
+  classical
+  obtain ⟨old,ho,heq⟩:=Finset.mem_image.mp he
+  let D:=T.bond h b
+  have hr:old∈actualFirstProtectedCompleteMidReads432
+      D.rootL D.rootR D.lift C.gaugeStep.L C.gaugeStep.J D.axis:=ho
+  have hcap:C.gaugeStep.L+actualOldRecordSiteLiftMax432 D+
+      actualFirstRecordPairMax432 D≤5*C.gaugeStep.L+12*P:=
+    actualOldNativeSharedRecordReadStageRadius432 N M C.gaugeStep.L C.gaugeStep.J
+      (T.sites h) P (hLift h) C.gaugeStep.hL C.hNM b
+  have hroot:nativeCenteredParent (m:=M.val) C.gaugeStep.L
+      (actualOldNativeAffineSignedSite432 h D.rootL)=
+      toNativeSite (actualOldNativeAffineSignedSite432 h b.1):=
+    actualOldNativeSignedFineCenterParent432 C.gaugeStep.L C.gaugeStep.hL C.hNM h b.1
+  have hr':actualOldNativeAffineSignedStoredInv432 h e∈
+      actualFirstProtectedCompleteMidReads432 D.rootL D.rootR D.lift
+        C.gaugeStep.L C.gaugeStep.J D.axis:=by
+    rw [←heq,actualOldPaperSignedStoredEqJan02,
+      actualOldNativeAffineSignedStoredInvLeft432]
+    exact hr
+  have hh:=actualOldNativeAllChannelDQSupportRadiusFromSignedRoot432
+    C.gaugeStep.L C.gaugeStep.hL C.hNM h b 0 (e,0) D hroot
+      (5*C.gaugeStep.L+12*P) hcap hr'
+  change dist (toNativeSite (actualOldNativeAffineSignedSite432 h b.1))
+    (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤_ at hh
+  rw [←actualOldPaperSignedStartEqJan02 C.cutC h b.1] at hh
+  exact hh
+
+/- Direct actual OG no-inner on delayed original r. The old
+actualOldReverseSignedChartNoInner432 proof consumes the two
+radius receipts above. Its existing actual explicitOwnerGeometry
+unfolds to that source with literal Xref and actual selected
+physical fine/noise arguments, no other G.
+Let P=(C.gaugeStep.J+3)*C.gaugeStep.L, C0=max(fine radius,noise radius).
+The true literalT0Receipt gives hLift by the original T0 lift
+enclosure. Original delayed r>=200+12(J+3), cut<=L*r imply
+2*r<=10*r-C0 by elementary algebra. Feed this and the exact
+radius receipts to actualOldReverseSignedChartNoInner432.
+hNum (numeric owner source) remains an independent genuine proof.
+-/
+
+/-- The chosen delayed physical stage pays the original
+fine/noise potential radius before the owner selection. -/
+theorem actualExplicitMasterOwnerDelayJan02
+    (P:ℕ)(hP:P≤(C.gaugeStep.J+3)*C.gaugeStep.L)
+    (hcut:(cut:ℝ)≤C.gaugeStep.L*r)
+    (hr:200+12*((C.gaugeStep.J:ℝ)+3)≤r):
+    2*r≤10*r-max (((cut+4:ℕ):ℝ)/C.gaugeStep.L+2)
+      (((5*C.gaugeStep.L+12*P:ℕ):ℝ)/C.gaugeStep.L+2):=by
+  have hL:0<(C.gaugeStep.L:ℝ):=by exact_mod_cast C.gaugeStep.hL
+  have hL1:1≤(C.gaugeStep.L:ℝ):=by exact_mod_cast (Nat.succ_le_of_lt C.gaugeStep.hL)
+  have hJ:0≤(C.gaugeStep.J:ℝ):=by positivity
+  have hP':(P:ℝ)≤((C.gaugeStep.J:ℝ)+3)*C.gaugeStep.L:=by exact_mod_cast hP
+  have hcut':((cut+4:ℕ):ℝ)/C.gaugeStep.L≤r+4:=by
+    rw [div_le_iff₀ hL]
+    push_cast
+    nlinarith
+  have hnoise:((5*C.gaugeStep.L+12*P:ℕ):ℝ)/C.gaugeStep.L≤
+      5+12*((C.gaugeStep.J:ℝ)+3):=by
+    rw [div_le_iff₀ hL]
+    push_cast
+    nlinarith
+  rw [le_sub_iff_add_le]
+  apply le_trans (add_le_add_left (show max (((cut+4:ℕ):ℝ)/C.gaugeStep.L+2)
+      (((5*C.gaugeStep.L+12*P:ℕ):ℝ)/C.gaugeStep.L+2)≤8*r from
+      max_le (by linarith) (by linarith)) _)
+  linarith
+
+/-- Same actual OG generated from the chosen T and true
+copied predictor. The two geometry radius receipts feed the
+original strict no-inner theorem on the literal owner table. -/
+theorem actualExplicitMasterNoInnerJan02
+    (P:ℕ)(hLift:∀h i k,|(T.sites h).lift i k|≤(P:ℤ))
+    (hdelay:2*r≤10*r-max (((cut+4:ℕ):ℝ)/C.gaugeStep.L+2)
+      (((5*C.gaugeStep.L+12*P:ℕ):ℝ)/C.gaugeStep.L+2)):
+    ∀owner h p,actualInnerUnionMask OG.sites OG.r owner (OG.affine h p)=true→OG.selected h p=false:=by
+  let Xref:=explicitCopiedInput S V v Qcopy cut
+  let active:=actualActiveLink sites C.gaugeStep.L r Tree
+  let cap:=max (((cut+4:ℕ):ℝ)/C.gaugeStep.L+2)
+      (((5*C.gaugeStep.L+12*P:ℕ):ℝ)/C.gaugeStep.L+2)
+  have hF:∀h f e,e∈actualOldOrdinaryPhysicalFinePotential432 C.cutF h cut f→
+      dist (actualOldReverseSignedFineAnchor432 Xref C.cutF C.gaugeStep.L h f)
+        (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤cap:=by
+    intro h f e he
+    exact (actualExplicitMasterFinePotentialRadiusJan02 h f e he).trans (le_max_left _ _)
+  have hB:∀h b e,e∈T.physicalDQReads h b→
+      dist (actualOldReverseSignedNoiseAnchor432 Xref C.cutC h b)
+        (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤cap:=by
+    intro h b e he
+    exact (actualExplicitMasterNoisePotentialRadiusJan02 P hLift h b e he).trans (le_max_right _ _)
+  exact actualOldReverseSignedChartNoInner432 Xref C.cutF C.cutC sites r cap C.gaugeStep.L hdelay Tree
+    (fun h=>actualOldOrdinaryPhysicalFinePotential432 C.cutF h cut) T.physicalDQReads
+    (fun _ p=>p.1) (fun _=>(1/384:ℝ))
+    (actualOldReverseFrozenRoster432 sites r C.gaugeStep.L Tree)
+    (fun e=>nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)
+    (actualOldDetPhysicalAnchors432 (m:=M.val) C.gaugeStep.L) anchorsTag
+    (actualOldOwnerProfileAnchors432 (Xref actualFirstIdentityChannel432)
+      C.gaugeStep.L covered active) actualOldOwnerProfileKind432 hF hB
+
 variable (j0:ℝ)(β:ℂ)(Aflat:Matrix (Link N.val×Fin 3) (Link N.val×Fin 3) ℝ)
 variable (χowner rho:ℝ→ℝ)(δ W cchart:ℝ)
 variable (Sf:Finset (RegisteredFace N.val))(Sn:Finset (RegisteredBond M.val))
@@ -6573,8 +6750,10 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
     (odd:Mark→Bool)(out:Finset (SignedSlot NS))
     (hr:0≤r)(hβ:0<β.re)(c:ℝ)
     (hw:∀h,0≤OG.w h)(hsum:∑h,OG.w h=1)
-    (hNoInner:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀h p,
-      actualInnerUnionMask OG.sites OG.r owner (OG.affine h p)=true→OG.selected h p=false)
+    (ownerLift:ℕ)(hLift:∀h i k,|(T.sites h).lift i k|≤(ownerLift:ℤ))
+    (hOwnerLift:ownerLift≤(C.gaugeStep.J+3)*C.gaugeStep.L)
+    (hOwnerCut:(cut:ℝ)≤C.gaugeStep.L*r)
+    (hOwnerStage:200+12*((C.gaugeStep.J:ℝ)+3)≤r)
     (hNum:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀z,
       let OV:=actualExplicitMasterLocalOwnerValuesJan02 anchor σ
       GeneratedOwnerNumerics OG.sites OG.r owner OG.fine OG.noise OG.coarse OG.compl OG.affine
@@ -6662,6 +6841,11 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
   have hMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score):=by
     rw [←funext hsame]
     exact hf
+  have hNoInner:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀h p,
+      actualInnerUnionMask OG.sites OG.r owner (OG.affine h p)=true→OG.selected h p=false:=by
+    intro owner _ h p
+    exact actualExplicitMasterNoInnerJan02 ownerLift hLift
+      (actualExplicitMasterOwnerDelayJan02 ownerLift hOwnerLift hOwnerCut hOwnerStage) owner h p
   have h:=XuGap.ActualGeneratedComponentIntegrated851.actualOldReverseLocalOwnerScalarPrice432
     OG (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
     (actualExplicitMasterLocalOwnersJan02 anchor σ ls) hr β hβ c v.t hw hsum hNoInner hNum
