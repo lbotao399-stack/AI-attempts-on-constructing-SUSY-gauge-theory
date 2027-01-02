@@ -33,7 +33,7 @@ Here y is the original fixed Port constant E', not the coupling parameter used b
 
 Use the literal terminal family `Py.Dame.seat_u`, `Py.Roc.grainZ`, `Py.Never.rimZ`, and `Paxos.End` (level zero; original fixed outer N', B, and preparation constants). In this family, writing x for the positive coupling parameter tending to infinity,
     n = Theta(1+radiusB(x)),   radiusB(x)=ceil((log x)^2).
-In particular there are positive constants both above and below, independent of the UV horizon. Here B is fixed and `mid m B` has side m*B. This estimate is not a claim about every wider family allowed by RoeWL.
+In particular there are positive constants both above and below, independent of the UV horizon. Here B is fixed and `mid m B` has side 2*m*B (literal CSide = More m * B). This estimate is not a claim about every wider family allowed by RoeWL.
 
 Put t=temp(x)=x^(-1/2) exp((log log x)^2), u=peakZ=g(x)t, g(x)=(x+const)^(-1/2) at the original fixed L, and d=bloom=t+2 exp(-2rn). For fixed r>0 the second term is O(x^{-A}) for every A because n>=const(log x)^2. Thus d=O(t). In `Graph.Dray` and `Graph.Slay`,
     pittance = C n^4 d^2,
