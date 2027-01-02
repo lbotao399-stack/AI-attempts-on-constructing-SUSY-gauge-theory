@@ -4981,6 +4981,22 @@ local notation "Hgraphσ" anchor σ z=>actualExplicitMeasuredSymmetricGraphRead 
   (fun e b hb=>List.mem_append_right _ hb) (hRawσ anchor σ z)
   (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl) ω
 
+-- Same fixed chart geometry, same wave and prior; no new physical
+-- base field. This is the actual signed between-fill read agreement.
+local notation "agreeBetweenσ" anchor σ z z'=>fixedRoleAgree (m:=M.val) RF C.forest
+  ((Aσ anchor σ).rawNative z) ((Aσ anchor σ).rawNative z')
+local notation "hRawBetweenσ" anchor σ z z'=>fun l h=>fixedRoleRawEq (m:=M.val) RF C.forest
+  ((Aσ anchor σ).rawNative z) ((Aσ anchor σ).rawNative z') l (h (.raw l) (by simp))
+local notation "hRepairBetweenσ" anchor σ z z'=>fun l h=>fixedRoleIncomingEq (m:=M.val) RF C.forest
+  ((Aσ anchor σ).rawNative z) ((Aσ anchor σ).rawNative z')
+  (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF l (h (.incoming l) (by simp))
+local notation "HwickBetweenσ" anchor σ z z'=>actualExplicitMeasuredSymmetricWickRead m prior
+  ((Aσ anchor σ).rawNative z) ((Aσ anchor σ).rawNative z')
+  (Vsσ anchor σ z) (Vsσ anchor σ z') Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRawBetweenσ anchor σ z z')
+  (hRepairBetweenσ anchor σ z z') (hRepairBetweenσ anchor σ z z') (fun _ _=>rfl) ω
+
 /-- Actual physical Wick matrix values at Aσ. Structural
 master→physical Bσ(0)→Bσ(z) is composed exactly. Master
 identity coefficient is never sent to the physical evaluator. -/
@@ -4993,6 +5009,19 @@ def actualExplicitMasterClassWickShapeJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ):=
   actualOldResolveWickOnChartReadAgreement432 C.spinStep.L C.cutF C.cutC
     (actualExplicitMasterWickComposedReadJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)) keep
+
+/-- Exact original master-retained Wick paths on two actual
+fills. The sole remaining shape receipt is the purely structural
+nine-lift triangle, with fixed same-wave raw/flat comparisons. -/
+def actualExplicitMasterClassWickBetweenReadJan02(anchor:Key)(σ:Signature)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (triangle:ActualExplicitMasterWickTriangleJan02 (Hwickσ anchor σ z)
+      (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z')):
+    ActualOldResolvedWickReadAgreement432
+      (actualExplicitMasterClassWickJan02 anchor σ z)
+      (actualExplicitMasterClassWickJan02 anchor σ z') (agreeBetweenσ anchor σ z z'):=
+  actualExplicitMasterBetweenResolvedWickJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)
+    C.spinStep.L C.cutF C.cutC keep (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z') triangle
 
 /-- Exact nine labelled physical primitive weighted prices
 from the original symmetric source. The price must be supplied
@@ -10906,6 +10935,82 @@ theorem actualExplicitMasterTraceTokenClosureJan02(anchor:Key)(σ:Signature)
     · exact (Finset.mem_filter.mp hp).2.1
   intro e he
   exact Finset.mem_biUnion.mpr ⟨k,hk,hh he⟩
+
+/-- Every registered physical read of this actual selected
+trace supplies the original fixed-outer role agreement for
+two fills, with complete repair/column closures. -/
+theorem actualExplicitMasterTraceFixedRoleAgreeJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (k:Key)(hk:k∈σ.members)(t:Read)
+    (ht:t∈(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRead k):
+    agreeBetweenσ anchor σ z z' t:=by
+  intro e he
+  exact actualExplicitMasterTraceRawLocalJan02 anchor σ ls z z' h e
+    (actualExplicitMasterTraceTokenClosureJan02 anchor σ ls k hk t ht he)
+
+/-- Same true finite original Wick selected primitive on two physical
+fills. The actual between-read supplies coefficient equality, not
+the numerical master identity field. Its remaining hypothesis is
+only the structural dependent shape triangle. -/
+theorem actualExplicitMasterTraceOpenPathLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (k:Key)(hk:k∈σ.members)
+    (triangle:ActualExplicitMasterWickTriangleJan02 (Hwickσ anchor σ z)
+      (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z'))
+    (i j)(p:(actualOldResolvedOpen432 N M WMaster).bank.Path i j)
+    (hRead:∀t∈(actualOldResolvedOpen432 N M WMaster).reads i j p,
+      t∈(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRead k)
+    (hShape:
+      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalOpen.shape i j
+        ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.shape i j p)=
+        (actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalOpen.shape i j p):
+    (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
+      ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.shape i j p)=
+    (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ z')).bank.coef i j
+      ((actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalOpen.shape i j p):=by
+  let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalOpen
+  rw [←hShape]
+  apply H.coeff
+  intro t ht
+  apply actualExplicitMasterTraceFixedRoleAgreeJan02 anchor σ ls z z' h k hk
+  apply hRead
+  rw [(actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.reads i j p]
+  exact ht
+
+/-- Same true finite original Wick selected primitive on two physical
+fills. The actual between-read supplies coefficient equality, not
+the numerical master identity field. Its remaining hypothesis is
+only the structural dependent shape triangle. -/
+theorem actualExplicitMasterTracePairPathLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (k:Key)(hk:k∈σ.members)
+    (triangle:ActualExplicitMasterWickTriangleJan02 (Hwickσ anchor σ z)
+      (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z'))
+    (i j)(p:(actualOldResolvedPair432 N M WMaster).bank.Path i j)
+    (hRead:∀t∈(actualOldResolvedPair432 N M WMaster).reads i j p,
+      t∈(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRead k)
+    (hShape:
+      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalPair.shape i j
+        ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.shape i j p)=
+        (actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalPair.shape i j p):
+    (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
+      ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.shape i j p)=
+    (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ z')).bank.coef i j
+      ((actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalPair.shape i j p):=by
+  let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalPair
+  rw [←hShape]
+  apply H.coeff
+  intro t ht
+  apply actualExplicitMasterTraceFixedRoleAgreeJan02 anchor σ ls z z' h k hk
+  apply hRead
+  rw [(actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.reads i j p]
+  exact ht
 
 /-- Complete old retained q read at the actual selected
 first-mark/basis ordinal is part of this exact local key read.

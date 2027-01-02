@@ -62,6 +62,46 @@ def actualExplicitMasterFiniteReadJan02:
     exact congrArg (fun X=>X (f i).2 (g j).2) (H.coefficient _ _ (M.shape _ _ p.val) hp)
 end Countable
 
+section BetweenPhysicalCharts
+variable {I J K L Read:Type}
+variable {A B C D:ActualCountableColorPath I J Read}
+variable {agreeC agreeD agreeCD:Read→Prop}
+variable (M:ActualCountablePathReadAgreement432 A B (fun _=>False))
+variable (HC:ActualCountablePathReadAgreement432 B C agreeC)
+variable (HD:ActualCountablePathReadAgreement432 B D agreeD)
+variable (HCD:ActualCountablePathReadAgreement432 C D agreeCD)
+variable (keep:∀i j,Finset (A.Path i j))(f:K≃I×Fin 3)(g:L≃J×Fin 3)
+local notation "RC"=>actualOldResolvedColorChartPath432 A C
+  (actualExplicitMasterComposedReadJan02 M HC).shape keep f g
+local notation "RD"=>actualOldResolvedColorChartPath432 A D
+  (actualExplicitMasterComposedReadJan02 M HD).shape keep f g
+
+/-- Same original retained master index, physical chart C→D.
+No agreement with the base B numeric field is used. The ONLY
+shape input is the actual lift triangle, not arbitrary numeric
+coefficient equality. It can be derived for each grammar from
+the raw/flat square (common actual flat labels). -/
+def actualExplicitMasterBetweenFiniteReadJan02
+    (triangle:∀i j (p:B.Path i j),HCD.shape i j (HC.shape i j p)=HD.shape i j p):
+    ActualFinitePathReadAgreement432 RC.reads RD.reads agreeCD where
+  shape _ _:=Equiv.refl _
+  reads i j p:=by
+    change C.reads (f i).1 (g j).1 (HC.shape _ _ (M.shape _ _ p.val))=
+      D.reads (f i).1 (g j).1 (HD.shape _ _ (M.shape _ _ p.val))
+    rw [←triangle]
+    exact HCD.sameReads _ _ _
+  weight i j p:=by
+    change C.weight (f i).1 (g j).1 (HC.shape _ _ (M.shape _ _ p.val))=
+      D.weight (f i).1 (g j).1 (HD.shape _ _ (M.shape _ _ p.val))
+    rw [←triangle]
+    exact HCD.sameWeight _ _ _
+  coeff i j p hp:=by
+    change C.coeff (f i).1 (g j).1 (HC.shape _ _ (M.shape _ _ p.val)) (f i).2 (g j).2=
+      D.coeff (f i).1 (g j).1 (HD.shape _ _ (M.shape _ _ p.val)) (f i).2 (g j).2
+    rw [←triangle]
+    exact congrArg (fun X=>X (f i).2 (g j).2) (HCD.coefficient _ _ _ hp)
+end BetweenPhysicalCharts
+
 section HeldFamily
 variable {I J K L Read Chart:Type}
 variable (A:ActualCountableColorPath I J Read)(B:Chart→ActualCountableColorPath I J Read)
@@ -149,6 +189,41 @@ def actualExplicitMasterResolvedWickAgreementJan02:
     actualExplicitMasterFiniteReadJan02 m.Mc h.Mc keep.Mc f f,
     actualExplicitMasterFiniteReadJan02 m.Ep h.Ep keep.Ep g f,
     actualExplicitMasterFiniteReadJan02 m.Eh h.Eh keep.Eh f g⟩
+
+/-- Physical between-chart triangles on the actual nine
+original raw/flat-composed paths. Each is an equality of
+dependent original shape maps only. -/
+structure ActualExplicitMasterWickTriangleJan02
+    {D:ActualPhysicalWickPrimitiveBank N M Read}{agreeD agreeCD:Read→Prop}
+    (hd:ActualPhysicalWickReadAgreement432 B D agreeD)
+    (hcd:ActualPhysicalWickReadAgreement432 C D agreeCD) where
+  plus:∀i j (p:B.Pplus.Path i j),hcd.plus.shape i j (h.plus.shape i j p)=hd.plus.shape i j p
+  J:∀i j (p:B.J.Path i j),hcd.J.shape i j (h.J.shape i j p)=hd.J.shape i j p
+  minus:∀i j (p:B.Pminus.Path i j),hcd.minus.shape i j (h.minus.shape i j p)=hd.minus.shape i j p
+  P:∀i j (p:B.P.Path i j),hcd.P.shape i j (h.P.shape i j p)=hd.P.shape i j p
+  Pc:∀i j (p:B.Pc.Path i j),hcd.Pc.shape i j (h.Pc.shape i j p)=hd.Pc.shape i j p
+  M0:∀i j (p:B.M0.Path i j),hcd.M0.shape i j (h.M0.shape i j p)=hd.M0.shape i j p
+  Mc:∀i j (p:B.Mc.Path i j),hcd.Mc.shape i j (h.Mc.shape i j p)=hd.Mc.shape i j p
+  Ep:∀i j (p:B.Ep.Path i j),hcd.Ep.shape i j (h.Ep.shape i j p)=hd.Ep.shape i j p
+  Eh:∀i j (p:B.Eh.Path i j),hcd.Eh.shape i j (h.Eh.shape i j p)=hd.Eh.shape i j p
+
+def actualExplicitMasterBetweenResolvedWickJan02
+    {D:ActualPhysicalWickPrimitiveBank N M Read}{agreeD agreeCD:Read→Prop}
+    (hd:ActualPhysicalWickReadAgreement432 B D agreeD)
+    (hcd:ActualPhysicalWickReadAgreement432 C D agreeCD)
+    (triangle:ActualExplicitMasterWickTriangleJan02 h hd hcd):
+    ActualOldResolvedWickReadAgreement432
+      (actualOldResolveWickOnChart432 L cutF cutC (actualExplicitMasterWickComposedReadJan02 m h) keep)
+      (actualOldResolveWickOnChart432 L cutF cutC (actualExplicitMasterWickComposedReadJan02 m hd) keep) agreeCD:=
+  ⟨actualExplicitMasterBetweenFiniteReadJan02 m.plus h.plus hd.plus hcd.plus keep.Pplus f f triangle.plus,
+    actualExplicitMasterBetweenFiniteReadJan02 m.J h.J hd.J hcd.J keep.J f f triangle.J,
+    actualExplicitMasterBetweenFiniteReadJan02 m.minus h.minus hd.minus hcd.minus keep.Pminus f f triangle.minus,
+    actualExplicitMasterBetweenFiniteReadJan02 m.P h.P hd.P hcd.P keep.P f f triangle.P,
+    actualExplicitMasterBetweenFiniteReadJan02 m.Pc h.Pc hd.Pc hcd.Pc keep.Pc f f triangle.Pc,
+    actualExplicitMasterBetweenFiniteReadJan02 m.M0 h.M0 hd.M0 hcd.M0 keep.M0 f f triangle.M0,
+    actualExplicitMasterBetweenFiniteReadJan02 m.Mc h.Mc hd.Mc hcd.Mc keep.Mc f f triangle.Mc,
+    actualExplicitMasterBetweenFiniteReadJan02 m.Ep h.Ep hd.Ep hcd.Ep keep.Ep g f triangle.Ep,
+    actualExplicitMasterBetweenFiniteReadJan02 m.Eh h.Eh hd.Eh hcd.Eh keep.Eh f g triangle.Eh⟩
 
 end Wick
 end Step17Source.Occupied.Marked
