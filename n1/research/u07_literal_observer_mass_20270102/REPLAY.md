@@ -8,6 +8,7 @@ sha256sum -c "$d/SOURCES.sha256"
 python "$d/check_paths.py"
 python "$d/check_mass.py"
 python "$d/check_degree_three.py"
+python "$d/check_first_charged.py"
 ```
 
 The recorded finite test results are in CHECK-PATHS.log and
@@ -89,3 +90,8 @@ or gauge-independent chosen transport is assumed by this
 algebra. The additional direct binding to the historical
 actual U01 definitions is being built and is not included
 in this receipt.
+
+The first charged Gaussian exterior algebra test in CHECK-FIRST-CHARGED.log
+uses 27 exact rational positive covariance examples, checks the full
+disconnected normalization and the retained four-slot term. It is
+not a calculation of a physical lattice coupling, alpha or source cap.

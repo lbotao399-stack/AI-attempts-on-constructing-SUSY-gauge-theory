@@ -197,3 +197,76 @@ U03/U04 work has not yet supplied it. The present note
 identifies a source-specific conditional derivation of the
 charged log-product once that common source is obtained, not
 a second independent hypothetical log-product receiver.
+
+## 4. Exact normalization of a same-bank seeded correction
+
+The above re-entry does not require pretending the seed-free
+comparison is itself a second physical trajectory. In the one
+completed physical coefficient bank, let T^c be the actual
+corrected linear marked map and T^p its analytical principal
+comparison holding the **same** prescribed unmarked arrays,
+source slots, tags, support and reference readings. The difference
+is precisely the completed additional genuinely seeded comparison
+source (including the correct missed-bank restores), not an
+independent evaluation of old unaligned physical history. For
+brevity write each one-step cell average inside T; the original
+[Inverse(1)–(3)](../overlap_adjoint_20261205/overlap_division_inverse_dec24.md)
+uses the explicit L^-4 average. Let U^c,U^p be the iterated
+normalized columns in this same source bank, P3 U^c=P3 U^p=1,
+and write
+
+    B^a = T^a U^a,    M^a = P3 B^a,    U_new^a = B^a (M^a)^−1
+
+for a=c,p, whenever the genuine bounded inverse criterion holds.
+At the actual bare end U^c=U^p is the exact same raw stencil.
+With ΔU=U^c−U^p, put
+
+    ΔB = T^c ΔU + (T^c−T^p) U^p.
+
+Then the exact two normalized output differences are
+
+    M^c−M^p = P3 ΔB,
+    U_new^c−U_new^p
+         = (1−U_new^p P3) ΔB (M^c)^−1.
+
+These follow by adding and subtracting B^p(M^c)^−1 and using
+B^p=U_new^p M^p. They are the same ordered matrix normalization
+algebra as the original corrected C17 matching telescope, here
+applied to the genuinely same-bank seeded correction instead
+of the two source birth scales. There is no commuting matrix
+product and no differentiation of a Borel mask.
+
+Because P3 ΔU=0 exactly, the true corrected zero-reading input
+estimate of Inverse(3)/C17 matching gives an additional L^-1
+in the bound for T^c ΔU. On the stable normalized charged
+finite coordinate bank the inverse has size comparable to L³
+by its actual 3/4≤eigenvalues(L³M)≤5/4 criterion (one may use
+the original slightly weaker inverse estimate with the
+corresponding fixed rate reserve). If the actual complete
+selected seed source supplies the one-step bound
+
+    ||(T^c−T^p)U|| ≤ L^-3 ε_j ||U||
+
+on the literal bounded marked input bank, then the exact formula,
+with fixed-L normalized column bounds, gives
+
+    ||ΔU_new|| ≤ q ||ΔU|| + C ε_j,
+    ||L³(M^c−M^p)|| ≤ C q ||ΔU|| + C ε_j,
+
+with q<1 (choose L and delay in the actual original zero-reading
+contraction). Starting ΔU=0 at the raw top and summing gives
+Σ||ΔU_j||≤C Σ ε_j and Σ||L³ ΔM_j||≤C Σ ε_j, not an
+exponential product of unrelated operator norm constants.
+By the actual common charge vector v and lower bound on its
+principal factor this would yield a summable **relative** scalar
+λ difference on the selected source. Together with the
+principal cut-response telescoping this is sufficient for the
+corrected physical log-product, not merely a separate new
+assumed mass renormalization constant.
+
+The remaining requirement is the genuine completed selected
+marked and unmarked source supplying this bound. The top
+stationary/marked source and first corrected seed price in
+FIRST-CHARGED-EMITTER provide the first instance on the
+admitted actual top; they do not validate its recursive
+hypotheses at every later physical fitted step.
