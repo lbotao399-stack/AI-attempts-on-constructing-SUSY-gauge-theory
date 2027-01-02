@@ -11,6 +11,7 @@ namespace Step17Source.Occupied.Marked
 open Step17Source.Occupied.HardTwo
 open XuGap XuGap.Sprint19 XuGap.ActualFiniteSU2OverlapU01
   XuGap.ActualGeneratedAffineMask851 XuGap.ActualGeneratedSeedGeometry851
+  XuGap.ActualReplicaPlaquette851 XuGap.ActualReplicaParent851
 noncomputable section
 variable {N M:ℕ+}
 local instance : NeZero N.val:=⟨N.ne_zero⟩
@@ -153,6 +154,47 @@ theorem actualIntrinsicOwnWindowFSourceAgreementJan02(a:Row)(x:Col)
     (actualIntrinsicOwnWindowActivePotentialJan02 T R sites r tree a x hp ha)
   exact ⟨fun e he=>hc e (hi.1 he),fun e he=>hh e (hi.2.1 he),
     fun e he=>hq e (hi.2.2.1 he),fun e he=>hf e (hi.2.2.2.1 he)⟩
+
+/-- Direct original current-packet held projection. Unlike
+physical raw UF reads, a copied argument is *always* the
+literal centered replica, even if the corresponding
+physical raw link is frozen. The original packet includes
+all copied crossings and all identity-channel Qbar MID
+copied crossings, with no active Z added for this read. -/
+theorem actualIntrinsicAffinePacketCopiedHeldReplayJan02
+    (P:AP)(V V':Config M.val)
+    (h:∀b∈(actualOldAffinePacketCurrent432 T w P).held,V b=V' b)
+    (e:Link N.val)
+    (he:e∈P.copied∪actualOldAffineQbarCopiedReads432 T P):
+    actualOldOrdinaryCopiedField432 N step.L V e=
+      actualOldOrdinaryCopiedField432 N step.L V' e:=by
+  unfold actualOldOrdinaryCopiedField432 centeredReplica
+  by_cases hcross:crosses step.L e.1 e.2
+  · simp only [hcross,if_true]
+    apply h
+    unfold actualOldAffinePacketCurrent432
+    apply Finset.mem_union_right
+    unfold actualOldCopiedActualCoarseRead432
+    exact Finset.mem_image.mpr ⟨e,Finset.mem_filter.mpr ⟨he,by simpa using hcross⟩,rfl⟩
+  · simp [hcross]
+
+theorem actualIntrinsicAffinePacketHeldReplayJan02
+    (P:AP)(V V':Config M.val)
+    (h:∀b∈(actualOldAffinePacketCurrent432 T w P).held,V b=V' b):
+    ∀b∈P.held,V b=V' b:=by
+  intro b hb
+  exact h b (by exact Finset.mem_union_left _ hb)
+
+theorem actualIntrinsicAffinePacketQbarMIDCopiedReplayJan02
+    (P:AP)(V V':Config M.val)
+    (h:∀b∈(actualOldAffinePacketCurrent432 T w P).held,V b=V' b)
+    (b:Link M.val)(hb:b∈P.qbar)
+    (e:Link N.val)(he:e∈T.physicalDQReads actualFirstIdentityChannel432 b):
+    actualOldOrdinaryCopiedField432 N step.L V e=
+      actualOldOrdinaryCopiedField432 N step.L V' e:=by
+  apply actualIntrinsicAffinePacketCopiedHeldReplayJan02 T w P V V' h e
+  apply Finset.mem_union_right
+  exact Finset.mem_biUnion.mpr ⟨b,hb,he⟩
 
 end
 end Step17Source.Occupied.Marked

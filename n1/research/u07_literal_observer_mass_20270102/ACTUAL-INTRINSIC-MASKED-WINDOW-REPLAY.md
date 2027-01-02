@@ -41,3 +41,49 @@ a distinct sufficient condition; it has not yet been replaced by the
 protected numerical DQ receiver in every f/L consumer. Actual intrinsic
 local source presence and global coefficient reconstruction are independent
 remaining obligations. No claim is made at arbitrary rough numerical fields.
+
+## Protected replay correction and exact tag image
+
+The stronger whole-bond assumption has now also been removed from the
+new protected active L and frozen F replay consumers. Structural
+potential equality determines the selected mask. In the noise case the
+actual raw L is minus sqrt(kappa) times the actual physical DQ with the
+common factor sqrt(1/384); equality of physical DQ suffices. The complete
+frozen contribution requires only these DQ values on the actual frozen
+possible input columns; the ordinary actual copied/held/UF/Qcopy source
+packet supplies the other factors. Fine L uses the original direct
+curvature or ordered ell-DF product exactly as before.
+
+The original raw GoodBond test reads both actual all-order root and pair
+tables and each TagB straight line. Literal protected MID reads both
+all-order preliminary and pair tables and each original offset-d line.
+At the root the actual lift is zero, so the raw root tests sit in the
+preliminary list. A raw TagB line belongs to literal offset MID only
+because the actual TagB carrier is precisely the image subtype of
+the original finite offset draw
+(ActualOldNativeLiteralT0Tags432, actualOldNativeT0BondDecodeSurj432).
+This is now supplied by the actual direct master's literal tag receipt;
+a general one-sided member-decode equality alone would be insufficient.
+The GoodBond list is therefore contained in the actual MID list on the
+same fixed geometry. Signed stored conversion reenters the original
+copied field via its physical image. Both actual raw branch tests and
+value are transported, and on all original three protected signed
+color germs the reference DQ is transported; the actual physical
+Jacobian sum follows with the one input color factor.
+
+The original current packet explicitly maps every copied crossing
+of copied plus identity-Qbar MID into its held coarse parent. This
+is **not** restricted to nonfrozen raw links: a copied operand on
+an otherwise frozen physical link is still the centered replica,
+whereas the actual frozen vector reads UF separately. A qbar
+operand arises only from the actual noise EAll row with singleton
+predictor link; fine EAll, coarse carry and mixed pull have empty
+predictor read lists. The protected identity-channel MID source
+therefore supplies exact fresh Qcopy value equality at that selected
+link. No new active Gaussian variable and no arbitrary off-selected
+normalization are introduced.
+
+The still-required actual strict weak local selected-germ admission
+for all original selected row strikes and the fixed chronological
+held/source replay remain explicitly separate. These are conditional
+native source candidates, not strict replay, no score.
