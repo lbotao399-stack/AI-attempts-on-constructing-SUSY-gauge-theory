@@ -83,5 +83,21 @@ theorem actualIntrinsicMeasuredQueryReplayJan02
   unfold actualIntrinsicSeedBitsMeasuredJan02 actualIntrinsicSeedBitsFromOwnersJan02
   rw [hI]
 
+/-- Exact canonical activity query reconstruction from the
+three actual global-assembly obligations. No sampled outside
+sector is added to the original auxiliary integral. Query
+classes need not be disjoint. -/
+theorem actualIntrinsicCanonicalMeasuredJoinNearHitEqJan02
+    (join near hit owners:Finset RawSeed)
+    (hj:A∩join=owners∩join)(hn:A∩near=∅)(hno:owners∩near=∅)
+    (hh:A∩hit=owners∩hit):
+    actualIntrinsicSeedBitsMeasuredJan02 (join∪near∪hit) Sf Sn Bad=
+      actualIntrinsicSeedBitsFromOwnersJan02 (join∪near∪hit) owners:=by
+  unfold actualIntrinsicSeedBitsMeasuredJan02
+  have h:A∩(join∪near∪hit)=owners∩(join∪near∪hit):=by
+    simp only [Finset.inter_union_distrib_left,hj,hn,hno,hh]
+  unfold actualIntrinsicSeedBitsFromOwnersJan02
+  rw [h]
+
 end
 end Step17Source.Occupied.Marked
