@@ -7263,6 +7263,115 @@ def actualExplicitMasterPostHardProfileJan02(anchor:Key)(σ:Signature)(u:PostRol
     (fun (_:Link N.val) a=>smallProfile χowner (2*(cchart*v.t)) a)
     (actualExplicitMasterPostRawHardArgumentsRoleJan02 u) z
 
+def actualExplicitMasterPostRadialFineFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ)(s:ℝ):Config N.val:=
+  actualCorrectedPostRadialFineJan02 Aintact (actualExplicitMasterPostHullRoleJan02 u)
+    C.gaugeStep.L V z s
+
+
+def actualExplicitMasterPostGraphRadialEntryFullJan02
+    (i j:NS)(p:DMn.shape.Path i j)(z:Aintact.used→ℝ)(s:ℝ)(wave:ℂ):ℂ:=
+  let u:PostRole:=some (.inl ⟨i,j,p⟩)
+  let U:=actualExplicitMasterPostRadialFineFullJan02 u z s
+  let W:=actualExplicitMasterPostRadialCoarseJan02 u s
+  let G:=actualCorrectedPostUnmaskedGraphJan02 m prior postRX postRF postRC U W wave
+  let H:=actualCorrectedPostGraphRawToFilledIsoJan02 m prior postRX postRF postRC U W
+    postMasterX postMasterF postMasterW ω wave
+  let si:=masterSlot (actualOldNativeAuthorCoarseSlot432 M C.cutC i)
+  let sj:=masterSlot (actualOldNativeAuthorCoarseSlot432 M C.cutC j)
+  actualCorrectedPostUndoEntryJan02 (actualExplicitMasterPostHullRoleJan02 u) V C.cutC
+    si.1 sj.1 si.2 sj.2 (G.coeff si.1 sj.1 (H.shape si.1 sj.1 p.val))
+
+
+def actualExplicitMasterPostFillLogIsoFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ)(s:ℝ)(wave:ℂ):=
+  actualCorrectedPostContourRootIsoJan02 m prior postRX postRF postRC
+    (actualExplicitMasterPostRadialFineFullJan02 u z s)
+    (actualExplicitMasterPostRadialCoarseJan02 u s)
+    postMasterX postMasterF postMasterW ω wave
+
+
+def actualExplicitMasterPostFillLogKeepFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ)(s:ℝ)(wave:ℂ):=
+  keepLogMaster.map (actualExplicitMasterPostFillLogIsoFullJan02 u z s wave).toEmbedding
+
+
+def actualExplicitMasterPostFillLogKeepEquivFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ)(s:ℝ)(wave:ℂ):
+    keepLogMaster≃actualExplicitMasterPostFillLogKeepFullJan02 u z s wave:=by
+  classical
+  let e:=actualExplicitMasterPostFillLogIsoFullJan02 u z s wave
+  refine ⟨fun p=>⟨e p.val,Finset.mem_map.mpr ⟨p.val,p.property,rfl⟩⟩,
+    fun q=>⟨e.symm q.val,?_⟩,?_,?_⟩
+  · obtain ⟨p,hp,he⟩:=Finset.mem_map.mp q.property
+    simpa [←he] using hp
+  · intro p;apply Subtype.ext;simp
+  · intro q;apply Subtype.ext;simp
+
+
+def actualExplicitMasterPostFilledScalarFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ)(s:ℝ)(wave:ℂ):PathMatrix PS PS:=
+  let U:=actualExplicitMasterPostRadialFineFullJan02 u z s
+  let W:=actualExplicitMasterPostRadialCoarseJan02 u s
+  let Scl:=actualCorrectedSclUnmaskedSelectedJan02 S meshes W v SclX3 SclX4
+    SclKeep SclWeight SclWeightNonneg
+  actualCorrectedPostUnmaskedScalarJan02 m prior postRX postRF postRC U W
+    priorScalar keepRi keepJi keepRo keepJo wave lo hi
+    (actualExplicitMasterPostFillLogKeepFullJan02 u z s wave) Scl
+
+
+def actualExplicitMasterPostFilledLogFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ)(s:ℝ)(wave:ℂ):PathMatrix PS PS:=
+  let U:=actualExplicitMasterPostRadialFineFullJan02 u z s
+  let W:=actualExplicitMasterPostRadialCoarseJan02 u s
+  let A:=actualCorrectedPostUnmaskedContourJan02 m prior postRX postRF postRC U W wave
+  let Af:=actualCorrectedPostUnmaskedFlatContourJan02 m prior postRX postRF postRC U W wave
+  actualPhysicalContourScalarFiniteBank A Af
+    (fun i=>actualCorrectedPostUnmaskedContourPairJan02 m prior postRX postRF postRC U W wave i i)
+    C.gaugeStep.L C.cutC lo hi
+    (actualExplicitMasterPostFillLogKeepFullJan02 u z s wave)
+
+
+def actualExplicitMasterPostFilledLogShapeFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ)(s:ℝ)(wave:ℂ)(i j:PS):
+    LogM.Path i j≃(actualExplicitMasterPostFilledLogFullJan02 u z s wave).Path i j:=
+  (actualExplicitMasterPostFillLogKeepEquivFullJan02 u z s wave).subtypeEquiv (fun p=>by
+    rfl)
+
+
+def actualExplicitMasterPostFilledScalarShapeFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ)(s:ℝ)(wave:ℂ)(i j:PS):
+    SLbaseM.Path i j≃(actualExplicitMasterPostFilledScalarFullJan02 u z s wave).Path i j:=
+  Equiv.sumCongr (Equiv.sumCongr (Equiv.sumCongr
+    (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _))
+    (actualExplicitMasterPostFilledLogShapeFullJan02 u z s wave i j))
+      (Equiv.refl _)) (Equiv.refl _)
+
+
+def actualExplicitMasterPostScalarRadialEntryFullJan02
+    (i:NS)(p:SLMn.shape.Path i i)(z:Aintact.used→ℝ)(s:ℝ)(wave:ℂ):ℂ:=
+  let u:PostRole:=some (.inr ⟨i,p⟩)
+  let si:=actualOldNativeAuthorCoarseSlot432 M C.cutC i
+  match p with
+  | .inl q=>(actualExplicitMasterPostFilledScalarFullJan02 u z s wave).coef si si
+      ((actualExplicitMasterPostFilledScalarShapeFullJan02 u z s wave si si) q)
+  | .inr _=>0 -- regional is never evaluated in the protected short worker.
+
+
+def actualExplicitMasterPostOuterProfileFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ):ℝ:=
+  let h:=actualExplicitMasterPostHullRoleJan02 u
+  actualCOuterProductDirect Aintact h C.gaugeStep.L V
+    (actualCorrectedPostFreshArgsJan02 h) (fun u=>χowner (u^2)) (actualCOuterRadius CLout dOut r v) z
+
+
+def actualExplicitMasterPostHardProfileFullJan02(u:PostRole)
+    (z:Aintact.used→ℝ):ℝ:=
+  actualOldOccupiedHardProduct432 Aintact
+    (fun (_:Link N.val) a=>smallProfile χowner (2*(cchart*v.t)) a)
+    (actualExplicitMasterPostRawHardArgumentsRoleJan02 u) z
+
+
 /-- The original broad profile on the literal full physical
 pre-default sample implies its actual held radius is in the
 original hard plateau (twice broad radius). The hard profile
@@ -20118,6 +20227,157 @@ theorem actualExplicitMasterBranchBaseProductFullJan02(p:GB)
   congr 1
   -- the full rare and local rare prefix agree on all ordered arguments.
   exact congrArg Complex.ofReal (actualExplicitMasterTraceRareProductFullJan02 a.val σ ls z)
+
+theorem actualExplicitMasterTracePostRadialFineFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (k:Key)(hk:k∈σ.members)(hs:actualExplicitMasterPostLengthEligibleJan02 k=true)
+    (s:ℝ):
+    actualExplicitMasterPostRadialFineJan02 anchor σ (postKey k)
+      (actualExplicitFullIntactRestrictJan02 anchor σ z) s=
+      actualExplicitMasterPostRadialFineFullJan02 (postKey k) z s:=by
+  funext e
+  unfold actualExplicitMasterPostRadialFineJan02 actualExplicitMasterPostRadialFineFullJan02 actualCorrectedPostRadialFineJan02
+  congr 1
+  apply congrArg actualFrameExpGroup
+  funext c
+  by_cases he:e∈(actualExplicitMasterPostHullRoleJan02 (postKey k)).fine
+  · simp only [he,if_true]
+    congr 1
+    unfold actualCOuterRotatedFineA
+    apply Finset.sum_congr rfl
+    intro d _
+    rw [actualExplicitMasterTraceHeldVectorFullJan02 anchor σ ls z e
+      (Or.inl (actualExplicitMasterTracePostProtectedFineJan02 anchor σ ls k hk hs he)) d]
+  · simp [he]
+
+theorem actualExplicitMasterTracePostGraphRadialFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (k:Key)(hk:k∈σ.members)(i j:NS)(p:DMn.shape.Path i j)
+    (hkey:postKey k=some (.inl ⟨i,j,p⟩))
+    (hs:actualExplicitMasterPostLengthEligibleJan02 k=true):
+    actualExplicitMasterPostGraphRadialEntryJan02 anchor σ i j p
+      (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterPostGraphRadialEntryFullJan02 i j p z:=by
+  funext s wave
+  have hu:=actualExplicitMasterTracePostRadialFineFullJan02 anchor σ ls z k hk hs s
+  rw [hkey] at hu
+  unfold actualExplicitMasterPostGraphRadialEntryJan02 actualExplicitMasterPostGraphRadialEntryFullJan02
+  rw [hu]
+
+theorem actualExplicitMasterTracePostScalarRadialFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (k:Key)(hk:k∈σ.members)(i:NS)(p:SLMn.shape.Path i i)
+    (hkey:postKey k=some (.inr ⟨i,p⟩))
+    (hs:actualExplicitMasterPostLengthEligibleJan02 k=true):
+    actualExplicitMasterPostScalarRadialEntryJan02 anchor σ i p
+      (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterPostScalarRadialEntryFullJan02 i p z:=by
+  funext s wave
+  have hu:=actualExplicitMasterTracePostRadialFineFullJan02 anchor σ ls z k hk hs s
+  rw [hkey] at hu
+  -- Original filled scalar reuses the same U and W, contour pair,
+  -- keep/shape and six-leaf sums. Unfold them until U is exposed;
+  -- now whole input field equality transports the dependent path.
+  unfold actualExplicitMasterPostScalarRadialEntryJan02 actualExplicitMasterPostScalarRadialEntryFullJan02
+  rcases p with p|p
+  · simp only [actualExplicitMasterPostFilledScalarJan02,actualExplicitMasterPostFilledScalarFullJan02,actualExplicitMasterPostFilledScalarShapeJan02,actualExplicitMasterPostFilledScalarShapeFullJan02,
+      actualExplicitMasterPostFilledLogJan02,actualExplicitMasterPostFilledLogFullJan02,actualExplicitMasterPostFilledLogShapeJan02,actualExplicitMasterPostFilledLogShapeFullJan02,
+      actualExplicitMasterPostFillLogKeepJan02,actualExplicitMasterPostFillLogKeepFullJan02,actualExplicitMasterPostFillLogKeepEquivJan02,actualExplicitMasterPostFillLogKeepEquivFullJan02,
+      actualExplicitMasterPostFillLogIsoJan02,actualExplicitMasterPostFillLogIsoFullJan02]
+    rw [hu]
+  · rfl
+
+
+theorem actualExplicitMasterTracePostOuterFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (k:Key)(hk:k∈σ.members)(hs:actualExplicitMasterPostLengthEligibleJan02 k=true):
+    actualExplicitMasterPostOuterProfileJan02 anchor σ (postKey k) (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterPostOuterProfileFullJan02 (postKey k) z:=by
+  unfold actualExplicitMasterPostOuterProfileJan02 actualExplicitMasterPostOuterProfileFullJan02 actualCOuterProductDirect
+  split
+  · congr 1
+    apply List.map_congr_left
+    intro a ha
+    have hA:∀c,actualCOuterArgumentValue (Aσ anchor σ)
+        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V (actualExplicitFullIntactRestrictJan02 anchor σ z) a c=
+      actualCOuterArgumentValue Aintact
+        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z a c:=by
+      intro c
+      cases a with
+      | coarse e=>rfl
+      | fine e=>
+        have he:e∈(actualExplicitMasterPostHullRoleJan02 (postKey k)).fine:=by
+          simpa [actualCorrectedPostFreshArgsJan02,actualCFreshOuterArguments] using ha
+        unfold actualCOuterArgumentValue actualCOuterRotatedFineA
+        apply Finset.sum_congr rfl
+        intro d _
+        rw [actualExplicitMasterTraceHeldVectorFullJan02 anchor σ ls z e
+          (Or.inl (actualExplicitMasterTracePostProtectedFineJan02 anchor σ ls k hk hs he)) d]
+    have hn:actualCOuterArgumentNorm (Aσ anchor σ)
+        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V
+          (actualExplicitFullIntactRestrictJan02 anchor σ z) a=
+      actualCOuterArgumentNorm Aintact
+        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z a:=by
+      unfold actualCOuterArgumentNorm
+      simp only [hA]
+    rw [hn]
+  · rfl
+
+
+theorem actualExplicitMasterTracePostHardFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (k:Key)(hk:k∈σ.members):
+    actualExplicitMasterPostHardProfileJan02 anchor σ (postKey k) (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterPostHardProfileFullJan02 (postKey k) z:=by
+  unfold actualExplicitMasterPostHardProfileJan02 actualExplicitMasterPostHardProfileFullJan02 actualOldOccupiedHardProduct432
+  apply Finset.prod_congr rfl
+  intro e he
+  rw [actualExplicitMasterFullHeldRadiusEqJan02 anchor σ z e
+    (actualExplicitMasterTraceFullLinkUsedJan02 anchor σ ls e
+      (Or.inl (actualExplicitMasterTracePostHardRawJan02 anchor σ ls k hk he)))]
+
+
+/-- Genuine protected short D and SL grade terms at every
+marker and physical wave agree on full and class draws.
+This includes the original fixed normalized Taylor
+coefficients because the ENTIRE actual radial function is
+equal, not only its value at s=1. -/
+theorem actualExplicitMasterTracePostGraphShortFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(k:Key)(hk:k∈σ.members)(i j:NS)(p:DMn.shape.Path i j)
+    (hkey:postKey k=some (.inl ⟨i,j,p⟩))(hs:actualExplicitMasterPostLengthEligibleJan02 k=true)
+    (ζ:ℂ):
+    actualCorrectedPostShortGradeJan02
+      (actualExplicitMasterPostGraphRadialEntryJan02 anchor σ i j p
+        (actualExplicitFullIntactRestrictJan02 anchor σ z))
+      (actualExplicitMasterPostOuterProfileJan02 anchor σ (postKey k)
+        (actualExplicitFullIntactRestrictJan02 anchor σ z)) ω ζ=
+    actualCorrectedPostShortGradeJan02
+      (actualExplicitMasterPostGraphRadialEntryFullJan02 i j p z)
+      (actualExplicitMasterPostOuterProfileFullJan02 (postKey k) z) ω ζ:=by
+  rw [actualExplicitMasterTracePostGraphRadialFullJan02 anchor σ ls z k hk i j p hkey hs,
+    actualExplicitMasterTracePostOuterFullJan02 anchor σ ls z k hk hs]
+
+theorem actualExplicitMasterTracePostScalarShortFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(k:Key)(hk:k∈σ.members)(i:NS)(p:SLMn.shape.Path i i)
+    (hkey:postKey k=some (.inr ⟨i,p⟩))(hs:actualExplicitMasterPostLengthEligibleJan02 k=true)
+    (ζ:ℂ):
+    actualCorrectedPostShortGradeJan02
+      (actualExplicitMasterPostScalarRadialEntryJan02 anchor σ i p
+        (actualExplicitFullIntactRestrictJan02 anchor σ z))
+      (actualExplicitMasterPostOuterProfileJan02 anchor σ (postKey k)
+        (actualExplicitFullIntactRestrictJan02 anchor σ z)) ω ζ=
+    actualCorrectedPostShortGradeJan02
+      (actualExplicitMasterPostScalarRadialEntryFullJan02 i p z)
+      (actualExplicitMasterPostOuterProfileFullJan02 (postKey k) z) ω ζ:=by
+  rw [actualExplicitMasterTracePostScalarRadialFullJan02 anchor σ ls z k hk i p hkey hs,
+    actualExplicitMasterTracePostOuterFullJan02 anchor σ ls z k hk hs]
 
 theorem actualExplicitMasterTraceOwnerFactorFullJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
